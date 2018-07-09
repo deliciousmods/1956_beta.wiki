@@ -11,4 +11,4 @@ Will release on the 7th of August. Content locked for testing on the 1st.
 
 **Fixes**
 * Fixed a bug where a Swiss communist event would appear when playing as the PRC leading to a crash (Plutozz)
-* Fixed Soong Mel-Ling (Political Advisor) not being available due to a leader name typo (Plutozz)
+* Fixed Soong Mel-Ling (Nationalist China Political Advisor) not being available due to a leader name typo (Plutozz)
