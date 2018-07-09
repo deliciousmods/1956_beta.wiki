@@ -10,6 +10,6 @@ Will release on the 7th of August. Content locked for testing on the 1st.
 * Updated democratic flags for Switzerland (Plutozz)
 
 **Fixes**
-* Fixed a bug where a Swiss communist event would appear when playing as the PRC leading to a crash (Plutozz)
+* Fixed a CTD where a Swiss communist event would appear when playing as the PRC (Plutozz)
 * Fixed Soong Mel-Ling (Nationalist China Political Advisor) not being available due to a leader name typo (Plutozz)
 * Fixed three ideology errors in the Mexican focus tree and events (Plutozz)
