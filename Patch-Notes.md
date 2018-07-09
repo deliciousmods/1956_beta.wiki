@@ -2,7 +2,6 @@
 Will release on the 7th of August. Content locked for testing on the 1st.
 
 ### July Hotfix:
-**Content**
 
 **Tweaks**
 * New colors for Democracy and Communism (Rokim21)
