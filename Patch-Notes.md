@@ -1,3 +1,3 @@
 ### August Update:
 
-[*]New Colors for Democracy and Communism
+[*]New Colors for Democracy and Communism (Rokim21)
