@@ -6,7 +6,7 @@ Will release on the 7th of August. Content locked for testing on the 1st.
 
 **Tweaks**
 * Moved the Establish Reichskommissariats focus in the German focus tree to the Lebensraum branch (Plutozz)
-* Further tweaks to Switzerland including a new victory point, focus balances, neutrality changes and localization updates(Plutozz)
+* Further tweaks to Switzerland including a new victory point, focus balances, neutrality changes and localization updates (Plutozz)
 
 **Fixes**
 * Fixed details in the Balkans for Bosnia, Serbia and Slovenia (Thinking-waffle)
