@@ -9,4 +9,5 @@ Will release on the 7th of August. Content locked for testing on the 1st.
 * Further tweaks to Switzerland including a new victory point, focus balances, neutrality changes and localization updates (Plutozz)
 
 **Fixes**
+* Fixed a research bonus bug for the Netherlands. (Thinking-waffle)
 * Fixed details in the Balkans for Bosnia, Serbia and Slovenia (Thinking-waffle)
