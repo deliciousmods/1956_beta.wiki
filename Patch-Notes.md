@@ -3,7 +3,7 @@ Will release on the 7th of August. Content locked for testing on the 1st.
 
 **Content**
 * Fully reworked and rebalanced all the National Characters (SpicyAlfredo)
-* New portraits of Rolf Henne integrated for Switzerland courtesy of Rokim21 (Plutozz)
+* New portraits for Mohammed V (by Armando) and Rolf Henne (by Rokim21) (Plutozz + Thinking-waffle)
 * New focus icons integrated into several countries courtesy of Indyclone77 (Plutozz)
 
 **Tweaks**
