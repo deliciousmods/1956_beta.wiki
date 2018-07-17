@@ -7,7 +7,7 @@ Will release on the 7th of August. Content locked for testing on the 1st.
 * New focus icons integrated into several countries courtesy of Indyclone77 (Plutozz)
 
 **Tweaks**
-* Updated city and state names through the world (Rokim21)
+* Updated city and state names throught the world (Rokim21)
 * Updated country names for Luxembourg (Rokim21)
 * Moved the Establish Reichskommissariats focus in the German focus tree to the Lebensraum branch (Plutozz)
 * Further tweaks to Switzerland including a new victory point, focus balances, neutrality changes and localization updates (Plutozz)
