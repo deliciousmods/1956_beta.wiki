@@ -15,5 +15,6 @@ Will release on the 7th of August. Content locked for testing on the 1st.
 **Fixes**
 * Fixed a major bug where Swiss leader Rolf Henne could take over major countries like Germany (Plutozz)
 * Fixed a bug where the Wilhelm Gustloff Assassination event for Switzerland would appear in the 39's start (Plutozz)
+* Fixed several portrait issues for Honduras (SpicyAlfredo)
 * Fixed a research bonus bug for the Netherlands (Thinking-waffle)
 * Fixed details in the Balkans for Bosnia, Serbia and Slovenia (Thinking-waffle)
