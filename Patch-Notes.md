@@ -8,7 +8,7 @@ Will release on the 7th of August. Content locked for testing on the 1st.
 * New focus icons integrated into several countries courtesy of Indyclone77 (Plutozz)
 
 **Tweaks**
-* Nerfed some of Brazil's industrial focuses.
+* Nerfed some of Brazil's industrial focuses. (Thinking-waffle)
 * Minor updates to aces. (Thinking-waffle)
 * Updated city and state names across the world (Rokim21)
 * Updated country names for Luxembourg (Rokim21)
