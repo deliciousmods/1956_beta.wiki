@@ -5,7 +5,7 @@ Will release on the 7th of August. Content locked for testing on the 1st.
 * Added new releaseable nation: Cyprus (CYP) (Thinking-waffle)
 * Fully reworked and rebalanced all the National Characters (SpicyAlfredo)
 * New portraits for Mohammed V (by Armando), Rolf Henne (by Rokim21) and Leon Nicole (by theHistoria94) (Plutozz + Thinking-waffle)
-* New focus icons integrated into several countries courtesy of Indyclone77 (Plutozz)
+* New focus icons integrated into several countries courtesy of Indyclone77 and Rokim21 (Plutozz + Thinking-waffle)
 
 **Tweaks**
 * Further tweaks to Switzerland including a new victory point, focus balances, neutrality changes and localization updates (Plutozz)
