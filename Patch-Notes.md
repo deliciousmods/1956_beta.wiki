@@ -4,16 +4,17 @@ Will release on the 7th of August. Content locked for testing on the 1st.
 **Content**
 * Added new releaseable nation: Cyprus (CYP) (Thinking-waffle)
 * Fully reworked and rebalanced all the National Characters (SpicyAlfredo)
-* New portraits for Mohammed V (by Armando) and Rolf Henne (by Rokim21) (Plutozz + Thinking-waffle)
+* New portraits for Mohammed V (by Armando), Rolf Henne (by Rokim21) and Leon Nicole (by theHistoria94) (Plutozz + Thinking-waffle)
 * New focus icons integrated into several countries courtesy of Indyclone77 (Plutozz)
 
 **Tweaks**
-* Nerfed Brazil's insane industrial capabilities. (Thinking-waffle)
-* Minor updates to aces. (Thinking-waffle)
+* Further tweaks to Switzerland including a new victory point, focus balances, neutrality changes and localization updates (Plutozz)
+* Nerfed Brazil's industrial capabilities (Thinking-waffle)
+* Moved the Establish Reichskommissariats focus in the German focus tree to the Lebensraum branch (Plutozz)
+* Minor updates to aces (Thinking-waffle)
 * Updated city and state names across the world (Rokim21)
 * Updated country names for Luxembourg (Rokim21)
-* Moved the Establish Reichskommissariats focus in the German focus tree to the Lebensraum branch (Plutozz)
-* Further tweaks to Switzerland including a new victory point, focus balances, neutrality changes and localization updates (Plutozz)
+* Removed everything for the people and replaced them with something called proletarian dictatorships (Thinking-waffle)
 
 **Fixes**
 * Fixed a major bug where Swiss leader Rolf Henne could take over major countries like Germany (Plutozz)
