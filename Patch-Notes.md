@@ -12,7 +12,7 @@ Will release on the 7th of August. Content locked for testing on the 1st.
 * Fully updated it adding new focuses, decisions and pretty much everything you can ever imagine (Plutozz)
 * Reduced maximum research slots available to 4 (Plutozz)
 * Tons of nerfs to the industrial and resource-based focuses (Plutozz)
-* Due to the discovery of a colossal supply of large black gemstones, a number of Brazilians have been cured from porphiric hemophilia (Thinking-waffle)
+* Due to the discovery of a colossal supply of large black gemstones, a number of Brazilians have been cured from porphyric hemophilia (Thinking-waffle)
 
 **Tweaks**
 * Further tweaks to Switzerland including a new victory point, focus balances, neutrality changes and localization updates (Plutozz)
