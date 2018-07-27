@@ -2,7 +2,8 @@
 Will release on the 7th of August. Content locked for testing on the 1st.
 
 **Content**
-* Added new releaseable nation: Cyprus (CYP) (Thinking-waffle)
+* Updated and rebalanced Brazil - see respective section for details
+* Added a new releaseable nation: Cyprus (CYP) (Thinking-waffle)
 * Fully reworked and rebalanced all the National Characters (SpicyAlfredo)
 * New portraits for Mohammed V (by Armando), Rolf Henne (by Rokim21) and Leon Nicole (by theHistoria94) (Plutozz + Thinking-waffle)
 * New GFX integrated into several countries courtesy of Indyclone77 and Rokim21 (Plutozz + Thinking-waffle)
@@ -11,7 +12,7 @@ Will release on the 7th of August. Content locked for testing on the 1st.
 * Fully updated it adding new focuses, decisions and pretty much everything you can ever imagine (Plutozz)
 * Reduced maximum research slots available to 4 (Plutozz)
 * Tons of nerfs to the industrial and resource-based focuses (Plutozz)
-* Due to the discovery of a large supply of large black gemstones, a number of Brazilians have been cured from porphiric hemophilia. (Thinking-waffle)
+* Due to the discovery of a colossal supply of large black gemstones, a number of Brazilians have been cured from porphiric hemophilia (Thinking-waffle)
 
 **Tweaks**
 * Further tweaks to Switzerland including a new victory point, focus balances, neutrality changes and localization updates (Plutozz)
