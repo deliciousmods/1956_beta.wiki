@@ -7,9 +7,13 @@ Will release on the 7th of August. Content locked for testing on the 1st.
 * New portraits for Mohammed V (by Armando), Rolf Henne (by Rokim21) and Leon Nicole (by theHistoria94) (Plutozz + Thinking-waffle)
 * New GFX integrated into several countries courtesy of Indyclone77 and Rokim21 (Plutozz + Thinking-waffle)
 
+**Brazil**
+* Fully updated it adding new focuses, decisions and pretty much everything you can ever imagine.
+* Reduced maximum research slots available to 4.
+* Tons of nerfs to the industrial and resource-based focuses.
+
 **Tweaks**
 * Further tweaks to Switzerland including a new victory point, focus balances, neutrality changes and localization updates (Plutozz)
-* Nerfed Brazil's industrial capabilities (Thinking-waffle)
 * Moved the Establish Reichskommissariats focus in the German focus tree to the Lebensraum branch (Plutozz)
 * Minor updates to aces (Thinking-waffle)
 * Updated city and state names across the world (Rokim21)
