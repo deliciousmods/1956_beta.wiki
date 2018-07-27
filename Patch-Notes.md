@@ -8,9 +8,9 @@ Will release on the 7th of August. Content locked for testing on the 1st.
 * New GFX integrated into several countries courtesy of Indyclone77 and Rokim21 (Plutozz + Thinking-waffle)
 
 **Brazil**
-* Fully updated it adding new focuses, decisions and pretty much everything you can ever imagine. (Plutozz)
-* Reduced maximum research slots available to 4. (Plutozz)
-* Tons of nerfs to the industrial and resource-based focuses. (Plutozz)
+* Fully updated it adding new focuses, decisions and pretty much everything you can ever imagine (Plutozz)
+* Reduced maximum research slots available to 4 (Plutozz)
+* Tons of nerfs to the industrial and resource-based focuses (Plutozz)
 
 **Tweaks**
 * Further tweaks to Switzerland including a new victory point, focus balances, neutrality changes and localization updates (Plutozz)
