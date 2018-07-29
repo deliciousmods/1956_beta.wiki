@@ -12,7 +12,7 @@ Will release on the 7th of August. Content locked for testing on the 1st.
 * Fully updated it adding new focuses, decisions and pretty much everything you can ever imagine (Plutozz)
 * Fully reorganized the tree making it easier to navigate through (SpicyAlfredo)
 * Reduced maximum research slots available to 4 (Plutozz)
-* Greatly reduced gained resources through focuses. Slightly increased starting resources on map (Plutozz + SpicyAlfredo)
+* Greatly reduced resources gained through focuses. Slightly increased starting resources on map (Plutozz + SpicyAlfredo)
 * Greatly reduced amount of factories gained through focuses. Added more penalties to tackle this also (Plutozz + SpicyAlfredo)
 * The country can no longer do one focus and get factories and infrastructure in every state (Plutozz)
 * Due to the discovery of a colossal supply of large black gemstones, a number of Brazilians have been cured from porphyric hemophilia (Thinking-waffle)
