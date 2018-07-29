@@ -19,6 +19,7 @@ Will release on the 7th of August. Content locked for testing on the 1st.
 
 **Tweaks**
 * Further tweaks to Switzerland including a new victory point, focus balances, neutrality changes and localization updates (Plutozz)
+* Made the Iran focus tree easier to navigate by giving it a bit more space (Plutozz)
 * Moved the Establish Reichskommissariats focus in the German focus tree to the Lebensraum branch (Plutozz)
 * Minor updates to aces (Thinking-waffle)
 * Updated city and state names across the world (Rokim21)
