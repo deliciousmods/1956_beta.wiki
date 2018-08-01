@@ -6,7 +6,7 @@ Will release on the 7th of August. Content locked for testing on the 1st.
 * Reworked and rebalanced all the National Characters
 * Added a new releaseable nation: Cyprus (CYP)
 * Added new British Paratroop General "Frederick Browning" which is unlocked through a decision
-* New portraits for Mohammed V (by Armando), Rolf Henne (by Rokim21) and Leon Nicole (by theHistoria94)
+* New portraits for several countries by Armando, Rokim21, theHistoria94 and Lyylikki.
 * New GFX integrated into several countries courtesy of Indyclone77 and Rokim21
 
 **Brazil**
@@ -17,6 +17,7 @@ Will release on the 7th of August. Content locked for testing on the 1st.
 * Reduced amount of factories (quite a lot) gained through focuses. Added more penalties to tackle this also
 * The country can no longer do multiple focuses and get factories and infrastructure in every state
 * Tons of new icons for the focuses making the tree look just as vibrant as the Amazon rainforest
+* The AI should now follow a somewhat historical path
 * Due to the discovery of a colossal supply of large black gemstones, a number of Brazilians have been cured from porphyric hemophilia
 
 **Tweaks**
