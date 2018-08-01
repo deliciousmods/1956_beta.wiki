@@ -9,16 +9,17 @@ Will release on the 7th of August. Content locked for testing on the 1st.
 * New GFX integrated into several countries courtesy of Indyclone77 and Rokim21 (Plutozz + Thinking-waffle)
 
 **Brazil**
-* Fully updated it adding new focuses, decisions and pretty much everything you can ever imagine (Plutozz)
-* Fully reorganized the tree making it easier to navigate through (SpicyAlfredo)
+* Updated the tree adding new focuses, decisions and pretty much everything you can ever imagine (Plutozz)
+* Reorganized the tree making it easier to navigate through and appear less "blocky" (SpicyAlfredo + Thinking-waffle)
 * Reduced maximum research slots available to 4 (Plutozz)
-* Greatly reduced resources gained through focuses. Slightly increased starting resources on map (Plutozz + SpicyAlfredo)
-* Greatly reduced amount of factories gained through focuses. Added more penalties to tackle this also (Plutozz + SpicyAlfredo)
+* Reduced resources (a lot) gained through focuses. Slightly increased starting resources on map (Plutozz + SpicyAlfredo)
+* Reduced amount of factories (quite a lot) gained through focuses. Added more penalties to tackle this also (Plutozz + SpicyAlfredo)
 * The country can no longer do one focus and get factories and infrastructure in every state (Plutozz)
+* Tons of new icons for the focuses making the tree looking just as vibrant as the Amazon rainforest (Thinking-waffle)
 * Due to the discovery of a colossal supply of large black gemstones, a number of Brazilians have been cured from porphyric hemophilia (Thinking-waffle)
 
 **Tweaks**
-* Further tweaks to Switzerland including a new victory point, focus balances, neutrality changes and localization updates (Plutozz)
+* Further tweaks to Switzerland including overhauled flags, a new victory point, focus balances, neutrality changes and localization updates (Plutozz)
 * Made the Iran focus tree easier to navigate by giving it a bit more space (Plutozz)
 * Moved the Establish Reichskommissariats focus in the German focus tree to the Lebensraum branch (Plutozz)
 * Minor updates to aces (Thinking-waffle)
