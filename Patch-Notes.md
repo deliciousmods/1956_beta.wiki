@@ -4,7 +4,7 @@ Will release on the 7th of August. Content locked for testing on the 1st.
 **Content**
 * Updated and rebalanced Brazil - see respective section for details
 * Added a new releaseable nation: Cyprus (CYP) (Thinking-waffle)
-* Added new British Paratroop General "Frederick Browning" unlocked through a decision (Thinking-waffle)
+* Added new British Paratroop General "Frederick Browning" which is unlocked through a decision (Thinking-waffle)
 * Reworked and rebalanced all the National Characters (SpicyAlfredo)
 * New portraits for Mohammed V (by Armando), Rolf Henne (by Rokim21) and Leon Nicole (by theHistoria94) (Plutozz + Thinking-waffle)
 * New GFX integrated into several countries courtesy of Indyclone77 and Rokim21 (Plutozz + Thinking-waffle)
