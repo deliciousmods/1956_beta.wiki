@@ -15,7 +15,7 @@ Will release on the 7th of August. Content locked for testing on the 1st.
 * Reduced resources (a lot) gained through focuses. Slightly increased starting resources on map (Plutozz + SpicyAlfredo)
 * Reduced amount of factories (quite a lot) gained through focuses. Added more penalties to tackle this also (Plutozz + SpicyAlfredo)
 * The country can no longer do multiple focuses and get factories and infrastructure in every state (Plutozz)
-* Tons of new icons for the focuses making the tree looking just as vibrant as the Amazon rainforest (Thinking-waffle)
+* Tons of new icons for the focuses making the tree look just as vibrant as the Amazon rainforest (Thinking-waffle)
 * Due to the discovery of a colossal supply of large black gemstones, a number of Brazilians have been cured from porphyric hemophilia (Thinking-waffle)
 
 **Tweaks**
