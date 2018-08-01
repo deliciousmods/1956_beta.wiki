@@ -24,6 +24,7 @@ Will release on the 7th of August. Content locked for testing on the 1st.
 * Further tweaks to Switzerland including overhauled flags, a new victory point, focus balances, neutrality changes and localization updates
 * Made the Iran focus tree easier to navigate by giving it a bit more space
 * Moved the Establish Reichskommissariats focus in the German focus tree to the Lebensraum branch
+* Minor updates to Belgium
 * Minor updates to aces
 * Updated city and state names across the world
 * Updated country names for Luxembourg
