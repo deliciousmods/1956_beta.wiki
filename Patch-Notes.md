@@ -5,8 +5,10 @@ Will release on the 7th of August. Content locked for testing on the 1st.
 * Updated and rebalanced Brazil - see respective section for details
 * Reworked and rebalanced all the National Characters
 * Added a new releaseable nation: Cyprus (CYP)
-* Added new British Paratroop General "Frederick Browning" which is unlocked through a decision
-* New portraits for several countries by Armando, Rokim21, theHistoria94 and Lyylikki.
+* Added new Canadian general "Christopher Vokes" and new British Paratroop General "Frederick Browning" which is unlocked through a decision
+* Added new Austrian flavour ship classes (thanks to hoangtan1998)
+* New main menu logo added created by Abbus
+* New portraits for several countries by Armando, Rokim21, theHistoria94 and Lyylikki
 * New GFX integrated into several countries courtesy of Indyclone77 and Rokim21
 
 **Brazil**
@@ -28,12 +30,12 @@ Will release on the 7th of August. Content locked for testing on the 1st.
 * Minor updates to aces
 * Updated city and state names across the world
 * Updated country names for Luxembourg
+* Updated leaders and claims for Ukraine (thanks to MattLongCT)
 * Removed everything for the people and replaced them with something called proletarian dictatorships
 
 **Fixes**
 * Fixed a major bug where Swiss leader Rolf Henne could take over major countries like Germany
 * Fixed a bug where the Wilhelm Gustloff Assassination event for Switzerland would appear in the 39's start
 * Fixed several portrait issues for Honduras
-* Fixed a research bonus bug for the Netherlands
 * Fixed localization for several of the Axis Minors
 * Fixed details in the Balkans for Bosnia, Serbia and Slovenia
