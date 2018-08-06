@@ -35,4 +35,5 @@ _everything has a exception, these are just loose guidelines._
 * trade_opinion_factor: Free range 
 * join_faction_tension: no more the 25%
 * justify_war_goal_time: Don't touch, used in national characters already
+
 TBC
