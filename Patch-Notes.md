@@ -28,7 +28,7 @@ Will release on the 7th of August. Content locked for testing on the 1st.
 * Moved the Establish Reichskommissariats focus in the German focus tree to the Lebensraum branch
 * Minor updates to Belgium
 * Minor updates to aces
-* Updated city and state names across the world
+* Updated city and state names across Europe
 * Updated country names for Luxembourg
 * Updated leaders and claims for Ukraine (thanks to MattLongCT)
 * Removed everything for the people and replaced them with something called proletarian dictatorships
