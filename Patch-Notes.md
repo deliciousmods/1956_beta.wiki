@@ -32,6 +32,7 @@ Will release on the 7th of August. Content locked for testing on the 1st.
 * Updated country names for Luxembourg
 * Updated leaders and claims for Ukraine (thanks to MattLongCT)
 * Removed everything for the people and replaced them with something called proletarian dictatorships
+* USA will be less likely to do Pax-America when Historical AI is off, and there a is player playing Certain Latin America countries 
 
 **Fixes**
 * Fixed a major bug where Swiss leader Rolf Henne could take over major countries like Germany
