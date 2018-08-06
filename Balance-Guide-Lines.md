@@ -4,7 +4,7 @@ By SpicyAlfredo
 
 _last updated 8/6/18_
 
-_everything has a exception, these are just loose guidelines that should be followed._
+_everything has a exception, these are just loose guidelines._
 
 ## Modifiers quick overview
 
@@ -21,3 +21,18 @@ _everything has a exception, these are just loose guidelines that should be foll
 * special_forces_cap: Do not increase more then 50% 
 * special_forces_min: Keep this under 25
 * civilian_factory_use: **DO NOT USE EVER. DLC LOCKED.**
+* mobilization_speed: Keep it reasonable 
+* IDEOLOGY_drit: Free range
+* drift_defence_factor: Free range 
+* political_power_factor: Keep under 25%. If giving more then 15% needs _good_ historical reasoning or major trade offs.
+* political_advisor_cost_factor: Keep under 50%
+* trade_laws_cost_factor: Keep under 25%
+* mobilization_laws_cost_factor: Keep Under 25%
+* economy_cost_factor: Keep under 25%
+* high_command_cost_factor: Keep Under 25%
+* lend_lease_tension: Don't touch. Used in national characters already.
+* send_volunteers_tension: Don't touch, used in national characters already
+* trade_opinion_factor: Free range 
+* join_faction_tension: no more the 25%
+* justify_war_goal_time: Don't touch, used in national characters already
+TBC
