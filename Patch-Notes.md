@@ -2,6 +2,7 @@
 Will release on the 7th of September. Content locked for testing on the 1st.
 
 **Content**
+* Brazil: Added a 5th research slot unlockable through a new focus
 * Added "Eedson Burns" as a new Canadian general
 * Added new generic admirals for Greece (created by Lyylikki)
 
