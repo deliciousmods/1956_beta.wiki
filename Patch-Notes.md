@@ -1,14 +1,19 @@
-### September (or August Hotfix?) Update:
+### September Update:
 Will release on the 7th of September. Content locked for testing on the 1st.
 
 **Content**
 * Brazil: Added a 5th research slot unlockable through a new focus
-* Added "Eedson Burns" as a new Canadian general
-* Added new generic admirals for Greece (created by Lyylikki)
+* Added new releaseable nation: Greenland (GRL)
+* Added "Arthur Potts" and "Eedson Burns" as new Canadian generals
+* Added "Eugen Meindl" as a German general unlocked through a decision
+* New portraits for several countries created by Abbus and Lyylikki
 
 **Tweaks**
-* Updated Scandinavian and Iberian naval classes (thanks to hoangtan1998)
+* Improved Danish handover of Greenland
+* Updated leaders for France, Italy, Cuba and Ecuador
+* Updated Scandinavian, Iberian and Irish naval classes (big thanks to hoangtan1998)
 * Slight tweaks to National Characters following community feedback
 
 **Fixes**
-* Fixed and updated pieces of localization for Brazil and Iraq. (thanks to MattLongCT for Iraq)
+* Fixed some British no-icon bugs (thanks to hoangtan1998)
+* Fixed and updated pieces of localization for Brazil and Iraq (thanks to MattLongCT for Iraq)
