@@ -6,7 +6,7 @@ Will release on the 7th of September. Content locked for testing on the 1st.
 * Added new releaseable nation: Greenland (GRL)
 * Added "Arthur Potts" and "Eedson Burns" as new Canadian generals
 * Added "Eugen Meindl" as a German general unlocked through a decision
-* New portraits for several countries created by Abbus and Lyylikki
+* New portraits for several countries created by Abbus, Lyylikki and theHistoria94
 
 **Tweaks**
 * Improved Danish handover of Greenland
@@ -15,6 +15,7 @@ Will release on the 7th of September. Content locked for testing on the 1st.
 * Slight tweaks to National Characters following community feedback
 
 **Fixes**
+* Readded the portrait for Swiss communist leader Fritz Platten after removing it by mistake
 * Fixed Brazil's Revolution of 1930 idea not being removed from certain focuses
 * Fixed some British no-icon bugs (thanks to hoangtan1998)
 * Fixed and updated pieces of localization for Brazil and Iraq (thanks to MattLongCT for Iraq)
