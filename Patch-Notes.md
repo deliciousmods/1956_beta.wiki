@@ -11,7 +11,7 @@ Will release on the 7th of September. Content locked for testing on the 1st.
 * Latin American Countries can now remove U.S Influence though a decision.  
 
 **Tweaks**
-* Denmark will no longer handover Greenland and the Faroe Island when UK and/or the USA are the baddies. 
+* Denmark will no longer handover Greenland and the Faroe Islands when UK and/or the USA are the baddies. 
 * Updated leaders for France, Italy, Cuba and Ecuador
 * Updated Scandinavian, Iberian and Irish naval classes (big thanks to hoangtan1998)
 * Slight tweaks to National Characters following community feedback
