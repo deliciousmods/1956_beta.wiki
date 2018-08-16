@@ -7,12 +7,15 @@ Will release on the 7th of September. Content locked for testing on the 1st.
 * Added "Arthur Potts" and "Eedson Burns" as new Canadian generals
 * Added "Eugen Meindl" as a German general unlocked through a decision
 * New portraits for several countries created by Abbus, Lyylikki and theHistoria94
+* Some Latin American Countries have new start date National ideas. 
+* Latin American Countries can now remove U.S Influence though a decision.  
 
 **Tweaks**
-* Improved Danish handover of Greenland
+* Denmark will no longer handover Greenland and the Faroe Island when UK and/or the USA are the baddies. 
 * Updated leaders for France, Italy, Cuba and Ecuador
 * Updated Scandinavian, Iberian and Irish naval classes (big thanks to hoangtan1998)
 * Slight tweaks to National Characters following community feedback
+* Slight buffs to Brazil's starting Stability, and some of their National focuses.  
 
 **Fixes**
 * Readded the portrait for Swiss communist leader Fritz Platten after removing it by mistake
