@@ -2,6 +2,8 @@
 Will release on the 7th of September. Content locked for testing on the 1st.
 
 **Content**
+* Iceland is now displayed on the map as a Dominion to Denmark
+* Added a brand new focus tree and flavour to Iceland (from the Winter Wars Mod by Elfangor567)
 * Brazil: Added a 5th research slot unlockable through a new focus
 * Added new releaseable nation: Greenland (GRL)
 * Added decisions to rally the Nationalist/Republican officers in the Spanish Civil War
@@ -9,17 +11,17 @@ Will release on the 7th of September. Content locked for testing on the 1st.
 * Added "Eugen Meindl" as a German general unlocked through a decision
 * Added a English decision to send "Archibald Weavell" to the British Raj
 * New portraits for several countries created by Abbus, Lyylikki and theHistoria94
-* Some Latin American Countries have new start date National ideas
+* Some Latin American Countries have new start date national ideas
 * Latin American Countries can now remove U.S Influence though a decision
 
 **Tweaks**
 * Denmark will no longer handover Greenland and the Faroe Islands when UK and/or the USA are the baddies
-* D'esperey now leads the French Cagoule and should die in around 1942
-* Updated leaders for Italy, Cuba and Ecuador
+* D'esperey now leads the French Cagoule and should die sometime around 1942
+* Updated leaders and ideologies for several countries
 * Updated focus tree icons for Spain
 * Updated Scandinavian, Iberian and Irish naval classes (big thanks to hoangtan1998)
 * Slight tweaks to National Characters following community feedback
-* Slight buffs to Brazil's starting Stability, and some of their National focuses
+* Slight buffs to Brazil's starting stability, and some of their national focuses
 
 **Fixes**
 * Readded the portrait for Swiss communist leader Fritz Platten after removing it by mistake
