@@ -16,6 +16,7 @@ Will release on the 7th of September. Content locked for testing on the 1st.
 * Denmark will no longer handover Greenland and the Faroe Islands when UK and/or the USA are the baddies
 * D'esperey now leads the French Cagoule and should die in around 1942
 * Updated leaders for Italy, Cuba and Ecuador
+* Updated focus tree icons for Spain
 * Updated Scandinavian, Iberian and Irish naval classes (big thanks to hoangtan1998)
 * Slight tweaks to National Characters following community feedback
 * Slight buffs to Brazil's starting Stability, and some of their National focuses
