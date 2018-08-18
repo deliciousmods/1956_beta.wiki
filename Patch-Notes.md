@@ -11,7 +11,7 @@ Will release on the 7th of September. Content locked for testing on the 1st.
 * Added "Eugen Meindl" as a German general unlocked through a decision
 * Added a English decision to send "Archibald Weavell" to the British Raj
 * New portraits for several countries created by Abbus, Lyylikki and theHistoria94
-* Gave the Chinese some modern cameras to take better pictures of their generals
+* The Chinese made themselves some better cameras to take better pictures of their generals
 * Some Latin American Countries have new start date national ideas
 * Latin American Countries can now remove U.S Influence though a decision
 
