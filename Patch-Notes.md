@@ -21,7 +21,7 @@ Will release on the 7th of September. Content locked for testing on the 1st.
 * Some Latin American countries have new start date national ideas with new GFX to boot
 
 **Tweaks**
-* Tons of improvements and updates to Luxembourg
+* Tons of improvements and updates to Luxembourg (by Skipp)
 * Denmark will no longer handover Greenland and the Faroe Islands when UK and/or the USA are the baddies
 * USA will now be informed that when they own Greenland now, and that there's no backies. 
 * D'esperey now leads the French Cagoule and should die sometime around 1942
