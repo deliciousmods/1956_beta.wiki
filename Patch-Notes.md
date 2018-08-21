@@ -1,21 +1,24 @@
 ### September Update:
 Will release on the 7th of September. Content locked for testing on the 1st.
 
+**New Focus Trees**
+* Added a brand new focus tree and flavour to Iceland (from the Winter Wars Mod by Elfangor567)
+* Added a brand new focus tree and flavour to Bhutan (by Thinking Waffle)
+* Added a brand new focus tree and flavour to the Netherlands (by Thinking Waffle)
+
 **Content**
 * Iceland is now displayed on the map as a Dominion to Denmark
 * Greenland is now displayed on the map as a Integrated Puppet to Denmark
-* Added a brand new focus tree and flavour to Iceland (from the Winter Wars Mod by Elfangor567)
-* Added New focus to the German tree that may involve Iceland.
+* Added new focus to the German tree that may involve Iceland
 * Brazil: Added a 5th research slot unlockable through a new focus
 * Added decisions to rally the Nationalist/Republican officers in the Spanish Civil War
-* Added decision for American countries to remove U.S Influence.
+* Added decision for American countries to remove U.S Influence
 * Added "Arthur Potts" and "Eedson Burns" as new Canadian generals
 * Added "Eugen Meindl" as a German general unlocked through a decision
 * Added a English decision to send "Archibald Weavell" to the British Raj
 * New portraits for several countries created by Abbus, Lyylikki and theHistoria94
 * The Chinese made themselves some better cameras to take better pictures of their generals
 * Some Latin American countries have new start date national ideas with new GFX to boot
-
 
 **Tweaks**
 * Denmark will no longer handover Greenland and the Faroe Islands when UK and/or the USA are the baddies
