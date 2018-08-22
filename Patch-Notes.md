@@ -16,7 +16,6 @@ Will release on the 7th of September. Content locked for testing on the 1st.
 * Added decision for American countries to remove U.S Influence
 * Added "Arthur Potts" and "Eedson Burns" as new Canadian generals
 * Added "Eugen Meindl" as a German general unlocked through a decision
-* Added a English decision to send "Archibald Weavell" to the British Raj
 * New portraits for several countries created by Abbus, Lyylikki, theHistoria94 and Thinking Waffle.
 * The Chinese made themselves some better cameras to take better pictures of their generals
 * Some Latin American countries have new start date national ideas with new GFX to boot
