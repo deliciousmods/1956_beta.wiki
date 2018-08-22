@@ -31,6 +31,7 @@ Will release on the 7th of September. Content locked for testing on the 1st.
 * Updated Scandinavian, Iberian and Irish naval classes (big thanks to hoangtan1998)
 * Slight tweaks to National Characters following community feedback
 * Slight buffs to Brazil's starting stability, and some of their national focuses
+*PRC Partisans behind enemy lines idea nerfed 
 
 **Fixes**
 * Readded the portrait for Swiss communist leader Fritz Platten after removing it by mistake
