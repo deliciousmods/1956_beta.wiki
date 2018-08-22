@@ -2,6 +2,7 @@
 Will release on the 7th of September. Content locked for testing on the 1st.
 
 **New Focus Trees**
+* Added a brand new focus tree and flavour to Albania (from the Legacy of Skanderbeg Mod by Lucian)
 * Added a brand new focus tree and flavour to Iceland (from the Winter Wars Mod by Elfangor567)
 * Added a brand new focus tree and flavour to Bhutan (by Thinking Waffle)
 * Added a brand new focus tree and flavour to the Netherlands (by Thinking Waffle)
