@@ -17,7 +17,7 @@ Will release on the 7th of September. Content locked for testing on the 1st.
 * Added "Arthur Potts" and "Eedson Burns" as new Canadian generals
 * Added "Eugen Meindl" as a German general unlocked through a decision
 * Added a English decision to send "Archibald Weavell" to the British Raj
-* New portraits for several countries created by Abbus, Lyylikki and theHistoria94
+* New portraits for several countries created by Abbus, Lyylikki, theHistoria94 and Thinking Waffle.
 * The Chinese made themselves some better cameras to take better pictures of their generals
 * Some Latin American countries have new start date national ideas with new GFX to boot
 
@@ -29,11 +29,10 @@ Will release on the 7th of September. Content locked for testing on the 1st.
 * Updated leaders and ideologies for several countries
 * Updated focus tree icons for Spain
 * Updated focus tree icons for war goals/friendships with the Nordic countries
-* Updated Scandinavian, Iberian and Irish naval classes (big thanks to hoangtan1998)
+* Updated Argentinian, Scandinavian, Iberian and Irish naval classes (big thanks to hoangtan1998)
 * Slight tweaks to National Characters following community feedback
 * Slight buffs to Brazil's starting stability, and some of their national focuses
-* PRC's Partisans behind enemy lines idea nerfed 
-* Afganistsn's graveyard of empire idea nerfed 
+* Nerfed PRC's Partisans behind enemy lines idea and Afghanistan's Graveyard of Empires idea
 
 **Fixes**
 * Readded the portrait for Swiss communist leader Fritz Platten after removing it by mistake
