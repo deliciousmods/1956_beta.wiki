@@ -24,7 +24,7 @@ Will release on the 7th of September. Content locked for testing on the 1st.
 **Tweaks**
 * Tons of improvements and updates to Luxembourg (by Skipp)
 * Denmark will no longer handover Greenland and the Faroe Islands when UK and/or the USA are the baddies
-* USA will now be informed that when they own Greenland now, and that there's no backies. 
+* USA will now be informed that when they own Greenland now, and that there's no backies
 * D'esperey now leads the French Cagoule and should die sometime around 1942
 * Updated leaders and ideologies for several countries
 * Updated focus tree icons for Spain
