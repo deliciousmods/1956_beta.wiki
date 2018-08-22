@@ -9,7 +9,7 @@ Will release on the 7th of September. Content locked for testing on the 1st.
 
 **Content**
 * Iceland is now displayed on the map as a Dominion to Denmark
-* Greenland is now displayed on the map as a Integrated Puppet to Denmark
+* Added Greenland which is now displayed on the map as a Integrated Puppet to Denmark
 * Added new focus to the German tree that may involve Iceland
 * Brazil: Added a 5th research slot unlockable through a new focus
 * Added decisions to rally the Nationalist/Republican officers in the Spanish Civil War
