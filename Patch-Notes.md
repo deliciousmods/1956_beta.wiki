@@ -38,3 +38,4 @@ Will release on the 7th of September. Content locked for testing on the 1st.
 * Fixed Brazil's Revolution of 1930 idea not being removed from certain focuses
 * Fixed some British no-icon bugs (thanks to hoangtan1998)
 * Fixed and updated pieces of localization for Brazil and Iraq (thanks to MattLongCT for Iraq)
+* Fixed VP problems in Cambodia and Brazil
