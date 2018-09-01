@@ -24,6 +24,7 @@ Will release on the 7th of September. Content locked for testing on the 1st.
 
 **Tweaks**
 * Tons of improvements and updates to Luxembourg (by Skipp)
+* Adjustments to various focuses times with Germany
 * Denmark will no longer handover Greenland and the Faroe Islands when UK and/or the USA are the baddies
 * USA will now be informed that when they own Greenland now, and that there's no backies
 * D'esperey now leads the French Cagoule and should die sometime around 1942
@@ -31,9 +32,15 @@ Will release on the 7th of September. Content locked for testing on the 1st.
 * Updated focus tree icons for Spain
 * Updated focus tree icons for war goals/friendships with the Nordic countries
 * Updated Argentinian, Scandinavian, Iberian and Irish naval classes (big thanks to hoangtan1998)
-* Slight tweaks to National Characters following community feedback
-* Slight buffs to Brazil's starting stability, and some of their national focuses
-* Nerfed PRC's Partisans behind enemy lines idea and Afghanistan's Graveyard of Empires idea
+
+**Balance**
+* Slight tweaks to National Characters following community feedback (again)
+* Buffed: Brazil's starting stability, and some of their national focuses
+* Nerfed: PRC's Partisans behind enemy lines idea
+* Nerfed: (KMT) China's Lure them in Focus 
+* Nerfed: Afghanistan's Graveyard of Empires idea, which also goes away now when you form the Persian Empire as Afghanistan
+* Nerfed: Mexico's Agrarian army idea
+
 
 **Fixes**
 * Readded the portrait for Swiss communist leader Fritz Platten after removing it by mistake
