@@ -1,5 +1,5 @@
 ### September Update:
-Will release on the 7th of September. Content locked for testing on the 1st.
+Will release on the ? of September. Content locked for testing on the 1st.
 
 **New Focus Trees**
 * Added a brand new focus tree and flavour to Albania (from the Legacy of Skanderbeg Mod by Lucian)
@@ -13,6 +13,8 @@ Will release on the 7th of September. Content locked for testing on the 1st.
 * Iceland is now displayed on the map as a Dominion to Denmark
 * Added Greenland which is now displayed on the map as a Integrated Puppet to Denmark
 * Germany: Added new focus to the German tree that may involve Iceland
+* Germany: Added new start date idea, and focuses involving Enigma  
+* Lithuania: Added Generals
 * Brazil: Added a 5th research slot unlockable through a new focus
 * Added decisions to rally the Nationalist/Republican officers in the Spanish Civil War
 * Added decision for American countries to remove U.S Influence
@@ -24,7 +26,7 @@ Will release on the 7th of September. Content locked for testing on the 1st.
 
 **Tweaks**
 * Tons of improvements and updates to Luxembourg (by Skipp)
-* Adjustments to various focuses times with Germany
+* Adjustments to various focuses times, and rewards with Germany. 
 * Denmark will no longer handover Greenland and the Faroe Islands when UK and/or the USA are the baddies
 * USA will now be informed that when they own Greenland now, and that there's no backies
 * D'esperey now leads the French Cagoule and should die sometime around 1942
@@ -40,7 +42,7 @@ Will release on the 7th of September. Content locked for testing on the 1st.
 * Nerfed: (KMT) China's Lure them in Focus 
 * Nerfed: Afghanistan's Graveyard of Empires idea, which also goes away now when you form the Persian Empire as Afghanistan
 * Nerfed: Mexico's Agrarian army idea
-
+* Nerfed: USA's Jet research focus rewards. As well as some research bonuses 
 
 **Fixes**
 * Readded the portrait for Swiss communist leader Fritz Platten after removing it by mistake
