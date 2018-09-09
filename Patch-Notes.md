@@ -6,8 +6,7 @@ Will release on the ? of September. Content locked for testing on the 1st.
 * Added a brand new focus tree and flavour to Iceland (from the Winter Wars Mod by Elfangor567)
 * Added a brand new focus tree and flavour to Bhutan (by Thinking Waffle)
 * Added a brand new focus tree and flavour to the Netherlands (by Thinking Waffle)
-* Added a brand new focus tree and flavour to Poland From Historical Poland: National Focus Tree & More 
-  - (By {sBc Bane5, General Damian, Bartini_98 and BartoszpoprostuBartolo)
+* Added a brand new focus tree and flavour to Poland (from Historical Poland: National Focus Tree & More by {sBc} Bane5, General Damian, Bartini_98 and BartoszpoprostuBartolo)
 
 **Content**
 * Iceland is now displayed on the map as a Dominion to Denmark
