@@ -10,7 +10,8 @@ Will release on the ? of September. Content locked for testing on the 1st.
 
 **Content**
 * Iceland is now displayed on the map as a Dominion to Denmark
-* Added Greenland which is now displayed on the map as a Integrated Puppet to Denmark
+* Greenland is now displayed on the map as a Integrated Puppet to Denmark
+* Dazing is now displayed on the map as a "Free city" of Poland
 * Germany: Added new focus to the German tree that may involve Iceland
 * Germany: Added new start date idea, and focuses involving Enigma  
 * Lithuania: Added Generals
@@ -22,12 +23,14 @@ Will release on the ? of September. Content locked for testing on the 1st.
 * New portraits for several countries created by Abbus, Lyylikki, theHistoria94 and Thinking Waffle
 * The Chinese made themselves some better cameras to take better pictures of their generals
 * Some Latin American countries have new start date national ideas with new GFX to boot
+* New World News Event for the 1938 World Cup if the countries taking part have been good boys...
 
 **Tweaks**
 * Tons of improvements and updates to Luxembourg (by Skipp)
-* Adjustments to various focuses times, and rewards with Germany
+* Adjustments to ALOT of various focuses times, and rewards with Germany
 * Denmark will no longer handover Greenland and the Faroe Islands when UK and/or the USA are the baddies
 * USA will now be informed that when they own Greenland now, and that there's no backies
+* USA Commie 'path' removed to avoid further confusion...  
 * D'esperey now leads the French Cagoule and should die sometime around 1942
 * Updated leaders and ideologies for several countries
 * Updated focus tree icons for Spain
@@ -45,6 +48,8 @@ Will release on the ? of September. Content locked for testing on the 1st.
 
 **Fixes**
 * Readded the portrait for Swiss communist leader Fritz Platten after removing it by mistake
+* AI Germany will be much more likely to start a war before 1941 now
+* AI Soviet Union will be less likely to go to war with Poland when the UK got's their back. (This ones for you ISP...)
 * Fixed Brazil's Revolution of 1930 idea not being removed from certain focuses
 * Fixed some British no-icon bugs (thanks to hoangtan1998)
 * Fixed and updated pieces of localization for Brazil and Iraq (thanks to MattLongCT for Iraq)
