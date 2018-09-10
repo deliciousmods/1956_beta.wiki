@@ -35,7 +35,7 @@ Will release on the ? of September. Content locked for testing on the 1st.
 * Updated leaders and ideologies for several countries
 * Updated focus tree icons for Spain
 * Updated focus tree icons for war goals/friendships with the Nordic countries
-* Updated Argentinian, Scandinavian, Iberian and Irish naval classes (big thanks to hoangtan1998)
+* Updated Argentinian, Mexican, Scandinavian, Iberian and Irish naval classes (big thanks to hoangtan1998)
 
 **Balance**
 * Slight tweaks to National Characters following community feedback (again)
