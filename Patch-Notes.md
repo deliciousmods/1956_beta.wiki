@@ -28,10 +28,10 @@ Will release on the ? of September. Content locked for testing on the 1st.
 
 **Tweaks**
 * Tons of improvements and updates to Luxembourg (by Skipp)
-* Adjustments to ALOT of various focuses times, and rewards with Germany
+* Adjustments to A LOT of various focuses times, and rewards with Germany
 * Denmark will no longer handover Greenland and the Faroe Islands when UK and/or the USA are the baddies
 * USA will now be informed that when they own Greenland now, and that there's no backies
-* USA Commie 'path' removed to avoid further confusion...  
+* USA's communist 'path' removed to avoid further confusion...
 * D'esperey now leads the French Cagoule and should die sometime around 1942
 * Updated leaders and ideologies for several countries
 * Updated focus tree icons for Spain
