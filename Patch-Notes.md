@@ -2,12 +2,12 @@
 Will release on the ? of September. Content locked for testing on the 1st.
 
 **New Focus Trees & Flavour**
-* Albania: from the **Legacy of Skanderbeg** Mod by Lucian
-* Iceland: from the **Winter Wars Mod** by Elfangor567
-* Bhutan: by Thinking Waffle
-* The Netherlands: by Thinking Waffle
-* Poland: from **Historical Poland: National Focus Tree & More** by {sBc} Bane5, General Damian, Bartini_98 and BartoszpoprostuBartolo
-* Danzig: by Thinking Waffle
+* Albania (from Legacy of Skanderbeg Mod by Lucian)
+* Iceland (from Winter Wars Mod by Elfangor567)
+* Bhutan (by Thinking Waffle)
+* The Netherlands (by Thinking Waffle)
+* Poland (from Historical Poland: National Focus Tree & More by {sBc} Bane5, General Damian, Bartini_98 and BartoszpoprostuBartolo)
+* Danzig (by Thinking Waffle)
 
 **Content**
 * Iceland is now displayed on the map as a Dominion to Denmark
