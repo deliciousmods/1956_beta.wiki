@@ -11,7 +11,7 @@ Will release on the ? of September. Content locked for testing on the 1st.
 **Content**
 * Iceland is now displayed on the map as a Dominion to Denmark
 * Greenland is now displayed on the map as a Integrated Puppet to Denmark
-* Dazing is now displayed on the map as a "Free City" of Poland
+* Danzig is now displayed on the map as a "Free City" of Poland
 * Germany: Added new focus to the German tree that may involve Iceland
 * Germany: Added new start date idea, and focuses involving Enigma  
 * Lithuania: Added Generals (Hope this holds you Lit fans over while we work on a tree)
