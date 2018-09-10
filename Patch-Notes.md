@@ -14,7 +14,7 @@ Will release on the ? of September. Content locked for testing on the 1st.
 * Dazing is now displayed on the map as a "Free city" of Poland
 * Germany: Added new focus to the German tree that may involve Iceland
 * Germany: Added new start date idea, and focuses involving Enigma  
-* Lithuania: Added Generals
+* Lithuania: Added Generals (Hope this holds you Lit fans over while we work on a tree)
 * Brazil: Added a 5th research slot unlockable through a new focus
 * Added decisions to rally the Nationalist/Republican officers in the Spanish Civil War
 * Added decision for American countries to remove U.S Influence
