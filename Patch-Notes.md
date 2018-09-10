@@ -11,7 +11,7 @@ Will release on the ? of September. Content locked for testing on the 1st.
 **Content**
 * Iceland is now displayed on the map as a Dominion to Denmark
 * Greenland is now displayed on the map as a Integrated Puppet to Denmark
-* Dazing is now displayed on the map as a "Free city" of Poland
+* Dazing is now displayed on the map as a "Free City" of Poland
 * Germany: Added new focus to the German tree that may involve Iceland
 * Germany: Added new start date idea, and focuses involving Enigma  
 * Lithuania: Added Generals (Hope this holds you Lit fans over while we work on a tree)
@@ -49,7 +49,7 @@ Will release on the ? of September. Content locked for testing on the 1st.
 **Fixes**
 * Readded the portrait for Swiss communist leader Fritz Platten after removing it by mistake
 * AI Germany will be much more likely to start a war before 1941 now
-* AI Soviet Union will be less likely to go to war with Poland when the UK got's their back. (This ones for you ISP...)
+* AI Soviet Union will be less likely to go to war with Poland when the UK got's their back (This one's for you ISP...)
 * Fixed Brazil's Revolution of 1930 idea not being removed from certain focuses
 * Fixed some British no-icon bugs (thanks to hoangtan1998)
 * Fixed and updated pieces of localization for Brazil and Iraq (thanks to MattLongCT for Iraq)
