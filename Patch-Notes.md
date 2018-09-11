@@ -17,6 +17,7 @@ Will release on the ? of September. Content locked for testing on the 1st.
 * Germany: Added new start date idea, and focuses involving Enigma  
 * Lithuania: Added Generals (Hope this holds you Lit fans over while we work on a tree)
 * Brazil: Added a 5th research slot unlockable through a new focus
+* Added a new releaseable nation: Kurdistan (KUR)
 * Added decisions to rally the Nationalist/Republican officers in the Spanish Civil War
 * Added decision for American countries to remove U.S Influence
 * Added "Arthur Potts" and "Eedson Burns" as new Canadian generals
