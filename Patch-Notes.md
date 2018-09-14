@@ -26,6 +26,7 @@ Will release on the ? of September. Content locked for testing on the 1st.
 * The Chinese made themselves some better cameras to take better pictures of their generals
 * Some Latin American countries have new start date national ideas with new GFX to boot
 * New World News Event for the 1938 World Cup if the countries taking part have been good boys...
+* A ton of new loading screen quotes (that aren't silly) 
 
 **Tweaks**
 * Tons of improvements and updates to Luxembourg (by Skipp)
@@ -42,6 +43,7 @@ Will release on the ? of September. Content locked for testing on the 1st.
 **Balance**
 * Slight tweaks to National Characters following community feedback (again)
 * Buffed: Brazil's starting stability, and some of their national focuses
+* Nerfed: Soviet Union's starting National ideas de-buffs are larger and take longer to get rid of. (Purge unchanged)
 * Nerfed: PRC's Partisans behind enemy lines idea
 * Nerfed: (KMT) China's Lure them in Focus 
 * Nerfed: Afghanistan's Graveyard of Empires idea, which also goes away now when you form the Persian Empire as Afghanistan
