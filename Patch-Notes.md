@@ -1,6 +1,6 @@
-# September Hotfix
+September Hotfix
 
-## Changes
+Changes
 
 * Danzig will fold to a Human control Poland like a paper airplane
 * Gave Germany back it's research slot though military research focus(opps)
