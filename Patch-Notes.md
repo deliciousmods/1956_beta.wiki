@@ -1,5 +1,9 @@
 September Hotfix
 
+Content
+
+* Added Bulganin Ship classes names (Thanks to Hoangtan1998)
+
 Fixes 
 
 * Danzig will fold to a Human control Poland like a paper airplane
