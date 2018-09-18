@@ -14,7 +14,7 @@ Fixes
 Tweaks
 
 * Soviet Union Focus Tree layout improvements (focus themselves unchanged)  
-* Ireland no longer need 50+ world tension to do the emergency powers focus when it's democratic (set to 15%) '
+* Ireland no longer need 50+ world tension to do the emergency powers focus when it's democratic (set to 15%)
 * Tiny AI, and Number value changes with some Poland content
 * Many small localization changes 
 
