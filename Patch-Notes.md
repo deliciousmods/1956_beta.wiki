@@ -11,6 +11,7 @@ Fixes
 * Germany AI will actually now be more likely to start a war before 1940/1941 (for real this time)
 * Ai Warlord's can no longer enter a Power struggle. 
 
+
 Tweaks
 
 * Soviet Union Focus Tree layout improvements (focus themselves unchanged)  
