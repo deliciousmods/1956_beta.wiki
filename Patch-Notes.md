@@ -15,6 +15,8 @@ Beta 1st. Release 7th.
 
 **Balance**
 * Nerfed several Communist Albanian ideas
+* Nerfed PRC's Partisans 
+* Nerfed Enforced Patriarchy [(again)](https://www.youtube.com/watch?v=skCQISEUVXM)
 
 **Fixes**
 * Fixes to all Bhutan content
