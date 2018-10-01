@@ -18,7 +18,7 @@ Beta 1st. Release 7th.
 
 **Fixes**
 * Fixes to all Bhutan content
-* Fixed Albania declaring war on countries when Albania themselves don't exist
+* Fixed Albania declaring war on other countries when Albania themselves don't exist
 * Fixed Soviet focuses related to France not checking if France exists in the first place
 * Fixed Leon Trotsky being assassinated when he is ruling the Soviet Union
 * Fixed details in the Danzig focus tree
