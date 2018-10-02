@@ -5,8 +5,9 @@ Beta 1st. Release 7th.
 * Armenia (by Thinking Waffle)
 
 **Content**
+* Updated Colombian ship classes (thanks to hoangtan1998)
 * Added democratic leader for Montenegro
-* Added new fascist leader for Columbia
+* Added new fascist leader for Colombia
 * Tons of additions and changes for nations interacting with Armenia and the Caucasus
 
 **Tweaks**
@@ -19,6 +20,7 @@ Beta 1st. Release 7th.
 * Nerfed Enforced Patriarchy [(again)](https://www.youtube.com/watch?v=skCQISEUVXM)
 
 **Fixes**
+* Corrected spelling and grammar for some Belgian content
 * Fixes to all Bhutan content
 * Fixed Albania declaring war on other countries when Albania themselves don't exist
 * Fixed Soviet focuses related to France not checking if France exists in the first place
