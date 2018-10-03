@@ -14,6 +14,7 @@ Beta 1st. Release 7th.
 **Tweaks**
 * Minor expansion to Bhutan's communist path
 * Updated ace portraits
+* Send Combat reports decisions can now only be done while at war since manufacturers have stated that reports on bar fights at the local American Legion hardly constituted a 'combat report' 
 
 **Balance**
 * Nerfed several Communist Albanian ideas
