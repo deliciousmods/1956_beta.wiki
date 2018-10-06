@@ -5,7 +5,7 @@ Beta 1st. Release 7th.
 * Armenia (by Thinking Waffle)
 
 **Content**
-* Updated Colombian and Peruvian ship classes (thanks to hoangtan1998)
+* Updated Colombian, Peruvian and Uruguayan ship classes (thanks to hoangtan1998)
 * Added democratic leader for Montenegro
 * Added new fascist leader for Colombia
 * Added new portrait asset for Siam fascist leader
