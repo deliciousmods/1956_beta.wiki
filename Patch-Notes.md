@@ -2,10 +2,9 @@
 Beta 1st. Release 7th.
 
 **New & Updated Focus Trees**
-* Soviet Union (Updated - Expected)
-* Mongolia (New - Expected)
 
 **Content**
+* Updated Venezuelan ship classes (thanks to hoangtan1998)
 
 **Tweaks**
 
