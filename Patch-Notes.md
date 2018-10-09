@@ -9,7 +9,6 @@ Beta 1st. Release 7th.
 * Added new loading screen quotes
 
 **Tweaks**
-* Changed the states that Ethiopia demands in a focus event
 * Updated country names for Greenland and Iceland following community feedback
 * Added explanatory descriptions to the Swiss manpower related ideas and it's unique conscription law
 
@@ -17,4 +16,5 @@ Beta 1st. Release 7th.
 * Updated Swiss Neutrality idea to be even more neutral (is that even possible?)
 
 **Fixes**
+* Fixed the Ethiopian Return the Kingdom of Solomon focus event transfering the wrong states
 
