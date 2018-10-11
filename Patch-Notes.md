@@ -16,5 +16,6 @@ Beta 1st. Release 7th.
 * Updated Swiss Neutrality idea to be even more neutral (is that even possible?)
 
 **Fixes**
-* Fixed the Ethiopian Return the Kingdom of Solomon focus event transfering the wrong states
+* Fixed the Finnish Import Fokkers focus not having a bypass
+* Fixed the Ethiopian Return the Kingdom of Solomon focus event transferring the wrong states
 
