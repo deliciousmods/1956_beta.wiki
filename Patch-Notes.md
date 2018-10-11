@@ -17,5 +17,5 @@ Beta 1st. Release 7th.
 
 **Fixes**
 * Fixed the Finnish Import Fokkers focus not having a bypass
-* Fixed the Ethiopian Return the Kingdom of Solomon focus event transferring the incorrect states
+* Fixed the Ethiopian Return the Kingdom of Solomon focus event transferring the incorrect states (thanks to samipote)
 
