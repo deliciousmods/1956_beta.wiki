@@ -6,6 +6,7 @@ Beta 1st. Release 7th.
 **Content**
 * Added Strengthening sliders to Danzig, Greenland and Iceland
 * Updated Venezuelan ship classes (thanks to hoangtan1998)
+* New GFX added mainly for the upcoming Soviet update
 * Added new loading screen quotes
 
 **Tweaks**
