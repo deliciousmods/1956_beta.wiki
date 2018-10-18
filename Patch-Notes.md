@@ -14,6 +14,7 @@ Beta 1st. Release 7th.
 * Added explanatory descriptions to the Swiss manpower related ideas and it's unique conscription law
 
 **Balance**
+* Minorly updated the Enforced Patriarchy national law
 * Updated Swiss Neutrality idea to be even more neutral (is that even possible?)
 
 **Fixes**
