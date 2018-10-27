@@ -2,15 +2,16 @@
 Beta 1st. Release 7th.
 
 **New & Updated Focus Trees**
-* Greece
+* Greece (by sventhedanishcitizen)
 
 **Content**
 * Added Strengthening sliders to Danzig, Greenland and Iceland
-* Updated Venezuelan ship classes (thanks to hoangtan1998)
+* Updated Turkish and Venezuelan ship classes (thanks to hoangtan1998)
 * New GFX added mainly for the upcoming Soviet update
 * Added new loading screen quotes
 
 **Tweaks**
+* More planes can now be converted 
 * Updated country names for Greenland and Iceland following community feedback
 * Added explanatory descriptions to the Swiss manpower related ideas and it's unique conscription law
 
