@@ -2,6 +2,7 @@
 Beta 1st. Release 7th.
 
 **New & Updated Focus Trees**
+* Greece
 
 **Content**
 * Added Strengthening sliders to Danzig, Greenland and Iceland
