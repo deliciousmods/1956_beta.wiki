@@ -6,8 +6,8 @@ Beta 1st. Release 7th.
 
 **Content**
 * Added Strengthening sliders to Danzig, Greenland and Iceland
-* Updated Turkish and Venezuelan ship classes (thanks to hoangtan1998)
-* New GFX added mainly for the upcoming Soviet update
+* Updated Turkish, Venezuelan and Yugoslavian ship classes (thanks to hoangtan1998)
+* New GFX added mainly for the upcoming Soviet update and the Swiss conscription law
 * Added new loading screen quotes
 
 **Tweaks**
@@ -20,6 +20,7 @@ Beta 1st. Release 7th.
 * Updated Swiss Neutrality idea to be even more neutral (is that even possible?)
 
 **Fixes**
+* Fixed Albania taking the Down with the King! focus in historical
 * Fixed the Finnish Import Fokkers focus not having a bypass
 * Fixed the Ethiopian Return the Kingdom of Solomon focus event transferring the incorrect states (thanks to samipote)
 
