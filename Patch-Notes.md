@@ -9,7 +9,9 @@ Beta 1st. Release 7th.
 * Updated Turkish, Venezuelan and Yugoslavian ship classes (thanks to hoangtan1998)
 * New GFX added mainly for the upcoming Soviet update and the Swiss conscription law
 * Added new loading screen quotes
-* Added Localization to Armenia focuses (Thanks to LegioThrasher)    
+* Added Localization to Armenia focuses (Thanks to LegioThrasher)   
+* A puppet can now properly puppet Great Britain 
+* Enabled the riot system for all countries not named Norway
 
 **Tweaks**
 * More planes can now be converted 
