@@ -30,6 +30,7 @@ Beta 1st. Release 7th.
 * Updated Swiss Neutrality idea to be even more neutral (is that even possible?)
 
 **Fixes**
+* The UK and US should no longer declare war on Mexico in historical
 * Fixed decisions for HON/POL 
 * Fixed minor Indonesia Bugs
 * Fixed Ireland bug were focus wasn't mutually exclusive with it's partner 
