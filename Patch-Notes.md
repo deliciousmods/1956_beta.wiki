@@ -20,7 +20,7 @@ Beta 1st. Release 7th.
 * Many post 1945 tech have had their Research time slightly increased
 
 **National Laws** 
-* All National laws have been adjusted, check VOD for more info (insert link here)
+* All National laws have been adjusted, check VOD for more info (https://www.youtube.com/watch?v=Y0mUO80PSI4&feature=youtu.be)
 
 **Balance**
 * Nerf: Spain no longer gets it's private Industry idea (This one's for TommyKay)  
