@@ -19,7 +19,7 @@ Beta 1st. Release 7th.
 * Added explanatory descriptions to the Swiss manpower related ideas and it's unique conscription law
 * Many post 1945 tech have had their Research time slightly increased
 
-**National laws** 
+**National Laws** 
 * All National laws have been adjusted, check VOD for more info (insert link here)
 
 **Balance**
