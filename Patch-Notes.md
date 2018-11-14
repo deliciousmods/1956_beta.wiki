@@ -2,7 +2,7 @@
 Beta 1st. Release 7th.
 
 **New & Updated Focus Trees**
-* Austria (Planned)
+* Austria (Planned To Be Updated)
 
 **Content**
 
