@@ -11,3 +11,4 @@ Beta 1st. Release 7th.
 **Balance**
 
 **Fixes**
+* Fixed the peon uprisings triggering on the wrong stability conditions
