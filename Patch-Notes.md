@@ -5,6 +5,7 @@ Beta 1st. Release 7th.
 * Austria (Planned To Be Updated)
 
 **Content**
+* Added decisions related to our [Patreon](https://www.patreon.com/user?u=14732840) supporters! Thank you so much for the support.
 
 **Tweaks**
 
