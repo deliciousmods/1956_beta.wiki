@@ -6,6 +6,7 @@ Beta 1st. Release 7th.
 
 **Content**
 * Added decisions related to our [Patreon](https://www.patreon.com/user?u=14732840) supporters! Thank you so much for the support.
+* Added flavor to German support companies (thanks to hoangtan1998)
 
 **Tweaks**
 
