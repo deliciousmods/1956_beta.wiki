@@ -29,3 +29,4 @@ Beta 1st. Release 7th.
 * Removed Polish DLC - because Paradox could literally ban our goddamn mod because of it
 * Removed startup reference to tpov_navaldesign.5 event
 * Removed event that was referencing invalid Sri Ayuthia class of ship
+* Fixed minor typo for greece
