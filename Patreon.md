@@ -1,9 +1,9 @@
 November Patreon stuff:
 
 * $50 James Michael Smith
-NEEDS QUOTE
-Credited
-NEEDS PORTRAIT
+  NEEDS QUOTE
+  Credited
+  NEEDS PORTRAIT
 
 * $20 - John Stinde
 "Poland is not yet lost" -Mazurek Dąbrowskiego"
