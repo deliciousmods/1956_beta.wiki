@@ -7,8 +7,13 @@ Beta 1st. Release 7th.
 **Content**
 * Added decisions related to our [Patreon](https://www.patreon.com/user?u=14732840) supporters! Thank you so much for the support.
 * Added flavor to German support companies (thanks to hoangtan1998)
+* Added New General to Greece, Haralambos Kefalopoulos.
+* Added 3 new Admirals to Greece, Dimitrios Oikonomou,Petros Voulgaris and Epameinondas Kavvadias.
+* Diversified icons for Greece To make the focus less bland and more Vibrant.
+* Added more unique focus icons to Greece 
 
 **Tweaks**
+* Changed the focus "autarky" to "abandon democracy" since originaly it didnt make sense for its effect
 
 **Balance**
 
