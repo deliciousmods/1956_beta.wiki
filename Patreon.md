@@ -11,8 +11,7 @@ November Patreon stuff:
 3. NEEDS PORTRAIT
 
 * $20 - CTomic
-1.  "When I give food to the poor, they call me a saint. When I ask why they are poor, they call me a communist."
-- Hélder Câmara
+1.  "When I give food to the poor, they call me a saint. When I ask why they are poor, they call me a communist." -Hélder Câmara
 2. Credited
 3. NEEDS PORTRAIT
 
