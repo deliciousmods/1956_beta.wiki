@@ -1,0 +1,1 @@
+Please link to the [Reboot Wiki](https://github.com/deliciousmods/1956_reboot/wiki) to refer to our standards, and adhere to them as much as possible.
