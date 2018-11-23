@@ -7,15 +7,17 @@ Beta 1st. Release 7th.
 **Content**
 * Added decisions related to our [Patreon](https://www.patreon.com/user?u=14732840) supporters! Thank you so much for the support.
 * Added flavor to German support companies (thanks to hoangtan1998)
-* Added New General to Greece, Haralambos Kefalopoulos.
-* Added 3 new Admirals to Greece, Dimitrios Oikonomou,Petros Voulgaris and Epameinondas Kavvadias.
-* Diversified icons for Greece To make the focus less bland and more Vibrant.
-* Added more unique focus icons to Greece 
+* Added new general to Greece: Haralambos Kefalopoulos.
+* Added 3 new admirals to Greece: Dimitrios Oikonomou, Petros Voulgaris and Epameinondas Kavvadias
+* Added more unique focus icons to Greece
 
 **Tweaks**
-* Changed the focus "autarky" to "abandon democracy" since originaly it didnt make sense for its effect
+* The Greece AI should be going fascist less often
+* Diversified icons for Greece to make the focus less bland and more vibrant
+* Changed the focus "Autarky" to "Abandon Democracy" since originally it didn't make sense for its effect
 
 **Balance**
+* Greek Industrial Innovations focus factory requirement reduced from 100 to 59
 
 **Fixes**
 * Rebuilt the shine file sections that were totally mangled
@@ -29,4 +31,4 @@ Beta 1st. Release 7th.
 * Removed Polish DLC - because Paradox could literally ban our goddamn mod because of it
 * Removed startup reference to tpov_navaldesign.5 event
 * Removed event that was referencing invalid Sri Ayuthia class of ship
-* Fixed minor typo for greece
+* Fixed minor typos for Greece
