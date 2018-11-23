@@ -5,6 +5,7 @@ Beta 1st. Release 7th.
 * Austria (Planned To Be Updated)
 
 **Content**
+* Complete reorganization of technology GFX: This should remove a lot of lower quality art and adds more higher quality. It's also more of a behind the scenes change for us making it easier in the future!
 * Added decisions related to our [Patreon](https://www.patreon.com/user?u=14732840) supporters! Thank you so much for the support.
 * Added flavor to German support companies (thanks to hoangtan1998)
 * Added new general to Greece: Haralambos Kefalopoulos.
