@@ -11,6 +11,7 @@ Beta 1st. Release 7th.
 * Added new general to Greece: Haralambos Kefalopoulos.
 * Added 3 new admirals to Greece: Dimitrios Oikonomou, Petros Voulgaris and Epameinondas Kavvadias
 * Added more unique focus icons to Greece
+* Added 2 more new advisors to Greece
 
 **Tweaks**
 * The Greece AI should be going fascist less often
@@ -33,3 +34,4 @@ Beta 1st. Release 7th.
 * Removed startup reference to tpov_navaldesign.5 event
 * Removed event that was referencing invalid Sri Ayuthia class of ship
 * Fixed minor typos for Greece
+* Fixed the greek communist flag bug
