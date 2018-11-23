@@ -19,7 +19,8 @@ Beta 1st. Release 7th.
 * Changed the focus "Autarky" to "Abandon Democracy" since originally it didn't make sense for its effect
 
 **Balance**
-* Greek Industrial Innovations focus factory requirement reduced from 100 to 59
+* Greek Industrial Innovations focus factory requirement reduced from 100 to 60
+* Rebalanced the time required to do some Greek focuses
 
 **Fixes**
 * Rebuilt the shine file sections that were totally mangled
@@ -34,4 +35,5 @@ Beta 1st. Release 7th.
 * Removed startup reference to tpov_navaldesign.5 event
 * Removed event that was referencing invalid Sri Ayuthia class of ship
 * Fixed minor typos for Greece
-* Fixed the greek communist flag bug
+* Fixed the Greek communist flag bug
+* Fixed the Greek event spawning for other countries 
