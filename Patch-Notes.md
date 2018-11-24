@@ -5,12 +5,12 @@ Beta 1st. Release 7th.
 * Austria (Planned To Be Updated)
 
 **Content**
-* Complete reorganization of technology GFX: This should remove a lot of lower quality art and adds more higher quality. It's also more of a behind the scenes change for us making it easier in the future!
 * Added decisions related to our [Patreon](https://www.patreon.com/user?u=14732840) supporters! Thank you so much for the support.
+* Updated Greek ship classes (thanks to hoangtan1998)
 * Added flavor to German support companies (thanks to hoangtan1998)
-* Added new general to Greece: Haralambos Kefalopoulos.
+* Added new general to Greece: Haralambos Kefalopoulos
 * Added 3 new admirals to Greece: Dimitrios Oikonomou, Petros Voulgaris and Epameinondas Kavvadias
-* Added 2 more new advisors to Greece
+* Added 2 new advisors to Greece
 * Added more unique focus icons to Greece
 
 **Tweaks**
@@ -31,11 +31,11 @@ Beta 1st. Release 7th.
 * Fixed map / building errors
 * Fixed polish leader error by re-encoding file to UTF-8
 * Fixed issue with riots spawning all the time by changing root event to < 0.3
-* Removed 8 duplicate Polish interface files in favor of those in the replace folder >:(
-* Removed Polish DLC - because Paradox could literally ban our goddamn mod because of it
-* Removed startup reference to tpov_navaldesign.5 event
-* Removed event that was referencing invalid Sri Ayuthia class of ship
 * Fixed the Swiss infinite manpower bug
 * Fixed minor typos for Greece
 * Fixed the Greek communist flag bug
 * Fixed the Greek event spawning for other countries
+* Removed 8 duplicate Polish interface files in favor of those in the replace folder >:(
+* Removed Polish DLC - because Paradox could literally ban our goddamn mod because of it
+* Removed startup reference to tpov_navaldesign.5 event
+* Removed event that was referencing invalid Sri Ayuthia class of ship
