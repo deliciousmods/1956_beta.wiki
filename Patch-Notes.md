@@ -6,6 +6,7 @@ Beta 1st. Release 7th.
 
 **Content**
 * Added decisions related to our [Patreon](https://www.patreon.com/user?u=14732840) supporters! Thank you so much for the support.
+* Added decision to manually activate our Easter Egg mode.
 * Updated Greek ship classes (thanks to hoangtan1998)
 * Added flavor to German support companies (thanks to hoangtan1998)
 * Added new general to Greece: Haralambos Kefalopoulos
@@ -24,18 +25,18 @@ Beta 1st. Release 7th.
 * Rebalanced the time required to do some Greek focuses
 
 **Fixes**
-* Rebuilt the shine file sections that were totally mangled
+* Rebuilt the shine file since it was mangled
 * Fixed 1 base-factor bugs in Greek events
 * Fixed POL duplicate idea / duplicate text
 * Fixed missing royal industry icon + ghost underscoring
 * Fixed map / building errors
-* Fixed polish leader error by re-encoding file to UTF-8
+* Fixed some errors by re-encoding various files
 * Fixed issue with riots spawning all the time by changing root event to < 0.3
 * Fixed the Swiss infinite manpower bug
 * Fixed minor typos for Greece
 * Fixed the Greek communist flag bug
 * Fixed the Greek event spawning for other countries
+* Fixed majority of invalid ship upgrades, but some may remain
 * Removed 8 duplicate Polish interface files in favor of those in the replace folder >:(
 * Removed Polish DLC - because Paradox could literally ban our goddamn mod because of it
 * Removed startup reference to tpov_navaldesign.5 event
-* Removed event that was referencing invalid Sri Ayuthia class of ship
