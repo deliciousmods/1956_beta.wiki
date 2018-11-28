@@ -13,6 +13,8 @@ Beta 1st. Release 7th.
 * Added 3 new admirals to Greece: Dimitrios Oikonomou, Petros Voulgaris and Epameinondas Kavvadias
 * Added 2 new advisors to Greece
 * Added more unique focus icons to Greece
+* Japan Flavor event and flag added
+*
 
 **Tweaks**
 * Reworked the Swiss militia decisions entirely
@@ -25,18 +27,15 @@ Beta 1st. Release 7th.
 * Rebalanced the time required to do some Greek focuses
 
 **Fixes**
-* Rebuilt the shine file since it was mangled
 * Fixed 1 base-factor bugs in Greek events
 * Fixed POL duplicate idea / duplicate text
 * Fixed missing royal industry icon + ghost underscoring
 * Fixed map / building errors
 * Fixed some errors by re-encoding various files
-* Fixed issue with riots spawning all the time by changing root event to < 0.3
+* Fixed issue with riots spawning all the time by changing root event to < 0.3 (Sorry!)
 * Fixed the Swiss infinite manpower bug
 * Fixed minor typos for Greece
 * Fixed the Greek communist flag bug
 * Fixed the Greek event spawning for other countries
 * Fixed majority of invalid ship upgrades, but some may remain
-* Removed 8 duplicate Polish interface files in favor of those in the replace folder >:(
-* Removed Polish DLC - because Paradox could literally ban our goddamn mod because of it
 * Removed startup reference to tpov_navaldesign.5 event
