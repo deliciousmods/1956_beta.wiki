@@ -6,15 +6,17 @@ Beta 1st. Release 7th.
 
 **Content**
 * Added decisions related to our [Patreon](https://www.patreon.com/user?u=14732840) supporters! Thank you so much for the support.
+* Added New General Personalty Trait "Military Governor" (Resistance Growth -25%)
 * Added decision to manually activate our Easter Egg mode.
 * Updated Greek ship classes (thanks to hoangtan1998)
 * Added flavor to German support companies (thanks to hoangtan1998)
 * Added new general to Greece: Haralambos Kefalopoulos
 * Added 3 new admirals to Greece: Dimitrios Oikonomou, Petros Voulgaris and Epameinondas Kavvadias
 * Added 2 new advisors to Greece
+* Added a new General for Italy: Alessandro Pirzio Biroli
 * Added more unique focus icons to Greece
 * Japan Flavor event and flag added
-*
+* All Custom Rt56 General Personalty Traits have had their GFX updated
 
 **Tweaks**
 * Reworked the Swiss militia decisions entirely
