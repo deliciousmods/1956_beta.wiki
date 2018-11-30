@@ -10,23 +10,25 @@ Beta 1st. Release 7th.
 * Added decision to manually activate our Easter Egg mode.
 * Updated Greek ship classes (thanks to hoangtan1998)
 * Added flavor to German support companies (thanks to hoangtan1998)
-* Added new general to Greece: Haralambos Kefalopoulos
-* Added 3 new admirals to Greece: Dimitrios Oikonomou, Petros Voulgaris and Epameinondas Kavvadias
-* Added 2 new advisors to Greece
+* Added 4 new focuses to the greek royalist tree
+* Added 3 new admirals to Greece: Dimitrios Oikonomou, Petros Voulgaris and Ioannis Toumbas
+* Added 3 new political advisors to Greece
 * Added a new General for Italy: Alessandro Pirzio Biroli
 * Added more unique focus icons to Greece
 * Japan Flavor event and flag added
 * All Custom Rt56 General Personalty Traits have had their GFX updated
+* Added new flags for fascist and communist greece
 
 **Tweaks**
 * Reworked the Swiss militia decisions entirely
-* The Greece AI should be going fascist less often
+* The Greek AI has been improved and will go with the historical route when historical mode is enabled.          
 * Diversified icons for Greece to make the focus less bland and more vibrant
 * Changed the focus "Autarky" to "Abandon Democracy" since originally it didn't make sense for its effect
 
 **Balance**
 * Greek Industrial Innovations focus factory requirement reduced from 100 to 60
 * Rebalanced the time required to do some Greek focuses
+* Rebalanced a fair ammount of greek focuses
 
 **Fixes**
 * Fixed 1 base-factor bugs in Greek events
