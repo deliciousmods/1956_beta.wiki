@@ -3,6 +3,7 @@ Beta 1st. Release 7th.
 
 **New & Updated Focus Trees**
 * Austria (Planned To Be Updated)
+* Generic (by Narzgel )
 
 **Content**
 * Added decisions related to our [Patreon](https://www.patreon.com/user?u=14732840) supporters! Thank you so much for the support.
@@ -28,7 +29,7 @@ Beta 1st. Release 7th.
 **Balance**
 * Greek Industrial Innovations focus factory requirement reduced from 100 to 60
 * Rebalanced the time required to do some Greek focuses
-* Rebalanced a fair ammount of greek focuses
+* Rebalanced a fair ammount of Greek focuses
 
 **Fixes**
 * Fixed 1 base-factor bugs in Greek events
