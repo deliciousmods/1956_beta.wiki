@@ -11,12 +11,13 @@ Beta 1st. Release 7th.
 * Added decision to manually activate our Easter Egg mode.
 * Updated Greek ship classes (thanks to hoangtan1998)
 * Added flavor to German support companies (thanks to hoangtan1998)
-* Added 4 new focuses to the greek royalist tree
+* Added 4 new focuses to the Greece's royalist tree
 * Added 3 new admirals to Greece: Dimitrios Oikonomou, Petros Voulgaris and Ioannis Toumbas
 * Added 3 new political advisors to Greece
 * Added a new General for Italy: Alessandro Pirzio Biroli
 * Added more unique focus icons to Greece
-* Japan Flavor event and flag added
+* Japan Flavor Event added if "Purge The Kodoha Faction" is selected before January 2nd 1936
+* Doing "Purge The Kodoha Faction" as Japan now changes Fascist Japan's country flag to the Raising Sun Version  
 * All Custom Rt56 General Personalty Traits have had their GFX updated
 * Added new flags for fascist and communist greece
 
