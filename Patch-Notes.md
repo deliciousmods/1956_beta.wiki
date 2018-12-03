@@ -13,26 +13,30 @@ Beta 1st. Release 7th.
 * Added flavor to German support companies (thanks to hoangtan1998)
 * Added 4 new focuses to the Greece's royalist tree
 * Added 3 new admirals to Greece: Dimitrios Oikonomou, Petros Voulgaris and Ioannis Toumbas
-* Added 3 new political advisors to Greece
-* Added a new General for Italy: Alessandro Pirzio Biroli
+* Added 3 new political advisers to Greece
+* Added 1 new General to Italy: Alessandro Pirzio Biroli
 * Added more unique focus icons to Greece
 * Japan Flavor Event added if "Purge The Kodoha Faction" is selected before January 2nd 1936
 * Doing "Purge The Kodoha Faction" as Japan now changes Fascist Japan's country flag to the Raising Sun Version  
 * All Custom Rt56 General Personalty Traits have had their GFX updated
-* Added new flags for fascist and communist greece
+* Added new flags for fascist and communist Greece
 
 **Tweaks**
 * Reworked the Swiss militia decisions entirely
 * The Greek AI has been improved and will go with the historical route when historical mode is enabled.          
 * Diversified icons for Greece to make the focus less bland and more vibrant
 * Changed the focus "Autarky" to "Abandon Democracy" since originally it didn't make sense for its effect
+* There's now a super rare chance that a new General can receive Three Personality Traits 
 
 **Balance**
+* Nerfed: Estonia's Gender equality idea stats reduced (25% -> 3% research reduction) 
 * Greek Industrial Innovations focus factory requirement reduced from 100 to 60
-* Rebalanced the time required to do some Greek focuses
-* Rebalanced a fair ammount of Greek focuses
+* Slightly increased the chance a new General get's a Personality trait 
+* Re-balanced the time required to do some Greek focuses
+* Re-balanced a fair amount of Greek focuses
 
 **Fixes**
+* Ukraine has it's cores back on states owned by the Soviet Union 
 * Fixed 1 base-factor bugs in Greek events
 * Fixed POL duplicate idea / duplicate text
 * Fixed missing royal industry icon + ghost underscoring
