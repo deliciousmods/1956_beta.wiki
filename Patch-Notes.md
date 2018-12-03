@@ -1,9 +1,11 @@
 # December Patch
 Beta 1st. Release 7th.
 
-**New & Updated Focus Trees**
+**Updated Focus Trees**
 * Austria (Planned To Be Updated)
-* Generic (by Narzgel)
+* Generic (by Narzgel )
+* Quebec ( Non political branches replaced with Generic Tree )
+* Denmark ( Non political branches replaced with Generic Tree )
 
 **Content**
 * Added decisions related to our [Patreon](https://www.patreon.com/user?u=14732840) supporters! Thank you so much for the support.
@@ -16,10 +18,15 @@ Beta 1st. Release 7th.
 * Added 3 new political advisers to Greece
 * Added 1 new General to Italy: Alessandro Pirzio Biroli
 * Added more unique focus icons to Greece
+* Releasing or Puppeting  Quebec as Canada will now remove conscription crisis idea
 * Japan Flavor Event added if "Purge The Kodoha Faction" is selected before January 2nd 1936
 * Doing "Purge The Kodoha Faction" as Japan now changes Fascist Japan's country flag to the Raising Sun Version  
 * All Custom Rt56 General Personalty Traits have had their GFX updated
+* Iceland and Greenland start date names changed to be more Historical 
 * Added new flags for fascist and communist Greece
+* New Loading Screen Quotes added
+
+
 
 **Tweaks**
 * Reworked the Swiss militia decisions entirely
@@ -27,6 +34,7 @@ Beta 1st. Release 7th.
 * Diversified icons for Greece to make the focus less bland and more vibrant
 * Changed the focus "Autarky" to "Abandon Democracy" since originally it didn't make sense for its effect
 * There's now a super rare chance that a new General can receive Three Personality Traits 
+
 
 **Balance**
 * Nerfed: Estonia's Gender equality idea stats reduced (25% -> 3% research reduction) 
@@ -38,6 +46,7 @@ Beta 1st. Release 7th.
 **Fixes**
 * Ukraine has it's cores back on states owned by the Soviet Union 
 * Fixed 1 base-factor bugs in Greek events
+* Fixed Iceland focuses not being mutually exclusive with each other  
 * Fixed POL duplicate idea / duplicate text
 * Fixed missing royal industry icon + ghost underscoring
 * Fixed map / building errors
@@ -48,4 +57,5 @@ Beta 1st. Release 7th.
 * Fixed the Greek communist flag bug
 * Fixed the Greek event spawning for other countries
 * Fixed majority of invalid ship upgrades, but some may remain
+* Fixed Some focuses that lack localization 
 * Removed startup reference to tpov_navaldesign.5 event
