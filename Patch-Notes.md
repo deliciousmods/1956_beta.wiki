@@ -31,7 +31,7 @@ Beta 1st. Release 7th.
 **Tweaks**
 * Reworked the Swiss militia decisions entirely
 * The Greek AI has been improved and will go with the historical route when historical mode is enabled.          
-* Diversified icons for Greece to make the focus less bland and more vibrant
+* Diversified icons for Greece focus tree to make the focus less bland and more vibrant
 * Changed the focus "Autarky" to "Abandon Democracy" since originally it didn't make sense for its effect
 * There's now a super rare chance that a new General can receive Three Personality Traits 
 
