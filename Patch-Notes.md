@@ -41,10 +41,10 @@ Beta 1st. Release 7th.
 **Balance**
 * Buffed: Tibet has had some focuses completion time reduced 
 * Nerfed: Estonia's Gender equality idea stats reduced (25% -> 3% research reduction) 
-* Greek Industrial Innovations focus factory requirement reduced from 100 to 60
-* Slightly increased the chance a new General get's a Personality trait 
-* Re-balanced the time required to do some Greek focuses
-* Re-balanced a fair amount of Greek focuses
+* Buffed: Greek Industrial Innovations focus factory requirement reduced from 100 to 60
+* Adjustment: Slightly increased the chance a new General get's a Personality trait 
+* Adjustment: Re-balanced the time required to do some Greek focuses
+* Adjustment: Re-balanced a fair amount of Greek focuses
 
 **Fixes**
 * Ukraine has it's cores back on states owned by the Soviet Union 
