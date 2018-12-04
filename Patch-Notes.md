@@ -11,8 +11,10 @@ Beta 1st. Release 7th.
 * Added decisions related to our [Patreon](https://www.patreon.com/user?u=14732840) supporters! Thank you so much for the support.
 * Added New General Personalty Trait "Military Governor" (Resistance Growth -25%)
 * Added decision to manually activate our Easter Egg mode.
-* Updated Greek ship classes (thanks to hoangtan1998)
+* Updated Greek & Siamese ship classes (by hoangtan1998)
 * Added flavor to German support companies (thanks to hoangtan1998)
+* Added flavor to all of German and Soviet tanks (thanks to hoangtan1998)
+* Added brand-new designer companies for Italy, Yugoslavia, Spain (thanks to hoangtan1998)
 * Added 4 new focuses to the Greece's royalist tree
 * Added 3 new admirals to Greece: Dimitrios Oikonomou, Petros Voulgaris and Ioannis Toumbas
 * Added 3 new political advisers to Greece
