@@ -1,6 +1,6 @@
 **Commits**
 
-1. Always be sure to run your own branch, and to keep it up to date against the main beta_edits branch.
+1. Always be sure to commit to your own personal branch. Do not commit to anyone else's branch or the main branch.
 2. Periodically version-check against the main beta_branch to ensure that your branch stays compatible. Failing to do so can cause file conflicts.
 3. ALWAYS run debug before asking for a pull and clear all of your errors. Pulls with errors in them will no longer be accepted.
 4. If you are having problems solving certain bugs or errors, ask for help. 
