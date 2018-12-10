@@ -9,6 +9,6 @@
 **Pulls**
 
 1. When pulling, you can request a direct review from someone specific in GitHub. If not that, then either Greatexperiment, SpicyAlfredo, or JudgeAlfred will review.
-2. A reviewer MUST run the proposed pull first before accepting to check for bugs, errors, and other issues. Just starting at the code can only do so much, especially for large pulls.
+2. A reviewer MUST run the proposed pull first before accepting to check for bugs, errors, and other issues. Just staring at the code can only do so much, especially for large pulls.
 3. If there are bugs or errors, post the information in a comment on the pull request.
 4. Only accept a pull once the logs are clear.
