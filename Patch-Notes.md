@@ -1,3 +1,9 @@
+2nd Year Patch - December 17th
+
+*Complete overhaul of tech graphics (and more!) according to our Reboot standards. Amazing work by Pordy!
+
+***
+
 # December Patch
 Beta 1st. Release 7th.
 
