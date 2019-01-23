@@ -11,6 +11,7 @@
 * Added a converted train manufacturer in order to make armors out of train factories, usable by Slovakia and the Netherlands
 * Added an option to end the Tibetan regency and put the Dalai Lama in power in the late game
 * Added Bhutanese names after watching a documentary
+
 **Fixes**
 * Several errors fixed in the 1939 start.
 * Fix a typo in the name of Slovak town of Svolen, appologies to my Slovak neigbor and its inhabitants.
