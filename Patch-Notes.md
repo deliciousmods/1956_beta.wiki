@@ -18,7 +18,7 @@
 * Made a bypass for the pre-emptive war focus in the Japanese focus tree if the USSR is conquered.
 * Changed the German Peacetime Economics that was pissing off those who were weird enough to restore democracy in this game.
 * Several errors fixed in the 1939 start.
-* Fixed a typo in the name of Slovak town of Svolen, apologies to my Slovak neighbor and its inhabitants.
+* Fixed a typo in the name of the Slovak town of Svolen, apologies to its inhabitants and my Slovak neighbor.
 * Fixed a confusion between add_stability and set_stability that would reduce the stability of Tibet and the Netherlands to 0%
 * Fixed conditions and effects of a bunch focuses for Manchukuo.
 * Fixed an easter egg event where Thinking Waffle was not described accurately.
