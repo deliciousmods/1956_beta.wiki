@@ -23,3 +23,4 @@
 * Fixed conditions and effects of a bunch focuses for Manchukuo.
 * Fixed an easter egg event where Thinking Waffle was not described accurately.
 * Fixed the claim focuses of the Indonesian tree triggering the events for you instead of the targeted countries.
+* Fixed the "arms deliveries" focus of Bhutan blocking you if you didn't do it before changing ideology
