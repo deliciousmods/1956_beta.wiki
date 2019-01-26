@@ -3,6 +3,7 @@
 **Additions**
 * Added content for Carpatho Ukraine and Slovakia that was waiting for months to be included.
 * Added an option to end the Tibetan regency and put the Dalai Lama in power in the late game.
+* Added a decision to remove the Brazilian "Coffee Barons" national spirits
 
 **Improvements and Updates**
 * Reworked the First Vienna Award so that it's now done through events following the Fate of Czechoslovakia focus instead. This also causes some minor layout changes to the German focus tree.
