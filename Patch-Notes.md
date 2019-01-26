@@ -22,3 +22,4 @@
 * Fixed a confusion between add_stability and set_stability that would reduce the stability of Tibet and the Netherlands to 0%
 * Fixed conditions and effects of a bunch focuses for Manchukuo.
 * Fixed an easter egg event where Thinking Waffle was not described accurately.
+* Fixed the claim focuses of the Indonesian tree triggering the events for you instead of the targeted countries.
