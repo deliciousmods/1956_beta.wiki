@@ -13,6 +13,7 @@
 * Nerfed a few overpowered Argentinian focuses.
 * Added and updated several generic focus icons.
 * Updated Austrian focus icons.
+* Rebalanced and improved some decisions of the generic tree
 
 **Fixes**
 * Made the Tibetan training decisions shorter, so you can invade the world a bit sooner.
@@ -25,3 +26,4 @@
 * Fixed an easter egg event where Thinking Waffle was not described accurately.
 * Fixed the claim focuses of the Indonesian tree triggering the events for you instead of the targeted countries.
 * Fixed the "arms deliveries" focus of Bhutan blocking you if you didn't do it before changing ideology
+* Fixed the automatic addition to an inexistant air research group in the generic tree. Changed to a new focus
