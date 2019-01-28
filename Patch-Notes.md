@@ -5,6 +5,7 @@
 * Added an option to end the Tibetan regency and put the Dalai Lama in power in the late game.
 * Added a decision to remove the Brazilian "Coffee Barons" national spirits
 * Readded Brazil Ideological political advisors.
+* Added a focus for Finland, changed a few icons and a few conditions
 
 **Improvements and Updates**
 * Reworked the First Vienna Award so that it's now done through events following the Fate of Czechoslovakia focus instead. This also causes some minor layout changes to the German focus tree.
