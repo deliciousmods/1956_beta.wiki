@@ -1,21 +1,23 @@
 ### February Patch
 
 **Additions**
+* Complete reorganization of all the portrait files due to the awesome work by Pordy!
 * Added content for Carpatho Ukraine and Slovakia that was waiting for months to be included.
 * Added an option to end the Tibetan regency and put the Dalai Lama in power in the late game.
-* Added a decision to remove the Brazilian "Coffee Barons" national spirits
-* Readded Brazil Ideological political advisors.
-* Added a focus for Finland, changed a few icons and a few conditions
+* Added a focus for Finland, changed a few icons and a few conditions.
+* Added a decision to remove the Brazilian "Coffee Barons" national spirit.
+* Readded Brazil Ideological political advisors...
 
 **Improvements and Updates**
+* Updates and improvements to the Honduras content.
 * Reworked the First Vienna Award so that it's now done through events following the Fate of Czechoslovakia focus instead. This also causes some minor layout changes to the German focus tree.
+* Rebalanced and improved some decisions of the generic tree.
 * Germany now starts with the Prepare Invasion of Poland focus unlocked in 1939.
 * Added a converted train manufacturer in order to make armors out of train factories, usable by Slovakia and the Netherlands.
 * Added Bhutanese names after watching a documentary.
 * Nerfed a few overpowered Argentinian focuses.
 * Added and updated several generic focus icons.
 * Updated Austrian focus icons.
-* Rebalanced and improved some decisions of the generic tree
 
 **Fixes**
 * Made the Tibetan training decisions shorter, so you can invade the world a bit sooner.
@@ -27,5 +29,5 @@
 * Fixed conditions and effects of a bunch focuses for Manchukuo.
 * Fixed an easter egg event where Thinking Waffle was not described accurately.
 * Fixed the claim focuses of the Indonesian tree triggering the events for you instead of the targeted countries.
-* Fixed the "arms deliveries" focus of Bhutan blocking you if you didn't do it before changing ideology
-* Fixed the automatic addition to an inexistant air research group in the generic tree. Changed to a new focus
+* Fixed the "arms deliveries" focus of Bhutan blocking you if you didn't do it before changing ideology.
+* Fixed the automatic addition to an inexistant air research group in the generic tree. Changed to a new focus.
