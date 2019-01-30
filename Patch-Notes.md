@@ -31,3 +31,4 @@
 * Fixed the claim focuses of the Indonesian tree triggering the events for you instead of the targeted countries.
 * Fixed the "arms deliveries" focus of Bhutan blocking you if you didn't do it before changing ideology.
 * Fixed the automatic addition to an inexistant air research group in the generic tree. Changed to a new focus.
+* Fixed Australian light carrier class name mistaken as Austria
