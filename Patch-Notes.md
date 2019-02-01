@@ -3,6 +3,7 @@
 **Additions**
 * Complete reorganization of all the portrait files due to the awesome work by Pordy!
 * Added content for Carpatho Ukraine and Slovakia that was waiting for months to be included.
+* Added options to the Icelandic player to fight back the fascist Swedish supplied mutiny. This might lead with Sweden taking direct action though!
 * Added an option to end the Tibetan regency and put the Dalai Lama in power in the late game.
 * Added a focus for Finland, changed a few icons and a few conditions.
 * Added a decision to remove the Brazilian "Coffee Barons" national spirit.
@@ -12,7 +13,7 @@
 * Updates and improvements to the Honduras content.
 * Reworked the First Vienna Award so that it's now done through events following the Fate of Czechoslovakia focus instead. This also causes some minor layout changes to the German focus tree.
 * Rebalanced and improved some decisions of the generic tree.
-* Germany now starts with the Prepare Invasion of Poland focus unlocked in 1939.
+* Germany should now have done roughly 20 focuses or so in the 1939 start.
 * Added a converted train manufacturer in order to make armors out of train factories, usable by Slovakia and the Netherlands.
 * Added Bhutanese names after watching a documentary.
 * Nerfed a few overpowered Argentinian focuses.
@@ -32,3 +33,5 @@
 * Fixed the "arms deliveries" focus of Bhutan blocking you if you didn't do it before changing ideology.
 * Fixed the automatic addition to an inexistant air research group in the generic tree. Changed to a new focus.
 * Fixed Australian light carrier class name mistaken as Austria.
+* Fixed the Icelandic Mutiny focuses for Sweden always being bypassable.
+* Fixed War in France focus for Germany not being able to be bypassed if France doesn't exist.
