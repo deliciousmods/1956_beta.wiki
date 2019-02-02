@@ -41,6 +41,7 @@
 * Fixed the absence of ideological advisors for Brazil
 * Fixed a focus for Luxembourg that was not taking into account the possiblity of the country being the faction leader
 * Fixed missing localization for events about the promotion of new French Generals (De Gaulle, de Hautecloque, Juin, Delattre de Tassigny)
+* Fixed some textual errors.
 * Bypass the Czech-Soviet Alliance focus if the country is at war with the USSR
 * Fixed a missing localization for Brittany
 * Nerfed Honduran Prospection Decisions a bit
