@@ -8,21 +8,26 @@
 * Added a focus for Finland, changed a few icons and a few conditions.
 * Added a decision to remove the Brazilian "Coffee Barons" national spirit.
 * Readded Brazil Ideological political advisors...
-* Added 2 unique Belgian ace portraits because one of the modders is slightly nationalistic 
+* Added 2 unique Belgian ace portraits because one of the modders is slightly nationalistic.
+* Added a converted train manufacturer in order to make armors out of train factories, usable by Slovakia and the Netherlands.
+* Added Bhutanese names after watching a documentary.
+* Added and updated several generic focus icons.
+* Added some AI guidelines for Argentina, so it will play its tree a little bit better, a lot more needs to be done on that matter.
+
 **Improvements and Updates**
 * Updates and improvements to the Honduras content.
 * Reworked the First Vienna Award so that it's now done through events following the Fate of Czechoslovakia focus instead. This also causes some minor layout changes to the German focus tree.
 * Rebalanced and improved some decisions of the generic tree.
-* Germany should now have done roughly 20 focuses or so in the 1939 start.
-* Added a converted train manufacturer in order to make armors out of train factories, usable by Slovakia and the Netherlands.
-* Added Bhutanese names after watching a documentary.
-* Nerfed a few overpowered Argentinian focuses.
-* Added and updated several generic focus icons.
-* Updated Austrian focus icons.
-* Added some AI guidelines for Argentina, so it will play its tree a little bit better, a lot more needs to be done on that matter.
-**Fixes**
 * Made the Tibetan training decisions shorter, so you can invade the world a bit sooner.
-* Made a bypass for the pre-emptive war focus in the Japanese focus tree if the USSR is conquered.
+* Increased the efficiency of the generic decisions to train your armies.
+* Germany should now have done roughly 20 focuses or so in the 1939 start.
+* Nerfed Honduran Prospection decisions a bit.
+* Nerfed a few overpowered Argentinian focuses.
+* Updated Austrian focus icons.
+
+**Fixes**
+* Made a bypass for the pre-emptive war focus in the Japanese focus tree if the Soviets are conquered.
+* Made the Japanese advisors fitting with DLC tree to avoid problems.
 * Changed the German Peacetime Economics that was pissing off those who were weird enough to restore democracy in this game.
 * Several errors fixed in the 1939 start.
 * Fixed a typo in the name of the Slovak town of Svolen, apologies to its inhabitants and my Slovak neighbor.
@@ -35,15 +40,12 @@
 * Fixed Australian light carrier class name mistaken as Austria.
 * Fixed the Icelandic Mutiny focuses for Sweden always being bypassable.
 * Fixed War in France focus for Germany not being able to be bypassed if France doesn't exist.
-* Fixed the claim focuses of the Dutch East Indies/Indonesia
-* Increased the efficiency of the generic decisions to train your armies
+* Fixed the claim focuses of the Dutch East Indies/Indonesia.
 * Fixed some Finnish focuses, removing magic generation of Nokia Rubber with synthetic rubber plants.
-* Fixed the absence of ideological advisors for Brazil
-* Fixed a focus for Luxembourg that was not taking into account the possiblity of the country being the faction leader
-* Fixed missing localization for events about the promotion of new French Generals (De Gaulle, de Hautecloque, Juin, Delattre de Tassigny)
+* Fixed the absence of ideological advisors for Brazil.
+* Fixed a focus for Luxembourg that was not taking into account the possiblity of the country being the faction leader.
+* Fixed missing localization for events about the promotion of new French Generals. (De Gaulle, de Hautecloque, Juin, Delattre de Tassigny)
 * Fixed some textual errors.
-* Bypass the Czech-Soviet Alliance focus if the country is at war with the USSR
-* Fixed a missing localization for Brittany
-* Nerfed Honduran Prospection Decisions a bit
-* Made the Japanese advisors fitting with DLC tree to avoid problems.
+* Fixed the Czech-Soviet Alliance focus so it can now be bypassed if the country is at war with the Soviets.
+* Fixed missing localization for Brittany.
 * Fixing Poland being named the Generalgovernment after changing ideology.
