@@ -49,3 +49,4 @@
 * Fixed the Czech-Soviet Alliance focus so it can now be bypassed if the country is at war with the Soviets.
 * Fixed missing localization for Brittany.
 * Fixing Poland being named the Generalgovernment after changing ideology.
+* Fixed typos in Yugoslavian Event.
