@@ -13,6 +13,9 @@
 * Added Bhutanese names after watching a documentary.
 * Added and updated several generic focus icons.
 * Added some AI guidelines for Argentina, so it will play its tree a little bit better, a lot more needs to be done on that matter.
+* Added a decision for Greece to give Napoleon Zervas field command.
+* Readded the base game politicans for Nepal, not because they are historical but because it's better than nothing.
+* DoD users will use the DoD portrait of Otto von Habsburg if Austria is monarchist. 
 
 **Improvements and Updates**
 * Updates and improvements to the Honduras content.
