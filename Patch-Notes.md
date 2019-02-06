@@ -53,3 +53,6 @@
 * Fixed missing localization for Brittany.
 * Fixing Poland being named the Generalgovernment after changing ideology.
 * Fixed typos in Yugoslavian Event.
+* Fixed duplicate localisation code in Iraq focus tree.
+* Fixed duplicate localisation code in Bulgaria.
+* Fixed typos in Albania localisations.
