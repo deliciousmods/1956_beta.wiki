@@ -31,7 +31,6 @@
 * DoD users will use the DoD portrait of Otto von Habsburg if Austria is monarchist.
 * General improvement of Ireland, focuses that should be mutually exclusive are now mutually exclusive, a focus has been replaced by a decision, volunteers can be sent early enough to intervene in Spain (or elsewhere). Generals added.
 * Increased Belgian capabilities to send volunteers
-*
 
 **Fixes**
 * Made a bypass for the pre-emptive war focus in the Japanese focus tree if the Soviets are conquered.
