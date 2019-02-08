@@ -15,7 +15,8 @@
 * Added some AI guidelines for Argentina, so it will play its tree a little bit better, a lot more needs to be done on that matter.
 * Added a decision for Greece to give Napoleon Zervas field command.
 * Readded the base game politicans for Nepal, not because they are historical but because it's better than nothing.
-* DoD users will use the DoD portrait of Otto von Habsburg if Austria is monarchist. 
+* Added content for Serbia: portrait of Milan Nedic, decision to get fascist collaborators as generals
+* Added one or two generals (+ more rarely admirals) for South Africa, British Malaya, Venezuela, Ecuador, Peru, Bolivia, Paraguay, Chile, Uruguay and Denmark (it breaks the theme uh?)
 
 **Improvements and Updates**
 * Updates and improvements to the Honduras content.
@@ -27,6 +28,10 @@
 * Nerfed Honduran Prospection decisions a bit.
 * Nerfed a few overpowered Argentinian focuses.
 * Updated Austrian focus icons.
+* DoD users will use the DoD portrait of Otto von Habsburg if Austria is monarchist.
+* General improvement of Ireland, focuses that should be mutually exclusive are now mutually exclusive, a focus has been replaced by a decision, volunteers can be sent early enough to intervene in Spain (or elsewhere). Generals added.
+* Increased Belgian capabilities to send volunteers
+*
 
 **Fixes**
 * Made a bypass for the pre-emptive war focus in the Japanese focus tree if the Soviets are conquered.
@@ -56,3 +61,4 @@
 * Fixed duplicate localisation code in Iraq focus tree.
 * Fixed duplicate localisation code in Bulgaria.
 * Fixed typos in Albania localisations.
+* Czechs and Tibetans got back missing generic manufacturers (naval and tanks)
