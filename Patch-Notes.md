@@ -1,10 +1,15 @@
 ### Man The Guns Compatibly Update 
 
 **Additions**
-* The Mod is compatibly with 1.6 "Man The Guns" 
+* The Mod is compatible with 1.6 "Man The Guns" 
 * Soviet Union Rework
+* Added new state 'Gdynia'
 
 **Improvements and Updates**
-* Ireland Tree Updated With the Non Political branches removed in favor of their Generic Tree counter parts. All Custom Irish Events and Content is unchanged. 
+* Danzig Is not longer thicc
+* Ireland Tree Updated With the Non Political branches removed in favor of their Generic Tree counterparts. All Custom Irish Events and Content is unchanged. 
+*All Rt56 Intergated Puppets now have the same color as there overlord
 
 **Fixes**
+* Greenland USA handover event fixed to work correctly
+* Create more problems to fix
