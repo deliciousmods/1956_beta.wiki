@@ -8,7 +8,7 @@
 **Improvements and Updates**
 * Danzig Is no longer thicc
 * Ireland Tree Updated With the Non Political branches removed in favor of their Generic Tree counterparts. All Custom Irish Events and Content is unchanged. 
-* All Rt56 Integrated Puppets now have the same color as there overlord
+* All Rt56 Integrated Puppets now have the same color as their overlord
 
 **Fixes**
 * Greenland USA handover event fixed to work correctly
