@@ -1,15 +1,12 @@
-### Man The Guns Compatibly Update 
+### Man the Guns
 
-**Additions**
-* The Mod is compatible with 1.6 "Man The Guns" 
-* Soviet Union Rework
-* Added new state 'Gdynia'
+### Patch #6
 
-**Improvements and Updates**
-* Danzig Is no longer thicc
-* Ireland Tree Updated With the Non Political branches removed in favor of their Generic Tree counterparts. All Custom Irish Events and Content is unchanged. 
-* All Rt56 Integrated Puppets now have the same color as their overlord
+**Additions & Improvements**
+* Added Blackshirts fascist path to UK. Means there are now two ways to go fascist. The MTG way and our classic fascist tree.
+* Improved Brazilian invasion decisions. Now costs 50 Political Power and 30 Command Power per decision.
 
 **Fixes**
-* Greenland USA handover event fixed to work correctly
-* Create more problems to fix
+* Removed all the AI Behaviour Game Rules that didn't change anything.
+* Fixed tons of missing UK and US Man the Guns decisions not existing.
+* Fixed Total Mobilization still requiring senators if you weren't the US.
