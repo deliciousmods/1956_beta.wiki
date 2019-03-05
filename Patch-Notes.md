@@ -13,3 +13,4 @@
 * Removed all the AI Behaviour Game Rules that didn't change anything.
 * Fixed tons of missing UK and US Man the Guns decisions not existing.
 * Fixed Total Mobilization still requiring senators if you weren't the US.
+* Changed some news events so modded ones won't collide with new base game ones.
