@@ -8,8 +8,12 @@
 * Improved Brazilian invasion decisions. Now costs 50 Political Power and 30 Command Power per decision.
 * Added tons of manufacturers throught the Commonwealth.
 * Changed icons in the British tree to make it prettier.
+* Added numerous possibilities for equipment conversation. For example: armored cars.
 
 **Fixes**
+* Removed the fuel production cost of every equipment.
+* Added fuel consumption values for every fuel dependent equipment.
+* Fixed GER focus tree related new vanilla events.
 * Removed all the AI Behaviour Game Rules that didn't change anything.
 * Fixed tons of UK and US Man the Guns decisions missing.
 * Fixed Total Mobilization still requiring senators if you weren't the US.
