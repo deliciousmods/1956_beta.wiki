@@ -9,6 +9,7 @@
 * Added the Man the Guns naval techs in the Electronics tab.
 * Added numerous possibilities for equipment conversation. For example: armored cars.
 * Added tons of manufacturers throught the Commonwealth.
+* Added new portraits for Adolf Hitler (GER) and Alberts Kviesis (LAT).
 * Changed icons in the British tree to make it prettier.
 
 **Fixes**
@@ -19,4 +20,5 @@
 * Fixed GER focus tree related new vanilla events.
 * Fixed tons of UK and US Man the Guns decisions missing.
 * Fixed Total Mobilization still requiring senators if you weren't the US.
+* Fixed Kurt Schuschnigg (AUS) portrait being removed by mistake.
 * Changed some news events so modded ones won't collide with new base game ones.
