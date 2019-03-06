@@ -11,6 +11,7 @@
 * Changed icons in the British tree to make it prettier.
 
 **Fixes**
+* Fixed a CTD related to Brazil involving war goals.
 * Removed the fuel production cost of every equipment.
 * Added fuel consumption values for every fuel dependent equipment.
 * Removed all the AI Behaviour Game Rules that didn't change anything.
