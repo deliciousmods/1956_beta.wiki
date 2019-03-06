@@ -6,6 +6,7 @@
 * Added a military and industrial tree for Latvia. Politics is still generic.
 * Added Blackshirts fascist path to UK. Means there are now two ways to go fascist. The MTG way and our classic fascist tree.
 * Improved Brazilian invasion decisions. Now costs 50 Political Power and 30 Command Power per decision.
+* Added the Man the Guns naval techs in the Electronics tab.
 * Added numerous possibilities for equipment conversation. For example: armored cars.
 * Added tons of manufacturers throught the Commonwealth.
 * Changed icons in the British tree to make it prettier.
