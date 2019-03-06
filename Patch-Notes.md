@@ -3,7 +3,7 @@
 ### Patch #6
 
 **Additions & Improvements**
-* Added a military and industrial tree for Latvia. Politics is still generic.
+* Added a military and industrial focus tree for Latvia. Politics is still generic.
 * Added Blackshirts fascist path to UK. Means there are now two ways to go fascist. The MTG way and our classic fascist tree.
 * Improved Brazilian invasion decisions. Now costs 50 Political Power and 30 Command Power per decision.
 * Added the Man the Guns naval techs in the Electronics tab.
