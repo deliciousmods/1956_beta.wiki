@@ -5,6 +5,7 @@
 **Additions & Improvements**
 * Added a military and industrial focus tree for Latvia. Politics is still generic.
 * Added Blackshirts fascist path to UK. Means there are now two ways to go fascist. The MTG way and our classic fascist tree.
+* Readded Honduras focus tree and content after removing it by mistake.
 * Improved Brazilian invasion decisions. Now costs 50 Political Power and 30 Command Power per decision.
 * Added the Man the Guns naval techs in the Electronics tab.
 * Added numerous possibilities for equipment conversation. For example: armored cars.
