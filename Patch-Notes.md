@@ -22,3 +22,4 @@
 * Fixed Total Mobilization still requiring senators if you weren't the US.
 * Fixed Kurt Schuschnigg (AUS) portrait being removed by mistake.
 * Changed some news events so modded ones won't collide with new base game ones.
+* Fixed duplicate localisation of Greenland (GRL).
