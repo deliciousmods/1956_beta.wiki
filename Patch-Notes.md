@@ -19,3 +19,4 @@
 * Changed the name of some countries
 * The independence path for Manchukuo should no longer bypass war with japan.
 * Adding some events of 1.6 that were forgotten.
+* Fixed the Panay Incident colliding with the event about the Italian defeat in Ethiopia.
