@@ -3,6 +3,9 @@
 **Additions**
 * Many games rules enabling to split multiple countries
 * A choose your focus tree game rule category that will enable DLC owners to choose RT56 or dlc focus trees (currently only available for the Netherlands)
+* Adding a decision to enact in january 1936 for the congo to reload its focus tree has the cause of its sudden change is still unknown.
+
+
 **Improvements**
 * Minor layout improvements to the RT56 Fascist UK focus tree.
 * Several new portraits
@@ -15,4 +18,3 @@
 * Changed the name of some countries
 * The independence path for Manchukuo should no longer bypass war with japan.
 * Adding some events of 1.6 that were forgotten.
-* Adding a decision to enact in january 1936 for the congo to reload its focus tree has the cause of its sudden change is still unknown.
