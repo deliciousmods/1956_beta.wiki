@@ -6,7 +6,8 @@
 * Adding a decision to enact in january 1936 for the congo to reload its focus tree has the cause of its sudden change is still unknown.
 * Addition of manufacturers, mainly in the British Isles and the USA.
 * Addition of a trait for Flying ship manufacturers, enabling maritime patrol planes to be relevant.
-
+* Addition of a British concession in Iran.
+* Replacement of (some) modern Iranian manufacturers by historical ones. 
 
 **Improvements**
 * Minor layout improvements to the RT56 Fascist UK focus tree.
