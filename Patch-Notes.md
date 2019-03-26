@@ -30,5 +30,6 @@
 * Fixed the non democratic paths of the MTG UK not working properly for various reasons, one of them even leading to possible crashes.
 * Fixed the Panay Incident colliding with the event about the Italian defeat in Ethiopia.
 * Fixed the Invade USSR focus for Germany not warning the Soviets that they are about to enter war.
+* Fixed missing cores and claims for the Restoring Our European Territories German focus.
 * The independence path for Manchukuo should no longer bypass War with Japan.
 * Miscellaneous localization fixes and improvements.
