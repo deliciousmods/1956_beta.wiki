@@ -1,6 +1,6 @@
 **Welcome to Road to 56!**
 
-Glad to see you here. How are you? It's awesome that you want to contribute to 56. There are some basics that need to be covered before you can start though!<br />
+Glad to see you here. How are you? It's awesome that you want to contribute to 56. There are some basics that need to be covered before you can start though!<br /><br />
 
 **1. Read our documentation here in the wiki. Seriously.**
 
