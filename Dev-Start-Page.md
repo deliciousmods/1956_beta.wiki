@@ -8,7 +8,7 @@ _Road to 56 does have standards, and our graphics have a different folder-path a
 
 **2. Set up a meeting with Greatexperiment.**
 
-_Send a PM to Greatexperiment#9909 on Discord, and then set a time to talk about the above rules and also walk you through how to use Git and follow the process. Even if you're already familiar with some of this, set up a meeting anyway. _
+_Send a PM to Greatexperiment#9909 on Discord, and then set a time to talk about the above rules and also walk you through how to use Git and follow the process. Even if you're already familiar with some of this, set up a meeting anyway._
 
 **3. We have a beta on the 1st of the month, and patch every 7th.**
 
