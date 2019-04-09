@@ -12,7 +12,7 @@ _Send a PM to Greatexperiment#9909 on Discord, and then set a time to talk about
 
 **3. We have a beta on the 1st of the month, and patch every 7th.**
 
-_Beta week is for fixes to the mod and any submitted content from that month. No new content pulls will be accepted during that week. You can make pulls for fixes, but that's it. If you try to submit new stuff during that time it won't be accepted. Use the beta week to fix your work!_<br /><br />
+_Beta week is for fixes to the mod and any submitted content from that month. No new content pulls will be accepted during that week. You can make pulls for fixes, but that's it. If you try to submit new stuff during that time it won't be accepted. Use the beta week to check and fix your work!_<br /><br />
 
 **4. Update the notes**
 
