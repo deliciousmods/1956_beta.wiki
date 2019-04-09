@@ -6,7 +6,7 @@ Glad to see you here. How are you? It's awesome that you want to contribute to 5
 
 Road to 56 does have standards, and our graphics have a different folder-path and naming structure than vanilla. A lot of our bugs are caused by people not following the standards we have set up. Yes, reading is annoying - and takes time - but it's educational and very useful!
 
-**2. Set up a meeting with Greatexperiment. **
+**2. Set up a meeting with Greatexperiment.**
 
 Send a PM to Greatexperiment#9909 on Discord, and then set a time to talk about the above rules and also walk you through how to use Git and follow the process. Even if you're already familiar with some of this, set up a meeting anyway. 
 
@@ -14,7 +14,7 @@ Send a PM to Greatexperiment#9909 on Discord, and then set a time to talk about 
 
 Beta week is for fixes to the mod and any submitted content from that month. No new content pulls will be accepted during that week. You can make pulls for fixes, but that's it. If you try to submit new stuff during that time it won't be accepted.
 
-**4. Be sure that your work is kept up to date against the main build! **
+**4. Be sure that your work is kept up to date against the main build!**
 
 Many conflicts are caused when people work on something for weeks, and then try to merge and find out that the code has substantially changed. Keeping up to date is quite easy - and will be covered in your training session with Gxp.
 
