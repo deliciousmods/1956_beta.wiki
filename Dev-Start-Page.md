@@ -2,6 +2,7 @@
 
 Glad to see you here. How are you? It's awesome that you want to contribute to 56. There are some basics that need to be covered before you can start though!
 
+
 **1. Read our documentation here in the wiki. Seriously.**
 
 _Road to 56 does have standards, and our graphics have a different folder-path and naming structure than vanilla. A lot of our bugs are caused by people not following the standards we have set up. Yes, reading is annoying - and takes time - but it's educational and very useful!_
