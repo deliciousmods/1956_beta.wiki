@@ -58,3 +58,11 @@ as a. Their leader is stil a Han Chinese and b. They can still form China and co
 -Adding 2 Generic African portraits based on the military portraits.
 
 -Adding Kenyan leaders.
+
+-Adding an Australian Artillery manufacturer and an Admiral
+
+-Fixing the name of Democratic Chile to avoid the famous "Chile declares war on Chile"
+
+-Fixing the African claims of the German Empire to fit their 1914 colonial possessions.
+
+-Fixing the decision to form Transcaucasia as a foreign country changing itself to Transcaucasia instead of Armenia.
