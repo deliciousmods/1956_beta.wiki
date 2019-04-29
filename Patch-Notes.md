@@ -66,3 +66,43 @@ as a. Their leader is stil a Han Chinese and b. They can still form China and co
 -Fixing the African claims of the German Empire to fit their 1914 colonial possessions.
 
 -Fixing the decision to form Transcaucasia as a foreign country changing itself to Transcaucasia instead of Armenia.
+
+- +1 research slot for every country. Nor the AI nor the players could keep up techs up to date nearly, because of the new technologies. It wont makes any country OP.
+
+- Lowered the spotting chance of the army transport convoys. This result that the AI wont loose all of their troops against the first boat with a rifle on the board.
+
+- Trying to fight against the Italian AI behavior, that they immediately abandon the Somaliland and bring back their troops to Italy. Added a port to North-East Somaliland to give chance the AI to land their reinforcement before Ethiopians overrun it, also altered the Italian OOB and moved some armored divisions from Italy to Somaliland. In numerous cases this will prevent the AI from pulling their troops out, and empty the southern front.
+
+- Teached the AI to research in the etax techtree like as the land doctrines. So you wont overpower the AI because the army focus tree! The ai will prioritize them more when they are in at war.
+
+- Etax army focus doesn't give you Armor organization! No more pure armor divisions!
+
+- Fixed Polish Moscicky portrait finally.
+
+- Brand new Italy focus tree for fascist branch. (The focus tree based on Total War's italy focus tree. )
+
+- Added Marno's ENG focus icons.
+
+- Fix on soviet Baltic claims branch bypass issues.
+
+- Altered some defines for a better game experience.
+
+- Disbanding encircled units only returns 10% manpower and equipment.
+
+- Disbanding a division in home territory will return 100% manpower.
+
+- Lowered base tech cost from 85 to 80 day.
+
+- Increased the year ahead penalty from 2 to 6.
+
+- Increased the savable days on research to 50 from 30.
+
+- Slower mission efficiency gain for bombers.
+
+- Lowered the air supply mission command point cost.
+
+- Default occupation policy set to gentlest.
+
+- Lowered naval mines naval supremacy impact to 0.75 from 1.0.
+
+- Slightly lowered naval mines damage.
