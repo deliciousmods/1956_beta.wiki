@@ -106,3 +106,8 @@ as a. Their leader is stil a Han Chinese and b. They can still form China and co
 - Lowered naval mines naval supremacy impact to 0.75 from 1.0.
 
 - Slightly lowered naval mines damage.
+
+- Added a new default menu music: Beethoven - Egmont Overture.
+If you curious why, there is the full story: In 1956 October 23 evening after a series of demonstrations, a part of the protester mass arrived to the Hungarian Radio's building, to read their proclamation. But the Hungarian counterpart of the NKVD, the ÁVÓ troops started to shoot into the unarmed mass. The ÁVÓ troops tried to supply the radio's guards with weapons in medical supply boxes, but when the protesters noticed that they took those weapons and the siege of the radio has started. During the siege, and probably due the ÁVÓ troops actions, almost every broadcasting equipment was destroyed.  The revolutionaries deployed a support broadcasting truck, to the parliament,  so the radio broadcast did not stopped.
+During the whole revolution and war of independence, this truck was responsible for the most important state broadcasting. Because the radio's building was destroyed with every music record in it, the truck only holds few records. Amongst these was Beethoven - Egmont Overture. This was played before Nagy Imre promises amnesty for those who lie down their arms, and his famous speech when he asks help from the west. Because of these events and the many replays, the Egmont Overture became the symbol of the revolution. It was forbidden to play in any circumstances until the system change in 1989.
+For honoring the heroes of the Hungarian Revolution and War of independence of 1956.
