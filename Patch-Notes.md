@@ -1,8 +1,13 @@
 ### May Patch
+-Buffed Certain Armenian Focuses
+
+-The Russian Tsar Now Has The Correct Portrait
+
+-Fixed Some Soviet Focus Icons That Kept Disappearing 
 
 -Removed bad advisors in Africa
 
--Improving the RT56 British fascist, including a reduction of the peaceful Mosley traits
+-Improving the RT56 British fascist tree, including a reduction of the peaceful Mosley traits
 
 -Improving some details in the Armenian focus tree
 
