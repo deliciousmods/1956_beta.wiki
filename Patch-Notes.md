@@ -115,3 +115,9 @@ as a. Their leader is stil a Han Chinese and b. They can still form China and co
 - Slightly lowered naval mines damage.
 
 - Added a new default menu music: Beethoven - Egmont Overture.
+
+- Fixed a lot of icons not appearing
+
+- Fixed missing portraits in Czechoslovakia
+
+- Added 2 Czechoslovak generals 
