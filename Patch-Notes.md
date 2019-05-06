@@ -120,4 +120,6 @@ as a. Their leader is stil a Han Chinese and b. They can still form China and co
 
 - Fixed missing portraits in Czechoslovakia
 
-- Added 2 Czechoslovak generals 
+- Added 2 Czechoslovak generals
+
+- Changed some automatic acceptance into factions by events to ask to join it.
