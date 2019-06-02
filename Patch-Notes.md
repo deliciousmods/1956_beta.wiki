@@ -1,5 +1,9 @@
 ### June Patch
-Fixed some formatting bugs, and some bugs with czechoslovakia
+Albania will now act more historical  
+
+Switzerland should no longer be able to call the Militia up while dead 
+
+Fixed some formatting bugs, and some bugs with Czechoslovakia
 
 Fixed some focus icons that were not showing up
 
@@ -9,7 +13,7 @@ Fixed land traits being attributed to naval leaders
 
 Fixed Austrian generals who went to battle in civilian suits
 
-Fixed a mistake in a british manufacturer granting the wrong bonus
+Fixed a mistake in a British manufacturer granting the wrong bonus
 
 Fixed portraits again.
 
