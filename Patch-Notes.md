@@ -14,3 +14,5 @@ Fixed a mistake in a british manufacturer granting the wrong bonus
 Fixed portraits again.
 
 Added a focus for Sweden
+
+Added glider manufacturers to major countries, supporting paratrooping operations
