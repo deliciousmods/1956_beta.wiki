@@ -20,3 +20,14 @@ Fixed portraits again.
 Added a focus for Sweden
 
 Added glider manufacturers to major countries, supporting paratrooping operations
+
+Various portrait fixes.
+
+Fixed Rocket Artillery 3 now gives your rocket artillery equipment 3.
+
+Missing soviet ideas fixes.
+
+Adjusted italian focuses rewards and prerequisitions.
+
+Applied the Vanilla Performance Improvements changes.
+
