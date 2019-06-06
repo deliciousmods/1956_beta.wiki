@@ -31,3 +31,11 @@ Adjusted italian focuses rewards and prerequisitions.
 
 Applied the Vanilla Performance Improvements changes.
 
+Added a Belgian infantry manufacturer (DoD owners only)
+
+Added a decision to recruit historical aviatrixes as aces (limited to some countries)
+
+Added Scotland and Wales use of British style portraits
+
+Added a couple of manufacturers in Scotland and Wales
+
