@@ -11,9 +11,12 @@
 * Added Scotland and Wales use of British style portraits.
 
 **Tweaks**
-* Albania will now act more historical.
+* Albania will now act more historical when historical AI is turn on.
 * Adjusted italian focuses rewards and prerequisitions.
 * Updated bookmarks. A true game changer!
+* Number adjustments to Industial Soviet ideas and Trotsky path (Overall Buff to Soviets) 
+* AI gifted 40 widths template at start date so they don't spend the  Army XP building it themselves. 
+* AI gifted a unique tech to slightly improve it's performance in Offenive Wars. (About a %1 bonus to various Stats) 
 
 **Fixes**
 * Switzerland should no longer be able to call the Militia up while dead.
@@ -25,5 +28,5 @@
 * Fixed a mistake in a British manufacturer granting the wrong bonus.
 * Various portrait fixes.
 * Fixed Rocket Artillery 3 now gives your rocket artillery equipment 3.
-* Missing soviet ideas fixes.
+* Fixed Soviet ideas not showing up. 
 
