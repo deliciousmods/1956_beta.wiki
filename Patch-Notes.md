@@ -29,8 +29,9 @@
 * Fixed Austrian generals who went to battle in civilian suits.
 * Fixed a mistake in a British manufacturer granting the wrong bonus.
 * Fixed Rocket Artillery 3 now gives your rocket artillery equipment 3.
+* Fixed Scotland not having an extra research slot.
 * Fixed Soviets not wanting to eat Estonia after doing the Baltic Security focus.
-* Fixed Soviet ideas not showing up. 
+* Fixed Soviet ideas not showing up.
 * Various portrait fixes.
 * Other minor fixes not noted.
 
