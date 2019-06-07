@@ -9,15 +9,16 @@
 * Added a Belgian infantry manufacturer. (DoD DLC owners only)
 * Added a couple of manufacturers in Scotland and Wales.
 * Added Scotland and Wales use of British style portraits.
+* Added three new generals for Scotland.
 
 **Tweaks**
-* Slight buffs to Iceland to make a Iceland play though a little less boring
+* Slight buffs to Iceland to make a Iceland playthrough a little less boring.
 * Albania will now act more historical when historical AI is turn on.
 * Adjusted italian focuses rewards and prerequisitions.
+* Number adjustments to Industial Soviet ideas and Trotsky path. (overall buff to Soviets) 
+* Gifted the AI 40 widths template at start date so they don't spend the Army XP building it themselves.
+* Gifted the AI a unique tech to slightly improve it's performance in offensive wars. (About a %1 bonus to various stats)
 * Updated bookmarks. A true game changer!
-* Number adjustments to Industial Soviet ideas and Trotsky path (Overall Buff to Soviets) 
-* AI gifted 40 widths template at start date so they don't spend the  Army XP building it themselves. 
-* AI gifted a unique tech to slightly improve it's performance in Offenive Wars. (About a %1 bonus to various Stats) 
 
 **Fixes**
 * Switzerland should no longer be able to call the Militia up while dead.
@@ -27,9 +28,9 @@
 * Fixed land traits being attributed to naval leaders.
 * Fixed Austrian generals who went to battle in civilian suits.
 * Fixed a mistake in a British manufacturer granting the wrong bonus.
-* Various portrait fixes.
 * Fixed Rocket Artillery 3 now gives your rocket artillery equipment 3.
+* Fixed Soviets not wanting to eat Estonia after doing the Baltic Security focus.
 * Fixed Soviet ideas not showing up. 
-* Fixed Soviets not wanting to eat Estonia after doing Baltic security
-* Other Minor Fixes not noted
+* Various portrait fixes.
+* Other minor fixes not noted.
 
