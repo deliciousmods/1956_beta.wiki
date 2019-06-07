@@ -29,4 +29,5 @@
 * Various portrait fixes.
 * Fixed Rocket Artillery 3 now gives your rocket artillery equipment 3.
 * Fixed Soviet ideas not showing up. 
+* Fixed Soviets not wanting to eat Estonia after doing Baltic security
 
