@@ -17,12 +17,12 @@
 
 **Fixes**
 * Switzerland should no longer be able to call the Militia up while dead.
-* Fixed some formatting bugs, and some bugs with Czechoslovakia
-* Fixed some focus icons that were not showing up
-* Fixed a bug in the Iraq tree possibly causing some rare crashes
-* Fixed land traits being attributed to naval leaders
-* Fixed Austrian generals who went to battle in civilian suits
-* Fixed a mistake in a British manufacturer granting the wrong bonus
+* Fixed some formatting bugs, and some bugs with Czechoslovakia.
+* Fixed some focus icons that were not showing up.
+* Fixed a bug in the Iraq tree possibly causing some rare crashes.
+* Fixed land traits being attributed to naval leaders.
+* Fixed Austrian generals who went to battle in civilian suits.
+* Fixed a mistake in a British manufacturer granting the wrong bonus.
 * Various portrait fixes.
 * Fixed Rocket Artillery 3 now gives your rocket artillery equipment 3.
 * Missing soviet ideas fixes.
