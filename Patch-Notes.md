@@ -26,5 +26,4 @@
 * Various portrait fixes.
 * Fixed Rocket Artillery 3 now gives your rocket artillery equipment 3.
 * Missing soviet ideas fixes.
-* Fixed portraits again.
 
