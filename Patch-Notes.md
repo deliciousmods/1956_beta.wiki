@@ -11,6 +11,7 @@
 * Added Scotland and Wales use of British style portraits.
 
 **Tweaks**
+* Slight buffs to Iceland to make a Iceland play though a little less boring
 * Albania will now act more historical when historical AI is turn on.
 * Adjusted italian focuses rewards and prerequisitions.
 * Updated bookmarks. A true game changer!
@@ -30,4 +31,5 @@
 * Fixed Rocket Artillery 3 now gives your rocket artillery equipment 3.
 * Fixed Soviet ideas not showing up. 
 * Fixed Soviets not wanting to eat Estonia after doing Baltic security
+* Other Minor Fixes not noted
 
