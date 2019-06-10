@@ -12,10 +12,10 @@
 * Manufacturers: Added a name for Ukraine's infantry equipment manufacturer.
 
 **Tweaks**
-* Italy: Hitler visits Rome focus will now cancel/bypass if Hitler is dead or no longer in charge.
 * Portraits: Updated portraits for Adolf Hitler and Joseph Stalin.
 
 **Fixes**
 * Iraq: Fixed capitalization on the country's name.
+* Italy: Hitler visits Rome focus will now cancel/bypass if Hitler is dead or no longer in charge.
 * Misc: Fixed several 1.7 errors left over from the June Update.
 * Misc: Other minor fixes not noted.
