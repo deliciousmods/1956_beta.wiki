@@ -7,11 +7,11 @@
 * Kazakhstan: Added new general: Shakir Zheksenbaev.
 * Formables: Added the Celtic Union.
 * Formables: Added Army, Economic and Political unification decisions. No more free cores!
-* Releaseables: Added Bavaria.
+* Releaseables: Added Bavaria. (BAV)
 * Manufacturers: Added new ones for Germany and the Soviet Union.
 * Manufacturers: Added a name for Ukraine's infantry equipment manufacturer.
 
-**Tweaks**
+**Balance & Tweaks**
 * Portraits: Updated portraits for Adolf Hitler and Joseph Stalin.
 
 **Fixes**
