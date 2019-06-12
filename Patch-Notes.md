@@ -17,5 +17,6 @@
 **Fixes**
 * Iraq: Fixed capitalization on the country's name.
 * Italy: Hitler visits Rome focus will now cancel/bypass if Hitler is dead or no longer in charge.
+* Tibet: Fixed invalid requirement and some stability bugs.
 * Misc: Fixed several 1.7 errors left over from the June Update.
 * Misc: Other minor fixes not noted.
