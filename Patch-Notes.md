@@ -20,7 +20,7 @@
 * Italy: Updated several requirements for multiple focuses.
 * Italy: ARMIR special forces multiplier increased from +0.7% to +2%.
 * Italy: Minor layout changes.
-* AI: Massively improved historical AI for Germany and Italy. Important events should now happen at the right time.
+* AI: Massively improved historical AI for Germany and Italy. Important events should now happen closely to the right time.
 * Portraits: Updated portraits for FRA, GER and SOV leaders.
 * 3D Models: Lots of minor countries now use other tank models.
 
