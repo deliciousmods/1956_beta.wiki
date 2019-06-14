@@ -15,11 +15,11 @@
 * Austria: Removed Welcome message event that was not meant to be there.
 * Germany: Simplified First Vienna Award with a few tooltips.
 * Germany: Significant layout changes for the expansionist/diplomatic paths.
-* Italy: Minor layout changes.
 * Italy: Removed Joint Research focus because 7 research slots is just a bit too much.
 * Italy: Picchiatello focus now requires Germany to accept or refuse.
 * Italy: Updated several requirements for multiple focuses.
 * Italy: ARMIR special forces multiplier increased from +0.7% to +2%.
+* Italy: Minor layout changes.
 * AI: Massively improved historical AI for Germany and Italy. Important events should now happen at the right time.
 * Portraits: Updated portraits for FRA, GER and SOV leaders.
 * 3D Models: Lots of minor countries now use other tank models.
