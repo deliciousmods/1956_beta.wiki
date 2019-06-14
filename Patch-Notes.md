@@ -13,6 +13,7 @@
 
 **Balance & Tweaks**
 * Portraits: Updated portraits for Adolf Hitler and Joseph Stalin.
+* 3D Models: Several countries now use more base game models.
 
 **Fixes**
 * Iraq: Fixed capitalization on the country's name.
