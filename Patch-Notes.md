@@ -1,7 +1,7 @@
 ### July Patch
 
 **Additions**
-* Game Rules: Added AI behavior options for France and Siam.
+* Game Rules: Added AI behavior options for France, Germany, Italy and Siam.
 * Game Rules: Added three new German fragmentation options.
 * All Nations: Added Heavy AA deployment decisions.
 * Kazakhstan: Added new general: Shakir Zheksenbaev.
@@ -12,12 +12,22 @@
 * Manufacturers: Added a name for Ukraine's infantry equipment manufacturer.
 
 **Balance & Tweaks**
-* Portraits: Updated portraits for Adolf Hitler and Joseph Stalin.
-* 3D Models: Several countries now use more base game models.
+* Austria: Removed Welcome message event that was not meant to be there.
+* Germany: Simplified First Vienna Award with a few tooltips.
+* Germany: Significant layout changes for the expansionist/diplomatic paths.
+* Italy: Minor layout changes.
+* Italy: Removed Joint Research focus because 7 research slots is just a bit too much.
+* Italy: Updated several requirements for multiple focuses.
+* Italy: ARMIR special forces multiplier increased from +0.7% to +2%.
+* AI: Massively improved historical AI for Germany and Italy. Important events should now happen at the right time.
+* Portraits: Updated portraits for FRA, GER and SOV leaders.
+* 3D Models: Lots of minor countries now use other tank models.
 
 **Fixes**
+* Belgium: Fixed German/Soviet pact events not working properly.
 * Iraq: Fixed capitalization on the country's name.
-* Italy: Hitler visits Rome focus will now cancel/bypass if Hitler is dead or no longer in charge.
+* Italy: Hitler visits Rome focus will now cancel/bypass if Hitler is dead/no longer in charge or if Germany does not exist.
+* Italy: Tons of focus localization fixes.
 * Tibet: Fixed invalid requirement and some stability bugs.
 * Misc: Fixed several 1.7 errors left over from the June Update.
 * Misc: Other minor fixes not noted.
