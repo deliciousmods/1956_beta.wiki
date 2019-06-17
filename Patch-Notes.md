@@ -3,6 +3,7 @@
 **Additions**
 * Game Rules: Added AI behavior options for France, Germany, Italy and Siam.
 * Game Rules: Added three new German fragmentation options.
+* Game Rules: Improved Soviet fragmentation. Added new restore order decisions and now puts Kliment Voroshilov in power.
 * All Nations: Added Heavy AA deployment decisions.
 * Kazakhstan: Added new general: Shakir Zheksenbaev.
 * Formables: Added the Celtic Union.
