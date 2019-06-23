@@ -1,4 +1,8 @@
 ### July Patch
+**Focus Trees**
+* Uruguay Political Paths (By BlueFoxy)
+* Latvia Political Paths (By Sven The Danish Citizen)
+
 
 **Additions**
 * Game Rules: Added AI behavior options for France, Germany, Italy and Siam.
