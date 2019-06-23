@@ -1,10 +1,10 @@
-### July Patch
-**Focus Trees**
-* Uruguay Political Paths (By BlueFoxy)
-* Latvia Political Paths (By Sven The Danish Citizen)
-
 
 **Additions**
+* Uruguay Political Paths (By BlueFoxy)
+* Latvia Political Paths (By Sven The Danish Citizen)
+* Bulgaria Rework (By Sven The Danish Citizen and ThinkingWaffle)
+* Indochina Is released and has a Focus Tree(By BlueFoxy)
+* Vietnam (By BlueFoxy)
 * Game Rules: Added AI behavior options for France, Germany, Italy and Siam.
 * Game Rules: Added three new German fragmentation options.
 * Game Rules: Improved Soviet fragmentation. Added new restore order decisions and now puts Kliment Voroshilov in power.
