@@ -5,6 +5,7 @@
 * Bulgaria Rework (By Sven The Danish Citizen and ThinkingWaffle)
 * Indochina Is released and has a Focus Tree(By BlueFoxy)
 * Vietnam (By BlueFoxy)
+* Egypt is released and has a focus tree(By Venom)
 * Game Rules: Added AI behavior options for France, Germany, Italy and Siam.
 * Game Rules: Added three new German fragmentation options.
 * Game Rules: Improved Soviet fragmentation. Added new restore order decisions and now puts Kliment Voroshilov in power.
