@@ -1,15 +1,12 @@
 
 **Additions**
-* Uruguay Political Paths (By BlueFoxy)
-* Latvia Political Paths (By Sven The Danish Citizen)
-* Bulgaria Rework (By Sven The Danish Citizen and ThinkingWaffle)
-* Indochina Is released and has a Focus Tree(By BlueFoxy)
-* Vietnam (By BlueFoxy)
-* Egypt is released and has a focus tree(By Venom)
+* Focus Tree: Added for French Indochina. (by BlueFoxy)
+* Focus Tree: Added political paths for Latvia. (by Sven the Danish Citizen)
 * Game Rules: Added AI behavior options for France, Germany, Italy and Siam.
 * Game Rules: Added three new German fragmentation options.
 * Game Rules: Improved Soviet fragmentation. Added new restore order decisions and now puts Kliment Voroshilov in power.
 * All Nations: Added Heavy AA deployment decisions.
+* French Indochina: Now released on the map as a Integrated Puppet to France.
 * Kazakhstan: Added new general: Shakir Zheksenbaev.
 * Formables: Added the Celtic Union.
 * Formables: Added Army, Economic and Political unification decisions. No more free cores!
@@ -27,7 +24,7 @@
 * Italy: ARMIR special forces multiplier increased from +0.7% to +2%.
 * Italy: Minor focus layout changes.
 * AI: Massively improved historical AI for Germany and Italy. Important events should now happen closely to the right time.
-* Portraits: Updated portraits for FRA, GER and SOV leaders.
+* Portraits: Updated portraits for FRA, GER, JAP and SOV leaders.
 * 3D Models: Lots of minor countries now use other tank models.
 
 **Fixes**
