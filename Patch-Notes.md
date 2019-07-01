@@ -1,9 +1,10 @@
-
 **Additions**
 * Focus Tree: Added for French Indochina. (by BlueFoxy)
-* Focus Tree: Added political paths for Latvia. (by Sven the Danish Citizen)
+* Focus Tree: Added political paths for Latvia. (by Sven the Danish Citizen & Thinking_waffle)
 * Focus Tree: Added political paths for Uruguay. (by BlueFoxy)
 * Focus Tree: Reworked for Bulgaria. (by Sven the Danish Citizen & Thinking_waffle)
+* Focus Tree: South Africa is now available for TfV DLC users. Use Game Rules to change focus trees. (by Thinking_waffle)
+* Game Rules: Added Focus Tree selection options for South Africa.
 * Game Rules: Added AI behavior options for France, Germany, Italy and Siam.
 * Game Rules: Added three new German fragmentation options.
 * Game Rules: Improved Soviet fragmentation. Added new restore order decisions and now puts Kliment Voroshilov in power.
@@ -33,7 +34,9 @@
 * Belgium: Fixed German/Soviet pact events not working properly.
 * Iraq: Fixed capitalization on the country's name.
 * Italy: Hitler visits Rome focus will now cancel/bypass if Hitler is dead/no longer in charge or if Germany does not exist.
+* Italy: Fixed Switzerland innocently being involved in a war goal.
 * Italy: Tons of focus localization fixes.
+* Netherlands: Fixed problems with the Gateway to Europe decisions.
 * Tibet: Fixed invalid requirement and some stability bugs.
 * Misc: Fixed several 1.7 errors left over from the June Update.
 * Misc: Other minor fixes not noted.
