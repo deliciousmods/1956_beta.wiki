@@ -2,6 +2,8 @@
 **Additions**
 * Focus Tree: Added for French Indochina. (by BlueFoxy)
 * Focus Tree: Added political paths for Latvia. (by Sven the Danish Citizen)
+* Focus Tree: Reworked Bulgaria (by Sven the Danish Citizen And ThinkingWaffle)
+* Focus Tree: Added Uruguay Political Paths (by BlueFoxy}
 * Game Rules: Added AI behavior options for France, Germany, Italy and Siam.
 * Game Rules: Added three new German fragmentation options.
 * Game Rules: Improved Soviet fragmentation. Added new restore order decisions and now puts Kliment Voroshilov in power.
