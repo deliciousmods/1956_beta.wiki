@@ -44,6 +44,7 @@
 * Belgium: Fixed German/Soviet pact events not working properly.
 * Belgium/Belgian Congo: Fixed Katanga Uranium
 * Canada: fixed portraits of Generals not appearing properly
+* Carpatho Ukraine: added missing localization for some decisions
 * Greece: made the events to end the civil wars automatically fire at the end of those wars.
 * Guanxhi: Rebalanced a general
 * Iraq: Fixed capitalization on the country's name.
