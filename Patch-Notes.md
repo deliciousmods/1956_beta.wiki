@@ -27,6 +27,7 @@
 
 **Balance & Tweaks**
 * Austria: Removed Welcome message event that was not meant to be there.
+* Estonia changed the focus creating the Baltic Entente to avoid the creation of 2 Baltic factions at the same time if Latvia has the same idea.
 * Germany: Simplified First Vienna Award with a few tooltips.
 * Germany: Significant focus layout changes for the expansionist/diplomatic paths.
 * Italy: Removed Joint Research focus because 7 research slots is just a bit too much.
