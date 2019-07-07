@@ -14,7 +14,7 @@
 * All Nations: Added Heavy AA deployment decisions.
 * Afghanistan: Added two generals.
 * Basque Country and Catalonia: Added light weapons tech names.
-* China: Added one general.
+* Nat. China: Added one general.
 * French Indochina: Now released on the map as a Integrated Puppet to France.
 * Hungary: Added Ferenc Szálasi if the country is puppeted by a fascist power, added traits to Miklos Horthy.
 * Kazakhstan: Added one general.
