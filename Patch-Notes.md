@@ -60,7 +60,7 @@
 * Tibet: Fixed invalid requirement and some stability bugs.
 * Turkey: Removed send Ataturk to the army decision as he starts in the army.
 * UK: Fixed the AI going fascist a bit too much.
-* USA, Japan and another country: removed CV naval bombers units level 1 that were not supposed be in the mod.
+* USA, Japan and another country: Removed CV naval bombers units level 1 that were not supposed be in the mod.
 * Misc: Removing old naval content that was made obsolete by Man the Guns.
 * Misc: Fixing game rules allowing the "debug country you are not supposed to see" to appear if you started in 1939. At the same time improving such country to make it clear to the player that it shouldn't be seen.
 * Misc: Fixed several 1.7 errors left over from the June Update.
