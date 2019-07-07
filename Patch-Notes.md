@@ -55,7 +55,7 @@
 * Italy: Fixed Switzerland innocently being involved in a war goal.
 * Italy: Tons of focus localization fixes.
 * Netherlands: Fixed problems with the Gateway to Europe decisions (MtG focus tree).
-* Soviet China: Bugged debuff that was boosting research is now a debuff again, rebalanced it too.
+* PRC: Bugged debuff that was boosting research is now a debuff again, rebalanced it too.
 * Soviet Union: Fixed Yezhov advisor portrait not appearing properly.
 * Tibet: Fixed invalid requirement and some stability bugs.
 * Turkey: Removed send Ataturk to the army decision as he starts in the army.
