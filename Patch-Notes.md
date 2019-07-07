@@ -41,7 +41,7 @@
 * Italy: Minor focus layout changes.
 * Philippines: Added a bit of naval XP to avoid the "empty ship" problem and changed some focus icons, uses US infantry models.
 * AI: Massively improved historical AI for Germany and Italy. Important events should now happen closely to the right time.
-* Portraits: Updated portraits for FRA, GER, JAP and SOV leaders.
+* Portraits: Updated portraits for FRA, GER, ITA, JAP, SOV and SPR leaders.
 * 3D Models: Lots of minor countries now use other tank models.
 
 **Fixes**
