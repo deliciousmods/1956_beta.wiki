@@ -8,6 +8,7 @@
 * Focus Tree: South Africa is now available for TfV DLC users. Use Game Rules to change focus trees. (by Thinking_waffle)
 * Game Rules: Added Focus Tree selection options for South Africa.
 * Game Rules: Added AI behavior options for France, Germany, Italy and Siam.
+* Game Rules: Added Strengthen sliders for Belgian Congo and French Indochina.
 * Game Rules: Added three new German fragmentation options.
 * Game Rules: Improved Soviet fragmentation. Added new restore order decisions and now puts Kliment Voroshilov in power.
 * All Nations: Added Heavy AA deployment decisions.
@@ -58,6 +59,7 @@
 * Soviet Union: Fixed Yezhov advisor portrait not appearing properly.
 * Tibet: Fixed invalid requirement and some stability bugs.
 * Turkey: Removed send Ataturk to the army decision as he starts in the army.
+* UK: Fixed the AI going fascist a bit too much.
 * USA, Japan and another country: removed CV naval bombers units level 1 that were not supposed be in the mod.
 * Misc: Removing old naval content that was made obsolete by Man the Guns.
 * Misc: Fixing game rules allowing the "debug country you are not supposed to see" to appear if you started in 1939. At the same time improving such country to make it clear to the player that it shouldn't be seen.
