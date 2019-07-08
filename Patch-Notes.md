@@ -27,6 +27,7 @@
 * Manufacturers: Added new ones for Germany and the Soviet Union.
 * Manufacturers: Added a name for Ukraine's infantry equipment manufacturer.
 * Map: Added a port to escape an isolated island in the Philippines.
+* Icons for the Glider manufacturers added last month
 
 **Balance & Tweaks**
 * Austria: Removed Welcome message event that was not meant to be there.
@@ -42,7 +43,7 @@
 * Philippines: Added a bit of naval XP to avoid the "empty ship" problem and changed some focus icons, uses US infantry models.
 * AI: Massively improved historical AI for Germany and Italy. Important events should now happen closely to the right time.
 * Portraits: Updated portraits for FRA, GER, ITA, JAP, SOV and SPR leaders.
-* 3D Models: Lots of minor countries now use other tank models.
+* 3D Models: Lots of minor countries now use other tank models taken from the most relevant major, Soviet releasable countries now use Red army uniforms.
 
 **Fixes**
 * Belgium: Fixed German/Soviet pact events not working properly.
@@ -55,6 +56,7 @@
 * Italy: Fixed Switzerland innocently being involved in a war goal.
 * Italy: Tons of focus localization fixes.
 * Netherlands: Fixed problems with the Gateway to Europe decisions (MtG focus tree).
+* Poland: Fixed a truck icon not showing up in the production menu.
 * PRC: Bugged debuff that was boosting research is now a debuff again, rebalanced it too.
 * Soviet Union: Fixed Yezhov advisor portrait not appearing properly.
 * Tibet: Fixed invalid requirement and some stability bugs.
