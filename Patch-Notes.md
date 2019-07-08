@@ -5,5 +5,5 @@
 **Balance & Tweaks**
 
 **Fixes**
-* UK: Fixed fascist demagogue not being available at all times.
+* UK: Fixed the fascist demagogue not being available at all times.
 * GFX: Fixed Alan Turing portrait.
