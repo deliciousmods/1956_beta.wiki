@@ -8,6 +8,7 @@
 
 **Balance & Tweaks**
 * Edited some Croatian focuses to be balanced with the Serbian tree
+
 **Fixes**
 * UK: Fixed the fascist demagogue not being available at all times.
 * GFX: Fixed Alan Turing portrait.
