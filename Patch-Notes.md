@@ -14,7 +14,7 @@
 * Tweak: Latvia now have a fully-fleshed bookmark description.
 
 **Fixes**
-* UK: Fixed the fascist demagogue not being available at all times.
+* Fix: Fixed the British fascist demagogue not being available at all times.
 * GFX: Fixed Alan Turing portrait.
 * Map: China and the Communist China have cores on Tibet.
 * Map: China have cores on Tannu Tuva and Mongolia.
