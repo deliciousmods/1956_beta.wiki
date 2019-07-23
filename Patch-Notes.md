@@ -8,8 +8,14 @@
 * Focus Tree: Expanded and Reworked parts of Bulgaria (By Sven The Danish Citizen)
 
 **Balance & Tweaks**
-* Edited some Croatian focuses to be balanced with the Serbian tree
+* Edited some Croatian focuses to be balanced with the Serbian tree.
+* Latvia now have a fully-fleshed bookmark description.
+* Finland received a custom icon for the focus "Communism".
+* Romania received a custom icon for the focus "Appoint Pro-Allied Government".
 
 **Fixes**
 * UK: Fixed the fascist demagogue not being available at all times.
 * GFX: Fixed Alan Turing portrait.
+* Map: China and the Communist China have cores on Tibet.
+* Map: China have cores on Tannu Tuva and Mongolia.
+* Map: Brazil states and victory points localization are now fixed.
