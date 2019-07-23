@@ -4,6 +4,7 @@
 * Focus Tree: Vietnam (By Bluefoxy)
 * Focus Tree: Serbia (By Sven The Danish Citizen)
 * Focus Tree: Cuba (By Bluefoxy)
+* Focus Tree: Partial Lithuania (By Sven The Danish Citizen)
 * Focus Tree: Expanded and Reworked parts of Bulgaria (By Sven The Danish Citizen)
 
 **Balance & Tweaks**
