@@ -6,12 +6,12 @@
 * Focus Tree: Cuba (By Bluefoxy)
 * Focus Tree: Partial Lithuania (By Sven The Danish Citizen)
 * Focus Tree: Expanded and Reworked parts of Bulgaria (By Sven The Danish Citizen)
+* Finland received a custom icon for the focus "Communism".
+* Romania received a custom icon for the focus "Appoint Pro-Allied Government".
 
 **Balance & Tweaks**
 * Edited some Croatian focuses to be balanced with the Serbian tree.
 * Latvia now have a fully-fleshed bookmark description.
-* Finland received a custom icon for the focus "Communism".
-* Romania received a custom icon for the focus "Appoint Pro-Allied Government".
 
 **Fixes**
 * UK: Fixed the fascist demagogue not being available at all times.
