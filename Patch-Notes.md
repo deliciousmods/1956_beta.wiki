@@ -8,14 +8,39 @@
 * Focus Tree: Expanded and Reworked parts of Bulgaria (By Sven The Danish Citizen)
 * GFX: Finland received a custom icon for the focus "Communism".
 * GFX: Romania received a custom icon for the focus "Appoint Pro-Allied Government".
+* 3D: Complete rework of the use of 3D tank models to allow dlc owners to see the relevant models for other countries (will vary depending on active dlcs)
+* 3D: Serbia uses DoD yugoslav models (DoD only)
+* Historical leaders and advisors for Moldova
+* Historical leaders for Peru (and made the leader non-aligned)
+* Gave a region of Peru conquered during the 1941 war to Ecuador.
+* Decision: decision to incite violence in the decisions to change ideology, make reaching less than 50% stability faster.
+* Decision: decisions to exploit oil in Barhain and Qatar (same state), Kuwait, Bolivia, southern France
+* Renamed N'Djamena by its French colonial name of Fort-Lamy.
+* Decision: Added two decisions to rename Fort-Lamy->N'Djamena and vice versa
+
+
+
 
 **Balance & Tweaks**
 * Balance: Edited some Croatian focuses to be balanced with the Serbian tree.
+* Balance: Debuffed some focuses in Argentina, Iraq and RT56 fascist Britain
+* Balance: Reduced the cost of the decision to change ideology through a civil war
+* Balance: Reduced the effect of some RT56 extended techs
+* Balance: Improved the AI focus picking in the generic tree, forbade the puppets to pick other ideology paths
+* Balance: Added one oil in Alsace and one in Napoli
 * Tweak: Latvia now have a fully-fleshed bookmark description.
+
 
 **Fixes**
 * Fix: Fixed the British fascist demagogue not being available at all times.
+* Fix: Extra generic communist revolutionaries appearing in advisor list (Canada and Romania)
+* Fix: Added bypass to the German focus the fate of Yugoslavia so it won't annex Yugoslavia if it is a puppet of another country
+* Fix: if a civil war between fascist Horthy and non-aligned Horthy occurs in Hungary, the fascist one will be replaced by Szalazi (and the ruling party will be the arrow crossed party).
+* Fix: latvian focuses won't add factories and then the free slots, causing some factories to be lost as they would have no free slots to be built on.
+* Fix: added missing localisation in a couple of Czech events
+* GFX: Mavag logo not appearing for non DoD owners, replaced with generic
 * GFX: Fixed Alan Turing portrait.
+* GFX: Added generic Asian politican portrait.
 * Map: China and the Communist China have cores on Tibet.
 * Map: China have cores on Tannu Tuva and Mongolia.
 * Map: Brazil states and victory points localization are now fixed.
