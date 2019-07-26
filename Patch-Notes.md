@@ -10,6 +10,7 @@
 * GFX: Romania received a custom icon for the focus "Appoint Pro-Allied Government".
 * 3D: Complete rework of the use of 3D tank models to allow dlc owners to see the relevant models for other countries (will vary depending on active dlcs)
 * 3D: Serbia uses DoD yugoslav models (DoD only)
+* 3D: Integrated some African and middle eastern mcnaughton's 3d models
 * Historical leaders and advisors for Moldova
 * Historical leaders for Peru (and made the leader non-aligned)
 * Gave a region of Peru conquered during the 1941 war to Ecuador.
