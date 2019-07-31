@@ -1,10 +1,11 @@
 # August Update
 
 **Additions**
-* Focus Tree: South Africa (By Thinking_Waffle And Sven The Danish Citizen
+* Focus Tree: South Africa (By Thinking_Waffle And Sven The Danish Citizen)
 * Focus Tree: Vietnam (By Bluefoxy)
 * Focus Tree: Serbia (By Sven The Danish Citizen)
 * Focus Tree: Cuba (By Bluefoxy)
+* Focus Tree: New Iraq Path (By Thinking_Waffle
 * Focus Tree: Partial Lithuania (By Sven The Danish Citizen)
 * Focus Tree: Expanded and Reworked parts of Bulgaria (By Sven The Danish Citizen)
 * GFX: Finland received a custom icon for the focus "Communism".
