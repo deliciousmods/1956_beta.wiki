@@ -18,6 +18,8 @@
 * 3D: Integrated some African and middle eastern mcnaughton's 3d models
 * Historical leaders and advisors for Moldova
 * Historical leaders for Peru (and made the leader non-aligned)
+* Historical naval commanders ("admirals") in Paraguay, Turkey, Venezuela 
+* Historical alternative weapons manufacturer for Sweden (DoD owners only)
 * Gave a region of Peru conquered during the 1941 war to Ecuador.
 * Decision: decision to incite violence in the decisions to change ideology, make reaching less than 50% stability faster.
 * Decision: decisions to exploit oil in Barhain and Qatar (same state), Kuwait, Bolivia, southern France
@@ -52,6 +54,11 @@
 * Fix: Repairing bad pathing to Indonesian advisor icons
 * Fix: Events about the transfer of generals between China and Communist China now work correctly instead of creating generals with level 1 stats.
 * Fix: Zhang Xueliang now has a portrait and proper stats if he becomes a general
+* Fix: Chiang Kai Shek should no more declare a civil war against Chiang Kai Shek
+* Fix: Removed icons too large for the event interface
+* Fix: Fix portrait of Nikolai Yezhov
+* Fix: Fix portrait of a Spanish General
+* Fix: Fix portrait of Wilhelm III if he succeeds to Wilhelm II
 * GFX: Mavag logo not appearing for non DoD owners, replaced with generic
 * GFX: Fixed Alan Turing portrait.
 * GFX: Added generic Asian politican portrait.
