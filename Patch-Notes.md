@@ -4,14 +4,17 @@
 * Focus Tree: South Africa (By Thinking_Waffle And Sven The Danish Citizen)
 * Focus Tree: Vietnam (By Bluefoxy)
 * Focus Tree: Serbia (By Sven The Danish Citizen)
-* Focus Tree: Cuba (By Bluefoxy)
+* Focus Tree: Partial Cuba (By Bluefoxy)
 * Focus Tree: New Iraq Path (By Thinking_Waffle
 * Focus Tree: Partial Lithuania (By Sven The Danish Citizen)
 * Focus Tree: Expanded and Reworked parts of Bulgaria (By Sven The Danish Citizen)
 * GFX: Finland received a custom icon for the focus "Communism".
 * GFX: Romania received a custom icon for the focus "Appoint Pro-Allied Government".
 * 3D: Complete rework of the use of 3D tank models to allow dlc owners to see the relevant models for other countries (will vary depending on active dlcs)
+* 3D: Pakistan uses Raj infantry models
 * 3D: Serbia uses DoD yugoslav models (DoD only)
+* 3D: Nepal, Bangladesh, Burma and Malaya use Indonesian models with British weapons (MtG only)
+* 3D: Vietnam uses generic asian model but with French weapons
 * 3D: Integrated some African and middle eastern mcnaughton's 3d models
 * Historical leaders and advisors for Moldova
 * Historical leaders for Peru (and made the leader non-aligned)
@@ -20,6 +23,7 @@
 * Decision: decisions to exploit oil in Barhain and Qatar (same state), Kuwait, Bolivia, southern France
 * Renamed N'Djamena by its French colonial name of Fort-Lamy.
 * Decision: Added two decisions to rename Fort-Lamy->N'Djamena and vice versa
+* Decision: Reallowed WTT byzantium decision but with less starting cores (the rest require more decisions)
 
 
 
@@ -31,7 +35,11 @@
 * Balance: Reduced the effect of some RT56 extended techs
 * Balance: Improved the AI focus picking in the generic tree, forbade the puppets to pick other ideology paths
 * Balance: Added one oil in Alsace and one in Napoli
+* Balance: The formation of the Celtic Union now grants core on Cornwall
+* Balance: Slightly improved the Irish Focus tree changing and adding a couple of political focuses
 * Tweak: Latvia now have a fully-fleshed bookmark description.
+* Tweak: Lin Biao will be promoted to field marshal if he becomes the leader of Communist China
+* Tweak: The AI should be better at handling the generic tree.
 
 
 **Fixes**
@@ -41,6 +49,9 @@
 * Fix: if a civil war between fascist Horthy and non-aligned Horthy occurs in Hungary, the fascist one will be replaced by Szalazi (and the ruling party will be the arrow crossed party).
 * Fix: latvian focuses won't add factories and then the free slots, causing some factories to be lost as they would have no free slots to be built on.
 * Fix: added missing localisation in a couple of Czech events
+* Fix: Repairing bad pathing to Indonesian advisor icons
+* Fix: Events about the transfer of generals between China and Communist China now work correctly instead of creating generals with level 1 stats.
+* Fix: Zhang Xueliang now has a portrait and proper stats if he becomes a general
 * GFX: Mavag logo not appearing for non DoD owners, replaced with generic
 * GFX: Fixed Alan Turing portrait.
 * GFX: Added generic Asian politican portrait.
