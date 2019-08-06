@@ -5,7 +5,7 @@
 * Focus Tree: Vietnam (By Bluefoxy)
 * Focus Tree: Serbia (By Sven The Danish Citizen)
 * Focus Tree: Partial Cuba (By Bluefoxy)
-* Focus Tree: New Iraq Path (By Thinking_Waffle
+* Focus Tree: New Iraq Path (By Thinking_Waffle)
 * Focus Tree: Partial Lithuania (By Sven The Danish Citizen)
 * Focus Tree: Expanded and Reworked parts of Bulgaria (By Sven The Danish Citizen)
 * GFX: Finland received a custom icon for the focus "Communism".
@@ -17,7 +17,7 @@
 * 3D: Vietnam uses generic asian model but with French weapons
 * 3D: Integrated some African and middle eastern mcnaughton's 3d models
 * Historical leaders and advisors for Moldova
-* Historical leaders for Peru (and made the leader non-aligned)
+* Historical leaders for Peru (and made the starting leader non-aligned)
 * Historical naval commanders ("admirals") in Paraguay, Turkey, Venezuela 
 * Historical alternative weapons manufacturer for Sweden (DoD owners only)
 * Gave a region of Peru conquered during the 1941 war to Ecuador.
@@ -43,6 +43,7 @@
 * Balance: Finnish military focuses have been slightly rebalanced and focus on Jaeger special forces
 * Balance: Most special force focuses now give bonuses to one or multiple categories of special forces
 * Balance: Added desert special forces bonuses for Saudi Arabia
+* Balance: Denmark enforces direct rule on Greenland again (see the gamerule addition)
 * Tweak: Latvia now have a fully-fleshed bookmark description.
 * Tweak: Lin Biao will be promoted to field marshal if he becomes the leader of Communist China
 * Tweak: The AI should be better at handling the generic tree.
