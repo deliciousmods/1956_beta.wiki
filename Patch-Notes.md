@@ -26,7 +26,7 @@
 * Renamed N'Djamena by its French colonial name of Fort-Lamy.
 * Decision: Added two decisions to rename Fort-Lamy->N'Djamena and vice versa
 * Decision: Reallowed WTT byzantium decision but with less starting cores (the rest require more decisions)
-
+* Game Rule: Fragment Denmark
 
 
 
@@ -40,6 +40,9 @@
 * Balance: Added one oil in Alsace and one in Napoli
 * Balance: The formation of the Celtic Union now grants core on Cornwall
 * Balance: Slightly improved the Irish Focus tree changing and adding a couple of political focuses
+* Balance: Finnish military focuses have been slightly rebalanced and focus on Jaeger special forces
+* Balance: Most special force focuses now give bonuses to one or multiple categories of special forces
+* Balance: Added desert special forces bonuses for Saudi Arabia
 * Tweak: Latvia now have a fully-fleshed bookmark description.
 * Tweak: Lin Biao will be promoted to field marshal if he becomes the leader of Communist China
 * Tweak: The AI should be better at handling the generic tree.
@@ -49,17 +52,22 @@
 * Fix: Fixed the British fascist demagogue not being available at all times.
 * Fix: Extra generic communist revolutionaries appearing in advisor list (Canada and Romania)
 * Fix: Added bypass to the German focus the fate of Yugoslavia so it won't annex Yugoslavia if it is a puppet of another country
-* Fix: if a civil war between fascist Horthy and non-aligned Horthy occurs in Hungary, the fascist one will be replaced by Szalazi (and the ruling party will be the arrow crossed party).
+
 * Fix: latvian focuses won't add factories and then the free slots, causing some factories to be lost as they would have no free slots to be built on.
 * Fix: added missing localisation in a couple of Czech events
 * Fix: Repairing bad pathing to Indonesian advisor icons
 * Fix: Events about the transfer of generals between China and Communist China now work correctly instead of creating generals with level 1 stats.
 * Fix: Zhang Xueliang now has a portrait and proper stats if he becomes a general
-* Fix: Chiang Kai Shek should no more declare a civil war against Chiang Kai Shek
+* Fix: Chiang Kai Shek should no more declare a civil war against Chiang Kai Shek (to be tested)
+* Fix: if a civil war between fascist Horthy and non-aligned Horthy occurs in Hungary, the fascist one will be replaced by Szalazi (and the ruling party will be the arrow crossed party).
+* Fix: if a civil war between fascist Hirohito and non-aligned Hirohito occurs in Japan, the fascist one will be replaced by Hideki Tojo (though the rebel side has no advisors and that's a base game bug).
 * Fix: Removed icons too large for the event interface
 * Fix: Fix portrait of Nikolai Yezhov
 * Fix: Fix portrait of a Spanish General
 * Fix: Fix portrait of Wilhelm III if he succeeds to Wilhelm II
+* Fix: Fix portraits of Indonesian advisors
+* Fix: Fix leaders of Guinea
+* Fix: Replaced the name of Stalin by [the current Soviet leader] in multiple USSR related events
 * GFX: Mavag logo not appearing for non DoD owners, replaced with generic
 * GFX: Fixed Alan Turing portrait.
 * GFX: Added generic Asian politican portrait.
