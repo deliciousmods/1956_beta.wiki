@@ -31,6 +31,7 @@
 
 
 **Balance & Tweaks**
+* Balance: Complete rebalancing of ETAX techtree. Navy and Air focus, The Means and The Ends branches are no longer mutually exclusive eachother, only thier child branches. Since you can research one branch from all focus, overal buffs are changed.
 * Balance: Edited some Croatian focuses to be balanced with the Serbian tree.
 * Balance: Debuffed some focuses in Argentina, Iraq and RT56 fascist Britain
 * Balance: Reduced the cost of the decision to change ideology through a civil war
