@@ -49,6 +49,7 @@
 * Tweak: Lin Biao will be promoted to field marshal if he becomes the leader of Communist China
 * Tweak: The AI should be better at handling the generic tree.
 * Tweak: The German foreign policy tree has been rearranged to be less messy and more ordered, and the Lebensraum tree has been removed.
+* Tweak: Many focus icons have been altered or added for Portugal, Finland, Hungary, Mexico, Carpatho-Ukraine, Belgium, Norway, Denmark and Turkey.
 
 
 **Fixes**
