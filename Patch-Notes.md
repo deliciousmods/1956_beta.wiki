@@ -1,6 +1,7 @@
 # August Update
 
 **Additions**
+* Focus Tree: Italy (By Bluefoxy)
 * Focus Tree: South Africa (By Thinking_Waffle And Sven The Danish Citizen)
 * Focus Tree: Vietnam (By Bluefoxy)
 * Focus Tree: Serbia (By Sven The Danish Citizen)
