@@ -15,6 +15,7 @@
 * 3D: Pakistan uses Raj infantry models
 * 3D: Serbia uses DoD yugoslav models (DoD only)
 * 3D: Nepal, Bangladesh, Burma and Malaya use Indonesian models with British weapons (MtG only)
+* 3D: Added Mexican artillery (MtG only)
 * 3D: Vietnam uses generic asian model but with French weapons
 * 3D: Integrated some African and middle eastern mcnaughton's 3d models
 * Historical leaders and advisors for Moldova
@@ -33,8 +34,9 @@
 
 **Balance & Tweaks**
 * Balance: Complete rebalancing of ETAX techtree. Navy and Air focus, The Means and The Ends branches are no longer mutually exclusive eachother, only thier child branches. Since you can research one branch from all focus, overal buffs are changed.
+* Balance: Made the extra techs of the X section locked behind specific years, nerfed some of those techs
 * Balance: Edited some Croatian focuses to be balanced with the Serbian tree.
-* Balance: Debuffed some focuses in Argentina, Iraq and RT56 fascist Britain
+* Balance: Debuffed some focuses in Argentina, Saudi Arabia, Iraq and RT56 fascist Britain
 * Balance: Reduced the cost of the decision to change ideology through a civil war
 * Balance: Reduced the effect of some RT56 extended techs
 * Balance: Improved the AI focus picking in the generic tree, forbade the puppets to pick other ideology paths
@@ -54,6 +56,8 @@
 
 **Fixes**
 * Fix: Fixed the British fascist demagogue not being available at all times.
+* Fix: Made Iranian political boosts temporary
+* Fix: Hid Mexican MtG trees
 * Fix: Extra generic communist revolutionaries appearing in advisor list (Canada and Romania)
 * Fix: Added bypass to the German focus the fate of Yugoslavia so it won't annex Yugoslavia if it is a puppet of another country
 * Fix: Mexican portraits have been fixed, and thus shouldn't become a leaderless country anymore
