@@ -48,13 +48,14 @@
 * Tweak: Latvia now have a fully-fleshed bookmark description.
 * Tweak: Lin Biao will be promoted to field marshal if he becomes the leader of Communist China
 * Tweak: The AI should be better at handling the generic tree.
+* Tweak: The German foreign policy tree has been rearranged to be less messy and more ordered, and the Lebensraum tree has been removed.
 
 
 **Fixes**
 * Fix: Fixed the British fascist demagogue not being available at all times.
 * Fix: Extra generic communist revolutionaries appearing in advisor list (Canada and Romania)
 * Fix: Added bypass to the German focus the fate of Yugoslavia so it won't annex Yugoslavia if it is a puppet of another country
-
+* Fix: Mexican portraits have been fixed, and thus shouldn't become a leaderless country anymore
 * Fix: latvian focuses won't add factories and then the free slots, causing some factories to be lost as they would have no free slots to be built on.
 * Fix: added missing localisation in a couple of Czech events
 * Fix: Repairing bad pathing to Indonesian advisor icons
