@@ -57,7 +57,8 @@
 **Fixes**
 * Fix: Fixed the British fascist demagogue not being available at all times.
 * Fix: Made Iranian political boosts temporary
-* Fix: Hid Mexican MtG trees
+* Fix: Hid Mexican MtG decisions
+* Fix: Fixed 2 national spirits not showing up properly
 * Fix: Extra generic communist revolutionaries appearing in advisor list (Canada and Romania)
 * Fix: Added bypass to the German focus the fate of Yugoslavia so it won't annex Yugoslavia if it is a puppet of another country
 * Fix: Mexican portraits have been fixed, and thus shouldn't become a leaderless country anymore
