@@ -78,3 +78,4 @@
 * Map: China and the Communist China have cores on Tibet.
 * Map: China have cores on Tannu Tuva and Mongolia.
 * Map: Brazil states and victory points localization are now fixed.
+* Map: Fixed Mexican ideas being invisible.
