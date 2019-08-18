@@ -1,0 +1,1 @@
+Welcome to Road to 56, a mod for Hearts of Iron 4. Road to 56 is a Frankenstein of mods that has been riveted together for your convenience and pleasure.
