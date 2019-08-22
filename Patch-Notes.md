@@ -17,7 +17,7 @@
 * GFX: Ernst Toller, Stanley Baldwin And de Oliveira Salazar got new portraits (By Jrburton001 theHistoria94 and Abbus)
 
 **Balance & Tweaks**
-Tweak: Removed the war requirement for the Manchurian focus "An Alternative"
+* Tweak: Removed the war requirement for the Manchurian focus "An Alternative"
 
 **Fixes**
-Fixed South African decisions
+* Fixed South African decisions
