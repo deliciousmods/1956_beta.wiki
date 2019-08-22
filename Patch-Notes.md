@@ -1,7 +1,7 @@
 # September Update
 
 **Additions**
-Focus Tree: Greece got a large update with many new icons and revamped branches (By Jrburton001)
+Focus Tree: Greece got a large revamp (By Jrburton001)
 Focus Tree: Nicaragua (By Jrburton001)
 Focus Tree: Updated Poland's Tree (By Bane5, Generał Damian, BartoszpoprostuBartolo and Pan Fornalski)
 Focus Tree: Updated Norway's Tree (By Khanor)
