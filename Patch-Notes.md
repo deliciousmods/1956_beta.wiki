@@ -15,10 +15,10 @@
 * GFX: Switzerland (By Jrburton001)
 * GFX: Ireland (By Jrburton001)
 * GFX: Ernst Toller, Stanley Baldwin And de Oliveira Salazar got new portraits (By Jrburton001 theHistoria94 and Abbus)
-* Decisions: Prospection decisions now come in 2 versions depending if you have Waking the Tiger or not. Added a decision to extract Galician Tungsten.
-* Resources: added shale oil in Scotland and Australia
-* Ideas: Reorganized and added some manufacturers in Canada Quebec and Britain.
-* 3d: models for Iranian, Egyptian and Iraqi infantry
+* Decisions: Prospection decisions now come in 2 versions depending if you have Waking the Tiger or not. Added a decision to extract Galician Tungsten. (By Thinking_waffle)
+* Resources: added shale oil in Scotland and Australia (By Thinking_waffle)
+* Ideas: Reorganized and added some manufacturers in Canada Quebec and Britain (By Thinking_waffle)
+* 3d: models for Iranian, Egyptian and Iraqi infantry (Made by McNaughton, added by Thinking_waffle)
 
 **Balance & Tweaks**
 * Tweak: Removed the war requirement for the Manchurian focus "An Alternative"
