@@ -15,9 +15,20 @@
 * GFX: Switzerland (By Jrburton001)
 * GFX: Ireland (By Jrburton001)
 * GFX: Ernst Toller, Stanley Baldwin And de Oliveira Salazar got new portraits (By Jrburton001 theHistoria94 and Abbus)
+* Decisions: Prospection decisions now come in 2 versions depending if you have Waking the Tiger or not. Added a decision to extract Galician Tungsten.
+* Resources: added shale oil in Scotland and Australia
+* Ideas: Reorganized and added some manufacturers in Canada Quebec and Britain.
+* 3d: models for Iranian, Egyptian and Iraqi infantry
 
 **Balance & Tweaks**
 * Tweak: Removed the war requirement for the Manchurian focus "An Alternative"
+* Tweak: changed some slovene advisers
+* Tweak: added a starting research slot to Croatia
+
 
 **Fixes**
 * Fixed South African decisions
+* Copied a Paradox fix in the OOB of the Spanish civil war
+* Indochina is dismantled if the game rule about Asian decolonisation is used
+* A generic asian portrait will appear in Asia and not in Europe
+* Focus Tree: Serbian tree is back
