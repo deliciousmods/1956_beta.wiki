@@ -15,9 +15,9 @@
 * GFX: Switzerland (By Jrburton001)
 * GFX: Ireland (By Jrburton001)
 * GFX: Ernst Toller, Stanley Baldwin And de Oliveira Salazar got new portraits (By Jrburton001 theHistoria94 and Abbus)
-* Decisions: Added more prospection decisions. Extract Galician Tungsten, Australian shale oil (By Thinking_waffle)
-* Decisions: Prospection decisions now come in 2 versions depending if you have Waking the Tiger or not. (By Thinking_waffle)
 * Resources: added shale oil in Scotland and Australia (By Thinking_waffle)
+* Decisions: Added more prospection decisions. Extract Galician Tungsten, Australian shale oil, top secret Sherwood forest oil field. (By Thinking_waffle)
+* Decisions: Added prospection decisions now come in 2 versions depending if you have Waking the Tiger or not. (By Thinking_waffle)
 * Ideas: Reorganized and added some manufacturers in Canada Quebec and Britain (By Thinking_waffle)
 * 3d: models for Iranian, Egyptian and Iraqi infantry (Made by McNaughton, added by Thinking_waffle)
 
