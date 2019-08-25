@@ -33,3 +33,4 @@
 * Indochina is dismantled if the game rule about Asian decolonisation is used
 * A generic asian portrait will appear in Asia and not in Europe
 * Focus Tree: Serbian tree is back
+* Focus Tree: Luxembourg got new icons, icon fixes and manufacturers
