@@ -5,6 +5,7 @@
 * Focus Tree: Nicaragua (By Jrburton001)
 * Focus Tree: Updated Poland's Tree (By Bane5, Generał Damian, BartoszpoprostuBartolo and Pan Fornalski)
 * Focus Tree: Updated Norway's Tree (By Khanor)
+* GFX: Germany (By Jrburton001)
 * GFX: Brazil (By Scarecroww)
 * GFX: Spain (By Scarecroww)
 * GFX: Netherlands (By Scarecroww)
