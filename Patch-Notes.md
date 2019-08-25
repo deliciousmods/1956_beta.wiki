@@ -15,6 +15,7 @@
 * GFX: Manchukuo (By Jrburton001)
 * GFX: Switzerland (By Jrburton001)
 * GFX: Ireland (By Jrburton001)
+* GFX: Portugal (By Jrburton001 and Scarecroww)
 * GFX: Ernst Toller, Stanley Baldwin And de Oliveira Salazar got new portraits (By Jrburton001 theHistoria94 and Abbus)
 * Resources: added shale oil in Scotland and Australia (By Thinking_waffle)
 * Decisions: Added more prospection decisions. Extract Galician Tungsten, Australian shale oil and the top secret Sherwood forest oil field. (By Thinking_waffle)
