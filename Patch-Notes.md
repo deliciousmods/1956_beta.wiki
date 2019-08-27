@@ -1,38 +1,29 @@
 # September Update
 
 **Additions**
-* Focus Tree: Greece got a large revamp (By Jrburton001)
-* Focus Tree: Nicaragua (By Jrburton001)
-* Focus Tree: Updated Poland's Tree (By Bane5, Generał Damian, BartoszpoprostuBartolo and Pan Fornalski)
-* Focus Tree: Updated Norway's Tree (By Khanor)
-* GFX: Germany (By Jrburton001)
-* GFX: Brazil (By Scarecroww)
-* GFX: Spain (By Scarecroww)
-* GFX: Netherlands (By Scarecroww)
-* GFX: Finland (By Scarecroww)
-* GFX: Trotskyist Tree (By Jrburton001)
-* GFX: Honduras (By Jrburton001)
-* GFX: Manchukuo (By Jrburton001)
-* GFX: Switzerland (By Jrburton001)
-* GFX: Ireland (By Jrburton001)
-* GFX: Portugal (By Jrburton001 and Scarecroww)
-* GFX: Ernst Toller, Stanley Baldwin And de Oliveira Salazar got new portraits (By Jrburton001 theHistoria94 and Abbus)
-* Resources: added shale oil in Scotland and Australia (By Thinking_waffle)
-* Decisions: Added more prospection decisions. Extract Galician Tungsten, Australian shale oil and the top secret Sherwood forest oil field. (By Thinking_waffle)
-* Decisions: Added prospection decisions now come in 2 versions depending if you have Waking the Tiger or not. (By Thinking_waffle)
-* Ideas: Reorganized and added some manufacturers in Canada Quebec and Britain (By Thinking_waffle)
-* 3d: models for Iranian, Egyptian and Iraqi infantry (Made by McNaughton, added by Thinking_waffle)
+* Focus Tree: Nicaragua by Jrburton001
+* Focus Tree: Revamped Greece by Jrburton001
+* Focus Tree: Updated Poland by Bane5, Generał Damian, BartoszpoprostuBartolo and Pan Fornalski
+* Focus Tree: Updated Norway by Khanor
+* GFX: Tons of countries have new GFX by Scarecroww and Jrburton001
+* GFX: New portraits for Ernst Toller, Stanley Baldwin and De Oliveira Salazar by Jrburton001, theHistoria94 and Abbus
+* 3D Models: Added for Iranian, Egyptian and Iraqi infantry by McNaughton
+* Resources: Added shale oil in Scotland and Australia.
+* Decisions: Added more prospection decisions. Extract Galician Tungsten, Australian shale oil and the top secret Sherwood forest oil field.
+* Ideas: Reorganized and added some manufacturers in Britain, Canada, Luxembourg and Quebec.
 
 **Balance & Tweaks**
-* Tweak: Removed the war requirement for the Manchurian focus "An Alternative"
-* Tweak: changed some slovene advisers
-* Tweak: added a starting research slot to Croatia
-
+* Decisions: Prospection decisions now come in two versions depending if you have Waking the Tiger or not.
+* Croatia: Added an additional starting research slot.
+* Indochina: Now dismantled if the Asian Decolonization game rule is used.
+* Italy: Minorly changed historical AI path.
+* Manchukuo: Removed the war requirement for the "An Alternative" focus.
+* Slovenia: Changed some advisers.
 
 **Fixes**
-* Fixed South African decisions
-* Copied a Paradox fix in the OOB of the Spanish civil war
-* Indochina is dismantled if the game rule about Asian decolonisation is used
-* A generic asian portrait will appear in Asia and not in Europe
-* Focus Tree: Serbian tree is back
-* Focus Tree: Luxembourg got new icons, icon fixes and manufacturers
+* Game Rules: Removed a lot of options that didn't do anything.
+* Portraits: Fixed generic Asian portraits appearing in Europe.
+* Italy: Fixed several issues with the historical AI.
+* South Africa: Fixed a few decisions.
+* Spain: Copied a Paradox in the OOB of the Spanish Civil War.
+* Serbia: Readded focus tree.
