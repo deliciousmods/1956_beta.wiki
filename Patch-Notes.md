@@ -9,7 +9,8 @@
 * GFX: New portraits for Ernst Toller, Stanley Baldwin and De Oliveira Salazar by Jrburton001, theHistoria94 and Abbus
 * 3D Models: Added for Iranian, Egyptian and Iraqi infantry by McNaughton
 * Resources: Added shale oil in Scotland and Australia.
-* Decisions: Added more prospection decisions. Extract Galician Tungsten, Australian shale oil and the top secret Sherwood forest oil field.
+* Resources: repositioned Japanese oil: South Sakhalin oil moved to Soviet territory with Japanese resource rights, adden oil fields in the North of Honshu.
+* Decisions: Added more prospection decisions. Extract Galician Tungsten, Australian shale oil, the top secret Sherwood forest oil field. Changed the develop South Sakhalin oil field into a decision to develop North Sakhalin (WTT only for now). Available to the Japanese without invading the whole island if they become communist or sign the non aggression pact with the USSR without triggering any border incident.
 * Ideas: Reorganized and added some manufacturers in Britain, Canada, Luxembourg and Quebec.
 
 **Balance & Tweaks**
