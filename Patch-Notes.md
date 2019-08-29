@@ -10,11 +10,13 @@
 * 3D Models: Added for Iranian, Egyptian and Iraqi infantry by McNaughton
 * Resources: Added shale oil in Scotland and Australia.
 * Resources: repositioned Japanese oil: South Sakhalin oil moved to Soviet territory with Japanese resource rights, adden oil fields in the North of Honshu.
-* Decisions: Added more prospection decisions. Extract Galician Tungsten, Australian shale oil, the top secret Sherwood forest oil field. Changed the develop South Sakhalin oil field into a decision to develop North Sakhalin (WTT only for now). Available to the Japanese without invading the whole island if they become communist or sign the non aggression pact with the USSR without triggering any border incident.
+* Resources: removed Chinese oil at the Tibetan border due to the absence of historical sources confirming its existence
+* Decisions: Added more prospection decisions. Extract Galician Tungsten, Australian shale oil, the British midlands oil fields, the only Chinese historical oil field near Mongolia. Changed the develop South Sakhalin oil field into a decision to develop North Sakhalin (WTT only for now). Available to the Japanese without invading the whole island if they become communist or sign the non aggression pact with the USSR without triggering any border incident.
 * Ideas: Reorganized and added some manufacturers in Britain, Canada, Luxembourg and Quebec.
 
 **Balance & Tweaks**
 * Decisions: Prospection decisions now come in two versions depending if you have Waking the Tiger or not.
+* Decisions: Prospection decisions are now more evenly spread through the game, late game discoveries will require 1950's techs (in progress).
 * Croatia: Added an additional starting research slot.
 * Indochina: Now dismantled if the Asian Decolonization game rule is used.
 * Italy: Minorly changed historical AI path.
