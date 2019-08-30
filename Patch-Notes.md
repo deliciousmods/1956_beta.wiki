@@ -30,3 +30,4 @@
 * South Africa: Fixed a few decisions.
 * Spain: Copied a Paradox in the OOB of the Spanish Civil War.
 * Serbia: Readded focus tree.
+* Indonesia: Fixed a bug where an event supposed to free the country didn't.
