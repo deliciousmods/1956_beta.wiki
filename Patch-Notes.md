@@ -14,6 +14,7 @@
 * Resources: removed Chinese oil at the Tibetan border due to the absence of historical sources confirming its existence
 * Decisions: Added more prospection decisions. Extract Galician Tungsten, Australian shale oil, the British midlands oil fields, the only Chinese historical oil field near Mongolia. Changed the develop South Sakhalin oil field into a decision to develop North Sakhalin (WTT only for now). Available to the Japanese without invading the whole island if they become communist or sign the non aggression pact with the USSR without triggering any border incident. Congratulation you have reached that point and I have stopped listing them in detail, just check for drillable oil in China
 * Ideas: Reorganized and added some manufacturers in Britain, Canada, Luxembourg and Quebec.
+* Map: Added Kashgar and Khotan as victory points
 
 **Balance & Tweaks**
 * Decisions: Prospection decisions now come in two versions depending if you have Waking the Tiger or not.
