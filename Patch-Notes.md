@@ -12,7 +12,7 @@
 * Resources: Added shale oil in Scotland and Australia.
 * Resources: repositioned Japanese oil: South Sakhalin oil moved to Soviet territory with Japanese resource rights, adden oil fields in the North of Honshu.
 * Resources: removed Chinese oil at the Tibetan border due to the absence of historical sources confirming its existence
-* Decisions: Added more prospection decisions. Extract Galician Tungsten, Australian shale oil, the British midlands oil fields, the only Chinese historical oil field near Mongolia. Changed the develop South Sakhalin oil field into a decision to develop North Sakhalin (WTT only for now). Available to the Japanese without invading the whole island if they become communist or sign the non aggression pact with the USSR without triggering any border incident. Congratulation you have reached that point and I have stopped listing them in detail, just check for drillable oil in China
+* Decisions: Added more prospection decisions. Extract Galician Tungsten, Australian shale oil, the British midlands oil fields, the only Chinese historical oil field near Mongolia. Changed the develop South Sakhalin oil field into a decision to develop North Sakhalin (WTT only for now). Available to the Japanese without invading the whole island if they become communist or sign the non aggression pact with the USSR without triggering any border incident. Congratulation you have reached that point and I have stopped listing them in detail, just check for drillable oil in China.
 * Ideas: Reorganized and added some manufacturers in Britain, Canada, Luxembourg and Quebec.
 * Ideas: Historical advisers for Puerto Rico.
 * Map: Added Kashgar and Khotan as victory points, made the Taklamakan desert impassable.
@@ -29,8 +29,8 @@
 **Fixes**
 * Game Rules: Removed a lot of options that didn't do anything.
 * Portraits: Fixed generic Asian portraits appearing in Europe.
+* Indonesia: Fixed a bug where an event supposed to free the country didn't.
 * Italy: Fixed several issues with the historical AI.
 * South Africa: Fixed a few decisions.
-* Spain: Copied a Paradox in the OOB of the Spanish Civil War.
+* Spain: Applied a Paradox fix in the OOB of the Spanish Civil War.
 * Serbia: Readded focus tree.
-* Indonesia: Fixed a bug where an event supposed to free the country didn't.
