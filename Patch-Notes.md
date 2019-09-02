@@ -5,6 +5,7 @@
 * Focus Tree: Revamped Greece by Jrburton001
 * Focus Tree: Updated Poland by Bane5, Generał Damian, BartoszpoprostuBartolo and Pan Fornalski
 * Focus Tree: Updated Norway by Khanor
+* Focus Tree: Malaya by Skip
 * Event: Added correct starting leader to paraguay and the event where he is deposed.
 * GFX: Tons of countries have new GFX by Scarecroww and Jrburton001
 * GFX: New portraits for Ernst Toller, Stanley Baldwin and De Oliveira Salazar by Jrburton001, theHistoria94 and Abbus
