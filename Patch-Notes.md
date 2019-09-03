@@ -8,6 +8,7 @@
 * Focus Tree: Updated France with additional in-house content by BlueFoxy
 * Focus Tree: Updated Poland by Bane5, Generał Damian, BartoszpoprostuBartolo and Pan Fornalski
 * Focus Tree: Updated Norway by Khanor
+* Focus Tree: Burma is now freed if Britain decolonizes
 * Event: Added correct starting leader to paraguay and the event where he is deposed.
 * GFX: Tons of countries have new GFX by Scarecroww and Jrburton001
 * GFX: New portraits for Ernst Toller, Stanley Baldwin and De Oliveira Salazar by Jrburton001, theHistoria94 and Abbus
@@ -32,7 +33,7 @@
 **Fixes**
 * Game Rules: Removed a lot of options that didn't do anything.
 * Portraits: Fixed generic Asian portraits appearing in Europe.
-* Indonesia: Fixed a bug where an event supposed to free the country didn't.
+* Indonesia: Fixed a bug where an event supposed to free the country didn't, fixed bad idea paths.
 * Italy: Fixed several issues with the historical AI.
 * South Africa: Fixed a few decisions.
 * Spain: Applied a Paradox fix in the OOB of the Spanish Civil War.
