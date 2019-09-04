@@ -6,8 +6,8 @@
 * Focus Tree: Guatemala by Sven
 * Focus Tree: Revamped Greece by Jrburton001
 * Focus Tree: Updated France with additional in-house content by BlueFoxy
-* Focus Tree: Updated Poland by Bane5, Generał Damian, BartoszpoprostuBartolo and Pan Fornalski
-* Focus Tree: Updated Norway by Khanor
+* Focus Tree: Updated Poland by Darkneon312
+* Focus Tree: Updated Norway by Darkneon312
 * Focus Tree: Burma is now freed if Britain decolonizes
 * Event: Added correct starting leader to paraguay and the event where he is deposed.
 * GFX: Tons of countries have new GFX by Scarecroww and Jrburton001
