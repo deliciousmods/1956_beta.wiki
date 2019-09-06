@@ -39,3 +39,4 @@ Replaced the mining of tungsten on Nauru by a special decision about phosphate, 
 * South Africa: Fixed a few decisions.
 * Spain: Applied a Paradox fix in the OOB of the Spanish Civil War.
 * Serbia: Readded focus tree.
+* Belgium: taking half of the country and puppeting the rest will result in a puppet Flanders or Wallonia
