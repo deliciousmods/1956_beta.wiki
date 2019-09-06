@@ -4,7 +4,7 @@
 * Focus Tree: Malaya by Skip
 * Focus Tree: Nicaragua by Jrburton001
 * Focus Tree: Guatemala by Sven
-* Focus Tree: Revamped Greece by Jrburton001
+* Focus Tree: Greece got some revamps
 * Focus Tree: Updated France with additional in-house content by BlueFoxy
 * Focus Tree: Updated Poland by Darkneon312
 * Focus Tree: Updated Norway by Darkneon312
