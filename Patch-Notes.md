@@ -21,15 +21,20 @@ Replaced the mining of tungsten on Nauru by a special decision about phosphate, 
 * Ideas: Reorganized and added some manufacturers in Britain, Canada, Luxembourg and Quebec.
 * Ideas: Historical advisers for Puerto Rico.
 * Map: Added Kashgar and Khotan as victory points, made the Taklamakan desert impassable.
+* Pakistan: added leaders
+* Bangladesh: added leaders
 
 **Balance & Tweaks**
 * Decisions: Prospection decisions now come in two versions depending if you have Waking the Tiger or not.
 * Decisions: Prospection decisions are now more evenly spread through the game, late game discoveries will require 1950's techs (in progress).
 * Croatia: Added an additional starting research slot.
-* Indochina: Now dismantled if the Asian Decolonization game rule is used.
+* Indochina: Now dismantled if the Asian Decolonization game rule is used, split the Rubber of Cochinchina through the different regions.
 * Italy: Minorly changed historical AI path.
 * Manchukuo: Removed the war requirement for the "An Alternative" focus.
 * Slovenia: Changed some advisers.
+* Belgium: taking half of the country and puppeting the rest will result in a puppet Flanders or Wallonia
+* Latvia - Estonia: Unifying the Baltic countries will grant a core on Vilnius.
+
 
 **Fixes**
 * Game Rules: Removed a lot of options that didn't do anything.
@@ -39,4 +44,3 @@ Replaced the mining of tungsten on Nauru by a special decision about phosphate, 
 * South Africa: Fixed a few decisions.
 * Spain: Applied a Paradox fix in the OOB of the Spanish Civil War.
 * Serbia: Readded focus tree.
-* Belgium: taking half of the country and puppeting the rest will result in a puppet Flanders or Wallonia
