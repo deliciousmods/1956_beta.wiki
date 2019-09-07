@@ -21,6 +21,8 @@ Replaced the mining of tungsten on Nauru by a special decision about phosphate, 
 * Bangladesh: Added leaders.
 * Paraguay: Added correct starting leader to Paraguay and the event where he is deposed.
 * Pakistan: Added leaders.
+* Added a decision for China to get rid of its army incompetence instead of through events
+* Tons of other countries have received unique leaders and portraits for their alternate ideologies (especially in Latin America)
 
 **Balance & Tweaks**
 * Game Rules: Updated several French AI behavior paths to work with the new updated focus tree.
@@ -35,16 +37,30 @@ Replaced the mining of tungsten on Nauru by a special decision about phosphate, 
 * Croatia: Added an additional starting research slot.
 * Estonia and Latvia: Unifying the Baltic countries will grant a core on Vilnius.
 * Indochina: Now dismantled if the Asian Decolonization game rule is used, split the Rubber of Cochinchina through the different regions.
+* Vietnam: Added an idea to prevent them from joining a faction like the Comintern while fighting their independence war
 * Italy: Minorly changed historical AI path.
+* Italy: Tweaked the AI's priorities in the focus tree
 * Manchukuo: Removed the war requirement for the "An Alternative" focus.
 * Slovenia: Changed some advisers.
+* Lowered the debuffs for China's incompetent industry and incompetent army
+* Redid nearly all Czech national spirit icons
+* Netherlands/Indonesia: Multiple focus icons have been redone
+* Redid Mexico's companies icons
+* Redid multiple Belgian national spirits icons
+* Added José María Gil-Robles y Quiñones as leader for Spain if Nationalist Spain becomes democratic
+* Austria will now refuse the Anschluss if in a faction with Italy
+
 
 **Fixes**
 * Game Rules: Removed a lot of options that didn't do anything.
 * Portraits: Fixed generic Asian portraits appearing in Europe.
 * Indonesia: Fixed a bug where an event supposed to free the country didn't, fixed bad idea paths.
 * Italy: Fixed several issues with the historical AI.
+* Italy: The Stresa Front events should trigger sooner
+* Italy: "Cooperation with Germany" is now bypassed if the latter is already in a faction with Germany
 * South Africa: Fixed a few decisions.
 * Spain: Applied a Paradox fix in the OOB of the Spanish Civil War.
 * Serbia: Readded focus tree.
+* Austria: Fixed "Undermine" Mussolini being unavailable if guaranteed by Italy, it now just requires not being in a faction with them and not being protected by the Stresa Front
+* United States: Removed the bad portrait for Alf Landon, readded the Vanilla one
 * Misc: Tons of unlisted bugs and other minor issues fixed.
