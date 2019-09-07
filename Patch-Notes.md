@@ -34,6 +34,7 @@ Replaced the mining of tungsten on Nauru by a special decision about phosphate, 
 * Slovenia: Changed some advisers.
 * Belgium: taking half of the country and puppeting the rest will result in a puppet Flanders or Wallonia
 * Latvia - Estonia: Unifying the Baltic countries will grant a core on Vilnius.
+* Map: Reduced infrastructure accross lots of states of China - Indochina
 
 
 **Fixes**
