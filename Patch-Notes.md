@@ -9,7 +9,7 @@
 * Focus Tree: Updated Poland by Darkneon312
 * Focus Tree: Updated Norway by Darkneon312
 * Game Rules: Added new alternate AI behavior paths for France and Italy.
-* GFX: Tons of countries have new GFX by Scarecroww and Jrburton001
+* GFX: Tons of countries have new GFX by Scarecroww, FacundoSim and Jrburton001
 * GFX: New portraits for Ernst Toller, Stanley Baldwin and De Oliveira Salazar by Jrburton001, theHistoria94 and Abbus
 * 3D Models: Added for Iranian, Egyptian and Iraqi infantry by McNaughton
 * Resources: Added shale oil in Scotland and Australia.
