@@ -9,6 +9,7 @@
 * Germany: Göring now leads the civil war against the Monarchists. Himmler takes over the party afterwards.
 
 **Fixes**
+* Byzantium: Locked coring as originally intended.
 * Germany: Added bypass for the 'Reassert Eastern Claims' focus if Lithuania does not exist.
 * Greece: Fixed a majority of the navy starting with barley anything in 1936.
 * Scotland: Added missing core on Shetland.
