@@ -1,10 +1,12 @@
 # Spooky October Patch
 
 **Additions**
+* Austria: New focus icons by Arvidus and Lyylikki.
 
 **Balance**
 
 **Tweaks**
+* Germany: Göring now leads the civil war against the Monarchists. Himmler takes over the party afterwards.
 
 **Fixes**
 * Germany: Added bypass for the 'Reassert Eastern Claims' focus if Lithuania does not exist.
