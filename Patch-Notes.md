@@ -2,6 +2,7 @@
 
 **Additions**
 * Austria: New focus icons by Arvidus and Lyylikki.
+* USA: Added five new 'Act' decisions.
 
 **Balance**
 
