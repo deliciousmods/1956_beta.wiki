@@ -23,4 +23,6 @@
 * UK: Fixed a civil war bug involving Cocos and Christmas Islands.
 * UK: Fixed broken focus tree icons.
 * UK: Updated focus tree with various vanilla bug fixes and sanity checks.
+* Mexico: Added focus tree switch in game rules for Man the Guns or Road to 56 focus tree and content.
+* Mexico: Man the Guns focus tree will now load by default for Man the Guns owners.
 * Many other minor fixes not mentioned.
