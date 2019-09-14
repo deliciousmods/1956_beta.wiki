@@ -7,12 +7,14 @@
 **Balance**
 
 **Tweaks**
+* Resources: Moved aluminium from West Africa to Guinea. Requires Waking the Tiger DLC.
 * Germany: Göring now leads the civil war against the Monarchists. Himmler takes over the party afterwards.
 * Guatemala: Updated name, portrait, trait and sub-ideology for Jorge Ubico Castañeda.
 
 **Fixes**
 * Bulgaria: Fixed losing its puppet status when joining the Axis.
 * Byzantium: Locked coring as originally intended.
+* France: Fixed a tiny detail regarding the Fourth International decision.
 * Germany: Added bypass for the 'Reassert Eastern Claims' focus if Lithuania does not exist.
 * Greece: Fixed a majority of the navy starting with barley anything in 1936.
 * Poland: Fixed some details for the Stocznia Gdańska naval manufacturer.
@@ -21,3 +23,4 @@
 * UK: Fixed a civil war bug involving Cocos and Christmas Islands.
 * UK: Fixed broken focus tree icons.
 * UK: Updated focus tree with various vanilla bug fixes and sanity checks.
+* Many other minor fixes not mentioned.
