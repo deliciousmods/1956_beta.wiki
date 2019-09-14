@@ -18,5 +18,5 @@
 * Scotland: Added missing core on Shetland.
 * South Africa: Fixed AI prioritizing political focuses over everything else.
 * UK: Fixed a civil war bug involving Cocos and Christmas Islands.
-* UK: Updated focus tree with various vanilla bug fixes and sanity checks.
 * UK: Fixed broken focus tree icons.
+* UK: Updated focus tree with various vanilla bug fixes and sanity checks.
