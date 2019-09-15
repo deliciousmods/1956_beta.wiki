@@ -19,6 +19,7 @@
 * Byzantium: Locked coring as originally intended.
 * France: Fixed a tiny detail regarding the Fourth International decision.
 * Germany: Added bypass for the 'Reassert Eastern Claims' focus if Lithuania does not exist.
+* Germany: Fixed not being able to go to war with the Soviet Union under certain conditions.
 * Greece: Fixed a majority of the navy starting with barley anything in 1936.
 * Poland: Fixed some details for the Stocznia Gdańska naval manufacturer.
 * Scotland: Added missing core on Shetland.
