@@ -3,6 +3,7 @@
 **Additions**
 * Focus Tree: Mexico's Man the Guns tree is now turned on by default if Man the Guns is enabled.
 * Game Rules: Focus Tree selection options for Mexico.
+* Game Rules: Readded Mexican AI Behavior options.
 * Austria: New focus icons by Arvidus and Lyylikki.
 * USA: Added five new 'Act' decisions.
 
