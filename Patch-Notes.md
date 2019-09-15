@@ -19,6 +19,7 @@
 * France: Fixed a tiny detail regarding the Fourth International decision.
 * Germany: Fixed 'Reassert Eastern Claims' focus blocking progression under certain conditions.
 * Germany: Fixed not being able to go to war with the Soviet Union under certain conditions.
+* Germany: Fixed Germany not wanting to go to war with the Soviets.
 * Greece: Fixed a majority of the navy starting with barley anything in 1936.
 * Poland: Fixed some details for the Stocznia Gdańska naval manufacturer.
 * South Africa: Fixed AI prioritizing political focuses over everything else.
