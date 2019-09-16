@@ -21,7 +21,7 @@
 * Byzantium: Locked coring as originally intended.
 * Egypt: Changed Muhammad Naguib to Farouk I and updated the portrait and sub-ideology.
 * Germany: Göring now leads the civil war against the Monarchists. Himmler takes over the party afterwards.
-* Germany: The AI should now utilise the political paths a little bit more in unhistorical mode.
+* Germany: The AI should now utilize the political paths a little bit more in unhistorical mode.
 * Guatemala: Updated name, portrait, trait and sub-ideology for Jorge Ubico Castañeda.
 * Scotland: Added missing core on Shetland.
 
