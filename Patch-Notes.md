@@ -12,7 +12,7 @@
 * Austria: New focus icons by Arvidus and Lyylikki.
 * Dominican Republic: Added new communist leader.
 * Egypt: Added new leaders.
-* Latvia: Added new focus called Militarize The Aizsargi.
+* Latvia: Added new focus called 'Militarize The Aizsargi'.
 * USA: Added five new 'Act' decisions.
 
 **Balance & Tweaks**
