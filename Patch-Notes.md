@@ -1,5 +1,8 @@
 # Spooky October Patch
 
+**Milestone**
+* Added an optional free gift that can be claimed at the start.
+
 **Additions**
 * Focus Tree: Spain by BlueFoxy
 * Focus Tree: Mexico's Man the Guns tree is now turned on by default if Man the Guns is enabled.
@@ -13,9 +16,12 @@
 
 **Balance & Tweaks**
 * Resources: Moved aluminium from West Africa to Guinea. Requires Waking the Tiger DLC.
+* Bulgaria: AI can now not join Axis through focus until 1941 in historical. Unhistorical remains unaffected.
+* Bulgaria: Can now only join Axis through focus if at peace.
 * Byzantium: Locked coring as originally intended.
 * Egypt: Changed Muhammad Naguib to Farouk I and updated the portrait and sub-ideology.
 * Germany: Göring now leads the civil war against the Monarchists. Himmler takes over the party afterwards.
+* Germany: The AI should now utilise the political paths a little bit more in unhistorical mode.
 * Guatemala: Updated name, portrait, trait and sub-ideology for Jorge Ubico Castañeda.
 * Scotland: Added missing core on Shetland.
 
@@ -25,6 +31,7 @@
 * Germany: Fixed 'Reassert Eastern Claims' focus blocking progression under certain conditions.
 * Germany: Fixed not being able to go to war with the Soviet Union under certain conditions.
 * Greece: Fixed a majority of the navy starting with barley anything in 1936.
+* Nicaragua: Fixed AI prioritising every other focus except political focuses.
 * Poland: Fixed some details for the Stocznia Gdańska naval manufacturer.
 * South Africa: Fixed AI prioritizing political focuses over everything else.
 * UK: Fixed a civil war bug involving Cocos and Christmas Islands.
