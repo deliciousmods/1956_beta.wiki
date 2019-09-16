@@ -1,7 +1,7 @@
 # Spooky October Patch
 
 **Milestone**
-* Added an optional free gift that can be claimed at the start.
+* Added cake. Temporary cake.
 
 **Additions**
 * Focus Tree: Spain by BlueFoxy
@@ -31,7 +31,8 @@
 * Germany: Fixed 'Reassert Eastern Claims' focus blocking progression under certain conditions.
 * Germany: Fixed not being able to go to war with the Soviet Union under certain conditions.
 * Greece: Fixed a majority of the navy starting with barley anything in 1936.
-* Nicaragua: Fixed AI prioritising every other focus except political focuses.
+* Malaysia: Fixed several civil war issues.
+* Nicaragua: Fixed AI prioritizing every other focus except political focuses.
 * Poland: Fixed some details for the Stocznia Gdańska naval manufacturer.
 * South Africa: Fixed AI prioritizing political focuses over everything else.
 * UK: Fixed a civil war bug involving Cocos and Christmas Islands.
