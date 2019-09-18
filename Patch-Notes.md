@@ -17,6 +17,7 @@
 * USA: Added five new 'Act' decisions.
 
 **Balance & Tweaks**
+* Techs: Increased the importance of acclimatization in uniform techs.
 * Resources: Moved aluminium from West Africa to Guinea. Requires Waking the Tiger DLC.
 * Bulgaria: The AI can not join Axis through focus until 1941 in historical. Unhistorical remains unaffected.
 * Bulgaria: Can now only join Axis through focus if at peace.
