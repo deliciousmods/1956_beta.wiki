@@ -12,18 +12,20 @@
 * Austria: New focus icons by Arvidus and Lyylikki.
 * Dominican Republic: Added new communist leader.
 * Egypt: Added new leaders.
+* Guatemala: Added two new generals.
 * Latvia: Added new focus called 'Militarize The Aizsargi'.
 * USA: Added five new 'Act' decisions.
 
 **Balance & Tweaks**
 * Resources: Moved aluminium from West Africa to Guinea. Requires Waking the Tiger DLC.
-* Bulgaria: AI can now not join Axis through focus until 1941 in historical. Unhistorical remains unaffected.
+* Bulgaria: The AI can not join Axis through focus until 1941 in historical. Unhistorical remains unaffected.
 * Bulgaria: Can now only join Axis through focus if at peace.
 * Byzantium: Locked coring as originally intended.
 * Egypt: Changed Muhammad Naguib to Farouk I and updated the portrait and sub-ideology.
 * Germany: Göring now leads the civil war against the Monarchists. Himmler takes over the party afterwards.
 * Germany: The AI should now utilize the political paths a little bit more in unhistorical mode.
 * Guatemala: Updated name, portrait, trait and sub-ideology for Jorge Ubico Castañeda.
+* Hungary: The AI can not join Axis through focus until 1941.
 * Scotland: Added missing core on Shetland.
 
 **Fixes**
@@ -32,6 +34,7 @@
 * Germany: Fixed 'Reassert Eastern Claims' focus blocking progression under certain conditions.
 * Germany: Fixed not being able to go to war with the Soviet Union under certain conditions.
 * Greece: Fixed a majority of the navy starting with barley anything in 1936.
+* Hungary: Fixed some problems with historical AI.
 * Malaysia: Fixed several civil war issues.
 * Nicaragua: Fixed AI prioritizing every other focus except political focuses.
 * Poland: Fixed some details for the Stocznia Gdańska naval manufacturer.
