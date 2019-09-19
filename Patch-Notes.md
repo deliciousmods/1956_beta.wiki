@@ -14,7 +14,7 @@
 * Dominican Republic: Added new communist leader.
 * Egypt: Added new leaders.
 * Guatemala: Added two new generals.
-* Latvia: Added new focus called 'Militarize The Aizsargi'.
+* Latvia: Added new focus called 'Militarize The Aizsargi' along with one new general.
 * USA: Added five new 'Act' decisions.
 
 **Balance & Tweaks**
