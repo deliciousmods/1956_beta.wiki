@@ -9,6 +9,7 @@
 * Game Rules: Focus Tree selection options for Mexico.
 * Game Rules: Readded Mexican AI Behavior options.
 * GFX: Tons of new portraits and ideas by our talented artists.
+* Australia: Added new mining decisions.
 * Austria: New focus icons by Arvidus and Lyylikki.
 * Dominican Republic: Added new communist leader.
 * Egypt: Added new leaders.
