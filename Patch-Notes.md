@@ -1,7 +1,7 @@
 # Spooky October Patch
 
 **Milestone**
-* Added cake. Temporary cake.
+* Added optional Milestone Cake. Will be removed in the November Patch. Enjoy its delicious benefits while it lasts!
 
 **Additions**
 * Focus Tree: Spain by BlueFoxy
