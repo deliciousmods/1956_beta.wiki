@@ -2,15 +2,16 @@
 
 **Milestone**
 * Added optional Milestone Cake. Will be removed in the November Patch. Enjoy its delicious benefits while it lasts!
+* Added microtransactions?
 
 **Additions**
 * Focus Tree: Spain by BlueFoxy
 * Focus Tree: Mexico's Man the Guns tree is now turned on by default if Man the Guns is enabled.
 * Game Rules: Focus Tree selection options for Mexico.
 * Game Rules: Readded Mexican AI Behavior options.
-* GFX: Tons of new portraits and ideas by our talented artists.
+* GFX: Tons of new focus icons, portraits, ideas and more by our talented artists.
+* Resources: Added more new prospecting decisions.
 * Australia: Added new mining decisions.
-* Austria: New focus icons by Arvidus and Lyylikki.
 * Dominican Republic: Added new communist leader.
 * Egypt: Added new leaders.
 * Guatemala: Added two new generals.
@@ -20,6 +21,7 @@
 **Balance & Tweaks**
 * Techs: Increased the importance of acclimatization in uniform techs.
 * Resources: Moved aluminium from West Africa to Guinea. Requires Waking the Tiger DLC.
+* Resources: Rebalanced tungsten across the map to be closer to historical values.
 * Bulgaria: The AI can not join Axis through focus until 1941 in historical. Unhistorical remains unaffected.
 * Bulgaria: Can now only join Axis through focus if at peace.
 * Byzantium: Locked coring as originally intended.
