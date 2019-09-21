@@ -12,8 +12,10 @@
 * GFX: Tons of new focus icons, portraits, ideas and more by our talented artists.
 * Resources: Added more new prospecting decisions.
 * Australia: Added new mining decisions.
+* China: Added several new advisors.
 * Dominican Republic: Added new communist leader.
 * Egypt: Added new leaders.
+* France: Added new Popular Front Victory event.
 * Guatemala: Added two new generals.
 * Latvia: Added new focus called 'Militarize The Aizsargi' along with one new general.
 * USA: Added five new 'Act' decisions.
