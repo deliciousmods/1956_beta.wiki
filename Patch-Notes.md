@@ -11,8 +11,7 @@
 * Game Rules: Readded Mexican AI Behavior options.
 * Game Rules: Added Strengthen sliders for a majority of releaseable nations. More to come!
 * GFX: Tons of new focus icons, portraits, ideas and more by our talented artists.
-* Resources: Added more new prospecting decisions.
-* Australia: Added new mining decisions.
+* Resources: Added tons of new prospecting decisions for several countries.
 * China: Added several new advisors.
 * Dominican Republic: Added new communist leader.
 * Egypt: Added new leaders.
@@ -23,8 +22,7 @@
 
 **Balance & Tweaks**
 * Techs: Increased the importance of acclimatization in uniform techs.
-* Resources: Moved aluminium from West Africa to Guinea.
-* Resources: Rebalanced tungsten across the map to be closer to historical values.
+* Resources: Rebalanced resource distribution across the map to be closer to historical values. Some have been removed and been replaced by prospecting decisions.
 * Bulgaria: The AI can not join Axis through focus until 1941 in historical. Unhistorical remains unaffected.
 * Bulgaria: Can now only join Axis through focus if at peace.
 * Byzantium: Locked coring as originally intended.
