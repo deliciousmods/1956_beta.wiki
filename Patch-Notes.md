@@ -9,6 +9,7 @@
 * Focus Tree: Mexico's Man the Guns tree is now turned on by default if Man the Guns is enabled.
 * Game Rules: Focus Tree selection options for Mexico.
 * Game Rules: Readded Mexican AI Behavior options.
+* Game Rules: Added Strengthen sliders for a majority of releaseable nations. More to come!
 * GFX: Tons of new focus icons, portraits, ideas and more by our talented artists.
 * Resources: Added more new prospecting decisions.
 * Australia: Added new mining decisions.
