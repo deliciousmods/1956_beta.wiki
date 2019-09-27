@@ -11,13 +11,14 @@
 * Game Rules: Readded Mexican AI Behavior options.
 * Game Rules: Added Strengthen sliders for a majority of releaseable nations. More to come!
 * GFX: Tons of new focus icons, portraits, ideas and more by our talented artists.
-* Resources: Added tons of new prospecting decisions for several countries.
+* Resources: Added tons of new prospecting decisions for several countries. Several late game decisions are invisible until Construction IV is unlocked.
 * China: Added several new advisors.
 * Dominican Republic: Added new communist leader.
 * Egypt: Added new leaders.
 * France: Added new Popular Front Victory event.
 * Guatemala: Added two new generals.
 * Latvia: Added new focus called 'Militarize The Aizsargi' along with one new general.
+* Soviet: Added a decision to prospect the Volga-Ural basin if Azerbaijan is lost.
 * USA: Added five new 'Act' decisions.
 
 **Balance & Tweaks**
