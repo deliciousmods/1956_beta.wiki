@@ -38,6 +38,7 @@
 
 **Fixes**
 * Decisions: Increased performance on several targeted decisions.
+* Belgian Congo: Fixed white background on one of the national spirits.
 * Bulgaria: Fixed losing its puppet status when joining the Axis.
 * France: Fixed a tiny detail regarding the Fourth International decision.
 * Germany: Fixed 'Reassert Eastern Claims' focus blocking progression under certain conditions.
