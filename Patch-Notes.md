@@ -20,6 +20,7 @@
 * Guatemala: Added two new generals.
 * Latvia: Added new focus called 'Militarize The Aizsargi' along with one new general.
 * Soviet: Added a decision to prospect the Volga-Ural basin if Azerbaijan is lost.
+* Scotland: Added 2 new leaders
 * USA: Added five new 'Act' decisions.
 
 **Balance & Tweaks**
