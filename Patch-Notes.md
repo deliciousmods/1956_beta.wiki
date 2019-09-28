@@ -6,6 +6,7 @@
 
 **Additions**
 * Focus Tree: Spain by BlueFoxy
+* Focus Tree: Army & Industrial for Scotland by Thinking_waffle
 * Focus Tree: Mexico's Man the Guns tree is now turned on by default if Man the Guns is enabled.
 * Game Rules: Focus Tree selection options for Mexico.
 * Game Rules: Readded Mexican AI Behavior options.
@@ -36,6 +37,7 @@
 * Scotland: Added missing core on Shetland.
 
 **Fixes**
+* Decisions: Increased performance on several targeted decisions.
 * Bulgaria: Fixed losing its puppet status when joining the Axis.
 * France: Fixed a tiny detail regarding the Fourth International decision.
 * Germany: Fixed 'Reassert Eastern Claims' focus blocking progression under certain conditions.
