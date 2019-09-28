@@ -37,7 +37,7 @@
 * Scotland: Added missing core on Shetland.
 
 **Fixes**
-* Decisions: Increased performance on several targeted decisions.
+* Decisions: Updated targeted decisions to greatly improve performance!
 * Belgian Congo: Fixed white background on one of the national spirits.
 * Bulgaria: Fixed losing its puppet status when joining the Axis.
 * France: Fixed a tiny detail regarding the Fourth International decision.
