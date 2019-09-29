@@ -6,7 +6,7 @@
 
 **Additions**
 * Focus Tree: Spain by BlueFoxy
-* Focus Tree: Army & Industrial for Scotland by Thinking_waffle
+* Focus Tree: Army, Air and Industrial paths for Scotland by Thinking_waffle
 * Focus Tree: Mexico's Man the Guns tree is now turned on by default if Man the Guns is enabled.
 * Game Rules: Focus Tree selection options for Mexico.
 * Game Rules: Readded Mexican AI Behavior options.
@@ -19,8 +19,8 @@
 * France: Added new Popular Front Victory event.
 * Guatemala: Added two new generals.
 * Latvia: Added new focus called 'Militarize The Aizsargi' along with one new general.
+* Scotland: Added two new leaders.
 * Soviet: Added a decision to prospect the Volga-Ural basin if Azerbaijan is lost.
-* Scotland: Added 2 new leaders
 * USA: Added five new 'Act' decisions.
 
 **Balance & Tweaks**
