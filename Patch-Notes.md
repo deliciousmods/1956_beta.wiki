@@ -23,19 +23,26 @@
 * Soviet: Added a decision to prospect the Volga-Ural basin if Azerbaijan is lost.
 * USA: Added five new 'Act' decisions.
 
-**Balance & Tweaks**
+**Tweaks**
 * Techs: Increased the importance of acclimatization in uniform techs.
 * Resources: Rebalanced resource distribution across the map to be closer to historical values. Some have been removed and been replaced by prospecting decisions.
-* Bulgaria: The AI can not join Axis through focus until 1941 in historical. Unhistorical remains unaffected.
 * Bulgaria: Can now only join Axis through focus if at peace.
 * Byzantium: Locked coring as originally intended.
 * Egypt: Changed Muhammad Naguib to Farouk I and updated the portrait and sub-ideology.
 * France: Most war declaration focuses now give warnings to the justified nations.
 * Germany: Göring now leads the civil war against the Monarchists. Himmler takes over the party afterwards.
-* Germany: The AI should now utilize the political paths a little bit more in unhistorical mode.
 * Guatemala: Updated name, portrait, trait and sub-ideology for Jorge Ubico Castañeda.
-* Hungary: The AI can not join Axis through focus until 1941.
 * Scotland: Added missing core on Shetland.
+
+**AI**
+* Bulgaria: Will no longer join Axis through focus until 1941 in historical. Unhistorical remains unaffected.
+* French Indochina: Fixed Vietnam popping up in historical games.
+* Germany: Should now utilize the political paths a little bit more in unhistorical mode.
+* Hungary: Will no longer join Axis through focus until 1941.
+* Hungary: Fixed some problems in historical mode.
+* Nicaragua: No longer prioritizes every other focus except political focuses.
+* South Africa: No longer prioritizes political focuses over everything else.
+* USA: Is now more proactive when FRA/UK go unhistorical paths and it stays Democratic.
 
 **Fixes**
 * Decisions: Updated targeted decisions to greatly improve performance!
@@ -47,12 +54,9 @@
 * Germany: Fixed declaring war on Poland blocking progression under certain conditions.
 * Germany: France will now get a warning message when Germany does the 'War with France' foucs.
 * Greece: Fixed a majority of the navy starting with barley anything in 1936.
-* Hungary: Fixed some problems with historical AI.
 * Malaysia: Fixed several civil war issues.
-* Nicaragua: Fixed AI prioritizing every other focus except political focuses.
 * Norway: Fixed a few portraits.
 * Poland: Fixed some details for the Stocznia Gdańska naval manufacturer.
-* South Africa: Fixed AI prioritizing political focuses over everything else.
 * UK: Fixed a civil war bug involving Cocos and Christmas Islands.
 * UK: Fixed broken focus tree icons.
 * UK: Updated focus tree with various vanilla bug fixes and sanity checks.
