@@ -24,18 +24,22 @@
 * USA: Added five new 'Act' decisions.
 
 **Tweaks**
+* Game Rules: Galicia is now released when Spain is defragmented.
 * Techs: Increased the importance of acclimatization in uniform techs.
 * Resources: Rebalanced resource distribution across the map to be closer to historical values. Some have been removed and been replaced by prospecting decisions.
 * Bulgaria: Can now only join Axis through focus if at peace.
 * Byzantium: Locked coring as originally intended.
+* China: If China is puppeted by neutral Japan, they will still get Wang as a leader.
 * Egypt: Changed Muhammad Naguib to Farouk I and updated the portrait and sub-ideology.
 * France: Most war declaration focuses now give warnings to the justified nations.
 * Germany: Göring now leads the civil war against the Monarchists. Himmler takes over the party afterwards.
+* Germany: Buffed Germany's democratic national spirits.
 * Guatemala: Updated name, portrait, trait and sub-ideology for Jorge Ubico Castañeda.
 * Scotland: Added missing core on Shetland.
 
 **AI**
 * Overall: Several countries have higher chance of picking alternate paths in unhistorical mode.
+* Brazil: Should now utilize the political paths a little bit more in unhistorical mode.
 * Bulgaria: Will no longer join Axis through focus until 1941 in historical. Unhistorical remains unaffected.
 * French Indochina: Fixed Vietnam popping up in historical games.
 * Germany: Should now utilize the political paths a little bit more in unhistorical mode.
@@ -56,6 +60,7 @@
 * Germany: Fixed declaring war on Poland blocking progression under certain conditions.
 * Germany: France will now get a warning message when Germany does the 'War with France' foucs.
 * Greece: Fixed a majority of the navy starting with barley anything in 1936.
+* Italy: Fixed Italy's bypass about factions.
 * Malaysia: Fixed several civil war issues.
 * Norway: Fixed a few portraits.
 * Poland: Fixed some details for the Stocznia Gdańska naval manufacturer.
