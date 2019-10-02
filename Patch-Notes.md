@@ -35,12 +35,14 @@
 * Scotland: Added missing core on Shetland.
 
 **AI**
+* Overall: Several countries have higher chance of picking alternate paths in unhistorical mode.
 * Bulgaria: Will no longer join Axis through focus until 1941 in historical. Unhistorical remains unaffected.
 * French Indochina: Fixed Vietnam popping up in historical games.
 * Germany: Should now utilize the political paths a little bit more in unhistorical mode.
 * Hungary: Will no longer join Axis through focus until 1941.
 * Hungary: Fixed some problems in historical mode.
 * Nicaragua: No longer prioritizes every other focus except political focuses.
+* Portugal: Now takes correct path in historical mode.
 * South Africa: No longer prioritizes political focuses over everything else.
 * USA: Is now more proactive when FRA/UK go unhistorical paths and it stays Democratic.
 
