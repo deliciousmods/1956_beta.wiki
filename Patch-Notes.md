@@ -6,7 +6,7 @@
 
 **Additions**
 * Focus Tree: Spain by BlueFoxy
-* Focus Tree: Army, Air and Industrial paths for Scotland by Thinking_waffle
+* Focus Tree: Army, Air, Industrial and Naval paths for Scotland by Thinking_waffle
 * Focus Tree: Mexico's Man the Guns tree is now turned on by default if Man the Guns is enabled.
 * Game Rules: Focus Tree selection options for Mexico.
 * Game Rules: Readded Mexican AI Behavior options.
