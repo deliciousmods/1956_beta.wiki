@@ -37,6 +37,8 @@
 * Germany: Buffed Germany's democratic national spirits.
 * Guatemala: Updated name, portrait, trait and sub-ideology for Jorge Ubico Castañeda.
 * Scotland: Added missing core on Shetland.
+* Spain: Republican Spain is now Democratic instead of Communist
+* Spain: Manuel Portela Valladares is now the starting leader. Azana becomes country leader after the elections
 
 **AI**
 * Overall: Several countries have higher chance of picking alternate paths in unhistorical mode.
@@ -69,3 +71,4 @@
 * UK: Fixed broken focus tree icons.
 * UK: Updated focus tree with various vanilla bug fixes and sanity checks.
 * Many other minor fixes not mentioned.
+* Fixed a vanilla bug that allowed to prevent the Spanish Civil War
