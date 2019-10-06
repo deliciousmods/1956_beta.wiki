@@ -5,6 +5,8 @@
 * Added microtransactions?
 
 **Additions**
+* New Country: Crimea
+* USSR, Ukraine and Crimea: Added naval manufacturers of the Crimean peninsula, available only to the owner of the territory.
 * Focus Tree: Spain by BlueFoxy
 * Focus Tree: Army, Air, Industrial and Naval paths for Scotland by Thinking_waffle
 * Focus Tree: Mexico's Man the Guns tree is now turned on by default if Man the Guns is enabled.
@@ -23,9 +25,20 @@
 * Scotland: Added two new leaders.
 * Soviet: Added a decision to prospect the Volga-Ural basin if Azerbaijan is lost.
 * USA: Added five new 'Act' decisions.
+* Resources: Added rubber in Cameroon.
+* Argentina: New VPs.
+* Bolivia: New VPs.
+* British Somaliland: New VP.
+* Ukraine: Added a decision to be sure that its claim on Western are transformed into cores.
+* Uzbekistan: Added a bunch of historical advisors/leaders.
+* Azerbaijan: Added a bunch of historical advisors/leaders.
+* Tadjikstan: Added a bunch of historical advisors/leaders.
+* Turkmenistan: Added a bunch of historical advisors/leaders.
+
 
 **Tweaks**
 * Game Rules: Galicia is now released when Spain is defragmented.
+* Game Rules: Crimea is now released when the USSR is defragmented.
 * Techs: Increased the importance of acclimatization in uniform techs.
 * Resources: Rebalanced resource distribution across the map to be closer to historical values. Some have been removed and been replaced by prospecting decisions.
 * Bulgaria: Can now only join Axis through focus if at peace.
@@ -39,6 +52,8 @@
 * Scotland: Added missing core on Shetland.
 * Spain: Republican Spain is now Democratic instead of Communist
 * Spain: Manuel Portela Valladares is now the starting leader. Azana becomes country leader after the elections
+* Slovakia: Added refining tech bonus to the focus about the oil refinery.
+* Norway: Demand that Britain should be democratic and a faction leader before asking to join their faction
 
 **AI**
 * Overall: Several countries have higher chance of picking alternate paths in unhistorical mode.
@@ -57,16 +72,20 @@
 * Decisions: Updated targeted decisions to greatly improve performance!
 * Belgian Congo: Fixed white background on one of the national spirits.
 * Bulgaria: Fixed losing its puppet status when joining the Axis.
+* Botswana: fixed faceless leader.
 * France: Fixed a tiny detail regarding the Fourth International decision.
 * Germany: Fixed 'Reassert Eastern Claims' focus blocking progression under certain conditions.
 * Germany: Fixed not being able to go to war with the Soviet Union under certain conditions.
 * Germany: Fixed declaring war on Poland blocking progression under certain conditions.
-* Germany: France will now get a warning message when Germany does the 'War with France' foucs.
-* Greece: Fixed a majority of the navy starting with barley anything in 1936.
+* Germany: France will now get a warning message when Germany does the 'War with France' focus.
+* Germany: Fixed ressurecting Hungary by giving them Southern Slovakia when dismantling Czechoslovakia
+* Greece: Fixed a majority of the navy starting with barely anything in 1936.
+* Greece: Fixed demanding Constantinople working every time (it's more a fix for Turkey when you think about it).
 * Italy: Fixed Italy's bypass about factions.
 * Malaysia: Fixed several civil war issues.
 * Norway: Fixed a few portraits.
 * Poland: Fixed some details for the Stocznia Gdańska naval manufacturer.
+* Poland: Ensure that Vilnius is ceded to the USSR with the rest of Eastern Poland (could be changed to the benefit of Lithuania in the future)
 * UK: Fixed a civil war bug involving Cocos and Christmas Islands.
 * UK: Fixed broken focus tree icons.
 * UK: Updated focus tree with various vanilla bug fixes and sanity checks.
