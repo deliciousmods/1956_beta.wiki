@@ -11,7 +11,7 @@
 * Game Rules: Focus Tree selection options for Mexico.
 * Game Rules: Readded Mexican AI Behavior options.
 * Game Rules: Added Strengthen sliders for a majority of releaseable nations. More to come!
-* Governments In Exile: We finally outsmarted ourselves and enabled these.
+* Governments In Exile, which were incomprehensibly locked, are now available.
 * GFX: Tons of new focus icons, portraits, ideas and more by our talented artists.
 * Resources: Added tons of new prospecting decisions for several countries. Several late game decisions are invisible until Construction IV is unlocked.
 * China: Added several new advisors.
