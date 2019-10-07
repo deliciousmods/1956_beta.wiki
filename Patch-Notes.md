@@ -25,6 +25,9 @@
 * Scotland: Added two new leaders.
 * Soviet: Added a decision to prospect the Volga-Ural basin if Azerbaijan is lost.
 * USA: Added five new 'Act' decisions.
+* USA: Added some more admirals.
+* USA: repurposed unused air commanders of the base game as generic land portaits
+* Germany: repurposed unused air commanders of the base game as generic land portaits
 * Resources: Added rubber in Cameroon.
 * Argentina: New VPs.
 * Bolivia: New VPs.
@@ -70,6 +73,7 @@
 
 **Fixes**
 * Decisions: Updated targeted decisions to greatly improve performance!
+* Argentina: Fixed the country lacking its navy
 * Belgian Congo: Fixed white background on one of the national spirits.
 * Bulgaria: Fixed losing its puppet status when joining the Axis.
 * Botswana: fixed faceless leader.
@@ -89,5 +93,6 @@
 * UK: Fixed a civil war bug involving Cocos and Christmas Islands.
 * UK: Fixed broken focus tree icons.
 * UK: Updated focus tree with various vanilla bug fixes and sanity checks.
+* USA: Fixed an admiral having the land career officer trait rather than the naval one
 * Many other minor fixes not mentioned.
 * Fixed a vanilla bug that allowed to prevent the Spanish Civil War
