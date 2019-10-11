@@ -11,5 +11,5 @@
 
 **Fixes**
 * Argentina: Fixed the Navy starting with barley any equipment.
-* China: Fixed several events lacking text. 
+* China: Fixed several events lacking localisation. 
 * China: Removed an event that was crashing the game.
