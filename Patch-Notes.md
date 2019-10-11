@@ -1,4 +1,4 @@
-# November Patch
+# 'TBD' November 2019 Patch
 
 **Additions**
 
@@ -7,3 +7,4 @@
 **AI**
 
 **Fixes**
+* Argentina: Fixed the Navy starting with barley any equipment.
