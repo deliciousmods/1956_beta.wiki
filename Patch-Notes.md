@@ -6,6 +6,7 @@
 * Soviet Union: Removed unfitting trait for Kliment Voroshilov.
 
 **Fixes**
+* Governments In Exile: Fixed Neutral governments causing crashes.
 * Argentina: Fixed the Navy starting with barley any equipment.
 * China: Fixed several events lacking localisation. 
 * China: Removed an event that was crashing the game.
