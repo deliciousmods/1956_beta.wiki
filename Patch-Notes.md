@@ -8,13 +8,7 @@
 * Added 1 new state in Albania.
 
 **Tweaks**
-* Adjusted the focus tree layouts for:
-** Bulgaria
-** Honduras
-** Nicaragua
-** South Africa
-** Portugal
-** Indonesia
+* Adjusted the focus tree layouts for Bulgaria, Honduras, Nicaragua, South Africa, Portugal, and Indonesia.
 
 **AI**
 
