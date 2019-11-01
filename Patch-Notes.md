@@ -6,6 +6,7 @@
 **Additions**
 * New focus tree and content for Iran. Properly introduced, this time.
 * **New focus:** Saudi Arabia (Economy and Politics) by BlueFoxy
+* China's Democratic and Non-Aligned tree have been rearranged and have had their rewards redone
 * Focus Tree: Army, Air, Industrial and Naval paths for Northern Ireland by Thinking_Waffle.
 * Added 5 new states in Malaysia.
 * Added 1 new state in Albania.
@@ -16,6 +17,7 @@
 * Adjusted the focus tree layouts for Bulgaria, Honduras, Nicaragua, South Africa, Portugal, and Indonesia.
 * Changed Germany's name under non-fascist ideologies to their English counterpart.
 * Updated bookmarks.
+* PRC : If the player accepts to cooperate with the Kuomintang, Zhang Xueliang will now always accept the proposal.
 * Manchukuo's "Contact Qing Restorationists" branch now has actual national spirits and buffs
 * The focuses unlocked after taking the "Counter Coup" focus in the Soviet Tree are now part of that same tree rather than part of a separate tree
 * The advisors required to unlock the "Counter Coup" focus are now indicated in the focus prerequisites
@@ -31,6 +33,7 @@
 * Reduced the chances of puppets with the generic tree to choose a different ideology path
 * Changed the bonuses of the fascist focuses of Bhutan to make the regime change take a bit longer
 * Changed the chance that Romania pick an ideological advisor to 0 so that they won't have weird regime changes.
+* PRC : "Government Reshuffle" and "Boost the Moral" are now mutually exclusive
 
 
 **AI**
@@ -42,6 +45,9 @@
 * Fixed the Spanish civil war triggering in the 1939 start date.
 * Fixed/Re-Added the parties names for multiple countries.
 * Fixed China being able to empower the Pro-Japanese faction even if they were at war with Japan.
+* Fixed Japan able to take the "Marco Polo Bridge Incident* even if they were in a faction with China
+* Fixed Yezhov not having a portrait when he coups Stalin
+* Fixed Hungary and Austria both able to have Otto Von Habsburg as their leader at the same time
 * Fixed "End the People's Tutelage" not requiring to take "National Reform" first
 * If the player accepts to collaborate with the Kuomintang when contacting Zhang Xueliang, he will always accept
 * Fixed Manchukuo's "Strenghten The Royal Guard" focus not spawning troops
@@ -51,3 +57,5 @@
 * Fixed the Sokol movement making Czechoslovakia fascist for no understandable reasons
 * Fixed a Czech event showing the same reward twice
 * Fixed Karl Englseer having no portrait and no stats when he joins Germany after the non democratic Anschluß
+* Fixed the "Hold The Imperial Conference" focus being unavailable because UK is democratic and South Africa is non-aligned
+* The "Restart the Civil War" in the PRC's tree shouldn't bypass out of nowhere anymore
