@@ -6,8 +6,10 @@
 **Additions**
 * New focus tree and content for Iran. Properly introduced, this time.
 * **New focus:** Saudi Arabia (Economy and Politics) by BlueFoxy
+* Focus Tree: Army, Air, Industrial and Naval paths for Northern Ireland by Thinking_Waffle.
 * Added 5 new states in Malaysia.
 * Added 1 new state in Albania.
+* Added Kurdish "generals" based on soldiers who helped the Brits during WW2
 
 **Tweaks**
 * New focus icons for multiple countries
@@ -20,9 +22,20 @@
 * Rearranged the Soviet Tree's layout, namely the communist foreign policy is between the Stalinist and Trotskyist political path to represent wich one unlocks what path
 * "Anti-Fascist Diplomacy" is available to both Stalin and Trotsky while "Anti-Capitalist Diplomacy" is now only available to Stalin, and "Workers of the World Unites" can also unlock the focus "Claims on Poland"
 * Changed Iceland's fascist flag and fixed the colors for the flags of all ideologies
-* 
+* Italy now has concessions over the Albanian resources
+* Changed the variants of land and air equipment. Most significant change: upgrading reliability increase the cost of the weapons.
+* Having Germany and Austria as separate puppets won't result in a referendum for the Anschluß.
+* Changed the states controlled by both sides in case of an anti-fascist civil war in Germany
+* Changed a croat focus granting a military factory to an offmap one if they control no states to avoid granting no rewards.
+* Improved the quality of Free French generals granted later during the war to make them useful
+* Reduced the chances of puppets with the generic tree to choose a different ideology path
+* Changed the bonuses of the fascist focuses of Bhutan to make the regime change take a bit longer
+* Changed the chance that Romania pick an ideological advisor to 0 so that they won't have weird regime changes.
+
 
 **AI**
+* Made the AI pick a doctrine specific advisor only after they researched the first level of that doctrine, they will no longer recruit theorists of the wrong doctrine.
+* Britain will not do the Mcdonald proposal if they are at war with Ireland of if Eire doesn't exist, avoiding the famous "reverse Ireland" bug.
 
 **Fixes**
 * Fixed France's technology boost.
@@ -33,3 +46,8 @@
 * If the player accepts to collaborate with the Kuomintang when contacting Zhang Xueliang, he will always accept
 * Fixed Manchukuo's "Strenghten The Royal Guard" focus not spawning troops
 * Other minor fixes not mentioned.
+* Fixed a bug where mechanized would gain hardness through variants rather than armor, leading to units with over 100% hardness.
+* Fixed missing text for a tech category
+* Fixed the Sokol movement making Czechoslovakia fascist for no understandable reasons
+* Fixed a Czech event showing the same reward twice
+* Fixed Karl Englseer having no portrait and no stats when he joins Germany after the non democratic Anschluß
