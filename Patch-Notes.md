@@ -11,6 +11,7 @@
 * Added 5 new states in Malaysia.
 * Added 1 new state in Albania.
 * Added Kurdish "generals" based on soldiers who helped the Brits during WW2
+* Added Steel manufacturers mostly for majors boosting steel mill construction and naval armor/guns (the naval bonus only works wiht MtG)
 
 **Tweaks**
 * New focus icons for multiple countries
@@ -33,12 +34,15 @@
 * Reduced the chances of puppets with the generic tree to choose a different ideology path
 * Changed the bonuses of the fascist focuses of Bhutan to make the regime change take a bit longer
 * Changed the chance that Romania pick an ideological advisor to 0 so that they won't have weird regime changes.
-* PRC : "Government Reshuffle" and "Boost the Moral" are now mutually exclusive
-
+* PRC : "Government Reshuffle" and "Boost the Morale" are now mutually exclusive
 
 **AI**
 * Made the AI pick a doctrine specific advisor only after they researched the first level of that doctrine, they will no longer recruit theorists of the wrong doctrine.
 * Britain will not do the Mcdonald proposal if they are at war with Ireland of if Eire doesn't exist, avoiding the famous "reverse Ireland" bug.
+* SOV : should build more tanks and planes, modernize infantry equipment earlier
+* USA : should be more reactive against Japan and produce more ships (MTG owners), modernize its tanks and planes more
+* ENG : should modernize its tanks and planes more
+* JAP : should modernize its naval bombers and fighters more
 
 **Fixes**
 * Fixed France's technology boost.
@@ -59,3 +63,4 @@
 * Fixed Karl Englseer having no portrait and no stats when he joins Germany after the non democratic Anschluß
 * Fixed the "Hold The Imperial Conference" focus being unavailable because UK is democratic and South Africa is non-aligned
 * The "Restart the Civil War" in the PRC's tree shouldn't bypass out of nowhere anymore
+* Fixed a bug with MTG where the USA would focus on convoys, not knowing what ship to build
