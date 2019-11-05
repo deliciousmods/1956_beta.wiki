@@ -5,21 +5,20 @@
 
 **Additions**
 * New focus tree and content for Iran. Properly introduced, this time.
-* **New focus:** Saudi Arabia (Economy and Politics) by BlueFoxy
-* China's Democratic and Non-Aligned tree have been rearranged and have had their rewards redone
-* Focus Tree: Army, Air, Industrial and Naval paths for Northern Ireland by Thinking_Waffle.
+* New focus tree paths (Economy and Politics) for Saudi Arabia by BlueFoxy.
+* New focus tree paths (Army, Air, Industrial and Naval) for Northern Ireland by Thinking_Waffle.
+* China's Democratic and Non-Aligned tree have been rearranged and have had their rewards redone.
 * Added 5 new states in Malaysia.
 * Added 1 new state in Albania.
-* Added Kurdish "generals" based on soldiers who helped the Brits during WW2
-* Added Steel manufacturers mostly for majors boosting steel mill construction and naval armor/guns (the naval bonus only works wiht MtG)
+* Added Kurdish "generals" based on soldiers who helped the Brits during World War II.
+* Added Steel manufacturers mostly for majors boosting steel mill construction and naval armor/guns (the naval bonus only works with MtG).
 
 **Tweaks**
-* New focus icons for multiple countries
+* New focus icons for multiple countries.
 * Adjusted the focus tree layouts for Bulgaria, Honduras, Nicaragua, South Africa, Portugal, and Indonesia.
 * Changed Germany's name under non-fascist ideologies to their English counterpart.
-* Updated bookmarks.
-* PRC : If the player accepts to cooperate with the Kuomintang, Zhang Xueliang will now always accept the proposal.
-* Manchukuo's "Contact Qing Restorationists" branch now has actual national spirits and buffs
+* Updated PRC: If the player accepts to cooperate with the Kuomintang, Zhang Xueliang will now always accept the proposal.
+* Manchukuo's "Contact Qing Restorationists" branch now has actual national spirits and buffs.
 * The focuses unlocked after taking the "Counter Coup" focus in the Soviet Tree are now part of that same tree rather than part of a separate tree
 * The advisors required to unlock the "Counter Coup" focus are now indicated in the focus prerequisites
 * Rearranged the Soviet Tree's layout, namely the communist foreign policy is between the Stalinist and Trotskyist political path to represent wich one unlocks what path
@@ -35,6 +34,7 @@
 * Changed the bonuses of the fascist focuses of Bhutan to make the regime change take a bit longer
 * Changed the chance that Romania pick an ideological advisor to 0 so that they won't have weird regime changes.
 * PRC : "Government Reshuffle" and "Boost the Morale" are now mutually exclusive
+* Updated bookmarks.
 
 **AI**
 * Made the AI pick a doctrine specific advisor only after they researched the first level of that doctrine, they will no longer recruit theorists of the wrong doctrine.
