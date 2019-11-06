@@ -12,9 +12,12 @@
 * Added 1 new state in Albania.
 * Added Kurdish "generals" based on soldiers who helped the Brits during World War II.
 * Added Steel manufacturers mostly for majors boosting steel mill construction and naval armor/guns (the naval bonus only works with MtG).
+* A few loading screen quotes added. 
 
 **Tweaks**
 * New focus icons for multiple countries.
+* Generic Tree Adjusted. Overall buff to the tree 
+* Number of National Characters has been adjusted. Gender category no long deals with consumer good stat, but instead factory output %. 
 * Adjusted the focus tree layouts for Bulgaria, Honduras, Nicaragua, South Africa, Portugal, and Indonesia.
 * Changed Germany's name under non-fascist ideologies to their English counterpart.
 * Updated PRC: If the player accepts to cooperate with the Kuomintang, Zhang Xueliang will now always accept the proposal.
@@ -35,11 +38,14 @@
 * Changed the chance that Romania pick an ideological advisor to 0 so that they won't have weird regime changes.
 * PRC : "Government Reshuffle" and "Boost the Morale" are now mutually exclusive
 * Updated bookmarks.
+* AFG: Graveyard of Empires start date idea heavily nerfed. 
 
 **AI**
 * Made the AI pick a doctrine specific advisor only after they researched the first level of that doctrine, they will no longer recruit theorists of the wrong doctrine.
 * Britain will not do the Mcdonald proposal if they are at war with Ireland of if Eire doesn't exist, avoiding the famous "reverse Ireland" bug.
+* SIA : should be more inclined to join Japan's faction and not Germanies when Fascist  
 * SOV : should build more tanks and planes, modernize infantry equipment earlier
+* SOV : should be less likely to go to war with allies and or Japan when they are at war with a commie country that doesn't border the Soviet Union and is a ai. Preventing WW3 from happening less often while WW2 is still happening. 
 * USA : should be more reactive against Japan and produce more ships (MTG owners), modernize its tanks and planes more
 * ENG : should modernize its tanks and planes more
 * JAP : should modernize its naval bombers and fighters more
