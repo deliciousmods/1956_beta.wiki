@@ -17,7 +17,7 @@
 **Tweaks**
 * New focus icons for multiple countries.
 * Generic Tree Adjusted. Overall buff to the tree 
-* Number of National Characters has been adjusted. Gender category no long deals with consumer good stat, but instead factory output %. 
+* Number of National Characters have been adjusted. Gender category no long deals with consumer good stat, but instead factory output %. 
 * Adjusted the focus tree layouts for Bulgaria, Honduras, Nicaragua, South Africa, Portugal, and Indonesia.
 * Changed Germany's name under non-fascist ideologies to their English counterpart.
 * Updated PRC: If the player accepts to cooperate with the Kuomintang, Zhang Xueliang will now always accept the proposal.
