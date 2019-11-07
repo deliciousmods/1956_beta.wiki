@@ -70,3 +70,4 @@
 * Fixed the "Hold The Imperial Conference" focus being unavailable because UK is democratic and South Africa is non-aligned
 * The "Restart the Civil War" in the PRC's tree shouldn't bypass out of nowhere anymore
 * Fixed a bug with MTG where the USA would focus on convoys, not knowing what ship to build
+* Fixed a bug where if Hungary goes down the Rome Protocols path in its focus tree and invites Austria, Austria leaves due to its national spirit "Austrian Neutrality"
