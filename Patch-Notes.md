@@ -83,6 +83,7 @@
 * Chinese Warlords: Fixed a "technological cooperation" doing nothing without TfV or DoD dlcs
 * Manchukuo: Fixed "Strengthen The Royal Guard" focus not spawning troops.
 * PRC: Fixed the "Restart the Civil War" focus bypassing out of nowhere.
+* Saudi Arabia: Added adjective if they are neutral that was missing in the base game.
 * Soviet: Fixed Yezhov not having a portrait when he coups Stalin.
 * Spain: Fixed the Spanish Civil War triggering in the 1939 start date.
 * Tibet: Made the focus to make the Regent abdicate bypassed if the regent is no more in power
