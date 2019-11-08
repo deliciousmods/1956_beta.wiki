@@ -6,7 +6,7 @@
 
 **Additions**
 * Focus Tree: Iran (Properly introduced, this time.)
-* Focus Tree: Saudi Arabia (Economy and Politics paths) by BlueFoxy.
+* Focus Tree: Saudi Arabia (Economy and Political paths) by BlueFoxy.
 * Focus Tree: Northern Ireland (Army, Air, Industrial and Naval paths) by Thinking_Waffle.
 * Focus Tree: China (Democratic and Non-Aligned paths have been rearranged) and have had their rewards redone.
 * Map: Added 1 new state in Albania.
