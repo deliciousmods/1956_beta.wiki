@@ -16,6 +16,7 @@
 * Art: New focus icons for multiple countries.
 * Misc: More loading screen quotes added.
 * Decisions: Naval combat reports now boost some MtG naval techs
+* Japan: the democratic civil war will now oppose the civilian government and the army lead by Tojo rather than Hirohito. The Balance will also tip in favor in the army for the Rebels.
 
 **Tweaks**
 * General: Adjusted generic tree. Overall buffed.
@@ -34,7 +35,8 @@
 * Iceland: Changed fascist flag and fixed the colors for the flags of all ideologies.
 * Italy: Now has concessions over the Albanian resources.
 * Japan: Added summer or winter clothing boost depending on which Strike Doctrines you choose.
-* Japan: Added a small opinion boost regarding the USSR due to the North Sakhalin oil deliveries
+* Japan: the army expansion focus now allow you to fill your high command more easily rather than unlocking a not very interesting advisor.
+* Japan: Added a small opinion boost regarding the USSR due to the North Sakhalin oil deliveries.
 * Manchukuo: The "Contact Qing Restorationists" branch now has actual national spirits and buffs.
 * Norway: reorganized the historical focus order.
 * PRC: If the player accepts to cooperate with the Kuomintang, Zhang Xueliang will now always accept the proposal.
@@ -55,7 +57,7 @@
 * Portugal: asking and getting Ceylon won't give you a core on it.
 * Romania: Changed the chance that Romania pick an ideological advisor to 0 so that they won't have weird regime changes.
 * Siam: Should be more inclined to join Japan's faction and not Germany's faction when Fascist.
-* Soviet: Should build more tanks and planes, modernise infantry equipment earlier.
+* Soviet: Should build more tanks and planes, modernise infantry equipment earlier and not research paratroopers that it can't use anyway.
 * Soviet: Should be less likely to go to war with Allies and or Japan when they are at war with a communist country that doesn't border the Soviets and is an AI. Preventing WWIII from happening less often while WWII is still going on.
 * UK: Will no longer do the McDonald proposal if they are at war with Ireland of if Eire doesn't exist, avoiding the famous "reverse Ireland" bug.
 * UK: Should modernise its tanks and planes more.
@@ -76,7 +78,6 @@
 * Germany: Fixed Karl Englseer having no portrait and no stats when he joins Germany after the non-democratic Anschluss.
 * Hungary: Fixed a bug where if Hungary goes down the Rome Protocols path in its focus tree and invites Austria, Austria leaves due to its national spirit "Austrian Neutrality".
 * Japan: Fixed being able to take the "Marco Polo Bridge Incident" even if they were in a faction with China.
-* Japan: Fixed the democratic civil war being between the government and the army lead by Tojo
 * Japan: Fixed both sides of some civil wars having the same flags
 * Japan: Fixed the research exchange focus doing nothing for people without TfV or DoD dlcs
 * Chinese Warlords: Fixed a "technological cooperation" doing nothing without TfV or DoD dlcs
