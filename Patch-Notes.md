@@ -13,7 +13,7 @@
 * General: Added Steel manufacturers mostly for majors boosting steel mill construction and naval armor/guns (the naval bonus only works with Man the Guns.)
 * General: Added Kurdish "generals" based on soldiers who helped the Brits during World War II.
 * Art: New focus icons for multiple countries.
-* Misc: Loading screen quotes added.
+* Misc: More loading screen quotes added.
 
 **Tweaks**
 * General: Adjusted generic tree. Overall buffed.
@@ -32,17 +32,17 @@
 * Soviet: Rearranged the tree's layout, namely the communist foreign policy is between the Stalinist and Trotskyist political path to represent which one unlocks what path.
 * Soviet: The "Anti-Fascist Diplomacy" is available to both Stalin and Trotsky while "Anti-Capitalist Diplomacy" is now only available to Stalin, and "Workers of the World Unites" can also unlock the focus "Claims on Poland".
 * Changed the variants of land and air equipment. Most significant change: upgrading reliability increase the cost of the weapons.
-* Having Germany and Austria as separate puppets won't result in a referendum for the Anschluß.
-* Changed the states controlled by both sides in case of an anti-fascist civil war in Germany.
-* Changed a croat focus granting a military factory to an offmap one if they control no states to avoid granting no rewards.
-* Improved the quality of Free French generals granted later during the war to make them useful.
-* Reduced the chances of puppets with the generic tree to choose a different ideology path.
-* Changed the bonuses of the fascist focuses of Bhutan to make the regime change take a bit longer.
-* Changed the chance that Romania pick an ideological advisor to 0 so that they won't have weird regime changes.
+* Austria + Germany: Having both countries has separate puppets won't result in a referendum for the Anschluss.
+* Germany: Changed the states controlled by both sides in case of an anti-fascist civil war.
+* Croatia: Changed a focus granting a military factory to an offmap one if they control no states to avoid granting no rewards.
+* Free France: Improved the quality of generals granted later during the war to make them useful.
+* Bhutan: Changed the bonuses of the fascist focuses of Bhutan to make the regime change take a bit longer.
+* Romania: Changed the chance that Romania pick an ideological advisor to 0 so that they won't have weird regime changes.
 * Misc: Updated bookmarks.
 
 **AI**
 * General: Made the AI pick a doctrine specific advisor only after they researched the first level of that doctrine, they will no longer recruit theorists of the wrong doctrine.
+* General: Reduced the chances of puppets with the generic tree to choose a different ideology path.
 * Japan: Should modernise its' naval bombers and fighters more.
 * Siam: Should be more inclined to join Japan's faction and not Germany's faction when Fascist.
 * Soviet: Should build more tanks and planes, modernise infantry equipment earlier.
