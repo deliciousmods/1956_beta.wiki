@@ -1,4 +1,5 @@
 # 'Tehran' November 2019 Patch
+!!! Title is a reference to the Tehran Conference which took place in **November** 1943 and our new Iran content in this patch. !!!
 
 **500K Milestone**
 * Removed Milestone Cake and loot box decisions.
