@@ -4,70 +4,70 @@
 * Removed Milestone Cake and loot box decisions.
 
 **Additions**
-* New focus tree and content for Iran. Properly introduced, this time.
-* New focus tree paths (Economy and Politics) for Saudi Arabia by BlueFoxy.
-* New focus tree paths (Army, Air, Industrial and Naval) for Northern Ireland by Thinking_Waffle.
-* China's Democratic and Non-Aligned tree have been rearranged and have had their rewards redone.
-* Added 5 new states in Malaysia.
-* Added 1 new state in Albania.
-* Added Kurdish "generals" based on soldiers who helped the Brits during World War II.
-* Added Steel manufacturers mostly for majors boosting steel mill construction and naval armor/guns (the naval bonus only works with MtG).
-* A few loading screen quotes added. 
+* Focus Tree: Iran (Properly introduced, this time.)
+* Focus Tree: Saudi Arabia (Economy and Politics paths) by BlueFoxy.
+* Focus Tree: Northern Ireland (Army, Air, Industrial and Naval paths) by Thinking_Waffle.
+* Focus Tree: China (Democratic and Non-Aligned paths have been rearranged) and have had their rewards redone.
+* Map: Added 1 new state in Albania.
+* Map: Added 5 new states in Malaysia.
+* General: Added Steel manufacturers mostly for majors boosting steel mill construction and naval armor/guns (the naval bonus only works with Man the Guns.)
+* General: Added Kurdish "generals" based on soldiers who helped the Brits during World War II.
+* Art: New focus icons for multiple countries.
+* Misc: Loading screen quotes added.
 
 **Tweaks**
-* New focus icons for multiple countries.
-* Generic Tree Adjusted. Overall buff to the tree 
-* Number of National Characters have been adjusted. Gender category no long deals with consumer good stat, but instead factory output %. 
-* Adjusted the focus tree layouts for Bulgaria, Honduras, Nicaragua, South Africa, Portugal, and Indonesia.
-* Changed Germany's name under non-fascist ideologies to their English counterpart.
-* Updated PRC: If the player accepts to cooperate with the Kuomintang, Zhang Xueliang will now always accept the proposal.
-* Manchukuo's "Contact Qing Restorationists" branch now has actual national spirits and buffs.
-* The focuses unlocked after taking the "Counter Coup" focus in the Soviet Tree are now part of that same tree rather than part of a separate tree
-* The advisors required to unlock the "Counter Coup" focus are now indicated in the focus prerequisites
-* Rearranged the Soviet Tree's layout, namely the communist foreign policy is between the Stalinist and Trotskyist political path to represent wich one unlocks what path
-* "Anti-Fascist Diplomacy" is available to both Stalin and Trotsky while "Anti-Capitalist Diplomacy" is now only available to Stalin, and "Workers of the World Unites" can also unlock the focus "Claims on Poland"
-* Changed Iceland's fascist flag and fixed the colors for the flags of all ideologies
-* Italy now has concessions over the Albanian resources
+* General: Adjusted generic tree. Overall buffed.
+* General: Adjusted the focus tree layouts for Bulgaria, Honduras, Indonesia, Nicaragua, Portugal and South Africa.
+* General: Number of National Characters have been adjusted. Gender category no longer deals with consumer good stat, but instead factory output %.
+* Afghanistan: Nerfed Graveyard of Empires idea.
+* Germany: Changed Germany's name under non-fascist ideologies to their English counterpart.
+* Iceland: Changed fascist flag and fixed the colors for the flags of all ideologies.
+* Italy: Now has concessions over the Albanian resources.
+* Manchukuo: The "Contact Qing Restorationists" branch now has actual national spirits and buffs.
+* PRC: If the player accepts to cooperate with the Kuomintang, Zhang Xueliang will now always accept the proposal.
+* PRC: "Government Reshuffle" and "Boost the Morale" are now mutually exclusive.
+* PRC: If the player accepts to collaborate with the Kuomintang when contacting Zhang Xueliang, he will always accept.
+* Soviet: The focuses unlocked after taking the "Counter Coup" focus in the Soviet Tree are now part of that same tree rather than part of a separate tree.
+* Soviet: The advisors required to unlock the "Counter Coup" focus are now indicated in the focus prerequisites.
+* Soviet: Rearranged the tree's layout, namely the communist foreign policy is between the Stalinist and Trotskyist political path to represent which one unlocks what path.
+* Soviet: The "Anti-Fascist Diplomacy" is available to both Stalin and Trotsky while "Anti-Capitalist Diplomacy" is now only available to Stalin, and "Workers of the World Unites" can also unlock the focus "Claims on Poland".
 * Changed the variants of land and air equipment. Most significant change: upgrading reliability increase the cost of the weapons.
 * Having Germany and Austria as separate puppets won't result in a referendum for the Anschluß.
-* Changed the states controlled by both sides in case of an anti-fascist civil war in Germany
+* Changed the states controlled by both sides in case of an anti-fascist civil war in Germany.
 * Changed a croat focus granting a military factory to an offmap one if they control no states to avoid granting no rewards.
-* Improved the quality of Free French generals granted later during the war to make them useful
-* Reduced the chances of puppets with the generic tree to choose a different ideology path
-* Changed the bonuses of the fascist focuses of Bhutan to make the regime change take a bit longer
+* Improved the quality of Free French generals granted later during the war to make them useful.
+* Reduced the chances of puppets with the generic tree to choose a different ideology path.
+* Changed the bonuses of the fascist focuses of Bhutan to make the regime change take a bit longer.
 * Changed the chance that Romania pick an ideological advisor to 0 so that they won't have weird regime changes.
-* PRC : "Government Reshuffle" and "Boost the Morale" are now mutually exclusive
-* Updated bookmarks.
-* AFG: Graveyard of Empires start date idea heavily nerfed. 
+* Misc: Updated bookmarks.
 
 **AI**
-* Made the AI pick a doctrine specific advisor only after they researched the first level of that doctrine, they will no longer recruit theorists of the wrong doctrine.
-* Britain will not do the Mcdonald proposal if they are at war with Ireland of if Eire doesn't exist, avoiding the famous "reverse Ireland" bug.
-* SIA : should be more inclined to join Japan's faction and not Germanies when Fascist  
-* SOV : should build more tanks and planes, modernize infantry equipment earlier
-* SOV : should be less likely to go to war with allies and or Japan when they are at war with a commie country that doesn't border the Soviet Union and is a ai. Preventing WW3 from happening less often while WW2 is still happening. 
-* USA : should be more reactive against Japan and produce more ships (MTG owners), modernize its tanks and planes more
-* ENG : should modernize its tanks and planes more
-* JAP : should modernize its naval bombers and fighters more
+* General: Made the AI pick a doctrine specific advisor only after they researched the first level of that doctrine, they will no longer recruit theorists of the wrong doctrine.
+* Japan: Should modernise its' naval bombers and fighters more.
+* Siam: Should be more inclined to join Japan's faction and not Germany's faction when Fascist.
+* Soviet: Should build more tanks and planes, modernise infantry equipment earlier.
+* Soviet: Should be less likely to go to war with Allies and or Japan when they are at war with a communist country that doesn't border the Soviets and is an AI. Preventing WWIII from happening less often while WWII is still going on.
+* UK: Will no longer do the McDonald proposal if they are at war with Ireland of if Eire doesn't exist, avoiding the famous "reverse Ireland" bug.
+* UK: Should modernise its' tanks and planes more.
+* USA: Should be more reactive against Japan and produce more ships (Man the Guns only), modernise its' tanks and planes more.
+* USA: Fixed a Man the Guns bug where the AI would focus on convoys, not knowing what ships to build.
 
 **Fixes**
-* Fixed France's technology boost.
-* Fixed the Spanish civil war triggering in the 1939 start date.
-* Fixed/Re-Added the parties names for multiple countries.
-* Fixed China being able to empower the Pro-Japanese faction even if they were at war with Japan.
-* Fixed Japan able to take the "Marco Polo Bridge Incident* even if they were in a faction with China
-* Fixed Yezhov not having a portrait when he coups Stalin
-* Fixed Hungary and Austria both able to have Otto Von Habsburg as their leader at the same time
-* Fixed "End the People's Tutelage" not requiring to take "National Reform" first
-* If the player accepts to collaborate with the Kuomintang when contacting Zhang Xueliang, he will always accept
-* Fixed Manchukuo's "Strenghten The Royal Guard" focus not spawning troops
-* Other minor fixes not mentioned.
-* Fixed a bug where mechanized would gain hardness through variants rather than armor, leading to units with over 100% hardness.
-* Fixed missing text for a tech category
-* Fixed the Sokol movement making Czechoslovakia fascist for no understandable reasons
-* Fixed a Czech event showing the same reward twice
-* Fixed Karl Englseer having no portrait and no stats when he joins Germany after the non democratic Anschluß
-* Fixed the "Hold The Imperial Conference" focus being unavailable because UK is democratic and South Africa is non-aligned
-* The "Restart the Civil War" in the PRC's tree shouldn't bypass out of nowhere anymore
-* Fixed a bug with MTG where the USA would focus on convoys, not knowing what ship to build
-* Fixed a bug where if Hungary goes down the Rome Protocols path in its focus tree and invites Austria, Austria leaves due to its national spirit "Austrian Neutrality"
+* General: Fixed/re-added party names for multiple countries.
+* Techs: Fixed a bug where mechanized would gain hardness through variants rather than armour, leading to units with over 100% hardness.
+* Techs: Fixed missing text for a tech category.
+* China: Fixed "End the People's Tutelage" not requiring to take the "National Reform" focus first.
+* China: Fixed being able to empower the Pro-Japanese faction even if they were at war with Japan.
+* Czech: Fixed Sokol Movement making the country fascist.
+* Czech: Fixed an event showing the same reward twice.
+* France: Fixed technology boost.
+* Germany: Fixed Karl Englseer having no portrait and no stats when he joins Germany after the non-democratic Anschluss.
+* Hungary: Fixed a bug where if Hungary goes down the Rome Protocols path in its focus tree and invites Austria, Austria leaves due to its national spirit "Austrian Neutrality".
+* Japan: Fixed being able to take the "Marco Polo Bridge Incident" even if they were in a faction with China.
+* Manchukuo: Fixed "Strengthen The Royal Guard" focus not spawning troops.
+* PRC: Fixed the "Restart the Civil War" focus bypassing out of nowhere.
+* Soviet: Fixed Yezhov not having a portrait when he coups Stalin.
+* Spain: Fixed the Spanish Civil War triggering in the 1939 start date.
+* UK: Fixed "Hold The Imperial Conference" focus being unavailable because UK is democratic and South America is non-aligned.
+* Austria + Hungary: Fixed both countries being able to have Otto Von Habsburg as their leader at the same time.
+* Misc: Other minor fixes not mentioned.
