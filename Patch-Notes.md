@@ -24,15 +24,19 @@
 * Equipment: Changed the variants of land and air equipment. Most significant change: upgrading reliability increase the cost of the weapons.
 * Afghanistan: Nerfed Graveyard of Empires idea.
 * Bhutan: Changed the bonuses of the fascist focuses of Bhutan to make the regime change take a bit longer.
+* Bulgaria: added a tiny bit of steel
 * Canada: Added winter clothing boost to one focus.
 * Croatia: Changed a focus granting a military factory to an offmap one if they control no states to avoid granting no rewards.
+* Danzig: the fascist leader now really loves Germany.
 * Free France: Improved the quality of generals granted later during the war to make them useful.
 * Germany: Changed Germany's name under non-fascist ideologies to their English counterpart.
 * Germany: Changed the states controlled by both sides in case of an anti-fascist civil war.
 * Iceland: Changed fascist flag and fixed the colors for the flags of all ideologies.
 * Italy: Now has concessions over the Albanian resources.
 * Japan: Added summer or winter clothing boost depending on which Strike Doctrines you choose.
+* Japan: Added a small opinion boost regarding the USSR due to the North Sakhalin oil deliveries
 * Manchukuo: The "Contact Qing Restorationists" branch now has actual national spirits and buffs.
+* Norway: reorganized the historical focus order.
 * PRC: If the player accepts to cooperate with the Kuomintang, Zhang Xueliang will now always accept the proposal.
 * PRC: "Government Reshuffle" and "Boost the Morale" are now mutually exclusive.
 * Soviet: The focuses unlocked after taking the "Counter Coup" focus in the Soviet Tree are now part of that same tree rather than part of a separate tree.
@@ -41,12 +45,14 @@
 * Soviet: The "Anti-Fascist Diplomacy" is available to both Stalin and Trotsky while "Anti-Capitalist Diplomacy" is now only available to Stalin, and "Workers of the World Unites" can also unlock the focus "Claims on Poland".
 * Austria + Germany: Having both countries has separate puppets won't result in a referendum for the Anschluss.
 * Misc: Updated bookmarks.
+* Misc: Increased the base aluminium production of Aluminium mills from 2 to 4
 
 **AI**
 * General: Made the AI pick a doctrine specific advisor only after they researched the first level of that doctrine, they will no longer recruit theorists of the wrong doctrine.
 * General: Reduced the chances of puppets with the generic tree to choose a different ideology path.
 * Japan: Should modernise its' naval bombers and fighters more.
 * PRC: If the player accepts to collaborate with the Kuomintang when contacting Zhang Xueliang, he will always accept.
+* Portugal: asking and getting Ceylon won't give you a core on it.
 * Romania: Changed the chance that Romania pick an ideological advisor to 0 so that they won't have weird regime changes.
 * Siam: Should be more inclined to join Japan's faction and not Germany's faction when Fascist.
 * Soviet: Should build more tanks and planes, modernise infantry equipment earlier.
@@ -55,6 +61,7 @@
 * UK: Should modernise its tanks and planes more.
 * USA: Should be more reactive against Japan and produce more ships (Man the Guns only), modernise its' tanks and planes more.
 * USA: Fixed a Man the Guns bug where the AI would focus on convoys, not knowing what ships to build.
+* Misc: AI should do more extraction decisions
 
 **Fixes**
 * General: Fixed/re-added party names for multiple countries.
@@ -64,14 +71,20 @@
 * China: Fixed being able to empower the Pro-Japanese faction even if they were at war with Japan.
 * Czech: Fixed Sokol Movement making the country fascist.
 * Czech: Fixed an event showing the same reward twice.
+* Estonia: Fixed faulty national spirit icons
 * France: Fixed technology boost.
 * Germany: Fixed Karl Englseer having no portrait and no stats when he joins Germany after the non-democratic Anschluss.
 * Hungary: Fixed a bug where if Hungary goes down the Rome Protocols path in its focus tree and invites Austria, Austria leaves due to its national spirit "Austrian Neutrality".
 * Japan: Fixed being able to take the "Marco Polo Bridge Incident" even if they were in a faction with China.
+* Japan: Fixed the democratic civil war being between the government and the army lead by Tojo
+* Japan: Fixed both sides of some civil wars having the same flags
+* Japan: Fixed the research exchange focus doing nothing for people without TfV or DoD dlcs
+* Chinese Warlords: Fixed a "technological cooperation" doing nothing without TfV or DoD dlcs
 * Manchukuo: Fixed "Strengthen The Royal Guard" focus not spawning troops.
 * PRC: Fixed the "Restart the Civil War" focus bypassing out of nowhere.
 * Soviet: Fixed Yezhov not having a portrait when he coups Stalin.
 * Spain: Fixed the Spanish Civil War triggering in the 1939 start date.
+* Tibet: Made the focus to make the Regent abdicate bypassed if the regent is no more in power
 * UK: Fixed "Hold The Imperial Conference" focus being unavailable because UK is democratic and South Africa is non-aligned.
 * Austria + Hungary: Fixed both countries being able to have Otto Von Habsburg as their leader at the same time.
 * Misc: Other minor fixes not mentioned.
