@@ -20,7 +20,11 @@
 * General: Adjusted the focus tree layouts for Bulgaria, Honduras, Indonesia, Nicaragua, Portugal and South Africa.
 * General: Number of National Characters have been adjusted. Gender category no longer deals with consumer good stat, but instead factory output %.
 * Afghanistan: Nerfed Graveyard of Empires idea.
+* Bhutan: Changed the bonuses of the fascist focuses of Bhutan to make the regime change take a bit longer.
+* Croatia: Changed a focus granting a military factory to an offmap one if they control no states to avoid granting no rewards.
+* Free France: Improved the quality of generals granted later during the war to make them useful.
 * Germany: Changed Germany's name under non-fascist ideologies to their English counterpart.
+* Germany: Changed the states controlled by both sides in case of an anti-fascist civil war.
 * Iceland: Changed fascist flag and fixed the colors for the flags of all ideologies.
 * Italy: Now has concessions over the Albanian resources.
 * Manchukuo: The "Contact Qing Restorationists" branch now has actual national spirits and buffs.
@@ -33,17 +37,13 @@
 * Soviet: The "Anti-Fascist Diplomacy" is available to both Stalin and Trotsky while "Anti-Capitalist Diplomacy" is now only available to Stalin, and "Workers of the World Unites" can also unlock the focus "Claims on Poland".
 * Changed the variants of land and air equipment. Most significant change: upgrading reliability increase the cost of the weapons.
 * Austria + Germany: Having both countries has separate puppets won't result in a referendum for the Anschluss.
-* Germany: Changed the states controlled by both sides in case of an anti-fascist civil war.
-* Croatia: Changed a focus granting a military factory to an offmap one if they control no states to avoid granting no rewards.
-* Free France: Improved the quality of generals granted later during the war to make them useful.
-* Bhutan: Changed the bonuses of the fascist focuses of Bhutan to make the regime change take a bit longer.
-* Romania: Changed the chance that Romania pick an ideological advisor to 0 so that they won't have weird regime changes.
 * Misc: Updated bookmarks.
 
 **AI**
 * General: Made the AI pick a doctrine specific advisor only after they researched the first level of that doctrine, they will no longer recruit theorists of the wrong doctrine.
 * General: Reduced the chances of puppets with the generic tree to choose a different ideology path.
 * Japan: Should modernise its' naval bombers and fighters more.
+* Romania: Changed the chance that Romania pick an ideological advisor to 0 so that they won't have weird regime changes.
 * Siam: Should be more inclined to join Japan's faction and not Germany's faction when Fascist.
 * Soviet: Should build more tanks and planes, modernise infantry equipment earlier.
 * Soviet: Should be less likely to go to war with Allies and or Japan when they are at war with a communist country that doesn't border the Soviets and is an AI. Preventing WWIII from happening less often while WWII is still going on.
