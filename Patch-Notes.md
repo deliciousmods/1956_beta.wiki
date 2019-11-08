@@ -71,6 +71,6 @@
 * PRC: Fixed the "Restart the Civil War" focus bypassing out of nowhere.
 * Soviet: Fixed Yezhov not having a portrait when he coups Stalin.
 * Spain: Fixed the Spanish Civil War triggering in the 1939 start date.
-* UK: Fixed "Hold The Imperial Conference" focus being unavailable because UK is democratic and South America is non-aligned.
+* UK: Fixed "Hold The Imperial Conference" focus being unavailable because UK is democratic and South Africa is non-aligned.
 * Austria + Hungary: Fixed both countries being able to have Otto Von Habsburg as their leader at the same time.
 * Misc: Other minor fixes not mentioned.
