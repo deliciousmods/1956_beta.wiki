@@ -23,12 +23,14 @@
 * Equipment: Changed the variants of land and air equipment. Most significant change: upgrading reliability increase the cost of the weapons.
 * Afghanistan: Nerfed Graveyard of Empires idea.
 * Bhutan: Changed the bonuses of the fascist focuses of Bhutan to make the regime change take a bit longer.
+* Canada: Added winter clothing boost to one focus.
 * Croatia: Changed a focus granting a military factory to an offmap one if they control no states to avoid granting no rewards.
 * Free France: Improved the quality of generals granted later during the war to make them useful.
 * Germany: Changed Germany's name under non-fascist ideologies to their English counterpart.
 * Germany: Changed the states controlled by both sides in case of an anti-fascist civil war.
 * Iceland: Changed fascist flag and fixed the colors for the flags of all ideologies.
 * Italy: Now has concessions over the Albanian resources.
+* Japan: Added summer or winter clothing boost depending on which Strike Doctrines you choose.
 * Manchukuo: The "Contact Qing Restorationists" branch now has actual national spirits and buffs.
 * PRC: If the player accepts to cooperate with the Kuomintang, Zhang Xueliang will now always accept the proposal.
 * PRC: "Government Reshuffle" and "Boost the Morale" are now mutually exclusive.
