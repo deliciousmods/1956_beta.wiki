@@ -19,6 +19,7 @@
 * General: Adjusted generic tree. Overall buffed.
 * General: Adjusted the focus tree layouts for Bulgaria, Honduras, Indonesia, Nicaragua, Portugal and South Africa.
 * General: Number of National Characters have been adjusted. Gender category no longer deals with consumer good stat, but instead factory output %.
+* Equipment: Changed the variants of land and air equipment. Most significant change: upgrading reliability increase the cost of the weapons.
 * Afghanistan: Nerfed Graveyard of Empires idea.
 * Bhutan: Changed the bonuses of the fascist focuses of Bhutan to make the regime change take a bit longer.
 * Croatia: Changed a focus granting a military factory to an offmap one if they control no states to avoid granting no rewards.
@@ -30,12 +31,10 @@
 * Manchukuo: The "Contact Qing Restorationists" branch now has actual national spirits and buffs.
 * PRC: If the player accepts to cooperate with the Kuomintang, Zhang Xueliang will now always accept the proposal.
 * PRC: "Government Reshuffle" and "Boost the Morale" are now mutually exclusive.
-* PRC: If the player accepts to collaborate with the Kuomintang when contacting Zhang Xueliang, he will always accept.
 * Soviet: The focuses unlocked after taking the "Counter Coup" focus in the Soviet Tree are now part of that same tree rather than part of a separate tree.
 * Soviet: The advisors required to unlock the "Counter Coup" focus are now indicated in the focus prerequisites.
 * Soviet: Rearranged the tree's layout, namely the communist foreign policy is between the Stalinist and Trotskyist political path to represent which one unlocks what path.
 * Soviet: The "Anti-Fascist Diplomacy" is available to both Stalin and Trotsky while "Anti-Capitalist Diplomacy" is now only available to Stalin, and "Workers of the World Unites" can also unlock the focus "Claims on Poland".
-* Changed the variants of land and air equipment. Most significant change: upgrading reliability increase the cost of the weapons.
 * Austria + Germany: Having both countries has separate puppets won't result in a referendum for the Anschluss.
 * Misc: Updated bookmarks.
 
@@ -43,6 +42,7 @@
 * General: Made the AI pick a doctrine specific advisor only after they researched the first level of that doctrine, they will no longer recruit theorists of the wrong doctrine.
 * General: Reduced the chances of puppets with the generic tree to choose a different ideology path.
 * Japan: Should modernise its' naval bombers and fighters more.
+* PRC: If the player accepts to collaborate with the Kuomintang when contacting Zhang Xueliang, he will always accept.
 * Romania: Changed the chance that Romania pick an ideological advisor to 0 so that they won't have weird regime changes.
 * Siam: Should be more inclined to join Japan's faction and not Germany's faction when Fascist.
 * Soviet: Should build more tanks and planes, modernise infantry equipment earlier.
