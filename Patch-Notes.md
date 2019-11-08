@@ -15,6 +15,7 @@
 * General: Added Kurdish "generals" based on soldiers who helped the Brits during World War II.
 * Art: New focus icons for multiple countries.
 * Misc: More loading screen quotes added.
+* Decisions: Naval combat reports now boost some MtG naval techs
 
 **Tweaks**
 * General: Adjusted generic tree. Overall buffed.
@@ -51,7 +52,7 @@
 * Soviet: Should build more tanks and planes, modernise infantry equipment earlier.
 * Soviet: Should be less likely to go to war with Allies and or Japan when they are at war with a communist country that doesn't border the Soviets and is an AI. Preventing WWIII from happening less often while WWII is still going on.
 * UK: Will no longer do the McDonald proposal if they are at war with Ireland of if Eire doesn't exist, avoiding the famous "reverse Ireland" bug.
-* UK: Should modernise its' tanks and planes more.
+* UK: Should modernise its tanks and planes more.
 * USA: Should be more reactive against Japan and produce more ships (Man the Guns only), modernise its' tanks and planes more.
 * USA: Fixed a Man the Guns bug where the AI would focus on convoys, not knowing what ships to build.
 
