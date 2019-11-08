@@ -15,30 +15,30 @@
 * General: Added Kurdish "generals" based on soldiers who helped the Brits during World War II.
 * Art: New focus icons for multiple countries.
 * Misc: More loading screen quotes added.
-* Decisions: Naval combat reports now boost some MtG naval techs
-* Japan: the democratic civil war will now oppose the civilian government and the army lead by Tojo rather than Hirohito. The Balance will also tip in favor in the army for the Rebels.
 
 **Tweaks**
 * General: Adjusted generic tree. Overall buffed.
 * General: Adjusted the focus tree layouts for Bulgaria, Honduras, Indonesia, Nicaragua, Portugal and South Africa.
 * General: Number of National Characters have been adjusted. Gender category no longer deals with consumer good stat, but instead factory output %.
 * Equipment: Changed the variants of land and air equipment. Most significant change: upgrading reliability increase the cost of the weapons.
+* Resources: Increased the base aluminium production of Aluminium mills from 2 to 4.
+* Decisions: Naval combat reports now boosts some Man the Guns naval techs.
 * Afghanistan: Nerfed Graveyard of Empires idea.
 * Bhutan: Changed the bonuses of the fascist focuses of Bhutan to make the regime change take a bit longer.
-* Bulgaria: added a tiny bit of steel
+* Bulgaria: Added a tiny bit of steel.
 * Canada: Added winter clothing boost to one focus.
 * Croatia: Changed a focus granting a military factory to an offmap one if they control no states to avoid granting no rewards.
-* Danzig: the fascist leader now really loves Germany.
+* Danzig: The fascist leader now really loves Germany.
 * Free France: Improved the quality of generals granted later during the war to make them useful.
 * Germany: Changed Germany's name under non-fascist ideologies to their English counterpart.
 * Germany: Changed the states controlled by both sides in case of an anti-fascist civil war.
 * Iceland: Changed fascist flag and fixed the colors for the flags of all ideologies.
 * Italy: Now has concessions over the Albanian resources.
 * Japan: Added summer or winter clothing boost depending on which Strike Doctrines you choose.
-* Japan: the army expansion focus now allow you to fill your high command more easily rather than unlocking a not very interesting advisor.
+* Japan: The Army Expansion focus now allow you to fill your high command more easily rather than unlocking a not very interesting advisor.
+* Japan: The democratic civil war will now oppose the civilian government and the army lead by Tojo rather than Hirohito. The Balance will also tip in favor in the army for the Rebels.
 * Japan: Added a small opinion boost regarding the USSR due to the North Sakhalin oil deliveries.
 * Manchukuo: The "Contact Qing Restorationists" branch now has actual national spirits and buffs.
-* Norway: reorganized the historical focus order.
 * PRC: If the player accepts to cooperate with the Kuomintang, Zhang Xueliang will now always accept the proposal.
 * PRC: "Government Reshuffle" and "Boost the Morale" are now mutually exclusive.
 * Soviet: The focuses unlocked after taking the "Counter Coup" focus in the Soviet Tree are now part of that same tree rather than part of a separate tree.
@@ -47,12 +47,13 @@
 * Soviet: The "Anti-Fascist Diplomacy" is available to both Stalin and Trotsky while "Anti-Capitalist Diplomacy" is now only available to Stalin, and "Workers of the World Unites" can also unlock the focus "Claims on Poland".
 * Austria + Germany: Having both countries has separate puppets won't result in a referendum for the Anschluss.
 * Misc: Updated bookmarks.
-* Misc: Increased the base aluminium production of Aluminium mills from 2 to 4
 
 **AI**
 * General: Made the AI pick a doctrine specific advisor only after they researched the first level of that doctrine, they will no longer recruit theorists of the wrong doctrine.
 * General: Reduced the chances of puppets with the generic tree to choose a different ideology path.
+* General: The AI should do more extraction decisions.
 * Japan: Should modernise its' naval bombers and fighters more.
+* Norway: Reorganized the historical focus order.
 * PRC: If the player accepts to collaborate with the Kuomintang when contacting Zhang Xueliang, he will always accept.
 * Portugal: asking and getting Ceylon won't give you a core on it.
 * Romania: Changed the chance that Romania pick an ideological advisor to 0 so that they won't have weird regime changes.
@@ -63,7 +64,6 @@
 * UK: Should modernise its tanks and planes more.
 * USA: Should be more reactive against Japan and produce more ships (Man the Guns only), modernise its' tanks and planes more.
 * USA: Fixed a Man the Guns bug where the AI would focus on convoys, not knowing what ships to build.
-* Misc: AI should do more extraction decisions
 
 **Fixes**
 * General: Fixed/re-added party names for multiple countries.
