@@ -15,8 +15,6 @@
 * Northern Ireland: Changed 1 Civilian Factory to 1 Military Factory on the Antrim Torpedo Factory focus.
 * Sweden: Added winter clothing tech bonus to the Ski Troops focus.
 
-**AI**
-
 **Fixes**
 * China: Fixed the New Life Movement pro-Japan path being unavailable if puppet of Japan.
 * Croatia: Fixed tech bonus on the Small Arms focus.
