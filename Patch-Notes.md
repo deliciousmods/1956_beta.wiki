@@ -8,6 +8,8 @@
 
 **Balance & Tweaks**
 * GFX: Updated and replaced several icons, portraits and more across the mod.
+* Armenia: Adjusted prerequisites of several focuses.
+* Congo: Adjusted layout and prerequisites of several focuses.
 * Croatia: Added winter clothing tech bonus to the Mountain Brigades focus.
 * Northern Ireland: Changed 1 Civilian Factory to 1 Military Factory on the Antrim Torpedo Factory focus.
 * Sweden: Added winter clothing tech bonus to the Ski Troops focus.
@@ -15,6 +17,8 @@
 **AI**
 
 **Fixes**
+* China: Fixed the New Life Movement pro-Japan path being unavailable if puppet of Japan.
 * Croatia: Fixed tech bonus on the Small Arms focus.
 * Croatia: Fixed several portraits and advisor pictures.
+* Ukraine: Fixed portrait for Vlodoymyr Vynnychenko.
 * Misc: Other minor fixes not noted.
