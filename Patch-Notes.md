@@ -3,10 +3,10 @@
 **Additions**
 * Compatibility for game version 1.8 Fork.
 * GFX: Added several new icons, portraits and more created by our talented artist team.
+* Decisions: Two new decisions to temporarily decrease the cost of variants.
 * Japan: Added and updated callsign names.
 * Poland: Updated content to the latest version of the Historical Poland mod.
 * Soviet Union: Added new general Vasily Gordov.
-* Decisions: 2 decisions to temporarily decrease the cost of variants
 
 **Balance & Tweaks**
 * GFX: Updated and replaced several icons, portraits and more across the mod.
