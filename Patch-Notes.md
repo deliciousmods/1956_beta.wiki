@@ -6,6 +6,7 @@
 * Japan: Added and updated callsign names.
 * Poland: Updated content to the latest version of the Historical Poland mod.
 * Soviet Union: Added new general Vasily Gordov.
+* Decisions: 2 decisions to temporarily decrease the cost of variants
 
 **Balance & Tweaks**
 * GFX: Updated and replaced several icons, portraits and more across the mod.
