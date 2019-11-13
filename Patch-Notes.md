@@ -1,6 +1,7 @@
-# December Patch
+# December Patch OR November Hotfix
 
 **Additions**
+* Compatibility for game version 1.8 Fork.
 * GFX: Added several new icons, portraits and more created by our talented artist team.
 * Japan: Added and updated callsign names.
 * Poland: Updated content to the latest version of the Historical Poland mod.
@@ -21,4 +22,4 @@
 * Croatia: Fixed tech bonus on the Small Arms focus.
 * Croatia: Fixed several portraits and advisor pictures.
 * Ukraine: Fixed portrait for Vlodoymyr Vynnychenko.
-* Misc: Other minor fixes not noted.
+* USA: Fixed some minor event issues involving ideologies.
