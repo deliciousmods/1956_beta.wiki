@@ -1,7 +1,7 @@
-# December Patch OR November Hotfix
+# December Patch
 
 **Additions**
-* Compatibility for game version 1.8 Fork.
+* Further compatibility for game version 1.8 Fork.
 * GFX: Added several new icons, portraits and more created by our talented artist team.
 * Decisions: Two new decisions to temporarily decrease the cost of variants.
 * Japan: Added and updated callsign names.
