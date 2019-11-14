@@ -4,9 +4,11 @@
 * Further compatibility for game version 1.8 Fork.
 * GFX: Added several new icons, portraits and more created by our talented artist team.
 * Decisions: Two new decisions to temporarily decrease the cost of variants.
+* Decisions: Added reformation of Belgium. Gains some penalties once reformed.
 * Japan: Added and updated callsign names.
 * Poland: Updated content to the latest version of the Historical Poland mod.
 * Soviet Union: Added new general Vasily Gordov.
+* USA: Now starts with M1 Garand Kit infantry equipment.
 
 **Balance & Tweaks**
 * GFX: Updated and replaced several icons, portraits and more across the mod.
