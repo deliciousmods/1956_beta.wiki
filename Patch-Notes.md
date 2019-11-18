@@ -6,16 +6,16 @@
 * GFX: Added several new icons, portraits and more created by our talented artist team.
 * Decisions: Two new decisions to temporarily decrease the cost of variants.
 * Decisions: Added reformation of Belgium. Gains some penalties once reformed.
+* Colombia: Removed the fake companies and added actual and historical ones.
 * Japan: Added and updated callsign names.
 * Poland: Updated content to the latest version of the Historical Poland mod.
 * Soviet Union: Added new general Vasily Gordov.
 * USA: Now starts with M1 Garand Kit infantry equipment.
-* Colombia: Tweaked the communist and fascist trees and changed the democratic one
-* Colombia: Removed the fake companies and added actual and historical ones
 
 **Balance & Tweaks**
 * GFX: Updated and replaced several icons, portraits and more across the mod.
 * Armenia: Adjusted prerequisites of several focuses.
+* Colombia: Tweaked the communist and fascist trees and changed the democratic one.
 * Congo: Adjusted layout and prerequisites of several focuses.
 * Croatia: Added winter clothing tech bonus to the Mountain Brigades focus.
 * Northern Ireland: Changed 1 Civilian Factory to 1 Military Factory on the Antrim Torpedo Factory focus.
