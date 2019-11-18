@@ -2,6 +2,7 @@
 
 **Additions**
 * Further compatibility for game version 1.8 Fork.
+* Game Rules: Readded/fixed Japan AI behavior paths.
 * GFX: Added several new icons, portraits and more created by our talented artist team.
 * Decisions: Two new decisions to temporarily decrease the cost of variants.
 * Decisions: Added reformation of Belgium. Gains some penalties once reformed.
@@ -24,5 +25,6 @@
 * China: Fixed the New Life Movement pro-Japan path being unavailable if puppet of Japan.
 * Croatia: Fixed tech bonus on the Small Arms focus.
 * Croatia: Fixed several portraits and advisor pictures.
+* Manchukuo: Fixed Restore The Empire focus not giving cores on several necessary states.
 * Ukraine: Fixed portrait for Vlodoymyr Vynnychenko.
 * USA: Fixed some minor event issues involving ideologies.
