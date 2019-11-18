@@ -9,6 +9,8 @@
 * Poland: Updated content to the latest version of the Historical Poland mod.
 * Soviet Union: Added new general Vasily Gordov.
 * USA: Now starts with M1 Garand Kit infantry equipment.
+* Colombia: Tweaked the communist and fascist trees and changed the democratic one
+* Colombia: Removed the fake companies and added actual and historical ones
 
 **Balance & Tweaks**
 * GFX: Updated and replaced several icons, portraits and more across the mod.
