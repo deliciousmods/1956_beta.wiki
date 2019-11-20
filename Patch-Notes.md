@@ -1,3 +1,5 @@
+### !!! To prevent the patch notes from being incredibly long, I've decided to only bring up the more major points now to make the notes a bit more clean and organised. If there's anything you feel like is really necessary that people NEED to know has been fixed for example, then go ahead and add it. !!!
+
 # December Patch
 
 **Additions**
@@ -7,7 +9,6 @@
 * Decisions: Added reformation of Belgium. Gains some penalties once reformed.
 * Colombia: Removed the fake companies and added actual historical ones.
 * Germany: Several new advisors for the Democratic, Communist and Monarchist paths.
-* Japan: Added and updated callsign names.
 * Poland: Updated content to the latest version of the Historical Poland mod.
 * Soviet Union: Added new general Vasily Gordov.
 * USA: Now starts with M1 Garand Kit infantry equipment.
@@ -21,21 +22,16 @@
 * Congo: Adjusted layout and prerequisites of several focuses.
 * Croatia: Added winter clothing tech bonus to the Mountain Brigades focus.
 * Northern Ireland: Changed 1 Civilian Factory to 1 Military Factory on the Antrim Torpedo Factory focus.
-* Scotland: Updated map color to match their flag.
 * Sweden: Added winter clothing tech bonus to the Ski Troops focus.
-* Finland + Spain: Updated starting popularities.
 
 **AI**
 * Game Rules: Readded/fixed Japan AI behavior paths.
 
 **Fixes**
-* China: Fixed the New Life Movement pro-Japan path being unavailable if puppet of Japan.
-* Croatia: Fixed tech bonus on the Small Arms focus.
-* Croatia: Fixed several portraits and advisor pictures.
-* Danzig: Fixed several minor issues.
-* Iraq: Fixed several demand events and the focus that changes popularities.
-* Manchukuo: Fixed Restore The Empire focus not giving cores on several necessary states.
+* China: Fixed the 'New Life Movement pro-Japan' focus path being unavailable if you were a puppet of Japan.
+* Croatia: Fixed tech bonus on the 'Small Arms' focus.
+* Iraq: Fixed several demand events and focuses that changes popularities.
+* Manchukuo: Fixed 'Restore The Empire' focus not giving cores on several necessary states.
 * Philippines: Fixed issues with the popularity focus.
-* Ukraine: Fixed portrait for Vlodoymyr Vynnychenko.
 * USA: Fixed some minor event issues involving ideologies.
 * Misc: Other minor fixes not mentioned.
