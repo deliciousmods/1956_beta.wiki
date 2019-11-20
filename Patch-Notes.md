@@ -14,14 +14,12 @@
 
 **Balance & Tweaks**
 * GFX: Updated and replaced several icons, portraits and more across the mod.
+* Techs: Added winter clothing tech bonus to focuses for Croatia and Sweden.
 * Armenia: Adjusted prerequisites of several focuses.
 * China: Small buffs for the focus tree.
 * Colombia: Tweaked the communist and fascist paths and changed the democratic one.
-* Colombia: Updated descriptions of several focuses.
 * Congo: Adjusted layout and prerequisites of several focuses.
-* Croatia: Added winter clothing tech bonus to the Mountain Brigades focus.
 * Northern Ireland: Changed 1 Civilian Factory to 1 Military Factory on the Antrim Torpedo Factory focus.
-* Sweden: Added winter clothing tech bonus to the Ski Troops focus.
 * USA: Now starts with M1 Garand Kit infantry equipment.
 
 **AI**
@@ -30,6 +28,7 @@
 **Fixes**
 * China: Fixed the 'New Life Movement pro-Japan' focus path being unavailable if you were a puppet of Japan.
 * Croatia: Fixed tech bonus on the 'Small Arms' focus.
+* Germany: Fixed Wilhelm II not deciding to show up when you picked him for the civil war.
 * Iraq: Fixed several demand events and focuses that changes popularities.
 * Manchukuo: Fixed 'Restore The Empire' focus not giving cores on several necessary states.
 * Philippines: Fixed issues with the popularity focus.
