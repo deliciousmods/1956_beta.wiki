@@ -7,6 +7,7 @@
 * GFX: Added several new icons, portraits and more created by our talented artist team.
 * Decisions: Two new decisions to temporarily decrease the cost of variants.
 * Decisions: Added reformation of Belgium. Gains some penalties once reformed.
+* General: Added several oil refining concerns for several countries.
 * Colombia: Removed fake companies and added actual historical ones.
 * Germany: Added new advisors for the Democratic, Communist and Monarchist paths.
 * Poland: Updated content to the latest version of the Historical Poland mod.
