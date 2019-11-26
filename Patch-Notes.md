@@ -25,8 +25,10 @@
 * Congo: Adjusted layout and prerequisites of several focuses.
 * Northern Ireland: Changed 1 Civilian Factory to 1 Military Factory on the Antrim Torpedo Factory focus.
 * USA: Now starts with M1 Garand Kit infantry equipment.
-Soviet: Number Adjustments to World Revolution Branch Rewards 
-National Characters: Number of Adjustment to various Characters
+* USA: Added 2 Dockyards and 1 Steel Mill. Removed 1 Civilian Factory 
+* Soviet: Number Adjustments to World Revolution Branch Rewards 
+* National Characters: Number of Adjustments to various Characters
+* Ideologies: Democratic, Non-aligned, and Communism governments given a new very small unique stat bonuses to each. 
 
 **AI**
 * Game Rules: Readded/fixed Japan AI behavior paths.
