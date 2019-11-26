@@ -4,6 +4,7 @@
 
 **Additions**
 * Further compatibility for game version 1.8/1.8.1 Fork.
+* Added Great Lakes as Naval Territory. Details here: 
 * GFX: Added several new icons, portraits and more created by our talented artist team.
 * Decisions: Two new decisions to temporarily decrease the cost of variants.
 * Decisions: Added reformation of Belgium. Gains some penalties once reformed.
@@ -24,6 +25,8 @@
 * Congo: Adjusted layout and prerequisites of several focuses.
 * Northern Ireland: Changed 1 Civilian Factory to 1 Military Factory on the Antrim Torpedo Factory focus.
 * USA: Now starts with M1 Garand Kit infantry equipment.
+Soviet: Number Adjustments to World Revolution Branch Rewards 
+National Characters: Number of Adjustment to various Characters
 
 **AI**
 * Game Rules: Readded/fixed Japan AI behavior paths.
