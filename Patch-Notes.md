@@ -1,6 +1,6 @@
-### !!! To prevent the patch notes from being incredibly long, I've decided to only bring up the more major points now to make the notes a bit more clean and organised. If there's anything you feel like is really necessary that people NEED to know has been fixed for example, then go ahead and add it. !!!
-
 # December Patch
+
+**Highlights**
 
 **Additions**
 * Further compatibility for game version 1.8/1.8.1 Fork.
