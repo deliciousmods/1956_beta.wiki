@@ -8,13 +8,24 @@
 * GFX: Added several new icons, portraits and more created by our talented artist team.
 * Decisions: Two new decisions to temporarily decrease the cost of variants.
 * Decisions: Added reformation of Belgium. Gains some penalties once reformed.
-* Decisions: More oil extraction in Hungary.
+* Decisions: More oil extraction in Romania Hungary.
+* Decisions: Added some "silly objectives" decisions for a certain path of a certain country.
 * General: Added several oil refining concerns for several countries.
 * Colombia: Removed fake companies and added actual historical ones.
 * Germany: Added new advisors for the Democratic, Communist and Monarchist paths.
 * Poland: Updated content to the latest version of the Historical Poland mod.
 * Soviet Union: Added new general Vasily Gordov.
 * Sweden: Made Scania a tank manufacturer and made them use Czech tankettes models in the early game (DoD only)
+* USA: adding manufacturer
+* Britain: adding manufacturer
+* Romania: adding manufacturers
+* Historical military advisors and a national spirit for Liberia (removed by the military academy focus)
+* 3D: African artillerist that was forgotten months ago
+* 3D: made the commonweath interwar figher be a biplane (TfV dlc only)
+* 3D: Mexico multiple engines bomber will not be represented by a biplane, interwar fighter will used said biplane (MtG dlc only)
+* Belgium: AI teached to build tank destroyers and Jagers
+* Finland: AI teached to build and Jagers
+* Sweden: AI teached to build and Jagers
 
 **Balance & Tweaks**
 * GFX: Updated and replaced several icons, portraits and more across the mod.
@@ -29,6 +40,7 @@
 * Soviet: Number Adjustments to World Revolution Branch Rewards 
 * National Characters: Number of Adjustments to various Characters
 * Ideologies: Democratic, Non-aligned, and Communism governments given a new very small unique stat bonuses to each. 
+* Manufacturers: boosted glider manufacturers to increase the impact of paratroopers further
 
 **AI**
 * Game Rules: Readded/fixed Japan AI behavior paths.
@@ -37,8 +49,10 @@
 * China: Fixed the 'New Life Movement pro-Japan' focus path being unavailable if you were a puppet of Japan.
 * Croatia: Fixed tech bonus on the 'Small Arms' focus.
 * Germany: Fixed Wilhelm II not deciding to show up when you picked him for the civil war.
-* Iraq: Fixed several demand events and focuses that changes popularities.
+* Iraq: Fixed several demand events and focuses that changes popularities and foreign opinion.
 * Manchukuo: Fixed 'Restore The Empire' focus not giving cores on several necessary states.
 * Philippines: Fixed issues with the popularity focus.
 * USA: Fixed some minor event issues involving ideologies.
 * Several other fixes not mentioned.
+* Russia: Fix badly written imperial focus to get Bessarabia
+* Malta: fascist name will no longer be called "10th crusade" because a war is not a state
