@@ -12,7 +12,14 @@
 * Decisions: Added some "silly objectives" decisions for a certain path of a certain country.
 * General: Added several oil refining concerns for several countries.
 * Colombia: Removed fake companies and added actual historical ones.
+* Hungary: Added some new focuses and buffed the already existing ones, particularly making the monarchist democratic and fascist routes more powerful
+* Oman: Starts as a puppet of the United Kingdom
+* British Raj: Starts with the state of Aden (southern Yemen). The United Kingdom has a decision to take control of it (Ai will take it in 1937)
 * Germany: Added new advisors for the Democratic, Communist and Monarchist paths.
+* United Kingdom: The alternate fascist tree, opened by the focus "State visit to Germany" is now part of the regular tree and thus doesn't need to load another focus tree.
+* Costa Rica: Will get an election event in 1936
+* Panama: Will get an election event in 1936
+* Austria: Added a path for monarchist Austria to attack Czechoslovakia
 * Poland: Updated content to the latest version of the Historical Poland mod.
 * Soviet Union: Added new general Vasily Gordov.
 * Sweden: Made Scania a tank manufacturer and made them use Czech tankettes models in the early game (DoD only)
@@ -26,29 +33,37 @@
 * Belgium: AI teached to build tank destroyers and Jagers
 * Finland: AI teached to build and Jagers
 * Sweden: AI teached to build and Jagers
+* Germany : Added communists, neutral and democratic advisors
 
 **Balance & Tweaks**
 * GFX: Updated and replaced several icons, portraits and more across the mod.
 * Techs: Added winter clothing tech bonus to focuses for Croatia and Sweden.
 * Armenia: Adjusted prerequisites of several focuses.
+* Albania : The "Albania's Pact of Defence" focus will now send events asking for guarantees instead of directly gettting the guarantee
+* Japan: Buffed the effects of many focuses in the communist tree
 * China: Small buffs for the focus tree.
 * Colombia: Tweaked the communist and fascist paths and changed the democratic one.
 * Congo: Adjusted layout and prerequisites of several focuses.
 * Northern Ireland: Changed 1 Civilian Factory to 1 Military Factory on the Antrim Torpedo Factory focus.
 * USA: Now starts with M1 Garand Kit infantry equipment.
+* Spain: Partially changed starting ideologies popularity
+* Finland: Partially changed starting ideologies popularity
 * USA: Added 2 Dockyards and 1 Steel Mill. Removed 1 Civilian Factory 
 * Soviet: Number Adjustments to World Revolution Branch Rewards 
 * National Characters: Number of Adjustments to various Characters
 * Ideologies: Democratic, Non-aligned, and Communism governments given a new very small unique stat bonuses to each. 
 * Manufacturers: boosted glider manufacturers to increase the impact of paratroopers further
+* South Africa: "Organize Our Party" now directly gives you Abram Fischer, the communist revolutionnary
 
 **AI**
 * Game Rules: Readded/fixed Japan AI behavior paths.
 
 **Fixes**
+* Fixed many focuses that had an ideology drift that would stay even if the country had been puppeted
 * China: Fixed the 'New Life Movement pro-Japan' focus path being unavailable if you were a puppet of Japan.
 * Croatia: Fixed tech bonus on the 'Small Arms' focus.
 * Germany: Fixed Wilhelm II not deciding to show up when you picked him for the civil war.
+* Japan: Fixed the Pacific Guardian decision about Indochina not being available because French Indochina controled the peninsula.
 * Iraq: Fixed several demand events and focuses that changes popularities and foreign opinion.
 * Manchukuo: Fixed 'Restore The Empire' focus not giving cores on several necessary states.
 * Philippines: Fixed issues with the popularity focus.
@@ -56,3 +71,4 @@
 * Several other fixes not mentioned.
 * Russia: Fix badly written imperial focus to get Bessarabia
 * Malta: fascist name will no longer be called "10th crusade" because a war is not a state
+* Vietnam : Fixed the event about winning the Independence War not triggering if you just took Cochinchina in the peace deal
