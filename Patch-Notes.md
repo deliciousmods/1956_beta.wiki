@@ -34,7 +34,8 @@
 * Finland: AI teached to build and Jagers
 * Sweden: AI teached to build and Jagers
 * Germany : Added communists, neutral and democratic advisors
-* Yugoslavia: Added communists, fascist and neutral/democratic advisors along with appropriate country leaders for each ideology, minor flavour events, communist high command and etc.
+* Yugoslavia: Added communists, fascist and neutral/democratic advisors along with appropriate country leaders for each ideology, minor flavour events, communist high command, generals and etc.
+* British Raj: Starts of with the correct country leader
 
 **Balance & Tweaks**
 * GFX: Updated and replaced several icons, portraits and more across the mod.
