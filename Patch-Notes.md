@@ -68,11 +68,11 @@
 * National Characters: Number of balance Adjustments to various Characters
 * Ideologies: Democratic, Non-aligned, Communism, and Fascist governments were given a new very small unique stat bonuses to each. 
 * Manufacturers: boosted glider manufacturers to increase the impact of paratroopers further
-* South Africa: "Organize Our Party" now directly gives you Abram Fischer, the communist revolutionnary
+* South Africa: "Organize Our Party" now directly gives you Abram Fischer, the communist revolutionary
 
 **AI**
 * Game Rules: Readded/fixed Japan AI behavior paths.
-* National Characters: Certain Tags will no be less likely to pick 'Total Equality'  
+* National Characters: Certain Countries will now be less likely to pick 'Total Equality'  
 
 **Fixes**
 * Fixed many focuses that had an ideology drift that would stay even if the country had been puppeted
