@@ -24,16 +24,17 @@
 * Soviet Union: Added new general Vasily Gordov.
 * Sweden: Made Scania a tank manufacturer and made them use Czech tankettes models in the early game (DoD only)
 * USA: adding manufacturer
+* USA: Added more victory points
 * Britain: adding manufacturer
 * Romania: adding manufacturers
 * Historical military advisors and a national spirit for Liberia (removed by the military academy focus)
 * 3D: African artillerist that was forgotten months ago
-* 3D: made the commonweath interwar figher be a biplane (TfV dlc only)
-* 3D: Mexico multiple engines bomber will not be represented by a biplane, interwar fighter will used said biplane (MtG dlc only)
-* Belgium: AI teached to build tank destroyers and Jagers
-* Finland: AI teached to build and Jagers
-* Sweden: AI teached to build and Jagers
-* Germany : Added communists, neutral and democratic advisors
+* 3D: made the commonwealth interwar figher be a biplane (TfV dlc only)
+* 3D: Mexico multiple engines bombers will not be represented by a biplane, interwar fighter will use said biplane (MtG dlc only)
+* Belgium: AI taught to build tank destroyers and Jagers
+* Finland: AI taught to build and Jagers
+* Sweden: AI taught to build and Jagers
+* Germany: Added communists, neutral and democratic advisors
 * Yugoslavia: Added communists, fascist and neutral/democratic advisors along with appropriate country leaders for each ideology, minor flavour events, communist high command, generals and etc.
 * British Raj: Starts of with the correct country leader
 
@@ -65,12 +66,12 @@
 * China: Fixed the 'New Life Movement pro-Japan' focus path being unavailable if you were a puppet of Japan.
 * Croatia: Fixed tech bonus on the 'Small Arms' focus.
 * Germany: Fixed Wilhelm II not deciding to show up when you picked him for the civil war.
-* Japan: Fixed the Pacific Guardian decision about Indochina not being available because French Indochina controled the peninsula.
-* Iraq: Fixed several demand events and focuses that changes popularities and foreign opinion.
+* Japan: Fixed the Pacific Guardian decision about Indochina not being available because French Indochina controlled the peninsula.
+* Iraq: Fixed several demand events and focuses that change popularities and foreign opinion.
 * Manchukuo: Fixed 'Restore The Empire' focus not giving cores on several necessary states.
 * Philippines: Fixed issues with the popularity focus.
 * USA: Fixed some minor event issues involving ideologies.
 * Several other fixes not mentioned.
 * Russia: Fix badly written imperial focus to get Bessarabia
-* Malta: fascist name will no longer be called "10th crusade" because a war is not a state
-* Vietnam : Fixed the event about winning the Independence War not triggering if you just took Cochinchina in the peace deal
+* Malta: fascist name will no longer be called "10th crusade" because war is not a state
+* Vietnam: Fixed the event about winning the Independence War not triggering if you just took Cochinchina in the peace deal
