@@ -2,7 +2,7 @@
 
 **Highlights**
 * Further compatibility for game version 1.8/1.8.1 Fork.
-* Great Lakes is now Naval Territory
+* Map Edit: Great Lakes is now Naval Territory
 * Oman: Starts as a puppet of the United Kingdom
 * British Raj: Starts with the state of Aden (southern Yemen). The United Kingdom has a decision to take control of it (Ai will take it in 1937)
 * Poland: Updated content to the latest version of the Historical Poland mod.
@@ -15,7 +15,7 @@
 
 **Additions**
 * Further compatibility for game version 1.8/1.8.1 Fork.
-* Added Great Lakes as Naval Territory. With Appropriate Canals
+* Map Edit: Added Great Lakes as Naval Territory. With Appropriate Canals
 * Map Edit: You can now walk from Detroit to Windsor Canada without an invisible wall stopping all who dare to cross.
 * GFX: Added several new icons, portraits and more created by our talented artist team.
 * Decisions: Two new decisions to temporarily decrease the cost of variants.
