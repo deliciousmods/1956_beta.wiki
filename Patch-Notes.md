@@ -4,7 +4,7 @@
 
 **Additions**
 * Further compatibility for game version 1.8/1.8.1 Fork.
-* Added Great Lakes as Naval Territory. Details here: 
+* Added Great Lakes as Naval Territory. With Appropriate Canals
 * GFX: Added several new icons, portraits and more created by our talented artist team.
 * Decisions: Two new decisions to temporarily decrease the cost of variants.
 * Decisions: Added reformation of Belgium. Gains some penalties once reformed.
