@@ -44,8 +44,8 @@
 * 3D: made the commonwealth interwar figher be a biplane (TfV dlc only)
 * 3D: Mexico multiple engines bombers will not be represented by a biplane, interwar fighter will use said biplane (MtG dlc only)
 * Belgium: AI taught to build tank destroyers and Jagers
-* Finland: AI taught to build and Jagers
-* Sweden: AI taught to build and Jagers
+* Finland: AI taught to build Jagers
+* Sweden: AI taught to build Jagers
 * Germany: Added communists, neutral and democratic advisors
 * Yugoslavia: Added communists, fascist and neutral/democratic advisors along with appropriate country leaders for each ideology, minor flavour events, communist high command, generals and etc.
 * British Raj: Starts of with the correct country leader
