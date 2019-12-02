@@ -72,6 +72,7 @@
 
 **AI**
 * Game Rules: Readded/fixed Japan AI behavior paths.
+* National Characters: Certain Tags will no be less likely to pick 'Total Equality'  
 
 **Fixes**
 * Fixed many focuses that had an ideology drift that would stay even if the country had been puppeted
