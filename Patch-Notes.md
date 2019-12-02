@@ -16,7 +16,7 @@
 **Additions**
 * Further compatibility for game version 1.8/1.8.1 Fork.
 * Map Edit: Added Great Lakes as Naval Territory. With Appropriate Canals
-* Map Edit: You can now walk from Detroit to Windsor Canada without an invisible wall stopping all who dare to cross.
+* Map Edit: You can now walk from Detroit USA to Windsor Canada without an invisible wall stopping all who dare to cross.
 * GFX: Added several new icons, portraits and more created by our talented artist team.
 * Decisions: Two new decisions to temporarily decrease the cost of variants.
 * Decisions: Added reformation of Belgium. Gains some penalties once reformed.
