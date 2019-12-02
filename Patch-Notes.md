@@ -10,7 +10,8 @@
 * National Characters: Number of balance adjustments to various Characters
 * Ideologies: Democratic, Non-aligned, Communism and Fascist governments were given a new very small unique stat bonuses to each. 
 * Albania: The "Albania's Pact of Defence" focus will now send events asking for guarantees instead of directly getting the guarantee
-
+* Fixed many focuses that had an ideology drift that would stay even if the country had been puppeted
+* United Kingdom: The alternate fascist tree, opened by the focus "State visit to Germany" is now part of the regular tree and thus doesn't need to load another focus tree.
 **Additions**
 * Further compatibility for game version 1.8/1.8.1 Fork.
 * Added Great Lakes as Naval Territory. With Appropriate Canals
