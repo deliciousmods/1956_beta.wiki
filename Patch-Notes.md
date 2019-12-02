@@ -1,6 +1,15 @@
 # December Patch
 
 **Highlights**
+* Further compatibility for game version 1.8/1.8.1 Fork.
+* Great Lakes is now Naval Territory
+* Oman: Starts as a puppet of the United Kingdom
+* British Raj: Starts with the state of Aden (southern Yemen). The United Kingdom has a decision to take control of it (Ai will take it in 1937)
+* Poland: Updated content to the latest version of the Historical Poland mod.
+* Germany: Added communists, neutral and democratic advisors
+* National Characters: Number of balance adjustments to various Characters
+* Ideologies: Democratic, Non-aligned, Communism and Fascist governments were given a new very small unique stat bonuses to each. 
+* Albania: The "Albania's Pact of Defence" focus will now send events asking for guarantees instead of directly getting the guarantee
 
 **Additions**
 * Further compatibility for game version 1.8/1.8.1 Fork.
@@ -53,8 +62,8 @@
 * Finland: Partially changed starting ideologies popularity
 * USA: Added 2 Dockyards and 1 Steel Mill. Removed 1 Civilian Factory 
 * Soviet: Number Adjustments to World Revolution Branch Rewards 
-* National Characters: Number of Adjustments to various Characters
-* Ideologies: Democratic, Non-aligned, and Communism governments given a new very small unique stat bonuses to each. 
+* National Characters: Number of balance Adjustments to various Characters
+* Ideologies: Democratic, Non-aligned, Communism, and Fascist governments were given a new very small unique stat bonuses to each. 
 * Manufacturers: boosted glider manufacturers to increase the impact of paratroopers further
 * South Africa: "Organize Our Party" now directly gives you Abram Fischer, the communist revolutionnary
 
@@ -71,7 +80,7 @@
 * Manchukuo: Fixed 'Restore The Empire' focus not giving cores on several necessary states.
 * Philippines: Fixed issues with the popularity focus.
 * USA: Fixed some minor event issues involving ideologies.
-* Several other fixes not mentioned.
 * Russia: Fix badly written imperial focus to get Bessarabia
 * Malta: fascist name will no longer be called "10th crusade" because war is not a state
 * Vietnam: Fixed the event about winning the Independence War not triggering if you just took Cochinchina in the peace deal
+* Several other fixes not mentioned.
