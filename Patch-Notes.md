@@ -17,6 +17,7 @@
 * Further compatibility for game version 1.8/1.8.1 Fork.
 * Map Edit: Added Great Lakes as Naval Territory. With Appropriate Canals
 * Map Edit: You can now walk from Detroit USA to Windsor Canada without an invisible wall stopping all who dare to cross.
+* Map Edit: Added the Dardanelles to fit the Australian FT, added the Ketch strait as a teaser for the Crimean FT.
 * GFX: Added several new icons, portraits and more created by our talented artist team.
 * Decisions: Two new decisions to temporarily decrease the cost of variants.
 * Decisions: Added reformation of Belgium. Gains some penalties once reformed.
@@ -24,6 +25,7 @@
 * Decisions: Added some "silly objectives" decisions for a certain path of a certain country.
 * General: Added several oil refining concerns for several countries.
 * Colombia: Removed fake companies and added actual historical ones.
+* Bosnia: Added some companies names
 * Hungary: Added some new focuses and buffed the already existing ones, particularly making the monarchist democratic and fascist routes more powerful
 * Oman: Starts as a puppet of the United Kingdom
 * British Raj: Starts with the state of Aden (southern Yemen). The United Kingdom has a decision to take control of it (Ai will take it in 1937)
