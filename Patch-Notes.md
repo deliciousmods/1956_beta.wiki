@@ -24,6 +24,7 @@
 * Decisions: More oil extraction in Romania Hungary.
 * Decisions: Added some "silly objectives" decisions for a certain path of a certain country.
 * General: Added several oil refining concerns for several countries.
+* Canada: Added a historical focus to build ships on the great lakes in Toronto (TfV only)
 * Colombia: Removed fake companies and added actual historical ones.
 * Bosnia: Added some companies names
 * Hungary: Added some new focuses and buffed the already existing ones, particularly making the monarchist democratic and fascist routes more powerful
