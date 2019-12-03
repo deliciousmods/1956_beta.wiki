@@ -78,6 +78,7 @@
 * Fixed many focuses that had an ideology drift that would stay even if the country had been puppeted
 * China: Fixed the 'New Life Movement pro-Japan' focus path being unavailable if you were a puppet of Japan.
 * Croatia: Fixed tech bonus on the 'Small Arms' focus.
+* Chile: the focus to support fascism in Argentina will now bring a bonus limited in duration.
 * Germany: Fixed Wilhelm II not deciding to show up when you picked him for the civil war.
 * Japan: Fixed the Pacific Guardian decision about Indochina not being available because French Indochina controlled the peninsula.
 * Iraq: Fixed several demand events and focuses that change popularities and foreign opinion.
