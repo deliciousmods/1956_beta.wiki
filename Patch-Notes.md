@@ -79,6 +79,7 @@
 
 **Fixes**
 * Fixed many focuses that had an ideology drift that would stay even if the country had been puppeted
+* Bulgaria: Fixed Macedonian infiltration decisions
 * China: Fixed the 'New Life Movement pro-Japan' focus path being unavailable if you were a puppet of Japan.
 * Croatia: Fixed tech bonus on the 'Small Arms' focus.
 * Chile: the focus to support fascism in Argentina will now bring a bonus limited in duration.
