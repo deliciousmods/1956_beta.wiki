@@ -1,14 +1,14 @@
 # December Patch
 
-**Highlights**
+**Patch Highlights**
 * Further compatibility for game version 1.8/1.8.1 Fork.
-* Map Edit: Great Lakes is now Naval Territory
-* Oman: Starts as a puppet of the United Kingdom
-* British Raj: Starts with the state of Aden (southern Yemen). The United Kingdom has a decision to take control of it (Ai will take it in 1937)
+* Ideologies: A majority of governments now have a new very small unique stat bonus to each.
+* Map: The Great Lakes is now naval territory, with appropriate canals.
+* National Characters: Number of balance adjustments applied.
+* British Raj: Starts with the state of Aden in Southern Yemen. The UK has a decision to take control of it. The AI will take this decision in 1937.
+* Oman: Starts as a puppet of the United Kingdom.
 * Poland: Updated content to the latest version of the Historical Poland mod.
 * Germany: Added communists, neutral and democratic advisors
-* National Characters: Number of balance adjustments to various Characters
-* Ideologies: Democratic, Non-aligned, Communism and Fascist governments were given a new very small unique stat bonuses to each. 
 * Albania: The "Albania's Pact of Defence" focus will now send events asking for guarantees instead of directly getting the guarantee
 * Fixed many focuses that had an ideology drift that would stay even if the country had been puppeted
 * United Kingdom: The alternate fascist tree, opened by the focus "State visit to Germany" is now part of the regular tree and thus doesn't need to load another focus tree.
