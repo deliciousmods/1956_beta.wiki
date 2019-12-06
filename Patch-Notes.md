@@ -44,8 +44,9 @@
 * Romania: adding manufacturers
 * Historical military advisors and a national spirit for Liberia (removed by the military academy focus)
 * 3D: African artillerist that was forgotten months ago
-* 3D: made the commonwealth interwar figher be a biplane (TfV dlc only)
-* 3D: Mexico multiple engines bombers will not be represented by a biplane, interwar fighter will use said biplane (MtG dlc only)
+* 3D: the commonwealth interwar figher is now a biplane (previously only used by India) (TfV dlc only)
+* 3D: Australia's Woomera will appear as a model for heavy fighters  (TfV dlc only)
+* 3D: Mexico multiple engines bombers will not be represented by a biplane, interwar fighter will use said biplane. More modern aircrafts will use generic models (MtG dlc only)
 * Belgium: AI taught to build tank destroyers and Jagers
 * Finland: AI taught to build Jagers
 * Sweden: AI taught to build Jagers
