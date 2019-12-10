@@ -8,6 +8,7 @@
 * Sampi: New releaseable country.
 
 **Balance & Tweaks**
+* Germany: Updated requirements for the 'Alliance with Spain' focus.
 * Nordics: Updated requirements for a few of the formable nations.
 * South Africa: Updated requirements for the 'Seize South African Airways Aircrafts' focus.
 * Spain: Buffed 'CAMPSA' and 'Compañía Española de Petróleos' manufacturers.
