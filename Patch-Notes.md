@@ -4,8 +4,8 @@
 * TBD
 
 **Additions**
-* Game Rules: New map fragmentation option to liberate the Sami Republic.
-* Sami Republic: New releaseable country.
+* Game Rules: New map fragmentation option to liberate the Sampi.
+* Sampi: New releaseable country.
 
 **Balance & Tweaks**
 * Nordics: Updated requirements for a few of the formable nations.
