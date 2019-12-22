@@ -4,6 +4,8 @@
 * TBD
 
 **Additions**
+* Focus tree: Québec
+* Focus tree: Brittany
 * Game Rules: New map fragmentation option to liberate the Sampi.
 * Game Rules: New option to disallow the national characters.
 * Sampi: New releaseable country.
@@ -12,6 +14,7 @@
 * Malaya: Added unique manufacturers names
 * Wales: Added a new manufacturer
 * Canada and Quebec: Added a new manufacturer
+* Canada and Quebec: decisions to develop the aluminium industry along the St Lawrence
 * Quebec: added advisors and changed manufacturers names
 * Quebec: added a civilian factory and a dockyard in St Lawrence
 * Raj: Added new manufacturers
@@ -31,13 +34,16 @@
 
 **Balance & Tweaks**
 * Germany: Updated requirements for the 'Alliance with Spain' focus.
+* Germany: Moved Lübeck to Schleswig-Holstein rather than Pomerania
 * Nordics: Updated requirements for a few of the formable nations.
 * South Africa: Updated requirements for the 'Seize South African Airways Aircrafts' focus.
 * Spain: Buffed 'CAMPSA' and 'Compañía Española de Petróleos' manufacturers.
 * Manufacturers: bonus given to previously ignored plane variants (such as medium naval torpedo bombers)
 
 **AI**
-
+* AI: fascist countries should try to dismantle Yugoslavia by puppeting territories rather than annexing everything (experimental)
+* AI: only one Spain should appear at the end of a peace conference
+* AI: AI should avoid freeing Catalonia, Galicia and Catalonia during peace conferences.
 **Fixes**
 * France: Fixed a bug where you wouldn't get Jean de Lattre de Tassigny as a General.
 * Malaya: Fixed portraits of some generals
