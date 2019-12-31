@@ -7,7 +7,7 @@
 * Focus Tree: Québec
 * Focus Tree: Brittany
 * Game Rules: New map fragmentation option to liberate the Sampi.
-* Game Rules: New option to disallow the national characters.
+* Game Rules: New option to disallow the use of National Characters.
 * Sampi: New releaseable country.
 * Peru: Added Fuel Silo tech
 * Malaya: Added Fuel Silo tech
@@ -31,6 +31,7 @@
 * Bosnia: Added Naval focus (MtG only)
 * France: Added a decision to put an American Bonaparte in power in America if the USA is a French Empire puppet
 * England: Added a decision to restore Great Britain
+* More loading screen quotes added
 
 **Balance & Tweaks**
 * Germany: Updated requirements for the 'Alliance with Spain' focus.
