@@ -4,8 +4,8 @@
 * TBD
 
 **Additions**
-* Focus tree: Québec
-* Focus tree: Brittany
+* Focus Tree: Québec
+* Focus Tree: Brittany
 * Game Rules: New map fragmentation option to liberate the Sampi.
 * Game Rules: New option to disallow the national characters.
 * Sampi: New releaseable country.
