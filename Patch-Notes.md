@@ -18,6 +18,7 @@
 * EU: Added decisions to gain cores on some countries
 * multiple countries: Added MtG techs naval focuses (MtG only)
 * Italy: Fascist - Monarchist civil wars will remove Victor Emanuelle III support to Mussolini and the fascist side will become the Italian Social Republic.
+* Germany added a level 1 bunker to represent the Oder-Warthe Line
 
 * France: Added a decision to put an American Bonaparte in power in America if the USA is a French Empire puppet
 * England: Added a decision to restore Great Britain
