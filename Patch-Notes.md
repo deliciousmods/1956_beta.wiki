@@ -5,7 +5,7 @@
 
 **Additions**
 
-*SpicyAlfredo is currently haunting the patch notes
+* SpicyAlfredo is currently haunting the patch notes
 
 **Balance & Tweaks**
 
