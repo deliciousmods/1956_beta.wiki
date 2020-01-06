@@ -4,6 +4,7 @@
 * TBD
 
 **Additions**
+
 *SpicyAlfredo is currently haunting the patch notes
 
 **Balance & Tweaks**
