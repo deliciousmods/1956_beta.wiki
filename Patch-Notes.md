@@ -1,7 +1,7 @@
 # February 20' Patch
 
 **Patch Highlights**
-* TBD
+* Independent India Political Branch (DLC only for now)
 
 **Additions**
 
@@ -26,6 +26,7 @@
 * Improved AI priorities for Quebec
 * If you free Scotland and Wales and Puppet Britain it should become England
 * Added a couple of increased excavation priorities if you control certain states so the AI will use some extraction decisions more easily (to be continued)
+* The two sides of the Spanish civil war will get the Spanish tree
 
 
 **Fixes**
@@ -40,10 +41,18 @@
 * A czech Communist boost is now temporary
 * Fix a bug where AI ireland would not enact an important decision
 * Reduce infrastructure necessary to get rubber out of the Amazon because the AI can't handle it.
+* Rebel communist india from TfV tree will not stay in the Allies (and will have 50% chance to have communist Bose)
+* Fix bug with fascism on the rise decisions
+* Fix restrictions on changing regime restrictions being too restrictive sometimes.
+
+
 
 
 **AI**
 * Increased the quality of various AI templates, incorporating some units it wasn't using before
 * AI should research more tank techs
+* AI won't research a tank variant if it can reserarch a better tank variant
 * Added some unique templates for some countries, like assault guns for Hungary
-* Made the AI research synthetic rubber more, especially if they lack rubber (what a surprise)
+* Made the AI research synthetic rubber more, especially if they lack rubber
+* AI should not release Spanish minors or the Samis (yes it was an entry in a previous patch)
+* Soviet AI will research Katyushas way more and use them in their divisions
