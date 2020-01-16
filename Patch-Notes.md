@@ -1,7 +1,8 @@
 # February 20' Patch
 
 **Patch Highlights**
-* Independent India Political Branch (DLC only for now)
+* Independent India Political Branch (TfV DLC owners only for now)
+* Soviet tank focus branch with related manufacturers
 
 **Additions**
 
