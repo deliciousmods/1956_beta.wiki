@@ -18,6 +18,7 @@
 * Generic tree has MTG module focus
 * New tag : Hyderabad
 * Japan and the USSR get amphibious tanks manufacturers. (MTG only)
+* Game Rule: Focus path selection for Belgium and Chile
 
 **Balance & Tweaks**
 * Remove the name confederation of the Rhine when France puppets Germany
@@ -28,6 +29,8 @@
 * If you free Scotland and Wales and Puppet Britain it should become England
 * Added a couple of increased excavation priorities if you control certain states so the AI will use some extraction decisions more easily (to be continued)
 * The two sides of the Spanish civil war will get the Spanish tree
+* If the Anschluss happens Austria will become democratic and load the generic tree so they won't do crazy things when released
+
 
 
 **Fixes**
