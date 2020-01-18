@@ -19,6 +19,10 @@
 * New tag : Hyderabad
 * Japan and the USSR get amphibious tanks manufacturers. (MTG only)
 * Game Rule: Focus path selection for Belgium and Chile
+* Chile: Added Manufacturers, a focus and changed some focus effects
+* USA: Strategic plan to make the USA create a faction ASAP if there is no democratic faction (experimental because I am not sure if there can be 2 active strategic plans at the same time)
+* General: more faction invite backups in various focus trees
+
 
 **Balance & Tweaks**
 * Remove the name confederation of the Rhine when France puppets Germany
@@ -30,8 +34,11 @@
 * Added a couple of increased excavation priorities if you control certain states so the AI will use some extraction decisions more easily (to be continued)
 * The two sides of the Spanish civil war will get the Spanish tree
 * If the Anschluss happens Austria will become democratic and load the generic tree so they won't do crazy things when released
-
-
+* Added some tech boosts and building slots in the Turkish tree
+* Increased requirements for British Scandinavian intervention
+* Croatia: Steel focus will add steel tech bonus
+* New Zealand made the oil available for everybody and the TfV focus grant focus tech bonuses (more historical)
+* Communist Indian revolt will have a chance to be lead by Shandra Bose (TfV only)
 
 **Fixes**
 * Fix a Cuba diplomatic focus
@@ -48,9 +55,16 @@
 * Rebel communist india from TfV tree will not stay in the Allies (and will have 50% chance to have communist Bose)
 * Fix bug with fascism on the rise decisions
 * Fix restrictions on changing regime restrictions being too restrictive sometimes.
-
-
-
+* Fix civil war names for some countries with frequent civil wars (Britain, India, Mexico, Soviet Union)
+* Fix missing Bavarian adjective
+* Fix Manufacturer icon in Luxembourg
+* Fix USA strategy plan to avoid fascists to go communist and vice versa
+* Fix a bug in an Indochinese OOB file. 
+* Fix Pétain not appearing when Vichy France is formed
+* Fix bad text of a Dutch event
+* The Indian government in Exile will generate Indian exile general instead of British generals
+* Ensures that the TfV Indian communist rebels leave the Allies and join the Comintern (and therefore the colonial government won't join the Axis)
+* Fix a French focus that tried to invite Republican France to a reactionary faction, without good successes
 
 **AI**
 * Increased the quality of various AI templates, incorporating some units it wasn't using before
@@ -60,3 +74,5 @@
 * Made the AI research synthetic rubber more, especially if they lack rubber
 * AI should not release Spanish minors or the Samis (yes it was an entry in a previous patch)
 * Soviet AI will research Katyushas way more and use them in their divisions
+* AI will try to create motorized divisions sometimes
+
