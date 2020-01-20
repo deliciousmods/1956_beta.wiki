@@ -3,6 +3,7 @@
 **Patch Highlights**
 * Independent India Political Branch (TfV DLC owners only for now)
 * Soviet tank focus branch with related manufacturers
+* Joining a faction is now ideologically restricted except for non aligned governments or through focuses and events
 
 **Additions**
 
@@ -19,6 +20,7 @@
 * New tag : Hyderabad
 * Japan and the USSR get amphibious tanks manufacturers. (MTG only)
 * Game Rule: Focus path selection for Belgium and Chile
+* Game Rule: Choose your restriction level for faction invites
 * Chile: Added Manufacturers, a focus and changed some focus effects
 * USA: Strategic plan to make the USA create a faction ASAP if there is no democratic faction (experimental because I am not sure if there can be 2 active strategic plans at the same time)
 * General: more faction invite backups in various focus trees
