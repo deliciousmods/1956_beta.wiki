@@ -41,6 +41,7 @@
 * Croatia: Steel focus will add steel tech bonus
 * New Zealand made the oil available for everybody and the TfV focus grant focus tech bonuses (more historical)
 * Communist Indian revolt will have a chance to be lead by Shandra Bose (TfV only)
+* Reworked the Stresa Front focus branch for Italy.
 
 **Fixes**
 * Fix a Cuba diplomatic focus
@@ -67,6 +68,7 @@
 * The Indian government in Exile will generate Indian exile general instead of British generals
 * Ensures that the TfV Indian communist rebels leave the Allies and join the Comintern (and therefore the colonial government won't join the Axis)
 * Fix a French focus that tried to invite Republican France to a reactionary faction, without good successes
+* Fixed the Italian Stresa Front focuses and events.
 
 **AI**
 * Increased the quality of various AI templates, incorporating some units it wasn't using before
