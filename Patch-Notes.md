@@ -5,6 +5,7 @@
 * Soviet tank focus branch with related manufacturers
 * Joining a faction is now ideologically restricted except for non aligned governments or through focuses and events
 * Fixed the Italian Stresa Front focuses and events.
+* AI taught to act more logical in a variety of different fields. See AI section for details
 
 **Additions**
 
