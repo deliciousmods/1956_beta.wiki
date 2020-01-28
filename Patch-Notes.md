@@ -4,6 +4,7 @@
 * Independent India Political Branch (TfV DLC owners only for now)
 * Soviet tank focus branch with related manufacturers
 * Joining a faction is now ideologically restricted except for non aligned governments or through focuses and events
+* Fixed the Italian Stresa Front focuses and events.
 
 **Additions**
 
