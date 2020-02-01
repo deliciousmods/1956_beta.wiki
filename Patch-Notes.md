@@ -6,9 +6,11 @@
 * Joining a faction is now ideologically restricted except for non aligned governments or through focuses and events
 * Fixed the Italian Stresa Front focuses and events.
 * AI taught to act more logically in a variety of different fields. See AI section for details
+* National Focus Tree for Australia
 
 **Additions**
 
+* New national focus tree for Australia, including new events and decisions.
 * SpicyAlfredo is currently haunting the patch notes
 * Performed exorcism in order to clear the patch notes of haunting spirits
 * Added a few Indian advisors
@@ -46,6 +48,7 @@
 * Communist Indian revolt will have a chance to be lead by Shandra Bose (TfV only)
 * Germany Anti Comintern-Pact moved in tree focus and will be taken at the correct date by the AI
 * Some German Ideas have been nerfed 
+* Manchukuo bandit raids now work as they do in Waking the Tiger for Waking the Tiger owners. For non-owners the effects of the bandits can now been seen but they're handled as before.
 
 **Fixes**
 * Fix a Cuba diplomatic focus
@@ -73,6 +76,11 @@
 * Ensures that the TfV Indian communist rebels leave the Allies and join the Comintern (and therefore the colonial government won't join the Axis)
 * Fix a French focus that tried to invite Republican France to a reactionary faction, without good successes
 * Fixed the Italian Stresa Front focuses and events.
+* Fixed Manchukuo focus tree not giving the divisions it is supposed to give.
+* Fixed Manchukuo generals not having portraits.
+* Fixed Montreux Convention faction name.
+* Fixed French Popular Front collapsing when it shouldn't.
+* Fixed French Vienot Agreement focus branch not correctly releasing nations.
 
 **AI**
 * Increased the quality of various AI templates, incorporating some units it wasn't using before
