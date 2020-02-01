@@ -31,7 +31,7 @@
 * Chile: Added Manufacturers, a focus and changed some focus effects
 * USA: Strategic plan to make the USA create a faction ASAP if there is no democratic faction 
 * General: More faction invite backups in various focus trees
-* Ireland will be called the 'Free State of Ireland' until it does it's first political focus. 
+* Ireland will be called the 'Free State of Ireland' until it does it's first political focus. (Historical Flavor) 
 
 **Balance & Tweaks**
 * Reworked the Stresa Front focus branch for Italy.
