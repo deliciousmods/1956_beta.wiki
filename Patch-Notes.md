@@ -1,12 +1,14 @@
 # February 20' Patch
 
 **Patch Highlights**
+* National Focus Tree for Australia
 * Independent India Political Branch (TfV DLC owners only for now)
 * Soviet tank focus branch with related manufacturers
 * Joining a faction is now ideologically restricted except for non aligned governments or through focuses and events
 * Fixed the Italian Stresa Front focuses and events.
 * AI taught to act more logically in a variety of different fields. See AI section for details
-* National Focus Tree for Australia
+
+
 
 **Additions**
 
@@ -23,12 +25,13 @@
 * Generic tree has MTG module focus
 * New tag: Hyderabad
 * Japan and the USSR get amphibious tanks manufacturers. (MTG only)
+* Game Rule: Ability to choose between the Rt56 Australia Tree and the TfV Australia Tree (TfV owners only) 
 * Game Rule: Focus path selection for Belgium and Chile
 * Game Rule: Choose your restriction level for faction invites
 * Chile: Added Manufacturers, a focus and changed some focus effects
-* USA: Strategic plan to make the USA create a faction ASAP if there is no democratic faction (experimental because I am not sure if there can be 2 active strategic plans at the same time)
+* USA: Strategic plan to make the USA create a faction ASAP if there is no democratic faction 
 * General: More faction invite backups in various focus trees
-
+* Ireland will be called the 'Free State of Ireland' until it does it's first political focus. 
 
 **Balance & Tweaks**
 * Reworked the Stresa Front focus branch for Italy.
@@ -44,9 +47,9 @@
 * Added some tech boosts and building slots in the Turkish tree
 * Increased requirements for British Scandinavian intervention
 * Croatia: Steel focus will add steel tech bonus
-* New Zealand made the oil available for everybody and the TfV focus grant focus tech bonuses (more historical)
+* New Zealand made the oil available for everybody and the TfV focus grant tech bonuses (more historical)
 * Communist Indian revolt will have a chance to be lead by Shandra Bose (TfV only)
-* Germany Anti Comintern-Pact moved in tree focus and will be taken at the correct date by the AI
+* Germany's Anti Comintern-Pact focus moved in the National Focus tree and will be taken at the correct date by the AI. 
 * Some German Ideas have been nerfed 
 * Manchukuo bandit raids now work as they do in Waking the Tiger for Waking the Tiger owners. For non-owners the effects of the bandits can now been seen but they're handled as before.
 
