@@ -96,6 +96,7 @@
 * AI will try to create motorized divisions sometimes
 * German AI should be more inclined to eat Poland after doing Danzig or War
 * German AI will avoid the Channel like the plague until the fall of France and Denmark. Preventing the suicide of it's Navy early game
+* German AI slightly more likely to fight Soviets late game 
 
 
 
