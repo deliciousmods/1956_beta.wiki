@@ -5,7 +5,7 @@
 * Soviet tank focus branch with related manufacturers
 * Joining a faction is now ideologically restricted except for non aligned governments or through focuses and events
 * Fixed the Italian Stresa Front focuses and events.
-* AI taught to act more logical in a variety of different fields. See AI section for details
+* AI taught to act more logically in a variety of different fields. See AI section for details
 
 **Additions**
 
@@ -19,16 +19,17 @@
 * Rebalance some Hungarian generals and added one. 
 * Added a Carpatho Ukrainian general
 * Generic tree has MTG module focus
-* New tag : Hyderabad
+* New tag: Hyderabad
 * Japan and the USSR get amphibious tanks manufacturers. (MTG only)
 * Game Rule: Focus path selection for Belgium and Chile
 * Game Rule: Choose your restriction level for faction invites
 * Chile: Added Manufacturers, a focus and changed some focus effects
 * USA: Strategic plan to make the USA create a faction ASAP if there is no democratic faction (experimental because I am not sure if there can be 2 active strategic plans at the same time)
-* General: more faction invite backups in various focus trees
+* General: More faction invite backups in various focus trees
 
 
 **Balance & Tweaks**
+* Reworked the Stresa Front focus branch for Italy.
 * Remove the name confederation of the Rhine when France puppets Germany
 * Added a bypass in Austrian focuses regarding Slovenia if you already have Slovenia
 * Changed color of France to make it both pleasant and unique
@@ -43,21 +44,22 @@
 * Croatia: Steel focus will add steel tech bonus
 * New Zealand made the oil available for everybody and the TfV focus grant focus tech bonuses (more historical)
 * Communist Indian revolt will have a chance to be lead by Shandra Bose (TfV only)
-* Reworked the Stresa Front focus branch for Italy.
+* Germany Anti Comintern-Pact moved in tree focus and will be taken at the correct date by the AI
+* Some German Ideas have been nerfed 
 
 **Fixes**
 * Fix a Cuba diplomatic focus
 * Fix Uruguay being able to invite Canada into the axis
-* Germany can't ressurect Hungary in southern Slovakia with the fate of Czechoslovakia
+* Germany can't resurrect Hungary in southern Slovakia with the fate of Czechoslovakia
 * Fix a French Focus unsuccessfully trying to convince communist Spain to join the axis
 * Synthetic refineries produce more fuel but don't produce residual oil.
 * Fixed some old focus trees still being marked as generics and therefore being able to appear.
 * Fix a bad Korean name
 * Germany will not do the Reichkommissariat focus super early
-* A czech Communist boost is now temporary
-* Fix a bug where AI ireland would not enact an important decision
-* Reduce infrastructure necessary to get rubber out of the Amazon because the AI can't handle it.
-* Rebel communist india from TfV tree will not stay in the Allies (and will have 50% chance to have communist Bose)
+* A Czech Communist boost is now temporary
+* Fix a bug where AI Ireland would not enact an important decision
+* Reduce infrastructure necessary to get the rubber out of the Amazon because the AI can't handle it.
+* Rebel communist India from TfV tree will not stay in the Allies (and will have 50% chance to have communist Bose)
 * Fix bug with fascism on the rise decisions
 * Fix restrictions on changing regime restrictions being too restrictive sometimes.
 * Fix civil war names for some countries with frequent civil wars (Britain, India, Mexico, Soviet Union)
@@ -75,10 +77,14 @@
 **AI**
 * Increased the quality of various AI templates, incorporating some units it wasn't using before
 * AI should research more tank techs
-* AI won't research a tank variant if it can reserarch a better tank variant
+* AI won't research a tank variant if it can research a better tank variant
 * Added some unique templates for some countries, like assault guns for Hungary
 * Made the AI research synthetic rubber more, especially if they lack rubber
 * AI should not release Spanish minors or the Samis (yes it was an entry in a previous patch)
 * Soviet AI will research Katyushas way more and use them in their divisions
 * AI will try to create motorized divisions sometimes
+* German AI should be more inclined to eat Poland after doing Danzig or War
+* German AI will avoid the Channel like the plague until the fall of France and Denmark. Preventing the suicide of it's Navy early game
+
+
 
