@@ -96,11 +96,12 @@
 * AI should not release Spanish minors or the Samis (yes it was an entry in a previous patch)
 * Soviet AI will research Katyushas way more and use them in their divisions
 * AI will try to create motorized divisions sometimes
-* German AI should be more inclined to eat Poland after doing Danzig or War
+* German AI should be much more inclined to eat Poland after doing Danzig or War
 * German AI will avoid the Channel until the fall of France and Denmark. Preventing the suicide of it's Navy early game
 * German AI slightly more likely to fight Soviets late game 
 * German AI will be more inclined to execute Operation Weserübung
 * Sweden's AI Focus Priorities Changed Slightly to Favor Alt-history when Historical AI is turned off
+* Honduras's AI Focus Priorities Changed to Favor Alt-history when Historical AI is turned off
 
 
 
