@@ -51,7 +51,8 @@
 * Communist Indian revolt will have a chance to be lead by Shandra Bose (TfV only)
 * Germany's Anti Comintern-Pact focus moved in the National Focus tree and will be taken at the correct date by the AI. 
 * Some German Ideas have been nerfed 
-* Manchukuo bandit raids now work as they do in Waking the Tiger for Waking the Tiger owners. For non-owners the effects of the bandits can now been seen but they're handled as before.
+* Soviet a few National Focus Rewards slightly Buffed 
+* Manchukuo bandit raids now work as they do in Waking the Tiger for Waking the Tiger owners. For non-owners the effects of the bandits can now be seen but they're handled as before.
 
 **Fixes**
 * Fix a Cuba diplomatic focus
