@@ -84,6 +84,7 @@
 * Fixed Montreux Convention faction name.
 * Fixed French Popular Front collapsing when it shouldn't.
 * Fixed French Vienot Agreement focus branch not correctly releasing nations.
+* Fixed Brazil duplicate ship name.
 
 **AI**
 * Increased the quality of various AI templates, incorporating some units it wasn't using before
