@@ -31,7 +31,8 @@
 * Chile: Added Manufacturers, a focus and changed some focus effects
 * USA: Strategic plan to make the USA create a faction ASAP if there is no democratic faction 
 * General: More faction invite backups in various focus trees
-* Ireland will be called the 'Free State of Ireland' until it does it's first political focus. (Historical Flavor) 
+* Ireland will be called the 'Free State of Ireland' until it does it's first political focus. (Historical Flavor)
+* Scotland: "historical" chiefs of the air force
 
 **Balance & Tweaks**
 * Reworked the Stresa Front focus branch for Italy.
@@ -49,10 +50,15 @@
 * Croatia: Steel focus will add steel tech bonus
 * New Zealand made the oil available for everybody and the TfV focus grant tech bonuses (more historical)
 * Communist Indian revolt will have a chance to be lead by Shandra Bose (TfV only)
-* Germany's Anti Comintern-Pact focus moved in the National Focus tree and will be taken at the correct date by the AI. 
+* Germany's Anti Comintern-Pact focus moved in the National Focus tree and will be taken at the correct date by the AI.
+* Focuses leading to the post capitulation focus in the Belgian tree is now doable after capitulation to avoid blocking the tree.
 * Some German Ideas have been nerfed 
 * Soviet a few National Focus Rewards slightly Buffed 
 * Manchukuo bandit raids now work as they do in Waking the Tiger for Waking the Tiger owners. For non-owners the effects of the bandits can now be seen but they're handled as before.
+* Add a research slot for Indonesia
+* Made some AI plans available under historical conditions to make the AI more reactives under some game rules.
+* Democratic President Mc Arthur has army connections trait
+
 
 **Fixes**
 * Fix a Cuba diplomatic focus
@@ -87,6 +93,9 @@
 * Fixed French Vienot Agreement focus branch not correctly releasing nations.
 * Fixed Brazil duplicate ship name.
 * Fixed interface bug for tech boosts in the land doctrine interface.
+* Fixed a Dutch event referencing Belgium
+* Fixed a Belgian event with a bad news image
+* Fixed a generated flying witch ace having a bad trait
 
 **AI**
 * Increased the quality of various AI templates, incorporating some units it wasn't using before
@@ -103,6 +112,7 @@
 * German AI will be more inclined to execute Operation Weserübung
 * Sweden's AI Focus Priorities Changed Slightly to Favor Alt-history when Historical AI is turned off
 * Honduras's AI Focus Priorities Changed to Favor Alt-history when Historical AI is turned off
+* Uruguay will wait before picking joining the allies focus in historical mode unless there is an emergency 
 
 **Graphical**
 * Removed all unused gfx file
