@@ -86,6 +86,7 @@
 * Fixed French Popular Front collapsing when it shouldn't.
 * Fixed French Vienot Agreement focus branch not correctly releasing nations.
 * Fixed Brazil duplicate ship name.
+* Fixed interface bug for tech boosts in the land doctrine interface.
 
 **AI**
 * Increased the quality of various AI templates, incorporating some units it wasn't using before
