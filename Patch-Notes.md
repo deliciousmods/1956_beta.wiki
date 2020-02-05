@@ -103,5 +103,7 @@
 * Sweden's AI Focus Priorities Changed Slightly to Favor Alt-history when Historical AI is turned off
 * Honduras's AI Focus Priorities Changed to Favor Alt-history when Historical AI is turned off
 
-
-
+**Graphical**
+* Removed all unused gfx file
+* Replacing some gfx and portraits from our talented artists
+* Reformated all portraits with approximately half the size
