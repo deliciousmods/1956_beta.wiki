@@ -22,6 +22,7 @@
 * Soviet tank focus branch with related manufacturers
 * Soviet Union: added few generals
 * Switzerland gains 1 steel (huzzah)
+* Australian Papua gains 1 rubber, while the Dutch East Indies mock them for such a low productivity
 * Rebalance some Hungarian generals and added one. 
 * Added a Carpatho Ukrainian general
 * Generic tree has MTG module focus
@@ -35,6 +36,8 @@
 * General: More faction invite backups in various focus trees
 * Ireland will be called the 'Free State of Ireland' until it does it's first political focus. (Historical Flavor)
 * Scotland: "historical" chiefs of the air force
+* Map change: Siberia is now an impassable wasteland.
+
 
 **Balance & Tweaks**
 * Reworked the Stresa Front focus branch for Italy.
