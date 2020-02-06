@@ -34,7 +34,7 @@
 * Chile: Added Manufacturers, a focus and changed some focus effects
 * USA: Strategic plan to make the USA create a faction ASAP if there is no democratic faction 
 * General: More faction invite backups in various focus trees
-* Ireland will be called the 'Free State of Ireland' until it does it's first political focus. (Historical Flavor)
+* Ireland will be called the 'Free State of Ireland' until it does its first political focus. (Historical Flavor)
 * Scotland: "historical" chiefs of the air force
 * Map change: Siberia is now an impassable wasteland.
 
@@ -58,10 +58,10 @@
 * Germany's Anti Comintern-Pact focus moved in the National Focus tree and will be taken at the correct date by the AI.
 * Focuses leading to the post capitulation focus in the Belgian tree is now doable after capitulation to avoid blocking the tree.
 * Some German Ideas have been nerfed 
-* Soviet a few National Focus Rewards slightly Buffed 
-* Manchukuo bandit raids now work as they do in Waking the Tiger for Waking the Tiger owners. For non-owners the effects of the bandits can now be seen but they're handled as before.
+* Soviet a few National Focus Rewards slightly buffed 
+* Manchukuo bandit raids now work as they do in Waking the Tiger for Waking the Tiger owners. For non-owners, the effects of the bandits can now be seen but they're handled as before.
 * Add a research slot for Indonesia
-* Made some AI plans available under historical conditions to make the AI more reactives under some game rules.
+* Made some AI plans available under historical conditions to make the AI more reactive under some game rules.
 * Democratic President Mc Arthur has army connections trait
 
 
