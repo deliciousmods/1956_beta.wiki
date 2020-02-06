@@ -18,7 +18,9 @@
 * Added a few Indian advisors
 * Some more countries will use DLC models
 * Germany Japan, Hungary (you read that well) and the UK will get amphibious tanks focus research bonuses
+* Germany: Added a few generals
 * Soviet tank focus branch with related manufacturers
+* Soviet Union: added few generals
 * Switzerland gains 1 steel (huzzah)
 * Rebalance some Hungarian generals and added one. 
 * Added a Carpatho Ukrainian general
@@ -96,6 +98,8 @@
 * Fixed a Dutch event referencing Belgium
 * Fixed a Belgian event with a bad news image
 * Fixed a generated flying witch ace having a bad trait
+* Fixed portrait of Metaxas not appearing
+* Removed some bad African flags
 
 **AI**
 * Increased the quality of various AI templates, incorporating some units it wasn't using before
