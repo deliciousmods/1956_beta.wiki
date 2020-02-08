@@ -105,6 +105,7 @@
 * Removed some bad African flags
 
 **AI**
+* AI adjustment made to make it less likely that WW2 turns into a three-way sided battle royal
 * Increased the quality of various AI templates, incorporating some units it wasn't using before
 * AI should research more tank techs
 * AI won't research a tank variant if it can research a better tank variant
