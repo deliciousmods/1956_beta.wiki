@@ -6,6 +6,7 @@
 **Additions**
 
 **Balance & Tweaks**
+* France: Communist and Democratic paths no longer provide an additional research slot.
 
 **Artificial Intelligence**
 
