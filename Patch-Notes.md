@@ -2,6 +2,9 @@
 
 **Patch Highlights**
 * Compatibility for game version 1.9 Husky and the La Résistance expansion.
+* Fully overhauled French monarchist path.
+* Focus tree toggle for Spain (Defaults to La Résistance for DLC owners).
+* Focus tree toggle for Portugal (Defaults to La Résistance for DLC owners).
 
 **Additions**
 * Czechoslovakia: Radola Gajda is no longer a Cardinal with slicked hairs
