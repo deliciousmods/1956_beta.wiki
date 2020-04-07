@@ -18,7 +18,6 @@ _Using the 1.9.1 beta build is recommend when running the mod at this moment_
 * Soviet Union: New Generals
 * New land doctrine: Asymmetrical Warfare
 * Germany: New General with custom portrait 
-
 * Game rules to break Germany into kingdoms and dismantle Italy
 
 **Balance & Tweaks**
@@ -40,4 +39,5 @@ _Using the 1.9.1 beta build is recommend when running the mod at this moment_
 * Austria: fixed bug where they would change Focus tree after annexing rather than when being annexed
 * Czechoslovakia: fixed bug where they would change Focus tree after annexing rather than when being annexed
  *PRC: fixed multiple bugs related to Chen Duxiu and the Chinese Trotskyist path.
+* A lot of fixes we forgot to document :/
 
