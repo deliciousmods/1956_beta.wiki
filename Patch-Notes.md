@@ -1,8 +1,8 @@
 # Operation Mincemeat: April 2020 Patch
-_ Using the 1.9.1 beta build is recommend when running the mod at this moment_
+_Using the 1.9.1 beta build is recommend when running the mod at this moment_
 
 **Patch Highlights**
-* The mod now requires the free dlc Poland United and Ready to be active
+* The mod now requires the free DLC Poland United and Ready to be active
 * Compatibility for game version 1.9 Husky and the La Résistance expansion.
 * Fully overhauled French monarchist path.
 * Focus tree toggle for Spain (Defaults to La Résistance for DLC owners).
@@ -26,7 +26,7 @@ _ Using the 1.9.1 beta build is recommend when running the mod at this moment_
 
 **Artificial Intelligence**
 *USA: will enact a plan for rubber independence around 1942
-*All countries: will build a bit more infrastructure in the late game (prioritizing resource rich areas)
+*All countries: will build a bit more infrastructure in the late game (prioritizing resource-rich areas)
 *AI more likely to put logistics companies in their divisions
 
 **Graphical**
