@@ -26,9 +26,9 @@ _Using the 1.9.1 beta build is recommend when running the mod at this moment_
 * Game rules: fragmentation will break forces more correctly between members
 
 **Artificial Intelligence**
-*USA: will enact a plan for rubber independence around 1942
-*All countries: will build a bit more infrastructure in the late game (prioritizing resource-rich areas)
-*AI more likely to put logistics companies in their divisions
+* USA: will enact a plan for rubber independence around 1942
+* All countries: will build a bit more infrastructure in the late game (prioritizing resource-rich areas)
+* AI more likely to put logistics companies in their divisions
 
 **Graphical**
 * Variations of existing plane models (demands the Polish DLC)
