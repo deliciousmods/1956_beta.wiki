@@ -1,6 +1,5 @@
-# Operation Mincemeat: April 2020 Patch - Currently I added debugs that could form a 1.8 March patch (-waffle)
-
-
+# Operation Mincemeat: April 2020 Patch
+_ Using the 1.9.1 beta build is recommend when running the mod at this moment_
 
 **Patch Highlights**
 * The mod now requires the free dlc Poland United and Ready to be active
@@ -17,6 +16,7 @@
 * Czechoslovakia: Radola Gajda is no longer a Cardinal with slicked hairs
 * Historical spies in a number of countries (LaR only)
 * Soviet Union: New Generals
+* New land doctrine: Asymmetrical Warfare
 
 * Game rules to break Germany into kingdoms and dismantle Italy
 
