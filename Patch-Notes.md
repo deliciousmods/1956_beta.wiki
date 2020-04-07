@@ -11,7 +11,7 @@
 * Focus tree: New Zealand
 * Focus tree improvements: Ireland
 * Reorganization of the technologies
-* New land doctrine: assymetrical warfare
+* New land doctrine: Asymmetrical Warfare
 
 **Additions**
 * Czechoslovakia: Radola Gajda is no longer a Cardinal with slicked hairs
