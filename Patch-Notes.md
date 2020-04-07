@@ -1,16 +1,28 @@
 # Operation Mincemeat: April 2020 Patch - Currently I added debugs that could form a 1.8 March patch (-waffle)
 
+
+
 **Patch Highlights**
+* The mod now requires the free dlc Poland United and Ready to be active
 * Compatibility for game version 1.9 Husky and the La Résistance expansion.
 * Fully overhauled French monarchist path.
 * Focus tree toggle for Spain (Defaults to La Résistance for DLC owners).
 * Focus tree toggle for Portugal (Defaults to La Résistance for DLC owners).
+* Focus tree: New Zealand
+* Focus tree improvements: Ireland
+* Reorganization of the technologies
+* New land doctrine: assymetrical warfare
 
 **Additions**
 * Czechoslovakia: Radola Gajda is no longer a Cardinal with slicked hairs
+* Historical spies in a number of countries (LaR only)
+* Soviet Union: New Generals
+
+* Game rules to break Germany into kingdoms and dismantle Italy
 
 **Balance & Tweaks**
 * France: Communist and Democratic paths no longer provide an additional research slot.
+* Game rules: fragmentation will break forces more correctly between members
 
 **Artificial Intelligence**
 *USA: will enact a plan for rubber independence around 1942
@@ -18,6 +30,13 @@
 *AI more likely to put logistics companies in their divisions
 
 **Graphical**
+* Variations of existing plane models (demands the Polish dlc)
 
 **Fixes**
+*Fix multiple bad portraits
 *France: Fixing 4th international invisible divisions
+*Austria: removed duplicated focus against Hungary in the communist branch
+*Austria: fixed bug where they would change Focus tree after annexing rather than when being annexed
+*Czechoslovakia: fixed bug where they would change Focus tree after annexing rather than when being annexed
+*PRC: fixed multiple bugs related to Chen Duxiu and the Chinese Trotskyist path.
+
