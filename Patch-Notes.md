@@ -12,6 +12,7 @@ _Using the 1.9.1 beta build is recommend when running the mod at this moment_
 * Reorganization of the technologies
 * New land doctrine: Asymmetrical Warfare
 
+
 **Additions**
 * Czechoslovakia: Radola Gajda is no longer a Cardinal with slicked hairs
 * Historical spies in a number of countries (LaR only)
@@ -24,6 +25,7 @@ _Using the 1.9.1 beta build is recommend when running the mod at this moment_
 **Balance & Tweaks**
 * France: Communist and Democratic paths no longer provide an additional research slot.
 * Game rules: fragmentation will break forces more correctly between members
+* Germany Nerfs
 
 **Artificial Intelligence**
 * USA: will enact a plan for rubber independence around 1942
