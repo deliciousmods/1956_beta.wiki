@@ -17,6 +17,7 @@ _Using the 1.9.1 beta build is recommend when running the mod at this moment_
 * Historical spies in a number of countries (LaR only)
 * Soviet Union: New Generals
 * New land doctrine: Asymmetrical Warfare
+* Germany: New General with custom portrait 
 
 * Game rules to break Germany into kingdoms and dismantle Italy
 
@@ -30,13 +31,13 @@ _Using the 1.9.1 beta build is recommend when running the mod at this moment_
 *AI more likely to put logistics companies in their divisions
 
 **Graphical**
-* Variations of existing plane models (demands the Polish dlc)
+* Variations of existing plane models (demands the Polish DLC)
 
 **Fixes**
-*Fix multiple bad portraits
-*France: Fixing 4th international invisible divisions
-*Austria: removed duplicated focus against Hungary in the communist branch
-*Austria: fixed bug where they would change Focus tree after annexing rather than when being annexed
-*Czechoslovakia: fixed bug where they would change Focus tree after annexing rather than when being annexed
-*PRC: fixed multiple bugs related to Chen Duxiu and the Chinese Trotskyist path.
+* Fix multiple bad portraits
+* France: Fixing 4th international invisible divisions
+* Austria: removed duplicated focus against Hungary in the communist branch
+* Austria: fixed bug where they would change Focus tree after annexing rather than when being annexed
+* Czechoslovakia: fixed bug where they would change Focus tree after annexing rather than when being annexed
+ *PRC: fixed multiple bugs related to Chen Duxiu and the Chinese Trotskyist path.
 
