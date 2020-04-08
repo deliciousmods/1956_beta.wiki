@@ -3,9 +3,11 @@
 **Patch**
 * Fixes to Support Tech
 * Fixes to Tech desyncs in MP 
-* Fixes to Armor Tree Layout
+* Fixes to Armoured Tree Layout
 * Asymmetrical Warfare Doctrine Buff
-* Field Anti Tank tech Nerfed 
+* Field Anti Tank tech Nerfed
+* Fixes missing French idea localisation
+* Fixes available checks in French Focuses
 
 
 
