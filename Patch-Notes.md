@@ -17,6 +17,7 @@ _Using the 1.9.1 beta build is recommend when running the mod at this moment_
 * Czechoslovakia: Radola Gajda is no longer a Cardinal with slicked hairs
 * Historical spies in a number of countries (LaR only)
 * Soviet Union: New Generals
+* Estonia: New General 
 * Soviet Union: New Focuses for Counter Coup Branch 
 * New land doctrine: Asymmetrical Warfare
 * Germany: New General with custom portrait 
