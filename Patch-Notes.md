@@ -8,6 +8,9 @@
 * Field Anti Tank tech Nerfed
 * Fixes missing French idea localisation
 * Fixes available checks in French Focuses
+* Fixes for some localization errors
+* Fixes for German Fate of Czechoslovakia focus
+* Fixes regarding Yugoslavia slovene Nationalism bug when going down the communist branch
 
 
 
