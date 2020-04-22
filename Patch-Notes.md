@@ -1,25 +1,25 @@
-# Operation Mincemeat Hotfix
+# May 2020 Patch
 
-**Patch**
+**Changes in April Hotfixes that were not listed**
 * Fixes to Support Tech
-* Fixes to Tech desyncs in MP 
+* Fixes to some Tech related desyncs in MP 
 * Fixes to Armoured Tree Layout
 * Asymmetrical Warfare Doctrine Buff
 * Field Anti Tank tech Nerfed
-* Fixes missing French idea localisation
+* Fixes missing French idea localization
 * Fixes available checks in French Focuses
 * Fixes for some localization errors
 * Fixes for German Fate of Czechoslovakia focus
-* Fixes regarding Yugoslavia slovene Nationalism bug when going down the communist branch
+* Fixes regarding Yugoslavia Slovene Nationalism bug when going down the communist branch
 * Fixes bad national spirit during Japanese democratic civil war
 * Added AI decision to declare independence when they are at the max of their autonomy level, so they will do it and continue their tree more quickly (requires a puppet level DLC)
 * British Dominions won't turn into fascist satellites if they turn fascist and are puppets of democratic Britain
-* USSR: Some improvements to the Trotskyist branch of the tree to avoid focuses doing nothing
+* USSR: Some improvements to the Trotskyist branch of the tree to avoid focuses on doing nothing
 * USSR: Fixes bad NKVD icon
 * USSR: Fixes event trigger that could lead to Yezhov plotting against himself
 * Australia: Fixes bad leader portraits
 * Fixes some game rules missing texts and bad tags
-* Venice: Found the flag which were forgotten in a warehouse, they are now flying over the Piazza San Marco
+* Venice: Found the flag which was forgotten in a warehouse, they are now flying over the Piazza San Marco
 * UK: added restriction to the intervention focuses so Britain won't do them while at war with the targets
 * Adjusted AI chance to research radio and Soviet chance to get rocket artillery (necessary for Katyushas)
 * Added some more interwar planes variations (Turkey, Greece, Romania, Hungary)
