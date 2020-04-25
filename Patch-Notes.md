@@ -1,6 +1,6 @@
 # May 2020 Patch
 
-**Patch Highlights* 
+**Patch Highlights** 
 * 
 
 **Changes in April Hotfixes that were not listed**
