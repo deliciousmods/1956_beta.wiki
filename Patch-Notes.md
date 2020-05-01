@@ -2,6 +2,9 @@
 
 **Patch Highlights** 
 
+**Additions**
+
+
 
 **Changes in April Hotfixes that were not listed**
 * Fixes to Support Tech
