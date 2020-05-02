@@ -2,7 +2,17 @@
 
 **Patch Highlights** 
 
+**Fixes Highlights**
+
+* Attempted Solutions to a majority of the Multiplayer Desynces 
+* Armor tech tree is no longer a mess if you decided to play at a resolution below 1920x1080p 
+* LaR Spanish Generals fixed
+* 
+
+
 **Additions**
+
+*New Estonia Political Branch 
 
 
 
