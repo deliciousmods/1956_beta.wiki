@@ -12,7 +12,7 @@
 
 **Additions**
 
-*New Estonia Political Branch 
+* New Estonia Political Branch 
 
 
 
