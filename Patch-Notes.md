@@ -1,20 +1,20 @@
 # May 2020 Patch
 
 **Patch Highlights** 
-
-**Fixes Highlights**
-
-* Attempted Solutions to a majority of the Multiplayer Desynces 
+* Many LaR integration issues resolved 
+* Attempted solutions to a majority of the Multiplayer Desynces 
 * Armor tech tree is no longer a mess if you decided to play at a resolution below 1920x1080p 
 * LaR Spanish Generals fixed
-* 
+* New Estonia Political Branch
+* Fixes Italian AI not defending its border vs France
 
-
-**Additions**
-
+**Content Additions**
 * New Estonia Political Branch 
 
+**Graphics and Interface** 
 
+**AI**
+* Fixes Italian AI not defending its border vs France
 
 **Changes in April Hotfixes that were not listed**
 * Fixes to Support Tech
@@ -28,7 +28,7 @@
 * Fixes for German Fate of Czechoslovakia focus
 * Fixes regarding Yugoslavia Slovene Nationalism bug when going down the communist branch
 * Fixes bad national spirit during Japanese democratic civil war
-* Fixes Italian AI
+
 * Added AI decision to declare independence when they are at the max of their autonomy level, so they will do it and continue their tree more quickly (requires a puppet level DLC, mainly Together for Victory)
 * British Dominions won't turn into fascist satellites if they turn fascist and are puppets of democratic Britain
 * USSR: Some improvements to the Trotskyist branch of the tree to avoid focuses on doing nothing
