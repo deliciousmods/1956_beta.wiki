@@ -10,8 +10,8 @@
 
 **Content Additions**
 * New Estonia Political Branch 
+* New Victory Points 
 
-**Graphics and Interface** 
 
 **AI**
 * Fixes Italian AI not defending its border vs France
