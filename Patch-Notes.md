@@ -7,6 +7,7 @@
      _*Fuel desync is still at large but we're looking for a solution and will hotfix it when we do_
 * Armor tech tree is no longer a mess if you decided to play at a resolution below 1920x1080p 
 * LaR Spanish Generals fixed
+* New Portraits for Argentina Generals, Admiral, and start date leaders
 * New Estonia Political Branch
 * Fixes Italian AI not defending its border vs France
 
