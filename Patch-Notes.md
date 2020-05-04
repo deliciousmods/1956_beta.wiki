@@ -4,7 +4,7 @@
 * Many LaR integration issues resolved 
 * Attempted solutions to a majority of the Multiplayer Desynces* 
 
-_*Fuel desync is still at large but we're looking for a solution and will hotfix it when we do_
+     _*Fuel desync is still at large but we're looking for a solution and will hotfix it when we do_
 * Armor tech tree is no longer a mess if you decided to play at a resolution below 1920x1080p 
 * LaR Spanish Generals fixed
 * New Estonia Political Branch
