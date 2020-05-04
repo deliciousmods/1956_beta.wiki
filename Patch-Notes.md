@@ -13,14 +13,29 @@
 **Content Additions**
 * New Estonia Political Branch 
 * New Victory Points in North America
+* Polish Communist Path made more clear 
+* New Leader Traits Added 'Liberal Grandee' 'Fierce Patriot' 'Nationalistic Tendencies'
+* Minor Paraguay flavor content 
+
+**Balance & Tweaks**
+* Soviet national idea debuffs have had values increased 
+* France and Poland have lost one start date civilian factory 
+* Minor Bulgaria adjustments 
+* 
 
 
 **AI**
 * Fixes Italian AI not defending its border vs France
+* Italy should be less inclined to Militarize Rome Protocols on non-histrical (leading to Germany getting crushed in WW2)   
+* Peace AI is less puppet, liberation, and border gore happy 
+* England is less incline to invite countries that are in Soviets sphere of influence to the allies if they are at war with a major 
+
+**
+
 
 **Changes in April Hotfixes that were not listed**
 * Fixes to Support Tech
-* Fixes to some Tech related desyncs in MP 
+* Fixed to tech related desyncs in MP 
 * Fixes to Armoured Tree Layout
 * Asymmetrical Warfare Doctrine Buff
 * Field Anti Tank tech Nerfed
@@ -45,7 +60,7 @@
 * Added heavy and modern tank variations (mainly based on the Pershing tank)
 * Added content and effects related to the Spanish and Italian fragmentation game rules
 * Added naval modules tech boosts in a number of focuses
-* Added leaders and commanders for Korea (GXP when rereading this be sure that the Korean FT file has chance to appear =0)
+* Added leaders and commanders for Korea (GXP when rereading this be sure that the Korean FT file has the chance to appear =0)
 * Fixed Chiang Kai Shek having a civil war against himself.
 * Mexican civil wars will put the capital back in Mexico.
 
