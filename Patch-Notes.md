@@ -20,7 +20,7 @@
 
 * New Leader Traits Added 'Liberal Grandee' 'Fierce Patriot' 'Nationalistic Tendencies'
 
-* Minor Paraguay flavor content 
+* Minor Paraguay flavor 
 
 **Balance & Tweaks**
 * Soviet national idea debuffs have had values increased 
