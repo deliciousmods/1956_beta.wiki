@@ -66,6 +66,8 @@
 
 * Fixed many national icons that failed to show up 
 
+* Fixed some cases were some generals appeared twice 
+
 
 
 **Changes in April Hotfixes that were not listed**
