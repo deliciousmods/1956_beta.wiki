@@ -43,11 +43,6 @@
 * Fixed many national icons that failed to show up 
 
 
-
-
-**
-
-
 **Changes in April Hotfixes that were not listed**
 * Fixes to Support Tech
 * Fixed to tech-related desyncs in MP 
