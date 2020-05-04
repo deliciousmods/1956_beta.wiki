@@ -31,6 +31,8 @@
 
 * 'Sniper Team' tech nerfed
 
+* 'Camo" techs buffed
+
 **Graphical**
 
 
