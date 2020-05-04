@@ -26,16 +26,31 @@
 
 **AI**
 * Fixes Italian AI not defending its border vs France
-* Italy should be less inclined to Militarize Rome Protocols on non-histrical (leading to Germany getting crushed in WW2)   
+* Italy should be less inclined to Militarize Rome Protocols on non-historical (leading to Germany getting crushed in WW2)   
 * Peace AI is less puppet, liberation, and border gore happy 
-* England is less incline to invite countries that are in Soviets sphere of influence to the allies if they are at war with a major 
+* UK AI is less incline to invite countries that are in Soviets sphere of influence to the allies if they are at war with a major 
+
+
+
+**Fixes** 
+* Many LaR integration issues resolved 
+* Attempted solutions to a majority of the Multiplayer Desynces* 
+
+     _*Fuel desync is still at large but we're looking for a solution and will hotfix it when we do_
+* Armor tech tree is no longer a mess if you decided to play at a resolution below 1920x1080p 
+* LaR Spanish Generals fixed
+* localisations fix; mostly in fixing bad coloring definitions  
+* Fixed many national icons that failed to show up 
+
+
+
 
 **
 
 
 **Changes in April Hotfixes that were not listed**
 * Fixes to Support Tech
-* Fixed to tech related desyncs in MP 
+* Fixed to tech-related desyncs in MP 
 * Fixes to Armoured Tree Layout
 * Asymmetrical Warfare Doctrine Buff
 * Field Anti Tank tech Nerfed
