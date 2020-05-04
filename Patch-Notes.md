@@ -31,6 +31,8 @@
 
 * 'Sniper Team' tech nerfed
 
+**Graphical**
+
 
 **AI**
 * Fixes Italian AI not defending its border vs France
