@@ -21,7 +21,7 @@
 * Soviet national idea debuffs have had values increased 
 * France and Poland have lost one start date civilian factory 
 * Minor Bulgaria adjustments 
-* 
+* Sniper Team tech was nerfed
 
 
 **AI**
