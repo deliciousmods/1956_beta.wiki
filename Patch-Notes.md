@@ -52,9 +52,10 @@
 * Armor tech tree is no longer a mess if you decided to play at a resolution below 1920x1080p 
 * LaR Spanish Generals fixed
 
-* localisations fixes; mostly in fixing bad coloring definitions  
+* localisations fixes
 
 * Fixed many national icons that failed to show up 
+
 
 
 **Changes in April Hotfixes that were not listed**
