@@ -12,34 +12,48 @@
 
 **Content Additions**
 * New Estonia Political Branch 
+
 * New Victory Points in North America
+
 * Polish Communist Path made more clear 
+
 * New Leader Traits Added 'Liberal Grandee' 'Fierce Patriot' 'Nationalistic Tendencies'
+
 * Minor Paraguay flavor content 
 
 **Balance & Tweaks**
 * Soviet national idea debuffs have had values increased 
+
 * France and Poland have lost one start date civilian factory 
+
 * Minor Bulgaria adjustments 
+
 * 'Sniper Team' tech nerfed
 
 
 **AI**
 * Fixes Italian AI not defending its border vs France
-* Italy should be less inclined to Militarize Rome Protocols on non-historical (leading to Germany getting crushed in WW2)   
+
+* Italy should be less inclined to Militarize Rome Protocols on non-historical (leading to Germany getting crushed in WW2)
+   
 * Peace AI is less puppet, liberation, and border gore happy 
+
 * UK AI is less incline to invite countries that are in Soviets sphere of influence to the allies if they are at war with a major 
 
 
 
 **Fixes** 
 * Many LaR integration issues resolved 
+
 * Attempted solutions to a majority of the Multiplayer Desynces* 
 
      _*Fuel desync is still at large but we're looking for a solution and will hotfix it when we do_
+
 * Armor tech tree is no longer a mess if you decided to play at a resolution below 1920x1080p 
 * LaR Spanish Generals fixed
-* localisations fix; mostly in fixing bad coloring definitions  
+
+* localisations fixes; mostly in fixing bad coloring definitions  
+
 * Fixed many national icons that failed to show up 
 
 
