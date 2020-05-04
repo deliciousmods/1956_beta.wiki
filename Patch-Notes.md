@@ -58,33 +58,60 @@
 
 
 **Changes in April Hotfixes that were not listed**
+
 * Fixes to Support Tech
+
 * Fixed to tech-related desyncs in MP 
+
 * Fixes to Armoured Tree Layout
+
 * Asymmetrical Warfare Doctrine Buff
+
 * Field Anti Tank tech Nerfed
+
 * Fixes missing French idea localization
+
 * Fixes available checks in French Focuses
+
 * Fixes for some localization errors
+
 * Fixes for German Fate of Czechoslovakia focus
+
 * Fixes regarding Yugoslavia Slovene Nationalism bug when going down the communist branch
+
 * Fixes bad national spirit during Japanese democratic civil war
 
+
 * Added AI decision to declare independence when they are at the max of their autonomy level, so they will do it and continue their tree more quickly (requires a puppet level DLC, mainly Together for Victory)
+
 * British Dominions won't turn into fascist satellites if they turn fascist and are puppets of democratic Britain
+
 * USSR: Some improvements to the Trotskyist branch of the tree to avoid focuses on doing nothing
+
 * USSR: Fixes bad NKVD icon
+
 * USSR: Fixes event trigger that could lead to Yezhov plotting against himself
+
 * Australia: Fixes bad leader portraits
+
 * Fixes some game rules missing texts and bad tags
+
 * Venice: Found the flag which was forgotten in a warehouse, they are now flying over the Piazza San Marco
+
 * UK: added restriction to the intervention focuses so Britain won't do them while at war with the targets
+
 * Adjusted AI chance to research radio and Soviet chance to get rocket artillery (necessary for Katyushas)
+
 * Added some more interwar planes variations (Turkey, Greece, Romania, Hungary)
+
 * Added heavy and modern tank variations (mainly based on the Pershing tank)
+
 * Added content and effects related to the Spanish and Italian fragmentation game rules
+
 * Added naval modules tech boosts in a number of focuses
+
 * Added leaders and commanders for Korea (GXP when rereading this be sure that the Korean FT file has the chance to appear =0)
 * Fixed Chiang Kai Shek having a civil war against himself.
+
 * Mexican civil wars will put the capital back in Mexico.
 
