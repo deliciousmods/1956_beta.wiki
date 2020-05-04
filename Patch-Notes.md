@@ -34,6 +34,10 @@
 **Graphical**
 
 
+* New Portraits for Argentina Generals, Admirals, and start date leader
+* New Portraits for some generals on majors
+
+
 **AI**
 * Fixes Italian AI not defending its border vs France
 
