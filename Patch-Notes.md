@@ -38,7 +38,7 @@
 
 * New Portraits for Argentina Generals, Admirals, and start date leader
 
-* New Portraits for some generals on majors
+* New Portraits for some generals
 
 
 **AI**
