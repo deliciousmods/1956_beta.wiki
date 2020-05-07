@@ -2,7 +2,8 @@
 
 **Patch Highlights** 
 * Many LaR integration issues resolved 
-* Attempted solutions to a majority of the Multiplayer Desynces* 
+* Attempted solutions to a majority of the Multiplayer Desynces*
+* Update to 1.9.2
 
      _*Fuel desync is still at large but we're looking for a solution and will hotfix it when we do_
 * Armor tech tree is no longer a mess if you decided to play at a resolution below 1920x1080p 
@@ -20,7 +21,11 @@
 
 * New Leader Traits Added 'Liberal Grandee' 'Fierce Patriot' 'Nationalistic Tendencies'
 
-* Minor Paraguay flavor 
+* Minor Paraguay flavor
+
+* Better use of 3d models (tanks and planes) 
+
+* Countries in a faction without allies will get a mission to find some which will dissolve the faction if they fail.
 
 **Balance & Tweaks**
 * Soviet national idea debuffs have had values increased 
@@ -68,7 +73,11 @@
 
 * Fixed some cases were some generals appeared twice 
 
+* Fixed Venezuela not having advisors
 
+* Fixed the Polish Romanian alliance being able without Poland
+
+* Fixes Tito leading Yugoslavia and Croatia all at once.
 
 **Changes in April Hotfixes that were not listed**
 
@@ -119,11 +128,12 @@
 
 * Added heavy and modern tank variations (mainly based on the Pershing tank)
 
-* Added content and effects related to the Spanish and Italian fragmentation game rules
+* Added content and effects related to the Spanish and Italian fragmentation game rules (unique focus effects, transfer of commanders depending on their places of birth)
 
 * Added naval modules tech boosts in a number of focuses
 
-* Added leaders and commanders for Korea (GXP when rereading this be sure that the Korean FT file has the chance to appear =0)
+* Added leaders and commanders for Korea
+
 * Fixed Chiang Kai Shek having a civil war against himself.
 
 * Mexican civil wars will put the capital back in Mexico.
