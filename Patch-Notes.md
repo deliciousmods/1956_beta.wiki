@@ -27,6 +27,10 @@
 
 * Countries in a faction without allies will get a mission to find some which will dissolve the faction if they fail.
 
+* Some people related with Palestine
+
+* Some non aligned leaders got traits reducing their affinity with other ideologies
+
 **Balance & Tweaks**
 * Soviet national idea debuffs have had values increased 
 
