@@ -27,9 +27,11 @@
 
 * Countries in a faction without allies will get a mission to find some which will dissolve the faction if they fail.
 
-* Some people related with Palestine
+* Some people related with Palestine and Irak
 
 * Some non aligned leaders got traits reducing their affinity with other ideologies
+
+* A country alone in its faction will get a mission to get allies or be faced with its dissolution (Excluding SOV, GER, ENG, JAP and MEX)
 
 **Balance & Tweaks**
 * Soviet national idea debuffs have had values increased 
@@ -42,13 +44,21 @@
 
 * 'Camo' techs buffed
 
-**Graphical**
+* made intervention in countries focuses of the UK more restrictive so you can't lose time on them if you are at war with the target.
 
+* Fix preorder song blocking the music for those without it (and requires random or manual selection to be listened by those with LaR preorder)  
+
+**Graphical**
 
 * New Portraits for Argentina generals, admirals, and start date leader
 
 * New Portraits for some generals
 
+* New unique variants of the Polish interwar plane model
+
+* Better use of heavy tank models
+
+* Changed focus icons in LaR Spanish and Portuguese trees  
 
 **AI**
 * Fixes Italian AI not defending its border vs France
@@ -82,6 +92,12 @@
 * Fixed the Polish Romanian alliance being able without Poland
 
 * Fixes Tito leading Yugoslavia and Croatia all at once.
+
+* Fixed Australian portraits not appearing
+
+* Fixed some diplomatic focuses requesting to join 2 alliances at the same time.
+
+* Fixed Free France and Vichy having the wrong trees.
 
 **Changes in April Hotfixes that were not listed**
 
