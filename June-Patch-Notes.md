@@ -16,16 +16,18 @@ Content Additions
 
 Balance & Tweaks
 * Fix research boost that fascist japan gets when it loses its war in China
-* Italy will be slightly less pushed towards attacking some countries, important if you are already losing elsewhere...
+
 
 Graphical
 
-    New Swedish planes and Finnish infantry
+*New Swedish planes and Finnish infantry
 
 AI
+* Italy will be slightly less pushed towards attacking some countries, important if you are already losing elsewhere...
 
 UI
-Put more spaces between spy nationalities so they you can check through the false passport collection of master spies with more ease.
+
+*Put more spaces between spy nationalities so they you can check through the false passport collection of master spies with more ease.
 
 Fixes
 
