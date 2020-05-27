@@ -27,7 +27,7 @@ AI
 
 UI
 
-*Put more spaces between spy nationalities so they you can check through the false passport collection of master spies with more ease.
+* Put more spaces between spy nationalities so they you can check through the false passport collection of master spies with more ease.
 
 Fixes
 
