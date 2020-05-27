@@ -10,7 +10,7 @@ Content Additions
 * More states in Yugoslavia, so everybody can get its share of the Balkans, honorable mentions include: Accurate Yugoslav Occupation, Greater Hungary, Greater Bulgaria, Greater Croatia, Greater Serbia
 * Added Kosovo tag  
 * Added more states in Germany so the Natural borders of France can be faithfully accomplished.
-* Added commanders and the regency in Irak
+* Added commanders and the regency in Iraq
 * Added advisors and commanders for Palestine and reduced compliance to the British to simulate the Arab revolt of 36-39
  
 
