@@ -20,7 +20,7 @@ Balance & Tweaks
 
 Graphical
 
-*New Swedish planes and Finnish infantry
+* New Swedish planes and Finnish infantry
 
 AI
 * Italy will be slightly less pushed towards attacking some countries, important if you are already losing elsewhere...
