@@ -7,7 +7,7 @@ Content Additions
 * Hungarian claims will grant cores in southern Slovakia and Northern Transylvania
 * Added a revolt of the arrow crosses focus for Hungary so they can remove Horthy
 * Better use of operative portraits (for example Haiti gets more African portraits)
-* More states in yugoslavia, so everybody can get its share of the Balkans
+* More states in Yugoslavia, so everybody can get its share of the Balkans, honorable mentions include: Accurate Yugoslav Occupation, Greater Hungary, Greater Bulgaria, Greater Croatia, Greater Serbia
 * Added Kosovo tag  
 * Added more states in Germany so the Natural borders of France can be faithfully accomplished.
 * Added commanders and the regency in Irak
