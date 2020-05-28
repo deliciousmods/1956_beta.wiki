@@ -12,6 +12,7 @@ Content Additions
 * Added more states in Germany so the Natural borders of France can be faithfully accomplished.
 * Added commanders and the regency in Iraq
 * Added advisors and commanders for Palestine and reduced compliance to the British to simulate the Arab revolt of 36-39
+* Focus tree toggle for the vanilla Germany focus tree
  
 
 Balance & Tweaks
