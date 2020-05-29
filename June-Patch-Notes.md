@@ -20,7 +20,7 @@ Content Additions
 Balance & Tweaks
 * Fix research boost that fascist japan gets when it loses its war in China
 * The Austrian tree should be way less likely to block the player or do unfair things (such as force a country to join a faction without asking for consent, the R56 team does not support diplomatic rape). A lot of focuses have also been rebalanced (and more often than not nerfed). The result should be a more challenging campaign with some extra flavour in your reunification of your lost Empire.
-
+* You can't build heavy tanks out of Great war tanks using conversion anymore for quite obvious reasons
 
 Graphical
 
