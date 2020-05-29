@@ -33,6 +33,7 @@
 
 * A country alone in its faction will get a mission to get allies or be faced with its dissolution (Excluding SOV, GER, ENG, JAP and MEX)
 
+
 **Balance & Tweaks**
 * Soviet national idea debuffs have had values increased 
 
@@ -47,6 +48,8 @@
 * made intervention in countries focuses of the UK more restrictive so you can't lose time on them if you are at war with the target.
 
 * Fix preorder song blocking the music for those without it (and requires random or manual selection to be listened by those with LaR preorder)  
+
+* added lots of missing conditions and similar adjustment to the Austrian tree which should be less prone to break the game/block the player
 
 **Graphical**
 
