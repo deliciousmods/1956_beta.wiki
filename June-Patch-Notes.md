@@ -13,15 +13,21 @@ Content Additions
 * Added commanders and the regency in Iraq
 * Added advisors and commanders for Palestine and reduced compliance to the British to simulate the Arab revolt of 36-39
 * Focus tree toggle for the vanilla Germany focus tree
- 
+* Mining decisions to replace the scrapped austrian mining focuses 
+* Added decisions for unions to recruit generals of rattached countries. (like what existed for the Benelux but extended to A-H, Scandinavia, Poland-Lithuania, Baltic Union)
+* Enriched some name lists
 
 Balance & Tweaks
 * Fix research boost that fascist japan gets when it loses its war in China
+* The Austrian tree should be way less likely to block the player or do unfair things (such as force a country to join a faction without asking for consent, the R56 team does not support diplomatic rape). A lot of focuses have also been rebalanced (and more often than not nerfed). The result should be a more challenging campaign with some extra flavour in your reunification of your lost Empire.
 
 
 Graphical
 
-* New Swedish planes and Finnish infantry
+* New Swedish planes
+* Finnish infantry
+* Reforming Austria Hungary grants Hungarian infantry model (DoD)
+* Austrian planes (mostly based on the German ones)
 
 AI
 * Italy will be slightly less pushed towards attacking some countries, important if you are already losing elsewhere...
