@@ -13,6 +13,7 @@ Content Additions
 * Added commanders and the regency in Iraq
 * Added advisors and commanders for Palestine and reduced compliance to the British to simulate the Arab revolt of 36-39
 * Focus tree toggle for the vanilla Germany focus tree
+* Added historical advisors for Argentina and Uruguay
 * Mining decisions to replace the scrapped austrian mining focuses 
 * Added decisions for unions to recruit generals of rattached countries. (like what existed for the Benelux but extended to A-H, Scandinavia, Poland-Lithuania, Baltic Union)
 * Enriched some name lists
