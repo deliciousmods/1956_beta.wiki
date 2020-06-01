@@ -17,6 +17,8 @@ Content Additions
 * Mining decisions to replace the scrapped austrian mining focuses 
 * Added decisions for unions to recruit generals of rattached countries. (like what existed for the Benelux but extended to A-H, Scandinavia, Poland-Lithuania, Baltic Union)
 * Enriched some name lists
+* New political tree for Turkey
+* Game rule allow to increase the number of spies granted by intelligence agencies (LaR)
 
 Balance & Tweaks
 * Fix research boost that fascist japan gets when it loses its war in China
