@@ -1,5 +1,5 @@
 Patch Highlights
-
+* New political tree for Turkey
 
 **Content Additions**
 
@@ -19,7 +19,6 @@ Patch Highlights
 * Mining decisions to replace the scrapped Austrian mining focuses 
 * Added decisions for unions to recruit generals of reattached countries. (like what existed for the Benelux but extended to A-H, Scandinavia, Poland-Lithuania, Baltic Union)
 * Enriched some name lists
-* New political tree for Turkey
 * Game rule allow to increase the number of spies granted by intelligence agencies (LaR)
 
 
