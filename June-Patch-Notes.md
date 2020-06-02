@@ -1,7 +1,7 @@
 Patch Highlights
 
 
-Content Additions
+**Content Additions**
 
 * More historical spies and unique agency names
 * Hungarian claims will grant cores in southern Slovakia and Northern Transylvania
@@ -21,19 +21,20 @@ Content Additions
 * Enriched some name lists
 * New political tree for Turkey
 * Game rule allow to increase the number of spies granted by intelligence agencies (LaR)
-* Many Graphics and Portraits replaced with better assets 
 
-Balance & Tweaks
+
+**Balance & Tweaks**
 * Fix research boost that fascist japan gets when it loses its war in China
 * The Austrian tree should be way less likely to block the player or do unfair things (such as force a country to join a faction without asking for consent, the R56 team does not support diplomatic rape). A lot of focuses have also been rebalanced (and more often than not nerfed). The result should be a more challenging campaign with some extra flavour in your reunification of your lost Empire.
 * You can't build heavy tanks out of Great war tanks using conversion anymore for quite obvious reasons
 
-Graphical
+**Graphical**
 
 * New Swedish planes
 * Finnish infantry
 * Reforming Austria Hungary grants Hungarian infantry model (DoD)
 * Austrian planes (mostly based on the German ones)
+* Many Graphics and Portraits replaced with better assets 
 
 AI
 * Italy will be slightly less pushed towards attacking some countries, important if you are already losing elsewhere...
