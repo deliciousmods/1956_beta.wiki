@@ -1,5 +1,6 @@
 Patch Highlights
 * New political tree for Turkey
+* New political tree for Luxembourg 
 
 **Content Additions**
 
