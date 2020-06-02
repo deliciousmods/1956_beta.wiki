@@ -7,15 +7,17 @@ Content Additions
 * Hungarian claims will grant cores in southern Slovakia and Northern Transylvania
 * Added a revolt of the arrow crosses focus for Hungary so they can remove Horthy
 * Better use of operative portraits (for example Haiti gets more African portraits)
-* More states in Yugoslavia, so everybody can get its share of the Balkans, honorable mentions include: Accurate Yugoslav Occupation, Greater Hungary, Greater Bulgaria, Greater Croatia, Greater Serbia
+* More states in Yugoslavia, so everybody can get its share of the Balkans, honorable mentions include: Accurate Yugoslav Occupation, Greater Hungary, Greater Bulgaria, Greater Croatia, Greater Serbia and Kosovo resalable 
 * Added Kosovo tag  
 * Added more states in Germany so the Natural borders of France can be faithfully accomplished.
+* Northern Chile given a new state to better reflect Bolivia's claims on Northern Chile at the time
+* USA additional alternate history flavor in the form of couple new advisors, one new leader, and two new generals, and one army high command leader. Available for both MTG and non MTG owners. Though under different conditions 
 * Added commanders and the regency in Iraq
 * Added advisors and commanders for Palestine and reduced compliance to the British to simulate the Arab revolt of 36-39
 * Focus tree toggle for the vanilla Germany focus tree
 * Added historical advisors for Argentina and Uruguay
-* Mining decisions to replace the scrapped austrian mining focuses 
-* Added decisions for unions to recruit generals of rattached countries. (like what existed for the Benelux but extended to A-H, Scandinavia, Poland-Lithuania, Baltic Union)
+* Mining decisions to replace the scrapped Austrian mining focuses 
+* Added decisions for unions to recruit generals of reattached countries. (like what existed for the Benelux but extended to A-H, Scandinavia, Poland-Lithuania, Baltic Union)
 * Enriched some name lists
 * New political tree for Turkey
 * Game rule allow to increase the number of spies granted by intelligence agencies (LaR)
