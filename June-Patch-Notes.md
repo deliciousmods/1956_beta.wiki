@@ -14,7 +14,7 @@ Patch Highlights
 * Added Kosovo tag  
 * Added more states in Germany so the Natural borders of France can be faithfully accomplished.
 * Northern Chile given a new state to better reflect Bolivia's claims on Northern Chile at the time
-* Added additional USA alternate history flavor in the form of couple new advisors, one new leader, and two new generals, and one army high command leader. Available for both MTG and non MTG owners. Though under different conditions 
+* Added additional USA alternate history flavor in the form of a couple new advisors, one new leader, and two new generals, and one army high command leader. Available for both MTG and non MTG owners. Though under different conditions 
 * Added commanders and the regency in Iraq
 * Added advisors and commanders for Palestine and reduced compliance to the British to simulate the Arab revolt of 36-39
 * Focus tree toggle for the vanilla Germany focus tree
