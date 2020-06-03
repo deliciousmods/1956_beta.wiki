@@ -1,7 +1,8 @@
 Patch Highlights
 * New political tree for Turkey
-* New political tree for Luxembourg '
+* New political tree for Luxembourg
 * New States 
+* New Tag: Kosovo
 
 
 **Content Additions**
