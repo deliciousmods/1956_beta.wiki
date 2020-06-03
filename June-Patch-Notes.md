@@ -5,6 +5,8 @@ Patch Highlights
 **Content Additions**
 
 * More historical spies and unique agency names
+* Game rule allow to increase the number of spies granted by intelligence agencies (LaR)
+* Game rule allow to decide which countries will starti with intelligence agencies (LaR)
 * Hungarian claims will grant cores in southern Slovakia and Northern Transylvania
 * Added a revolt of the arrow crosses focus for Hungary so they can remove Horthy
 * Better use of operative portraits (for example Haiti gets more African portraits)
@@ -20,13 +22,13 @@ Patch Highlights
 * Mining decisions to replace the scrapped Austrian mining focuses 
 * Added decisions for unions to recruit generals of reattached countries. (like what existed for the Benelux but extended to A-H, Scandinavia, Poland-Lithuania, Baltic Union)
 * Enriched some name lists
-* Game rule allow to increase the number of spies granted by intelligence agencies (LaR)
 
 
 **Balance & Tweaks**
 * Fix research boost that fascist japan gets when it loses its war in China
 * The Austrian tree should be way less likely to block the player or do unfair things (such as force a country to join a faction without asking for consent, the R56 team does not support diplomatic rape). A lot of focuses have also been rebalanced (and more often than not nerfed). The result should be a more challenging campaign with some extra flavour in your reunification of your lost Empire.
 * You can't build heavy tanks out of Great war tanks using conversion anymore for quite obvious reasons
+* Yugoslavia whould be a bit more rational in its choice between "join the axis" and "join the allies" in the DoD tree.
 
 **Graphical**
 
@@ -38,6 +40,7 @@ Patch Highlights
 
 AI
 * Italy will be slightly less pushed towards attacking some countries, important if you are already losing elsewhere...
+* Greece will be less inclined to attack its neighbors if its already at war.
 
 UI
 
