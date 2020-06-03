@@ -34,7 +34,7 @@ Patch Highlights
 
 * New Swedish planes
 * Finnish infantry
-* Reforming Austria Hungary grants Hungarian infantry model (DoD)
+* Reforming Austria-Hungary as Austria grants Hungarian infantry model (DoD)
 * Austrian planes (mostly based on the German ones)
 * Many Graphics and Portraits replaced with better assets 
 
