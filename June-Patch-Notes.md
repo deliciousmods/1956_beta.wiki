@@ -4,7 +4,7 @@ Patch Highlights
 
 **Content Additions**
 
-* More historical spies and unique agency names
+* More historical spies, unique and better generic agency names
 * Game rule allow to increase the number of spies granted by intelligence agencies (LaR)
 * Game rule allow to decide which countries will starti with intelligence agencies (LaR)
 * Hungarian claims will grant cores in southern Slovakia and Northern Transylvania
