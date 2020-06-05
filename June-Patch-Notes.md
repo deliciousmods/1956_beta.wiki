@@ -2,7 +2,7 @@ Patch Highlights
 * New focus tree for Pakistan
 * New political tree for Turkey
 * New political tree for Luxembourg
-* New States 
+* New states 
 * New Tag: Kosovo
 
 
