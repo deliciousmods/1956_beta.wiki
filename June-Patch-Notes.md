@@ -16,7 +16,6 @@ Patch Highlights
 * Hungarian claims will grant cores in southern Slovakia and Northern Transylvania
 * Added a revolt of the arrow crosses focus for Hungary so they can remove Horthy
 * Better use of operative portraits (for example Haiti gets more African portraits)
-* More states in Yugoslavia, so everybody can get its share of the Balkans, honorable mentions include: Accurate Yugoslav Occupation, Greater Hungary, Greater Bulgaria, Greater Croatia, Greater Serbia and Kosovo resalable 
 * Added Kosovo tag  
 * Added more states in Germany so the Natural borders of France can be faithfully accomplished.
 * Northern Chile given a new state to better reflect Bolivia's claims on Northern Chile at the time
@@ -30,6 +29,7 @@ Patch Highlights
 * Enriched some name lists
 
 **Map Changes**
+* More states in Yugoslavia, so everybody can get its share of the Balkans, honorable mentions include: Accurate Yugoslav Occupation, Greater Hungary, Greater Bulgaria, Greater Croatia, Greater Serbia and Kosovo resalable 
 
 
 **Balance & Tweaks**
