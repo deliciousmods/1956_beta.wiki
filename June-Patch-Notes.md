@@ -13,6 +13,8 @@ Patch Highlights
 * More historical spies, unique and better generic agency names
 * Game rule allow to increase the number of spies granted by intelligence agencies (LaR)
 * Game rule allow to decide which countries will start with intelligence agencies (LaR)
+* Rt56 Spain tree given a mini 'Prelude' tree
+* Non LaR Spanish Civil War will fire in July or if the focus 'Strike First' is completed. Previously was 150 mean time after February 36. 
 * Hungarian claims will grant cores in southern Slovakia and Northern Transylvania
 * Added a revolt of the arrow crosses focus for Hungary so they can remove Horthy
 * Better use of operative portraits (for example Haiti gets more African portraits)
