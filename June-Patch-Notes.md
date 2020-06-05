@@ -29,6 +29,8 @@ Patch Highlights
 * Added decisions for unions to recruit generals of reattached countries. (like what existed for the Benelux but extended to A-H, Scandinavia, Poland-Lithuania, Baltic Union)
 * Enriched some name lists
 
+**Map Changes**
+
 
 **Balance & Tweaks**
 * Fix research boost that fascist japan gets when it loses its war in China
