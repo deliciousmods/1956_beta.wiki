@@ -18,7 +18,6 @@ Patch Highlights
 * Better use of operative portraits (for example Haiti gets more African portraits)
 * Added Kosovo tag  
 * Added more states in Germany so the Natural borders of France can be faithfully accomplished.
-* Northern Chile given a new state to better reflect Bolivia's claims on Northern Chile at the time
 * Added additional USA alternate history flavor in the form of a couple new advisors, a start date non-algin leader, and two new generals grant though events, and one army high command leader. Available for both MTG and non MTG owners. Though under different conditions 
 * Added commanders and the regency in Iraq
 * Added advisors and commanders for Palestine and reduced compliance to the British to simulate the Arab revolt of 36-39
@@ -30,7 +29,8 @@ Patch Highlights
 
 **Map Changes**
 * More states in Yugoslavia, so everybody can get its share of the Balkans, honorable mentions include: Accurate Yugoslav Occupation, Greater Hungary, Greater Bulgaria, Greater Croatia, Greater Serbia and Kosovo resalable 
-
+* Northern Chile given a new state to better reflect Bolivia's claims on Northern Chile at the time
+* New adjacencies (Water Crossings) added to make combat more dynamic less frustrating in certain areas.
 
 **Balance & Tweaks**
 * Fix research boost that fascist japan gets when it loses its war in China
