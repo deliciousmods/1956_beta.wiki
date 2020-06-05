@@ -2,7 +2,7 @@ Patch Highlights
 * New focus tree for Pakistan
 * New political tree for Turkey
 * New political tree for Luxembourg
-* Focus toggle to switch to vanilla Germany in game rules 
+* Focus toggle to switch to vanilla Germany tree in game rules 
 * New states 
 * New adjacencies (water crossings) 
 * New Tag: Kosovo
