@@ -4,7 +4,7 @@ Patch Highlights
 * New political tree for Luxembourg
 * Focus toggle to switch to vanilla Germany in game rules 
 * New states 
-* New adjacencies (Water crossings) 
+* New adjacencies (water crossings) 
 * New Tag: Kosovo
 
 
