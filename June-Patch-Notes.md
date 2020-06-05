@@ -6,7 +6,7 @@
 * New states 
 * New adjacencies (water crossings) 
 * New Tag: Kosovo
-* Fuel desync fixed 
+* MP Fuel desync fixed 
 
 
 **Content Additions**
