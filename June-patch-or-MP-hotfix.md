@@ -1,2 +1,0 @@
--Removed references to old techs in the files
--Added unique intelligence agency names and icons 
