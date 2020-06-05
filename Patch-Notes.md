@@ -1,16 +1,14 @@
 **Patch Highlights**
-* New focus tree for Pakistan
-* New political tree for Turkey
-* New political tree for Luxembourg
+* New focus tree for Pakistan.
+* New political tree for Luxembourg.
+* New political tree for Turkey.
 * Focus toggle to switch to vanilla Germany tree in game rules 
-* New states 
-* New adjacencies (water crossings) 
-* New Tag: Kosovo
-* MP Fuel desync fixed 
-
+* New states including Germany along the Rhine, Yugoslavia and more.
+* New adjacencies (water crossings).
+* New tag and releaseable country: Kosovo.
+* MP Fuel desync fixed.
 
 **Content Additions**
-
 * More historical spies, unique and better generic agency names
 * Game rule allow to increase the number of spies granted by intelligence agencies (LaR)
 * Game rule allow to decide which countries will start with intelligence agencies (LaR)
@@ -42,23 +40,20 @@
 * Yugoslavia should be a bit more rational in its choice between "join the axis" and "join the allies" in the DoD tree.
 
 **Graphical**
-
 * New Swedish planes
 * Finnish infantry
 * Reforming Austria-Hungary as Austria grants Hungarian infantry model (DoD)
 * Austrian planes (mostly based on the German ones)
 * Many Graphics and Portraits replaced with better assets 
 
-AI
+**AI**
 * Italy will be slightly less pushed towards attacking some countries, important if you are already losing elsewhere...
 * Greece will be less inclined to attack its neighbors if its already at war.
 
-UI
-
+**UI**
 * Put more spaces between spy nationalities so they you can check through the false passport collection of master spies with more ease.
 
-Fixes
-
+**Fixes**
 * Scout planes won't cost absurd CP amount
 * Fix military decisions for Ethiopia which couldn't be done with assymetrical warfare doctrine
 * Fix some issues with civil wars in Portugal (LaR tree)
