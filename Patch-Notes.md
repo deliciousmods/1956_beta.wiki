@@ -72,7 +72,7 @@
 * Fixed wrong Mexican tree loading at the end of a civil war if the rebels won.
 * Fixed the Raj revolt in some cases.
 * Fixed Mengukuo ending at war with Japan if two specific events occured on the same day.
-* Fixed missing event chain related to the "Form the Benelux" focus and decision.
+* Fixed missing event chain related to the "Form the Benelux" (HOL MtG tree) focus and decision.
 * USA fascist demagogue and communist revolutionaries will now be mutually exclusive, preventing nazbol american nightmares.
 * HAVE YOU HEARD ABOUT THE 1942 WORLD CUP?
 * Other minor tweaks and fixes not listed.
