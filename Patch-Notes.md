@@ -24,7 +24,7 @@
 * Added historical advisors for Argentina and Uruguay.
 * Added decisions for unions to recruit generals of reattached countries. (like what existed for the Benelux but extended to A-H, Scandinavia, Poland-Lithuania and the Baltic Union.)
 * Added a mobile warfare theorist variant of De Gaulle.
-* New tag and releaseable country: Kosovo.
+* New tag and releasable country: Kosovo.
 * New game rule toggle for Germany allowing you to switch to the Vanilla focus tree.
 * New mining decisions to replace the scrapped Austrian mining focuses.
 * New prospecting mine decision in Nothern France.
