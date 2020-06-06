@@ -6,7 +6,7 @@
 * New game rule toggle for Germany allowing you to switch to the Vanilla focus tree.
 * New states including Germany along the Rhine, Yugoslavia and more.
 * New adjacencies (water crossings).
-* New tag and releaseable country: Kosovo.
+* New tag and releasable country: Kosovo.
 * MP Fuel desync fixed.
 
 **Content Additions**
