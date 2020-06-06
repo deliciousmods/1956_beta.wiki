@@ -1,5 +1,6 @@
 # June Patch 2020
 **Patch Highlights**
+* Compatibility for game version 1.9.3 Husky.
 * New focus tree for Pakistan.
 * New political tree for Luxembourg.
 * New political tree for Turkey.
