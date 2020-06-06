@@ -51,6 +51,7 @@
 * New Austrian planes (mostly based on the German ones).
 * Reforming Austria-Hungary as Austria grants Hungarian infantry model (DoD).
 * Many Graphics and Portraits replaced with better assets.
+* Turkish, Lithuanian, Croatian light plane (based on the French Morane Saulnier)
 
 **AI**
 * The Directorate of Ukraine will not be formed by the AI anymore.
