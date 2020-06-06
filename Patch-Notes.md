@@ -16,7 +16,7 @@
 * Added more historical spies, unique and better generic agency names.
 * Added game rule to increase the number of spies granted by intelligence agencies. (LaR DLC required)
 * Added game rule to decide which countries will start with intelligence agencies. (LaR DLC required)
-* Added mini 'prelude' tree RT56 Spain focus tree.
+* Added mini 'prelude' tree to RT56 Spain focus tree.
 * Added a revolt of the arrow crosses focus for Hungary so they can remove Horthy.
 * Added additional USA alternate history flavor in the form of a couple new advisors, a start date non-aligned leader, and two new generals granted through events and one army high command leader. Available for both MTG and non MTG owners.
 * Added commanders and the regency in Iraq.
