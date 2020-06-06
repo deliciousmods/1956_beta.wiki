@@ -26,6 +26,7 @@
 * Added a mobile warfare theorist variant of De Gaulle.
 * New tag and releasable country: Kosovo.
 * New game rule toggle for Germany allowing you to switch to the Vanilla focus tree.
+* New AI behavior paths for Germany which adapt to whatever focus tree you have selected.
 * New mining decisions to replace the scrapped Austrian mining focuses.
 * New prospecting mine decision in Nothern France.
 
@@ -51,7 +52,7 @@
 * New Austrian planes (mostly based on the German ones).
 * Reforming Austria-Hungary as Austria grants Hungarian infantry model (DoD).
 * Many Graphics and Portraits replaced with better assets.
-* Turkish, Lithuanian, Croatian light plane (based on the French Morane Saulnier)
+* Turkish, Lithuanian, Croatian light plane. (based on the French Morane Saulnier)
 
 **AI**
 * The Directorate of Ukraine will not be formed by the AI anymore.
@@ -60,6 +61,7 @@
 
 **UI**
 * Put more spaces between spy nationalities so they can check through the false passport collection of master spies with more ease.
+* Removed buttons related to the now discontinued 1939 scenario.
 
 **Fixes**
 * MP Fuel desync fixed.
@@ -70,5 +72,7 @@
 * Fixed wrong Mexican tree loading at the end of a civil war if the rebels won.
 * Fixed the Raj revolt in some cases.
 * Fixed Mengukuo ending at war with Japan if two specific events occured on the same day.
+* Fixed missing event chain related to the "Form the Benelux" focus and decision.
 * USA fascist demagogue and communist revolutionaries will now be mutually exclusive, preventing nazbol american nightmares.
 * HAVE YOU HEARD ABOUT THE 1942 WORLD CUP?
+* Other minor tweaks and fixes not listed.
