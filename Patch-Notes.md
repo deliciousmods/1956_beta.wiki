@@ -32,16 +32,16 @@
 
 **Map**
 * Added more states in Germany so the natural borders of France can be faithfully accomplished.
-* More states in Yugoslavia, so everybody can get its' share of the Balkans, honorable mentions include: Accurate Yugoslav Occupation, Greater Hungary, Greater Bulgaria, Greater Croatia, Greater Serbia and Kosovo releaseable.
+* More states in Yugoslavia, so everybody can get its' share of the Balkans, honorable mentions include: Accurate Yugoslav Occupation, Greater Hungary, Greater Bulgaria, Greater Croatia, Greater Serbia and Kosovo releasable.
 * Northern Chile given a new state to better reflect Bolivia's claims on Northern Chile at the time.
-* New adjacencies (Water Crossings) added to make combat more dynamic and less frustrating in certain areas.
+* New adjacencies (water crossings) added to make combat more dynamic and less frustrating in certain areas.
 
 **Balance & Tweaks**
 * The non LaR Spanish Civil War will fire in July or if the focus 'Strike First' is completed. Previously was 150 mean time after February 1936.
 * Hungarian claims will grant cores in southern Slovakia and Northern Transylvania.
 * Better use of operative portraits. (for example Haiti gets more African portraits)
 * Enriched some name lists.
-* The Austrian tree should be way less likely to block the player or do unfair things. (such as force a country to join a faction without asking for consent.) A lot of focuses have also been re-balanced (and more often than not nerfed). The result should be a more challenging campaign with some extra flavour in your reunification of your lost Empire.
+* The Austrian tree should be way less likely to block the player or do unfair things. (such as force a country to join a faction without asking for consent.) A lot of focuses have also been re-balanced (and more often than not nerfed). The result should be a more challenging campaign with some extra flavor in your reunification of your lost Empire.
 * You can't build heavy tanks out of Great war tanks using conversion anymore for quite obvious reasons.
 * Yugoslavia should be a bit more rational in its choice between "Join the Axis" and "Join the Allies" in the DoD tree.
 * Some countries can trigger RSI when puppeting Italy.
