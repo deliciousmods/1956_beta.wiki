@@ -38,7 +38,7 @@
 * New adjacencies (water crossings) added to make combat more dynamic and less frustrating in certain areas.
 
 **Balance & Tweaks**
-* The non LaR Spanish Civil War will fire in July or if the focus 'Strike First' is completed. Previously was 150 mean time after February 1936.
+* The non LaR Spanish Civil War will fire in July or if the focus 'Strike First' is completed. Previously was 150 days mean time after February 1936.
 * Hungarian claims will grant cores in southern Slovakia and Northern Transylvania.
 * Better use of operative portraits. (for example Haiti gets more African portraits)
 * Enriched some name lists.
