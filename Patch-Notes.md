@@ -48,6 +48,7 @@
 * You can't build heavy tanks out of Great war tanks using conversion anymore for quite obvious reasons.
 * Yugoslavia should be a bit more rational in its choice between "Join the Axis" and "Join the Allies" in the DoD tree.
 * Some countries can trigger RSI when puppeting Italy.
+* Fascist Argentina will no longer cause as much world tension as Germany anexing Czechoslovakia. 
 
 **Graphical**
 * New Swedish planes.
