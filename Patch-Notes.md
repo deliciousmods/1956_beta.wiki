@@ -47,8 +47,8 @@
 * The Austrian tree should be way less likely to block the player or do unfair things. (such as force a country to join a faction without asking for consent.) A lot of focuses have also been re-balanced (and more often than not nerfed). The result should be a more challenging campaign with some extra flavor in your reunification of your lost Empire.
 * You can't build heavy tanks out of Great war tanks using conversion anymore for quite obvious reasons.
 * Yugoslavia should be a bit more rational in its choice between "Join the Axis" and "Join the Allies" in the DoD tree.
+* Fascist Argentina will no longer cause as much world tension as Germany annexing Czechoslovakia.
 * Some countries can trigger RSI when puppeting Italy.
-* Fascist Argentina will no longer cause as much world tension as Germany anexing Czechoslovakia. 
 
 **Graphical**
 * New Swedish planes.
@@ -65,9 +65,9 @@
 * Italy will be slightly less pushed towards attacking some countries, important if you are already losing elsewhere...
 * Greece will be less inclined to attack its' neighbors if its already at war.
 * Fascist Non Historical AI Germany will prepare more for the ahistorical gang up and not die as fast. 
-* Fascist Hondours AI will act more logically and will be less inclined to join a Fascist faction. Wars are bad for business after all
+* Fascist Hondours AI will act more logically and will be less inclined to join a Fascist faction. Wars are bad for business after all.
 * If the Bolivar AI is Fascist it will now be more inclined to do something instead of being a waste of fascist space. 
-* Paraguayan civil war is more likely to happen in ahistorical 
+* Paraguayan civil war is more likely to happen in ahistorical.
 
 **UI**
 * Put more spaces between spy nationalities so they can check through the false passport collection of master spies with more ease.
