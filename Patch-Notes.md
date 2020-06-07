@@ -64,8 +64,10 @@
 * The Directorate of Ukraine will not be formed by the AI anymore.
 * Italy will be slightly less pushed towards attacking some countries, important if you are already losing elsewhere...
 * Greece will be less inclined to attack its' neighbors if its already at war.
-* Fascist Non Historical AI Germany will prepare more for the ahistorical gang up and not die as fast
+* Fascist Non Historical AI Germany will prepare more for the ahistorical gang up and not die as fast. 
 * Fascist Hondours AI will act more logically and will be less inclined to join a Fascist faction. Wars are bad for business after all
+* If the Bolivar AI is Fascist it will now be more inclined to do something instead of being a waste of fascist space. 
+* Paraguayan civil war is more likely to happen in ahistorical 
 
 **UI**
 * Put more spaces between spy nationalities so they can check through the false passport collection of master spies with more ease.
