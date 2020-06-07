@@ -4,7 +4,7 @@
 * New focus tree for Pakistan.
 * New political tree for Luxembourg.
 * New political tree for Turkey.
-* New army tree for Saudi Arabia 
+* New army tree for Saudi Arabia.
 * New game rule toggle for Germany allowing you to switch to the Vanilla focus tree.
 * New states including Germany along the Rhine, Yugoslavia and more.
 * New adjacencies (water crossings).
@@ -15,7 +15,7 @@
 * New focus tree for Pakistan.
 * New political tree for Luxembourg.
 * New political tree for Turkey.
-* New army tree for Saudi Arabia 
+* New army tree for Saudi Arabia.
 * Added more historical spies, unique and better generic agency names.
 * Added game rule to increase the number of spies granted by intelligence agencies. (LaR DLC required)
 * Added game rule to decide which countries will start with intelligence agencies. (LaR DLC required)
@@ -29,7 +29,6 @@
 * Added a mobile warfare theorist variant of De Gaulle.
 * New tag and releasable country: Kosovo.
 * New game rule toggle for Germany allowing you to switch to the Vanilla focus tree.
-* New AI behavior paths for Germany which adapt to whatever focus tree you have selected.
 * New mining decisions to replace the scrapped Austrian mining focuses.
 * New prospecting mine decision in Nothern France.
 
@@ -58,6 +57,8 @@
 * Turkish, Lithuanian, Croatian light plane. (based on the French Morane Saulnier)
 
 **AI**
+* New AI behavior paths for Germany which adapt to whatever focus tree you have selected.
+* New AI behavior paths for Turkey.
 * The Directorate of Ukraine will not be formed by the AI anymore.
 * Italy will be slightly less pushed towards attacking some countries, important if you are already losing elsewhere...
 * Greece will be less inclined to attack its' neighbors if its already at war.
