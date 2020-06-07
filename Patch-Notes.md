@@ -14,6 +14,7 @@
 * New focus tree for Pakistan.
 * New political tree for Luxembourg.
 * New political tree for Turkey.
+* New Army tree for Saudi Arabia 
 * Added more historical spies, unique and better generic agency names.
 * Added game rule to increase the number of spies granted by intelligence agencies. (LaR DLC required)
 * Added game rule to decide which countries will start with intelligence agencies. (LaR DLC required)
