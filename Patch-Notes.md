@@ -63,8 +63,8 @@
 * The Directorate of Ukraine will not be formed by the AI anymore.
 * Italy will be slightly less pushed towards attacking some countries, important if you are already losing elsewhere...
 * Greece will be less inclined to attack its' neighbors if its already at war.
-* Fascist Non Historical Germany will prepare more for the ahistorical gang up and not die as fast
-* Fascist Hondours will act more logically and not want to join a Fascist faction. Wars are bad for business after all
+* Fascist Non Historical AI Germany will prepare more for the ahistorical gang up and not die as fast
+* Fascist Hondours AI will act more logically and will be less inclined to join a Fascist faction. Wars are bad for business after all
 
 **UI**
 * Put more spaces between spy nationalities so they can check through the false passport collection of master spies with more ease.
