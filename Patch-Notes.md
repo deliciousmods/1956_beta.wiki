@@ -37,7 +37,6 @@
 * More states in Yugoslavia, so everybody can get its' share of the Balkans, honorable mentions include: Accurate Yugoslav Occupation, Greater Hungary, Greater Bulgaria, Greater Croatia, Greater Serbia and Kosovo releasable.
 * Northern Chile given a new state to better reflect Bolivia's claims on Northern Chile at the time.
 * New adjacencies (water crossings) added to make combat more dynamic and less frustrating in certain areas.
-* Siberia states made passable again
 
 **Balance & Tweaks**
 * The non LaR Spanish Civil War will fire in July or if the focus 'Strike First' is completed. Previously was 150 days mean time after February 1936.
