@@ -5,3 +5,5 @@ Sheet: https://docs.google.com/spreadsheets/d/116_OMY7Flyw_xx8eI0gWH327_n4TOjlUo
 Sheet Last Updated: 6/16/2020 4:02PM EST 
 
 If the sheet needs to be updated please contact SpicyAlfredo on discord. 
+
+Trees not on the list are consider currently serviceable by SpicyAlfredo. Though they might end up on the list at a latter date. 
