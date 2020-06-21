@@ -7,6 +7,7 @@
 * Added decisions relative to Mohammed Menziane changing country to Al Andalus or Morocco depending on the situation.
 * Improved Vichy France tree
 * Improved Free France tree
+* Mini tree for France if it continues the war in Africa.
 * Improved German and Luxembourg namelists
 * Added a Romanian general and a spy
 * Added names for Kosovo
