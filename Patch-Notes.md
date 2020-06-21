@@ -8,9 +8,11 @@
 * Improved Vichy France tree
 * Improved Free France tree
 * Improved German and Luxembourg namelists
-* Added Romanian general
+* Added a Romanian general and a spy
 * Added names for Kosovo
-* 
+* Added Belgian Spies
+* Restricted French resistance agents to a French capitulation
+* Canada will get access to some Quebec focuses
 
 
 
@@ -30,7 +32,10 @@
 **UI**
 
 **AI**
-*Countries without steel or oil or without tank techs will not take mobile warfare
+* Countries without steel or oil or without tank techs will not take mobile warfare
+* Countries should build a bit more infrastructure in the late game
+* AI Italy should be less enclined to do "suicidal" focus choices
+
 
 **Fixes**
 *killed the evil twin of admiral Muselier
