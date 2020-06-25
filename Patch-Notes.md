@@ -20,7 +20,7 @@
 **Balance & Tweaks**
 * Better names for Al Andalus.
 * Some tech changes for Al Andalus.
-* Mohammed Menziane will join Al Andalus if the game rule to make it appear is activated.
+* Mohammed Menziane will join Al Andalus if the correct game rule is activated, otherwise he will join Morocco.
 
 **Map**
 
