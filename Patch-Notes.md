@@ -42,7 +42,8 @@
 
 
 **Fixes**
-*killed the evil twin of admiral Muselier
+
+* killed the evil twin of admiral Muselier, or maybe I killed the other one, I don't really know.
 * Fixed bugs in the Argentine focus tree
 * Decalring congo independence should make you independent
 * loading R56 Portugal focus tree will get you that tree
