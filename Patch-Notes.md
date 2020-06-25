@@ -36,8 +36,12 @@
 * Countries without steel or oil or without tank techs will not take mobile warfare
 * Countries should build a bit more infrastructure in the late game
 * AI Italy should be less enclined to do "suicidal" focus choices
+* Having nothing better to do capitulated countries will value investing in espionage as a very good thing (if they have enough factories of course)
 
 
 **Fixes**
 *killed the evil twin of admiral Muselier
 * Fixed bugs in the Argentine focus tree
+* Decalring congo independence should make you independent
+* loading R56 Portugal focus tree will get you that tree
+* Fixing one of those focuses
