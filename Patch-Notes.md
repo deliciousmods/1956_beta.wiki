@@ -22,7 +22,7 @@
 
 
 **Balance & Tweaks**
-* Luxembourg tree bug fixes and Improvements 
+* Luxembourg Focus tree bug fixes and Improvements 
 * Better names for Al Andalus.
 * Some tech changes for Al Andalus.
 * Mohammed Menziane will join Al Andalus if the correct game rule is activated, otherwise he will join Morocco.
@@ -49,8 +49,8 @@
 
 **Fixes**
 
-* killed the evil twin of admiral Muselier, or maybe I killed the other one, I don't really know.
+* Killed the evil twin of admiral Muselier, or maybe I killed the other one, I don't really know.
 * Fixed bugs in the Argentine focus tree
-* Decalring congo independence should make you independent
+* Declaring Congo independence should make you independent
 * loading R56 Portugal focus tree will get you that tree
 * Fixing one of those focuses
