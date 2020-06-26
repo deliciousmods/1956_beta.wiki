@@ -2,6 +2,8 @@
 **Patch Highlights**
 
 **Content Additions**
+* New Regional News Events. Mostly in Lain America 
+* Some current News Events made Regional
 * Added more mining decisions.
 * Added decision for Muslim countries (except Saudi Arabia) if they take Mecca and are not godless communists.
 * Added decisions relative to Mohammed Menziane changing country to Al Andalus or Morocco depending on the situation.
