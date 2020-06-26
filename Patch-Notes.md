@@ -2,6 +2,7 @@
 **Patch Highlights**
 
 **Content Additions**
+* Chile Focus Tree Overhaul 
 * New Regional News Events. Mostly in Lain America 
 * Some current News Events made Regional
 * Added more mining decisions.
