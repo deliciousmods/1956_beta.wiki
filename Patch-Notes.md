@@ -4,7 +4,7 @@
 
 **Content Additions**
 * Chile Focus Tree Overhaul 
-* New Regional News Events. Mostly in Lain America 
+* New Regional News Events. Mostly in Latin America 
 * Some current News Events made Regional
 * Added more mining decisions.
 * Added decision for Muslim countries (except Saudi Arabia) if they take Mecca and are not godless communists.
