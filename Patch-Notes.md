@@ -1,5 +1,6 @@
 # July Patch 2020
 **Patch Highlights**
+* Chile Focus Tree Overhaul 
 
 **Content Additions**
 * Chile Focus Tree Overhaul 
@@ -21,6 +22,7 @@
 
 
 **Balance & Tweaks**
+* Luxembourg tree bug fixes and Improvements 
 * Better names for Al Andalus.
 * Some tech changes for Al Andalus.
 * Mohammed Menziane will join Al Andalus if the correct game rule is activated, otherwise he will join Morocco.
@@ -42,6 +44,7 @@
 * Having nothing better to do capitulated countries will value investing in espionage as a very good thing (if they have enough factories of course)
 * Romania should not betray the cordon sanitaire anymore if that faction is in a stable state.
 * Romania should betray its faction and join the communists if its invaded by the USSR.
+* Luxembourg is better at using it's political tree 
 
 
 **Fixes**
