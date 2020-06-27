@@ -1,7 +1,7 @@
 # July Patch 2020
 **Patch Highlights**
 * Chile Focus Tree Overhaul 
-* South America Content given a some QoL
+* South America Content given some QoL
 * New Regional News Events. Mostly in Latin America 
 
 **Content Additions**
