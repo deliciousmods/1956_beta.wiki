@@ -1,11 +1,13 @@
 # July Patch 2020
 **Patch Highlights**
 * Chile Focus Tree Overhaul 
+* South America Content given a some QoL
+* New Regional News Events. Mostly in Latin America 
 
 **Content Additions**
 * Chile Focus Tree Overhaul 
 * New Regional News Events. Mostly in Latin America 
-* Some current News Events made Regional
+* Some existing News Events made regional
 * Added more mining decisions.
 * Added decision for Muslim countries (except Saudi Arabia) if they take Mecca and are not godless communists.
 * Added decisions relative to Mohammed Menziane changing country to Al Andalus or Morocco depending on the situation.
