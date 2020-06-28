@@ -39,11 +39,12 @@
 **Map**
  * Siberia Impassable zone adjusted
  * Some impassable adjacencies adjusted 
+ * A couple niche releasable claims added throughout the world 
 
 **Graphical**
 * New taskbar icon.
 * New planes
-* New leader and General portraits sprinkle all over the world. What a mess 
+* New Leader and General portraits sprinkle all over the world. What a mess 
 * Improved base game plane textures.
 * Better use of the Maghreb infantry model.
 
