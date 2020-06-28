@@ -47,7 +47,7 @@
 * Having nothing better to do capitulated countries will value investing in espionage as a very good thing (if they have enough factories of course)
 * Romania should not betray the cordon sanitaire anymore if that faction is in a stable state.
 * Romania should betray its faction and join the communists if its invaded by the USSR.
-* Luxembourg is better at using it's political tree 
+* Luxembourg is better at using it's focus tree 
 
 
 **Fixes**
