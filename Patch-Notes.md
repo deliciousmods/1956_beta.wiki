@@ -60,7 +60,7 @@
 * Latin America countries with start date navies will build more screen ships and submarines when fascist as their way to contribute to their factions war effort 
 * Columbia, Argentina, Chile, and Brazil will sometimes send aide to their preferred side of the Spanish Civil War in non historical. The AI will avoid giving aide if it makes the Spanish Civil War harder for a player controlled side.
 * Democratic France and England are heavily discouraged from guaranteeing certain tags in Latin America if the World tension is south of 55-95% depending on the tag being justified on. 
-* AI Italy should be less inclined to do "suicidal" focus choices
+* Italy should be less inclined to do "suicidal" focus choices
 * Having nothing better to do capitulated countries will value investing in espionage as a very good thing (if they have enough factories of course)
 * Romania should not betray the Cordon Sanitaire anymore if that faction is in a stable state.
 * Romania should betray its faction and join the communists if its invaded by the USSR.
