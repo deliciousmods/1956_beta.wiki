@@ -10,7 +10,6 @@
 * Chile Focus Tree Overhaul 
 * New Regional News Events. Mostly in Latin America 
 * New Tag Szeklerland: SZK
-* Some existing News Events made regional
 * Added more mining decisions.
 * Added decision for Muslim countries (except Saudi Arabia) if they take Mecca and are not godless communists.
 * Added decisions relative to Mohammed Menziane changing country to Al Andalus or Morocco depending on the situation.
@@ -23,15 +22,16 @@
 * Added Belgian Spies
 * Restricted French resistance agents to a French capitulation
 * Canada will get access to some Quebec focuses
-
+* A few new start date generals added to a handful of tags around the world
 
 
 **Balance & Tweaks**
 * Overall Luxembourg Focus tree improvements
-* Czechoslovakia has had their starting stockpile slightly reduce 
+* Czechoslovakia has had their starting stockpile deficit slightly increased
 * Climate Infantry Buff: Battalions require 5 less support equipment and consume 2% less supply. As well as all Climate Infantry have been also been given a new 10% movement bonus on another terrain type 
 * Militia Nerf: Battalions require 5 more Infantry Equipment and consume 1% more supply 
 * Shock-troops Buff: Numbers improved to bring them in line with Vanilla special forces 
+* Some existing News Events made regional
 * Better names for Al Andalus.
 * Some tech changes for Al Andalus.
 * Mohammed Menziane will join Al Andalus if the correct game rule is activated, otherwise he will join Morocco.
@@ -72,6 +72,7 @@
 **Fixes**
 
 * Killed the evil twin of admiral Muselier, or maybe I killed the other one, I don't really know.
+* Fixed bugs in the Paraguay Civil War 
 * Fixed bugs in the Argentine focus tree
 * Declaring Congo independence should make you independent
 * Loading R56 Portugal focus tree will get you that tree
