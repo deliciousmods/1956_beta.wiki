@@ -29,6 +29,7 @@
 * Overall Luxembourg Focus tree improvements
 * Czechoslovakia has had their starting stockpile deficit slightly increased
 * Climate Infantry Buff: Battalions require 5 less support equipment and consume 2% less supply. As well as all Climate Infantry have been also been given a new 10% movement bonus on another terrain type 
+* 'Under the Hood' Improvements to Latin American Focus trees
 * Militia Nerf: Battalions require 5 more Infantry Equipment and consume 1% more supply 
 * Shock-troops Buff: Numbers improved to bring them in line with Vanilla special forces 
 * Some existing News Events made regional
