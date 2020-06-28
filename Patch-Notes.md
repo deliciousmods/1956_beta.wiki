@@ -39,7 +39,7 @@
 
 **Map**
  * Siberia Impassable zone adjusted
- * Some impassable adjacencies adjusted 
+ * Small Himalaya impassable adjacencies adjustement
  * A couple niche releasable claims added throughout the world 
 
 **Graphical**
