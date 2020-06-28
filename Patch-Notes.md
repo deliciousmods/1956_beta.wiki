@@ -4,12 +4,12 @@
 * New Tag Szeklerland: SZK
 * South America Content given some QoL adjustments
 * New Regional News Events. Mostly in Latin America 
-
-* Significant AI improvements  
+* Significant AI improvements. See AI category of change log 
 
 **Content Additions**
 * Chile Focus Tree Overhaul 
 * New Regional News Events. Mostly in Latin America 
+* New Tag Szeklerland: SZK
 * Some existing News Events made regional
 * Added more mining decisions.
 * Added decision for Muslim countries (except Saudi Arabia) if they take Mecca and are not godless communists.
@@ -27,7 +27,11 @@
 
 
 **Balance & Tweaks**
-* Luxembourg Focus tree bug fixes and Improvements 
+* Overall Luxembourg Focus tree improvements
+* Czechoslovakia has had their starting stockpile slightly reduce 
+* Climate Infantry Buff: Battalions require 5 less support equipment and consume 2% less supply. All have been also been given a new movement bonus on another terrain type respectfully 
+* Militia Nerf: Battalions require 5 more Infantry Equipment and consume 1% more supply 
+* Shock-troops Buff: Numbers improved to bring them in line with Vanilla special forces 
 * Better names for Al Andalus.
 * Some tech changes for Al Andalus.
 * Mohammed Menziane will join Al Andalus if the correct game rule is activated, otherwise he will join Morocco.
@@ -46,18 +50,19 @@
 * Germany's Alt Historical AI went though a training montage and is much better
 * Countries without steel or oil or without tank techs will not take mobile warfare
 * Countries should build a bit more infrastructure in the late game
+* Lowered the amount of Military factories required for minors to consider building tanks from >69 to >45 
 * Latin America countries have been given some basic logic to handle common alt-history situations better 
 * Latin America countries are less inclined to send their whole army over to Europe or Asia and choke supply out for their own faction or get their army sunk on the journey over 
-* Latin America countries with start date navies will build more screen ships and submarines when fascist as their way to contribute to a factions war effort 
+* Latin America countries with start date navies will build more screen ships and submarines when fascist as their way to contribute to their factions war effort 
 * Columbia, Argentina, Chile, and Brazil will sometimes send aide to their preferred side of the Spanish Civil War in non historical. The AI will avoid giving aide if it makes the Spanish Civil War harder for a player controlled side.
-* Democratic France and England are heavily discouraged from guaranteeing certain tags in Latin America if the World tension is south of 55-90% depending on the tag being justified on
+* Democratic France and England are heavily discouraged from guaranteeing certain tags in Latin America if the World tension is south of 55-95% depending on the tag being justified on. 
 * AI Italy should be less inclined to do "suicidal" focus choices
 * Having nothing better to do capitulated countries will value investing in espionage as a very good thing (if they have enough factories of course)
 * Romania should not betray the Cordon Sanitaire anymore if that faction is in a stable state.
 * Romania should betray its faction and join the communists if its invaded by the USSR.
-* Luxembourg is better at using it's focus tree and given a slight chance to go alt history 
-* Some Countries have had their chance to select certain focuses reduced if the focus/branch would most likely ruin a play-though for a player on a small country and the focus can be avoid
-* Some Countries focus values adjusted to give more variety in focus tree outcomes 
+* Luxembourg is better at using it's focus tree and given a tiny chance to go alt history. 
+* Some Countries have had their chance to select certain focuses reduced if the focus/branch would most likely ruin a play-though for a player on a small country and the focus/branch could be avoid
+* Some Countries focus values adjusted to give more variety in alt-history focus tree outcomes 
 
 
 **Fixes**
