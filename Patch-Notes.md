@@ -63,6 +63,7 @@
 * Luxembourg is better at using it's focus tree and given a tiny chance to go alt history. 
 * Some Countries have had their chance to select certain focuses reduced if the focus/branch would most likely ruin a play-though for a player on a small country and the focus/branch could be avoid
 * Some Countries focus values adjusted to give more variety in alt-history focus tree outcomes 
+* AI peace deals are less border gory. Though you can't completely separate a artist and their craft  
 
 
 **Fixes**
@@ -72,3 +73,4 @@
 * Declaring Congo independence should make you independent
 * Loading R56 Portugal focus tree will get you that tree
 * Fixing one of those focuses
+* Fix GFX of the new USA advisors 
