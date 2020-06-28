@@ -83,4 +83,4 @@
 * Declaring Congo independence should make you independent.
 * Loading R56 Portugal focus tree will get you that tree.
 * Fix GFX of the new USA advisors.
-* A few history file errors fixs in regard to admiral stats
+* A few history file errors fixes in regard to admiral stats
