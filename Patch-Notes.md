@@ -43,13 +43,21 @@
 **UI**
 
 **AI**
+* Germany's Alt Historical AI went though a training montage and is much better
 * Countries without steel or oil or without tank techs will not take mobile warfare
 * Countries should build a bit more infrastructure in the late game
-* AI Italy should be less enclined to do "suicidal" focus choices
+* Latin America countries have been given some basic logic to handle common alt-history situations better 
+* Latin America countries are less inclined to send their whole army over to Europe or Asia and choke supply out for their own faction or get their army sunk on the journey over 
+* Latin America countries with start date navies will build more screen ships and submarines when fascist as their way to contribute to a factions war effort 
+* Columbia, Argentina, Chile, and Brazil will sometimes send aide to their preferred side of the Spanish Civil War in non historical. The AI will avoid giving aide if it makes the Spanish Civil War harder for a player controlled side.
+* Democratic France and England are heavily discouraged from guaranteeing certain tags in Latin America if the World tension is south of 55-90% depending on the tag being justified on
+* AI Italy should be less inclined to do "suicidal" focus choices
 * Having nothing better to do capitulated countries will value investing in espionage as a very good thing (if they have enough factories of course)
-* Romania should not betray the cordon sanitaire anymore if that faction is in a stable state.
+* Romania should not betray the Cordon Sanitaire anymore if that faction is in a stable state.
 * Romania should betray its faction and join the communists if its invaded by the USSR.
-* Luxembourg is better at using it's focus tree 
+* Luxembourg is better at using it's focus tree and given a slight chance to go alt history 
+* Some Countries have had their chance to select certain focuses reduced if the focus/branch would most likely ruin a play-though for a player on a small country
+* Some Countries focus values adjusted to give more variety in focus tree outcomes 
 
 
 **Fixes**
