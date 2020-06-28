@@ -22,7 +22,10 @@
 * Added Belgian Spies
 * Restricted French resistance agents to a French capitulation
 * Canada will get access to some Quebec focuses
-* A few new start date generals added to a handful of tags around the world
+* New more historical start date names for a few countries
+* A few new start date generals added to a handful of tags around the world. 
+* A few generals and admirals have had their traits and stats adjusted 
+
 
 
 **Balance & Tweaks**
@@ -43,6 +46,7 @@
  * A couple niche releasable claims added throughout the world 
 
 **Graphical**
+* Flag changes across all countries
 * New taskbar icon.
 * New planes
 * New Leader and General portraits sprinkle all over the world. What a mess 
@@ -79,3 +83,4 @@
 * Declaring Congo independence should make you independent.
 * Loading R56 Portugal focus tree will get you that tree.
 * Fix GFX of the new USA advisors.
+* A few history file errors fixed in regard to admiral stats
