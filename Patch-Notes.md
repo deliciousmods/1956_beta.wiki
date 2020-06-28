@@ -71,6 +71,7 @@
 * Luxembourg is better at using it's focus tree and given a tiny chance to go alt history. 
 * Some Countries have had their chance to select certain focuses reduced if the focus/branch would most likely ruin a play-though for a player on a small country and the focus/branch could be avoid
 * Some Countries focus values adjusted to give more variety in alt-history focus tree outcomes 
+* Added some new tags to the Soviet AI's. 'Let's not get involved in this if they're not in our sphere' list.
 * AI peace deals have less border gory. Though you can't completely separate a artist and their craft  
 
 
