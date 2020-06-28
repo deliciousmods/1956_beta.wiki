@@ -37,14 +37,16 @@
 * Mohammed Menziane will join Al Andalus if the correct game rule is activated, otherwise he will join Morocco.
 
 **Map**
+ Siberia Impassable zone adjusted
+ Some impassable adjacencies adjusted 
 
 **Graphical**
 * New taskbar icon.
 * New planes
+* New leader and General portraits sprinkle all over the world. What a mess 
 * Improved base game plane textures.
 * Better use of the Maghreb infantry model.
 
-**UI**
 
 **AI**
 * Germany's Alt Historical AI went though a training montage and is much better
