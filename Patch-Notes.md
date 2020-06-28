@@ -3,6 +3,7 @@
 * Chile Focus Tree Overhaul 
 * South America Content given some QoL
 * New Regional News Events. Mostly in Latin America 
+* Significant AI improvements  
 
 **Content Additions**
 * Chile Focus Tree Overhaul 
