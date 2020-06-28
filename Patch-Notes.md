@@ -1,8 +1,10 @@
 # July Patch 2020
 **Patch Highlights**
 * Chile Focus Tree Overhaul 
-* South America Content given some QoL
+* New Tag Szeklerland: SZK
+* South America Content given some QoL adjustments
 * New Regional News Events. Mostly in Latin America 
+
 * Significant AI improvements  
 
 **Content Additions**
