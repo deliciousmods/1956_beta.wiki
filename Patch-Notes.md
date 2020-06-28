@@ -56,7 +56,7 @@
 * Romania should not betray the Cordon Sanitaire anymore if that faction is in a stable state.
 * Romania should betray its faction and join the communists if its invaded by the USSR.
 * Luxembourg is better at using it's focus tree and given a slight chance to go alt history 
-* Some Countries have had their chance to select certain focuses reduced if the focus/branch would most likely ruin a play-though for a player on a small country
+* Some Countries have had their chance to select certain focuses reduced if the focus/branch would most likely ruin a play-though for a player on a small country and the focus can be avoid
 * Some Countries focus values adjusted to give more variety in focus tree outcomes 
 
 
