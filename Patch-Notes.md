@@ -75,7 +75,7 @@
 * Killed the evil twin of admiral Muselier, or maybe I killed the other one, I don't really know.
 * Fixed bugs in the Paraguay Civil War 
 * Fixed bugs in the Argentine focus tree
-* There are no longer any tags with a 'impossible start' that players a are able to take control of
+* There are no longer any tags with a 'impossible start' that players are able to take control of
 * Declaring Congo independence should make you independent
 * Loading R56 Portugal focus tree will get you that tree
 * Fix GFX of the new USA advisors 
