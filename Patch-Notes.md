@@ -37,8 +37,8 @@
 * Mohammed Menziane will join Al Andalus if the correct game rule is activated, otherwise he will join Morocco.
 
 **Map**
- Siberia Impassable zone adjusted
- Some impassable adjacencies adjusted 
+ * Siberia Impassable zone adjusted
+ * Some impassable adjacencies adjusted 
 
 **Graphical**
 * New taskbar icon.
