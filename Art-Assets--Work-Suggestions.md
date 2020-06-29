@@ -6,7 +6,7 @@ Hello there Rt56 Artist. Have assets requests dried up like my love life? No wor
 
 3. Please request access to the sheet to add and edit requests
 
-4. 'Update' Means assets exist but it's either bad or no attempt to do in the Hoi4 Vanilla art style/ If refers to a entire folder only update assets that are not done in this 'Style'
+4. 'Update' Means assets exist but it's either bad or no attempt to do in the Hoi4 Vanilla art style. If a request refers to a entire folder only update assets that are not done in this 'Style'
 
 5. This isn't a "you have to do this' list only suggestions!
 
