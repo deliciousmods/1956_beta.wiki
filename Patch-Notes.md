@@ -41,6 +41,7 @@
 * Some tech changes for Al Andalus.
 * Mohammed Menziane will join Al Andalus if the correct game rule is activated, otherwise he will join Morocco.
 * Adjusted layout of some focuses in the Austrian focus tree
+* Lowered the amount of Political Power necessary for establishing East Pakistan.
 
 **Map**
 * Siberia Impassable zone adjusted
@@ -92,3 +93,4 @@
 * A few history file errors fixes in regard to admiral stats
 * Ataturk now won't join the communists against himself in a civil war 
 * Fix Kurdish Uprising stealing land from anyone
+* Fixed a performance issue related to targeted decisions.
