@@ -42,6 +42,7 @@
 * Mohammed Menziane will join Al Andalus if the correct game rule is activated, otherwise he will join Morocco.
 * Adjusted layout of some focuses in the Austrian focus tree
 * Lowered the amount of Political Power necessary for establishing East Pakistan.
+* Pakistans "Muslim Unity" Mechanic now requires more political power and compliance.
 * Several naming adjustments across several countries and cosmetic tags.
 
 **Map**
