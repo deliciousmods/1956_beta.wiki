@@ -5,6 +5,7 @@
 * South America Content given some QoL adjustments
 * New Regional News Events. Mostly in Latin America 
 * Significant AI improvements. See AI category of change log 
+* Add Eupen-Malmedy and North Schleswig states for Kaiser border lovers
 
 **Content Additions**
 * Chile Focus Tree Overhaul 
@@ -25,8 +26,8 @@
 * New more historical start date names for a few countries
 * A few new start date generals added to a handful of tags around the world. 
 * A few generals and admirals have had their traits and stats adjusted 
-
-
+* Add focus to Germany's focus tree for the Kaiser to ask Denmark nicely to give back North Schleswig 
+* Turkey now has a new focus tree branch about building their own faction 
 
 **Balance & Tweaks**
 * Overall Luxembourg Focus tree improvements
@@ -39,11 +40,15 @@
 * Better names for Al Andalus.
 * Some tech changes for Al Andalus.
 * Mohammed Menziane will join Al Andalus if the correct game rule is activated, otherwise he will join Morocco.
+* Adjusted layout of some focuses in the Austrian focus tree
 
 **Map**
- * Siberia Impassable zone adjusted
- * Small Himalaya impassable adjacencies adjustement
- * A couple niche releasable claims added throughout the world 
+* Siberia Impassable zone adjusted
+* Small Himalaya impassable adjacencies adjustement
+* A couple niche releasable claims added throughout the world 
+* Add Eupen-Malmedy and North Schleswig states
+* Add West Bank and Gaza states 
+* Add West Virginia state 
 
 **Graphical**
 * Flag changes across all countries
@@ -85,3 +90,5 @@
 * Loading R56 Portugal focus tree will get you that tree.
 * Fix GFX of the new USA advisors.
 * A few history file errors fixes in regard to admiral stats
+* Ataturk now won't join the communists against himself in a civil war 
+* Fix Kurdish Uprising stealing land from anyone
