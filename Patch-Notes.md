@@ -42,6 +42,7 @@
 * Mohammed Menziane will join Al Andalus if the correct game rule is activated, otherwise he will join Morocco.
 * Adjusted layout of some focuses in the Austrian focus tree
 * Lowered the amount of Political Power necessary for establishing East Pakistan.
+* Several naming adjustments across several countries and cosmetic tags.
 
 **Map**
 * Siberia Impassable zone adjusted
@@ -58,7 +59,6 @@
 * New Leader and General portraits sprinkle all over the world. What a mess 
 * Improved base game plane textures.
 * Better use of the Maghreb infantry model.
-
 
 **AI**
 * Germany's Alt Historical AI went though a training montage and is much better
@@ -79,7 +79,6 @@
 * Some Countries focus values adjusted to give more variety in alt-history focus tree outcomes 
 * Added some new tags to the Soviet AI's. 'Let's not get involved in this if they're not in our sphere' list.
 * AI peace deals have less border gory. Though you can't completely separate a artist and their craft  
-
 
 **Fixes**
 
