@@ -2,7 +2,7 @@
 **Patch Highlights**
 * Chile Focus Tree Overhaul 
 * New Tag Szeklerland: SZK
-* South America Content given some QoL adjustments
+* South America Content given QoL adjustments
 * New Regional News Events. Mostly in Latin America 
 * Significant AI improvements. See AI category of change log 
 * Add Eupen-Malmedy and North Schleswig states for Kaiser border lovers
