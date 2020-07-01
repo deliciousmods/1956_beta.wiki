@@ -50,7 +50,7 @@
 **Map**
 * Siberia Impassable zone adjusted
 * Small Himalaya impassable adjacencies adjustement
-* A couple niche releasable claims added throughout the world 
+* A couple releasable tags given claims added throughout the world 
 * Add Eupen-Malmedy and North Schleswig states
 * Add West Bank and Gaza states 
 * Add West Virginia state 
