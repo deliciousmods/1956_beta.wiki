@@ -22,7 +22,7 @@
 * Added names for Kosovo
 * Added Belgian Spies
 * Added historical paraguayan advisors
-* Added an argentine spy
+* Added an Argentine spy
 * Restricted French resistance agents to a French capitulation
 * Canada will get access to some Quebec focuses
 * New more historical start date names for a few countries
@@ -57,6 +57,7 @@
 
 **Graphical**
 * Flag changes across all countries
+* New Paraguay Advisor and general GFX
 * New taskbar icon.
 * New planes
 * New Leader and General portraits sprinkle all over the world. What a mess 
