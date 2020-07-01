@@ -29,10 +29,10 @@
 * A few new start date generals added to a handful of tags around the world. 
 * A few generals and admirals have had their traits and stats adjusted 
 * Add focus to Germany's focus tree for the Kaiser to ask Denmark nicely to give back North Schleswig 
+* Overall Luxembourg Focus tree improvements
 * Turkey now has a new focus tree branch about building their own faction 
 
 **Balance & Tweaks**
-* Overall Luxembourg Focus tree improvements
 * Czechoslovakia has had their starting stockpile deficit slightly increased
 * Climate Infantry Buff: Battalions require 5 less support equipment and consume 2% less supply. As well as all Climate Infantry have been also been given a new 10% movement bonus on another terrain type 
 * 'Under the Hood' Improvements to Latin American Focus trees
@@ -57,7 +57,7 @@
 
 **Graphical**
 * Flag changes across all countries
-* New Paraguay Advisor and general GFX
+* New Paraguay Advisor and General GFX
 * New taskbar icon.
 * New planes
 * New Leader and General portraits sprinkle all over the world. What a mess 
