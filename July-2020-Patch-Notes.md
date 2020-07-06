@@ -11,6 +11,7 @@
 * Chile Focus Tree Overhaul 
 * New Regional News Events. Mostly in Latin America 
 * New Tag Szeklerland: SZK
+* Fascist Hondours branch has been given a ANCAP alternative to it's banana empire path
 * Added more mining decisions.
 * Added decision for Muslim countries (except Saudi Arabia) if they take Mecca and are not godless communists.
 * Added decisions relative to Mohammed Menziane changing country to Al Andalus or Morocco depending on the situation.
