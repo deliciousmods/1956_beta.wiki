@@ -33,6 +33,8 @@
 * Overall Luxembourg Focus tree improvements
 * Turkey now has a new focus tree branch about building their own faction
 * Game Rule to deactivate some extra technologies if you want to.
+* Added focus descriptions for Scotland
+* Added some steel mills around the world
 
 **Balance & Tweaks**
 * Czechoslovakia has had their starting stockpile deficit slightly increased
@@ -48,7 +50,7 @@
 * Lowered the amount of Political Power necessary for establishing East Pakistan.
 * Pakistans "Muslim Unity" Mechanic now requires more political power and compliance.
 * Several naming adjustments across several countries and cosmetic tags.
-* Hungary DoD naval branch will grant you naval xp so you can actually build ships.
+* Hungary DoD naval branch will grant you naval xp so you can actually build ships if you have MtG.
 
 
 **Map**
@@ -102,3 +104,4 @@
 * Fix Kurdish Uprising stealing land from anyone
 * Fixed a performance issue related to targeted decisions.
 * Fixed some details in the Colombian Focus tree
+* Focus to choose the capital as the PRC will never bypass
