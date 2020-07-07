@@ -93,6 +93,7 @@
 * Some Countries focus values adjusted to give more variety in alt-history focus tree outcomes 
 * Added some new tags to the Soviet AI's. 'Let's not get involved in this if they're not in our sphere' list.
 * AI peace deals have less border gory. Though you can't completely separate a artist and their craft  
+* Hungry more inclined to align with Germany on Alt History 
 
 **Fixes**
 * Killed the evil twin of admiral Muselier, or maybe I killed the other one, I don't really know.
