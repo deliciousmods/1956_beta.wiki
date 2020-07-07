@@ -73,6 +73,7 @@
 * Alot of new Leader and General portraits sprinkle all over the world. What a mess 
 * Improved base game plane textures.
 * Better use of the Maghreb infantry model.
+* Used some relevant focus icons in other places for better looking trees
 
 **AI**
 * Germany's Alt Historical AI went though a training montage and is much better
@@ -109,3 +110,5 @@
 * Fixed a performance issue related to targeted decisions.
 * Fixed some details in the Colombian Focus tree
 * Focus to choose the capital as the PRC will never bypass
+* Fixed missing focus icon
+* Fixed a Guatemala focus not working with La Resistance
