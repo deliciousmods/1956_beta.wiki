@@ -1,6 +1,8 @@
 # July Patch 2020
 **Patch Highlights**
 * Chile Focus Tree Overhaul 
+* Fascist Honduras branch has been given a Democratic ANCAP alternative to it's Banana Empire path 
+* Added more mining decisions.
 * New Tag Szeklerland: SZK
 * South America Content given QoL adjustments
 * New Regional News Events. Mostly in Latin America 
@@ -11,7 +13,7 @@
 * Chile Focus Tree Overhaul 
 * New Regional News Events. Mostly in Latin America 
 * New Tag Szeklerland: SZK
-* Fascist Hondours branch has been given a ANCAP alternative to it's banana empire path
+* Fascist Honduras branch has been given a new Democratic ANCAP alternative to it's Banana Empire path as new late game option for the branch. 
 * Added more mining decisions.
 * Added decision for Muslim countries (except Saudi Arabia) if they take Mecca and are not godless communists.
 * Added decisions relative to Mohammed Menziane changing country to Al Andalus or Morocco depending on the situation.
