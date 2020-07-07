@@ -2,6 +2,7 @@
 **Patch Highlights**
 * Chile Focus Tree Overhaul 
 * Fascist Honduras branch has been given a Democratic ANCAP alternative to it's Banana Empire path 
+* Alot of new Leader and General portraits sprinkle all over the world. What a mess 
 * Added more mining decisions.
 * New Tag Szeklerland: SZK
 * South America Content given QoL adjustments
@@ -53,11 +54,12 @@
 * Pakistans "Muslim Unity" Mechanic now requires more political power and compliance.
 * Several naming adjustments across several countries and cosmetic tags.
 * Hungary DoD naval branch will grant you naval xp so you can actually build ships if you have MtG.
+* New leader traits given to a few Latin American leaders
 
 
 **Map**
 * Siberia Impassable zone adjusted
-* Small Himalaya impassable adjacencies adjustement
+* Small Himalaya impassable adjacency adjustment
 * A couple releasable tags given claims added throughout the world 
 * Add Eupen-Malmedy and North Schleswig states
 * Add West Bank and Gaza states 
@@ -68,7 +70,7 @@
 * New Paraguay Advisor and General GFX
 * New taskbar icon.
 * New planes
-* New Leader and General portraits sprinkle all over the world. What a mess 
+* Alot of new Leader and General portraits sprinkle all over the world. What a mess 
 * Improved base game plane textures.
 * Better use of the Maghreb infantry model.
 
@@ -93,7 +95,6 @@
 * AI peace deals have less border gory. Though you can't completely separate a artist and their craft  
 
 **Fixes**
-
 * Killed the evil twin of admiral Muselier, or maybe I killed the other one, I don't really know.
 * Fixed bugs in the Paraguay Civil War 
 * Fixed bugs in the Argentine focus tree
