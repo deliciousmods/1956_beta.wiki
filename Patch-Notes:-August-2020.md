@@ -21,3 +21,4 @@ Fix Korea being released with buggy territory control under certain conditions
 Fix demand Slovenia in the German tree requiring another state in Croatia instead
 Fix mistakes in Senegalese and Russian country names/adjectives
 Fix expansionist Hungarian focuses being locked behind fascism instead of fascism and Horthy's regency
+Turns out multiple people forget to type the second i in "political"
