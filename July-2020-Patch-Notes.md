@@ -41,6 +41,7 @@
 * New leader traits given to a few Latin American leaders
 
 **Balance & Tweaks**
+* 'Civil Unrest' modifiers changed to hurt more
 * Czechoslovakia has had their starting stockpile deficit slightly increased
 * Climate Infantry Buff: Battalions require 5 less support equipment and consume 2% less supply. As well as all Climate Infantry have been also been given a new 10% movement bonus on another terrain type 
 * Small Improvements to South American Focus trees
