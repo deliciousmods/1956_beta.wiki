@@ -56,6 +56,7 @@
 * Pakistans "Muslim Unity" Mechanic now requires more political power and compliance.
 * Several naming adjustments across several countries and cosmetic tags.
 * Hungary DoD naval branch will grant you naval xp so you can actually build ships if you have MtG.
+* USA focus will boost all Marines techs instead of just level 1-3
 
 
 **Map**
