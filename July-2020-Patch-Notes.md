@@ -95,6 +95,7 @@
 * Added some new tags to the Soviet AI's. 'Let's not get involved in this if they're not in our sphere' list.
 * AI peace deals have less border gory. Though you can't completely separate a artist and their craft  
 * Hungry more inclined to align with Germany on Alt History 
+* Democratic England is a tiny bit more tolerant of Soviet Aggression in Alt history before 1941
 
 **Fixes**
 * Killed the evil twin of admiral Muselier, or maybe I killed the other one, I don't really know.
