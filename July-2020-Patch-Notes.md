@@ -25,7 +25,7 @@
 * Added a Romanian general and a spy
 * Added names for Kosovo
 * Added Belgian Spies
-* Added historical paraguayan advisors
+* Added historical Paraguayan advisors
 * Added an Argentine spy
 * Restricted French resistance agents to a French capitulation
 * Canada will get access to some Quebec focuses
