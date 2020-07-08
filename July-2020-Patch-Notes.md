@@ -104,7 +104,7 @@
 * There are no longer any tags with a 'impossible start' that players are able to take control of.
 * Declaring Congo independence should make you independent.
 * Loading R56 Portugal focus tree will give you that tree.
-* Fix GFX of the new USA advisors.
+* Fixed GFX of the new USA advisors.
 * A few history file errors fixed in regard to admiral stats
 * Ataturk now won't join the communists against himself in a civil war 
 * Fix Kurdish Uprising stealing land from anyone
