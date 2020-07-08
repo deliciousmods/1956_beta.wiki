@@ -38,6 +38,7 @@
 * Game Rule to deactivate some extra technologies if you want to.
 * Added focus descriptions for Scotland
 * Added some steel mills around the world
+* New leader traits given to a few Latin American leaders
 
 **Balance & Tweaks**
 * Czechoslovakia has had their starting stockpile deficit slightly increased
@@ -54,7 +55,6 @@
 * Pakistans "Muslim Unity" Mechanic now requires more political power and compliance.
 * Several naming adjustments across several countries and cosmetic tags.
 * Hungary DoD naval branch will grant you naval xp so you can actually build ships if you have MtG.
-* New leader traits given to a few Latin American leaders
 
 
 **Map**
