@@ -39,6 +39,7 @@
 * Added focus descriptions for Scotland
 * Added some steel mills around the world
 * New leader traits given to a few Latin American leaders
+* Improved some focuses for Argentina and added a new one to invade Brazil.
 
 **Balance & Tweaks**
 * 'Civil Unrest' modifiers changed to hurt more
