@@ -13,7 +13,7 @@
 **Content Additions**
 * Chile Focus Tree Overhaul 
 * New Regional News Events. Mostly in Latin America 
-* New Tag Szeklerland: SZK
+* New Tag Szeklerland: SZK. Located in North Transylvania
 * Fascist Honduras branch has been given a new Democratic ANCAP alternative to it's Banana Empire path as new late game option for the branch. 
 * Added more mining decisions.
 * Added decision for Muslim countries (except Saudi Arabia) if they take Mecca and are not godless communists.
