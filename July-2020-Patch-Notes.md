@@ -111,4 +111,5 @@
 * Fixed some details in the Colombian Focus tree
 * Focus to choose the capital as the PRC will never bypass
 * Fixed missing focus icon
-* Fixed a Guatemala focus not working with La Resistance
+* Fixed a Honduras focus not working with La Resistance
+* Fixed some broken portrait paths in Latin America 
