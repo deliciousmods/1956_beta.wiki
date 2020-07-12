@@ -2,14 +2,19 @@
 **Patch Highlights**
 
 **Content Additions**
+R56_spain: focus to befriend portugal instead of invading them
 
 **Balance/Tweaks**
 Improved Chile to make change of ideologies in the early game easier
 Gave free level to Friedrich Paulus, Uranus success wasn't his fault
-
+Improved marines focus for the USA, changed some icons
+Focus to improve the mines for R56 spanish tree changed to excavation tech boost as decisions already unlock the resources
+Improved wargoals focus of the R56 spanish tree on the nationalist side so the AI will be less likely to go crazy and kill itself
 **Map**
 
 **Graphical/UI**
+CSA plane skins
+
 
 **AI**
 
@@ -22,3 +27,7 @@ Fix demand Slovenia in the German tree requiring another state in Croatia instea
 Fix mistakes in Senegalese and Russian country names/adjectives
 Fix expansionist Hungarian focuses being locked behind fascism instead of fascism and Horthy's regency
 Turns out multiple people forget to type the second i in "political"
+Fix Israel Lacking even generic advisors
+Fix a bug when Hungary demands overlordship over Slovakia
+"Killed" a clone of Chiang Kai Shek who was probably Fantomas as he previously impersonated Emile Muselier
+Destroyed a South African Abwehr agent cloning device
