@@ -3,6 +3,10 @@
 
 **Content Additions**
 R56_spain: focus to befriend portugal instead of invading them
+Turkey: more manufacturers, traits for Ataturk, generals
+More unique codenames to always stay in shadows
+Al-Andalus: added fictious leaders to make it a bit more interesting
+Spies will have a small chance to get secondary nationality (a Swedish agent may come from Åland, Yugoslavs will always be serbs, croats or slovenes, Germans can come from the Baltic states, Hungary etc...)
 
 **Balance/Tweaks**
 Improved Chile to make change of ideologies in the early game easier
@@ -17,6 +21,7 @@ CSA plane skins
 
 
 **AI**
+Removed the Paratrooper trait for the AI as it doesn't use paradopping anyway.
 
 **Fixes**
 Fix a bug where a news event would trigger as a regular event and vice versa, causing problems for Free France
