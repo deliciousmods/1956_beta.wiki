@@ -17,13 +17,16 @@ Improved wargoals focus of the R56 spanish tree on the nationalist side so the A
 **Map**
 
 **Graphical/UI**
+
 CSA plane skins
 
 
 **AI**
+
 Removed the Paratrooper trait for the AI as it doesn't use paradopping anyway.
 
 **Fixes**
+
 Fix a bug where a news event would trigger as a regular event and vice versa, causing problems for Free France
 Fix Chilean ideas not valid when not fascist
 Fix wrong tooltip for 2 latvian focuses
