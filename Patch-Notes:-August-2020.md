@@ -38,7 +38,7 @@ CSA plane skins
 
 **AI**
 
-Removed the Paratrooper trait for the AI as it doesn't use paradopping anyway.
+Removed the Paratrooper trait as an unlockable trait for the AI as it doesn't use paradopping anyway.
 
 **Fixes**
 
