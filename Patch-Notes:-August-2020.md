@@ -43,15 +43,27 @@ Removed the Paratrooper trait for the AI as it doesn't use paradopping anyway.
 **Fixes**
 
 Fix a bug where a news event would trigger as a regular event and vice versa, causing problems for Free France
+
 Fix Chilean ideas not valid when not fascist
+
 Fix wrong tooltip for 2 latvian focuses
+
 Fix Korea being released with buggy territory control under certain conditions
+
 Fix demand Slovenia in the German tree requiring another state in Croatia instead
+
 Fix mistakes in Senegalese and Russian country names/adjectives
+
 Fix expansionist Hungarian focuses being locked behind fascism instead of fascism and Horthy's regency
+
 Turns out multiple people forget to type the second i in "political"
+
 Fix Israel Lacking even generic advisors
+
 Fix a bug when Hungary demands overlordship over Slovakia
+
 "Killed" a clone of Chiang Kai Shek who was probably Fantomas as he previously impersonated Emile Muselier
+
 Destroyed a South African Abwehr agent cloning device
+
 Fix a wrong leaders appearing with a Spanish game rule
