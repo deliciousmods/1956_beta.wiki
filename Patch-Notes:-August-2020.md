@@ -7,6 +7,7 @@ Turkey: more manufacturers, traits for Ataturk, generals
 More unique codenames to always stay in shadows
 Al-Andalus: added fictious leaders to make it a bit more interesting
 Spies will have a small chance to get secondary nationality (a Swedish agent may come from Åland, Yugoslavs will always be serbs, croats or slovenes, Germans can come from the Baltic states, Hungary etc...)
+Added a couple of unique names of intelligence agencies
 
 **Balance/Tweaks**
 Improved Chile to make change of ideologies in the early game easier
@@ -14,6 +15,8 @@ Gave free level to Friedrich Paulus, Uranus success wasn't his fault
 Improved marines focus for the USA, changed some icons
 Focus to improve the mines for R56 spanish tree changed to excavation tech boost as decisions already unlock the resources
 Improved wargoals focus of the R56 spanish tree on the nationalist side so the AI will be less likely to go crazy and kill itself
+Reduced the number of female operatives to reflect the historical ratio a bit better.
+
 **Map**
 
 **Graphical/UI**
@@ -39,3 +42,4 @@ Fix Israel Lacking even generic advisors
 Fix a bug when Hungary demands overlordship over Slovakia
 "Killed" a clone of Chiang Kai Shek who was probably Fantomas as he previously impersonated Emile Muselier
 Destroyed a South African Abwehr agent cloning device
+Fix a wrong leaders appearing with a Spanish game rule
