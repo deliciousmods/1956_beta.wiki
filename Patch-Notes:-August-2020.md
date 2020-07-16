@@ -15,6 +15,8 @@ Spies will have a small chance to get secondary nationality (a Swedish agent may
 
 Added a couple of unique names of intelligence agencies
 
+Added plausible leaders in Naples, Sicily, Venice
+
 **Balance/Tweaks**
 
 Improved Chile to make change of ideologies in the early game easier
@@ -39,6 +41,8 @@ CSA plane skins
 **AI**
 
 Removed the Paratrooper trait as an unlockable trait for the AI as it doesn't use paradopping anyway.
+
+Japan will more likely escalate the war in China to get rid of its debuff, as a player would do.
 
 **Fixes**
 
