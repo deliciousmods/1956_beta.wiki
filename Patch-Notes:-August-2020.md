@@ -87,3 +87,5 @@ Fix Italy inviting Italy and Austria to the Rome protocols even if they are at w
 Fix electing a democratic king in Hungary not changing the political regime
 
 Fix some problems with the Armenian and Georgian committee in exile
+
+Bypass the form the united baltic state focus as Latvia if you have already done the decision
