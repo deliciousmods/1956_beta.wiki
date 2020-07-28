@@ -17,6 +17,7 @@ Added a couple of unique names of intelligence agencies
 
 Added plausible leaders in Naples, Sicily, Venice
 
+
 **Balance/Tweaks**
 
 Improved Chile to make change of ideologies in the early game easier
@@ -31,11 +32,14 @@ Improved wargoals focus of the R56 spanish tree on the nationalist side so the A
 
 Reduced the number of female operatives to reflect the historical ratio a bit better.
 
+Removed stability bonus of the Lure them in chinese national spirit
+
 **Map**
 
 **Graphical/UI**
 
 CSA plane skins
+Korean plane skins
 
 
 **AI**
@@ -71,3 +75,15 @@ Fix a bug when Hungary demands overlordship over Slovakia
 Destroyed a South African Abwehr agent cloning device
 
 Fix a wrong leaders appearing with a Spanish game rule
+
+Fix bugs in the 2 China related focuses of the Indian tree
+
+Fix demanding Wallonia not granting Eupen
+
+Fix Austrian focus to establish a Serbian puppet, now include extra option to grant Macedonia to Bulgaria
+
+Fix Italy inviting Italy and Austria to the Rome protocols even if they are at war with them.
+
+Fix electing a democratic king in Hungary not changing the political regime
+
+Fix some problems with the Armenian and Georgian committee in exile
