@@ -17,6 +17,7 @@ Added a couple of unique names of intelligence agencies
 
 Added plausible leaders in Naples, Sicily, Venice
 
+Added Laotian fascist
 
 **Balance/Tweaks**
 
@@ -34,12 +35,17 @@ Reduced the number of female operatives to reflect the historical ratio a bit be
 
 Removed stability bonus of the Lure them in chinese national spirit
 
+Greek focus granting the king direct control over the army give him the army connections trait
+
 **Map**
 
 **Graphical/UI**
 
-CSA plane skins
+neo confederate plane skins
 Korean plane skins
+Siamese plane skins (1941-1945 versions)
+Norwegian plane skin
+Some countries use generic version of the French fighter
 
 
 **AI**
@@ -89,3 +95,7 @@ Fix electing a democratic king in Hungary not changing the political regime
 Fix some problems with the Armenian and Georgian committee in exile
 
 Bypass the form the united baltic state focus as Latvia if you have already done the decision
+
+Fix Greece joining factions while being a puppet
+
+Fix strange cores on territories claimed by the PRC
