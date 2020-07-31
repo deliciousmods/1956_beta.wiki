@@ -108,3 +108,5 @@ Fix Greece joining factions while being a puppet
 Fix strange cores on territories claimed by the PRC
 
 Fix a focus allowing Guatemala to switch faction
+
+Carrier jet fighters can now perform the same missions as carrier planes instead of just interception/air superiority missions
