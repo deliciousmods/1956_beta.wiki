@@ -17,6 +17,8 @@ Added a couple of unique names of intelligence agencies
 
 Added plausible leaders in Naples, Sicily, Venice
 
+Added anarchist operatives, fear their guitars
+
 Added Laotian fascist
 
 **Balance/Tweaks**
@@ -105,4 +107,4 @@ Fix Greece joining factions while being a puppet
 
 Fix strange cores on territories claimed by the PRC
 
-Fix a focus allowing Guatemala to do a faction jump
+Fix a focus allowing Guatemala to switch faction
