@@ -37,6 +37,10 @@ Removed stability bonus of the Lure them in chinese national spirit
 
 Greek focus granting the king direct control over the army give him the army connections trait
 
+Nerfed starting army Poland, Belgium, the Netherlands
+
+Changed recruitable population bonus of Austria frontmiliz 5%->2%
+
 **Map**
 
 **Graphical/UI**
@@ -44,8 +48,9 @@ Greek focus granting the king direct control over the army give him the army con
 neo confederate plane skins
 Korean plane skins
 Siamese plane skins (1941-1945 versions)
-Norwegian plane skin
+Norwegian plane skins
 Some countries use generic version of the French fighter
+Some advisors for Austria
 
 
 **AI**
@@ -99,3 +104,5 @@ Bypass the form the united baltic state focus as Latvia if you have already done
 Fix Greece joining factions while being a puppet
 
 Fix strange cores on territories claimed by the PRC
+
+Fix a focus allowing Guatemala to do a faction jump
