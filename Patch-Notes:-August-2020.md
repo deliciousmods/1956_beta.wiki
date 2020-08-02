@@ -21,6 +21,8 @@ Added anarchist operatives, fear their guitars
 
 Added Laotian fascist
 
+Added Decision to form Greater Syria for levantine arab states.
+
 **Balance/Tweaks**
 
 Improved Chile to make change of ideologies in the early game easier
@@ -53,7 +55,7 @@ Siamese plane skins (1941-1945 versions)
 Norwegian plane skins
 Some countries use generic version of the French fighter
 Some advisors for Austria
-
+Images for some decision categories
 
 **AI**
 
