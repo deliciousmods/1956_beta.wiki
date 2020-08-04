@@ -23,6 +23,17 @@ Added Laotian fascist
 
 Added Decision to form Greater Syria for levantine arab states.
 
+Added Focuses for Celtic countries so they can develop the other countries constituing the union.
+
+Added decisions to core Zara and Trieste as Venice
+
+Added late game oil field in the contested region between Bulgaria and Romania
+
+Boosted Syria if you start in fragmented mode
+
+Added game rule to start as united Celtic union under Scotland
+
+
 **Balance/Tweaks**
 
 Improved Chile to make change of ideologies in the early game easier
@@ -44,6 +55,8 @@ Greek focus granting the king direct control over the army give him the army con
 Nerfed starting army Poland, Belgium, the Netherlands
 
 Changed recruitable population bonus of Austria frontmiliz 5%->2%
+
+Made some manufacturers of celtic countries available for other countries if they form the celtic union
 
 **Map**
 
@@ -112,3 +125,5 @@ Fix strange cores on territories claimed by the PRC
 Fix a focus allowing Guatemala to switch faction
 
 Carrier jet fighters can now perform the same missions as carrier planes instead of just interception/air superiority missions
+
+Fix bad portraits for the admiral in Brittany.
