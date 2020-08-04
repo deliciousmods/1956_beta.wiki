@@ -2,7 +2,7 @@
 **Patch Highlights**
 * Chile Improvements 
 * French Indochina improvements
-* Unit VO's Lines given to appropriate tags. (TfV DLC Owners only) 
+* Unit VO's Lines given to more tags. (TfV DLC Owners only) 
 * New leader GFX thoughtout the world
 * Vanilla USA adjustments and flavor additions
 * 'Power and Politics' National Character removed from the mod
