@@ -1,11 +1,14 @@
 # August Patch 2020
 **Patch Highlights**
+* Chile Improvements 
+* French Indochina Improvements
+* Unit VO's Lines given to appropriate tags. (TfV DLC Owners only) 
 
 **Content Additions**
 
-R56_spain: focus to befriend portugal instead of invading them
+* R56_spain: focus to befriend portugal instead of invading them
 
-Turkey: more manufacturers, traits for Ataturk, generals
+* Turkey: more manufacturers, traits for Ataturk, generals
 
 More unique codenames to always stay in shadows
 
