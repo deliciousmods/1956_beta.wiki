@@ -4,7 +4,7 @@
 * French Indochina Improvements
 * Unit VO's Lines given to appropriate tags. (TfV DLC Owners only) 
 * New leader GFX thoughtout the world
-* USA adjustments and flavor additions
+* Vanilla USA adjustments and flavor additions
 
 **Content Additions**
 
