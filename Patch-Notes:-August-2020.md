@@ -1,7 +1,7 @@
 # August Patch 2020
 **Patch Highlights**
 * Chile Improvements 
-* French Indochina Improvements
+* French Indochina improvements
 * Unit VO's Lines given to appropriate tags. (TfV DLC Owners only) 
 * New leader GFX thoughtout the world
 * Vanilla USA adjustments and flavor additions
