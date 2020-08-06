@@ -73,6 +73,7 @@ neo confederate plane skins
 Korean plane skins
 Siamese plane skins (1941-1945 versions)
 Norwegian plane skins
+Venitian plane skins
 Some countries use generic version of the French fighter
 Some advisors for Austria
 Images for some decision categories
@@ -134,3 +135,5 @@ Fix a focus allowing Guatemala to switch faction
 Carrier jet fighters can now perform the same missions as carrier planes instead of just interception/air superiority missions
 
 Fix bad portraits for the admiral in Brittany.
+
+Fix a bug where Czechoslovakia could get 2 doctrines
