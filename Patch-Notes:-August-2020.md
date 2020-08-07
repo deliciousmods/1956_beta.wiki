@@ -40,6 +40,11 @@ Boosted Syria if you start in fragmented mode
 
 Added game rule to start as united Celtic union under Scotland
 
+Added decision for Egypt to core Sudan
+
+Added decision for Greece to core Cyprus
+
+Added trait to Augustus Mussollini when forming the Roman Empire
 
 **Balance/Tweaks**
 
