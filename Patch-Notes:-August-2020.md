@@ -137,3 +137,9 @@ Carrier jet fighters can now perform the same missions as carrier planes instead
 Fix bad portraits for the admiral in Brittany.
 
 Fix a bug where Czechoslovakia could get 2 doctrines
+
+Fix demand wallonia not granting Eupen to France
+
+Fix the dissolution of Belgium not granting some troops to the remnant country
+
+Fix Germany producing too much AA and not enough AT
