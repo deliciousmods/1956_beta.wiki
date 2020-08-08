@@ -68,11 +68,15 @@ Removed stability bonus of the Lure them in chinese national spirit
 
 Greek focus granting the king direct control over the army give him the army connections trait
 
-Nerfed starting army Poland, Belgium, the Netherlands
+Nerfed starting army Poland, Belgium, the Netherlands, Czechoslovakia
 
 Changed recruitable population bonus of Austria frontmiliz 5%->2%
 
 Made some manufacturers of celtic countries available for other countries if they form the celtic union
+
+Added more instructions to Romania so it can pick appoint ... government at a more opportune moment rather than ai will do = 1
+
+Added more instructions for Germany so it won't do some wargoal focuses if some enemies are not beaten, no need to add more problems.
 
 **Map**
 
@@ -83,6 +87,8 @@ Korean plane skins
 Siamese plane skins (1941-1945 versions)
 Norwegian plane skins
 Venitian plane skins
+Iraq plane skins
+TfV owners will get a more historical Swedish interwar plane
 Some countries use generic version of the French fighter
 Some advisors for Austria
 Images for some decision categories
