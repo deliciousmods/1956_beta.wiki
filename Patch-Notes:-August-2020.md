@@ -46,6 +46,10 @@ Added decision for Greece to core Cyprus
 
 Added trait to Augustus Mussollini when forming the Roman Empire
 
+Added decision to create Greater Syria
+
+Added 2 extraction decisions in Syria based on known unexploited mineral resources
+
 **Balance/Tweaks**
 
 Improved Chile to make change of ideologies in the early game easier
