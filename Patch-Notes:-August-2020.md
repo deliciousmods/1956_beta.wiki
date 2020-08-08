@@ -3,7 +3,7 @@
 * Chile Improvements 
 * French Indochina improvements
 * Unit VO's Lines given to more tags. (TfV DLC Owners only) 
-* New leader GFX thoughtout the world
+* New leader GFX thought out the world
 * Vanilla USA adjustments and flavor additions
 * 'Power and Politics' National Character removed from the mod
 * All National Characters in the 'Justification for War' category have been nerfed to varying degrees
