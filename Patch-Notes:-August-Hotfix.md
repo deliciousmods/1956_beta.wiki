@@ -11,3 +11,15 @@
 * Told the AI to not pick paratrooper advisor as they don't use them anyway
 * Fix a typo in Brazil
 * Anarchists won't try to improve the workers conditions because they don't need stability and it's well known that they don't care about the workers at all...
+* Fix dalmatia trying to declare war on itself after asking for Dalmatia "politely"
+* Fix bad bypasses in some Swiss focuses
+* Fix bad leader check in Mexico
+* Trotsky should not create the 4th international against himself anymore
+* Fix Canadian fascist event triggering at a very inopportune moment
+* Fix indonesian event about not living in a salad...mmh I mean Batavia is either not a good name for a city or not a good name for a salad.
+* Fix Turkey having national spirit twice rather than one replacing the other
+* Added a bypass in an austrian focus
+* Fixed civil war R56 spanish mini tree (re)appearing at the wrong moment
+* Fixed a bad dynamic text in an event, I wasn't even looking for it.
+* Nerfed some Polish generals who were above the curve
+* 
