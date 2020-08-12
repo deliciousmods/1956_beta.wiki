@@ -22,4 +22,4 @@
 * Fixed civil war R56 spanish mini tree (re)appearing at the wrong moment
 * Fixed a bad dynamic text in an event, I wasn't even looking for it.
 * Nerfed some Polish generals who were above the curve
-* 
+* Fix bad tag when using dynamic extra nationality for the operatives
