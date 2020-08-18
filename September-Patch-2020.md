@@ -7,7 +7,8 @@
 * Improved Soviet name list
 * Focus to create a faction as Ethiopia
 * Added a Greek focus to join Romanian Faction
-
+* Added 2 small Red Sea ports
+* Added democratic leader for the Congo
 
 
 **Balance/Tweaks**
@@ -50,3 +51,4 @@
 * Fix some Albanian text mentionning Mussolini even when he is not in power
 * Fix typo in Chile
 * Added impassable effect between two tiles linked by one pixel so much so that they don't look connected
+* Fix typo in South Africa
