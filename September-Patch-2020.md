@@ -13,6 +13,7 @@
 
 **Balance/Tweaks**
 * Disabled DoD pressures on Yugoslavia
+* Improved Yugslav DoD focus choices
 * Unlocked form the European Union for more countries
 * Nerfed Belgium slightly
 * Nerfed Poland slightly
@@ -20,6 +21,8 @@
 * Some effects about German investors now take Prussia into account
 * Acceptance of the ultimatum to demand Dalmatia now grant a little bit of Compliance
 * Improved the name of a Belgian focus
+
+
 
 **Map**
 
@@ -52,3 +55,9 @@
 * Fix typo in Chile
 * Added impassable effect between two tiles linked by one pixel so much so that they don't look connected
 * Fix typo in South Africa
+* fixed a problem with the graphical categorization of motorized artillery/aa/AT that you won't notice unless you use waffle's updated allied tank pack mod.
+* Removed some clones related to Indonesia
+* Indonesia/Malayan/Indian commanders of British origin will join Britain when the country cease to be a puppet.
+* Event to join a faction will have stronger chances of success when you are on the same side of a war
+* Recruit Estonian generals will now be available for Latvia too
+* South African cooperation with Britain will work if Britain does the king's party
