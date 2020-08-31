@@ -21,7 +21,8 @@
 * Some effects about German investors now take Prussia into account
 * Acceptance of the ultimatum to demand Dalmatia now grant a little bit of Compliance
 * Improved the name of a Belgian focus
-
+* USA AI will do the decision to change to fascism when over 50% popularity after the civil war instead of staying as non aligned forever
+* British focus to conquer whole of India now also include Hyderabad
 
 
 **Map**
