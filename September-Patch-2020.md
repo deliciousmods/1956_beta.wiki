@@ -38,6 +38,9 @@
 * ENG AI should put assign more divisions to the defense of the Great Britain
 * GER AI will put more tanks against Poland before sending its troops to the west in 1939-40
 * Countries will nukes will prioritize heavy bomber research more in order to deploy them
+* Fascist AI peace logic added for when some tags conquer Turkey
+* Fascist AI peace logic added for when some tags conquer Greece
+* Democratic and Communist peace AI discouraged from releasing/puppeting Barvia post Yalta 
 
 
 **Models**
