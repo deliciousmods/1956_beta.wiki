@@ -1,6 +1,5 @@
 # Setember Patch 2020
 **Patch Highlights**
-*Soviet Union Adjustments
 
 **Content Additions**
 * Improved English name list
