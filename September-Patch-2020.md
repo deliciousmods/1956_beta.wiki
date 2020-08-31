@@ -47,6 +47,7 @@
 **Fixes**
 * Fix Argentinian texts
 * Fix MTG focus tree trade decision
+* Fix bad portrait paths for some Generals
 * Fix a focus tree about irredentism in Siam it can now grant wargoals to multiple countries, useful if the territory has been split between multiple countries
 * Fix Albanian focus being hidden behind another one
 * Croatian focuses now truly ideology locked
