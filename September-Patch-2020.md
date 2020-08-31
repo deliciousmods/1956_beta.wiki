@@ -1,6 +1,6 @@
 # Setember Patch 2020
 **Patch Highlights**
-
+*Soviet Union Adjustments
 
 **Content Additions**
 * Improved English name list
@@ -9,9 +9,11 @@
 * Added a Greek focus to join Romanian Faction
 * Added 2 small Red Sea ports
 * Added democratic leader for the Congo
+* Danzig given focus to declare themselves the hier to the country of Prussian. 
 
 
 **Balance/Tweaks**
+* Adjusted Soviet Union focuses and ideas 
 * Disabled DoD pressures on Yugoslavia
 * Improved Yugslav DoD focus choices
 * Unlocked form the European Union for more countries
@@ -31,7 +33,9 @@
 * Added pictures to Argentine events
 
 **AI**
+* Soviet AI plan for them to go down the Anti Capitalist path in game rules. 
 * USA AI will research Jet more now that it doesn't crash its late game economy
+* Columbia AI will now take it's time joining the axis instead of rushing it
 * ENG AI should put assign more divisions to the defense of the Great Britain
 * GER AI will put more tanks against Poland before sending its troops to the west in 1939-40
 * Countries will nukes will prioritize heavy bomber research more in order to deploy them
