@@ -10,6 +10,7 @@
 * Added democratic leader for the Congo
 * Danzig given focus to declare themselves the heir to the country of Prussia. 
 * Focus tree for Korea
+* Improved democratic Hungary (DoD)
 
 
 **Balance/Tweaks**
@@ -28,11 +29,15 @@
 * gave better generic portrait to a rare Finnish leader
 * Event so if Hyderabad is a puppet of India it will tend to be annexed by them
 * Fix an Italian focus not granting its reward under certain conditions
+* Told the resistance fighters that yes resource producing factories are also sabotage targets
+* Brought back generic faction membership as default
+* Brought back the German MEFO bills
 
 **Map**
 
 **Graphical/UI**
 * Added pictures to Argentine events
+* Jets with Austrian and American roundels
 
 **AI**
 * Soviet AI plan for them to go down the Anti Capitalist path in game rules. 
@@ -72,3 +77,4 @@
 * Event to join a faction will have stronger chances of success when you are on the same side of a war
 * Recruit Estonian generals will now be available for Latvia too
 * South African cooperation with Britain will work if Britain does the king's party
+* Fix a Tibetan officer being impossible to recruit
