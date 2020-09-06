@@ -14,7 +14,7 @@
 
 
 **Balance/Tweaks**
-* Adjusted Soviet Union focuses and ideas 
+* Adjusted Soviet Union focuses and ideas (nerfed start date, buffed tree) 
 * Disabled DoD pressures on Yugoslavia
 * Improved Yugslav DoD focus choices
 * Unlocked form the European Union for more countries
@@ -25,7 +25,7 @@
 * Acceptance of the ultimatum to demand Dalmatia now grant a little bit of Compliance
 * Improved the name of a Belgian focus
 * USA AI will do the decision to change to fascism when over 50% popularity after the civil war instead of staying as non aligned forever
-* British focus to conquer whole of India now also include Hyderabad
+* British focus to conquer the whole of India now also include Hyderabad
 * gave better generic portrait to a rare Finnish leader
 * Event so if Hyderabad is a puppet of India it will tend to be annexed by them
 * Fix an Italian focus not granting its reward under certain conditions
