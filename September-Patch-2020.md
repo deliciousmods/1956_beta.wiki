@@ -79,3 +79,4 @@
 * Recruit Estonian generals will now be available for Latvia too
 * South African cooperation with Britain will work if Britain does the king's party
 * Fix a Tibetan officer being impossible to recruit
+* Fix bad Chinese ace portrait
