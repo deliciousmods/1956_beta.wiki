@@ -1,6 +1,7 @@
 # Setember Patch 2020
 **Patch Highlights**
 * Korean Focus Tree
+* Danzig has been given focus to declare themselves the heir to the country of Prussia. 
 
 **Content Additions**
 * Korean Focus Tree
