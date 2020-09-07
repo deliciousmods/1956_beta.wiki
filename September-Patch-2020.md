@@ -16,6 +16,8 @@
 * Improved the Molotov-Ribentropp pact, it will take into account the transfer of Vilnius and will grant the territory to Belarus or Ukraine if they are puppets of the USSR.
 * Add indian focus to attack Hyderabad
 * Add VP for Nicosia.
+* Added Turkish Generals
+* Added new Turkish political advisers
 
 **Balance/Tweaks**
 * Adjusted Soviet Union focuses and ideas (nerfed start date, buffed tree) 
@@ -91,3 +93,4 @@
 * USA should not have AI value to support non democratic UK.
 * Added relevant icons to some decision categories (for Germany mostly)
 * Fix typo swiss tooltip scripting
+* Fix Turkish Civil War not firing correctly
