@@ -1,14 +1,16 @@
 # Setember Patch 2020
 **Patch Highlights**
+* Korean Focus Tree
 
 **Content Additions**
+* Korean Focus Tree
 * Improved English name list
 * Improved Soviet name list
 * Focus to create a faction as Ethiopia
 * Added a Greek focus to join Romanian Faction
-* Added 2 small Red Sea ports
+* Added 2 small Red Seaports
 * Added democratic leader for the Congo
-* Danzig given focus to declare themselves the heir to the country of Prussia. 
+* Danzig has been given focus to declare themselves the heir to the country of Prussia. 
 * Focus tree for Korea
 * Improved democratic Hungary (DoD)
 
@@ -20,16 +22,16 @@
 * Unlocked form the European Union for more countries
 * Nerfed Belgium slightly
 * Nerfed Poland slightly
-* All French path unlock the ability to create factions
+* All French path unlocks the ability to create factions
 * Some effects about German investors now take Prussia into account
 * Acceptance of the ultimatum to demand Dalmatia now grant a little bit of Compliance
 * Improved the name of a Belgian focus
 * USA AI will do the decision to change to fascism when over 50% popularity after the civil war instead of staying as non aligned forever
 * British focus to conquer the whole of India now also include Hyderabad
-* gave better generic portrait to a rare Finnish leader
+* Gave a better generic portrait to a rare Finnish leader
 * Event so if Hyderabad is a puppet of India it will tend to be annexed by them
 * Fix an Italian focus not granting its reward under certain conditions
-* Told the resistance fighters that yes resource producing factories are also sabotage targets
+* Told the resistance fighters that yes resource-producing factories are also sabotaged targets
 * Brought back generic faction membership as default
 * Brought back the German MEFO bills
 
@@ -40,15 +42,15 @@
 * Jets with Austrian and American roundels
 
 **AI**
-* Soviet AI plan for them to go down the Anti Capitalist path in game rules. 
-* USA AI will research Jet more now that it doesn't crash its late game economy
-* Columbia AI will now take it's time joining the axis instead of rushing it
+* Soviet AI plan for them to go down the Anti Capitalist path in-game rules. 
+* USA AI will research Jet more now that it doesn't crash its late-game economy
+* Columbia and Chile AI will now take it's time joining the axis instead of rushing it
 * ENG AI should put assign more divisions to the defense of the Great Britain
 * GER AI will put more tanks against Poland before sending its troops to the west in 1939-40
 * Countries will nukes will prioritize heavy bomber research more in order to deploy them
 * Fascist AI peace logic added for when some tags conquer Turkey
 * Fascist AI peace logic added for when some tags conquer Greece
-* Democratic and Communist peace AI discouraged from releasing/puppeting Barvia post Yalta 
+* Democratic and Communist peace AI discouraged from releasing/puppeting Bravia post-Yalta 
 
 
 **Models**
