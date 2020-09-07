@@ -41,6 +41,8 @@
 **Graphical/UI**
 * Added pictures to Argentine events
 * Jets with Austrian and American roundels
+* Bulgarian light plane
+* Generic version of the Panzer IV (used by Bulgaria and nationalist Spain at the moment)
 
 **AI**
 * Soviet AI plan for them to go down the Anti Capitalist path in-game rules. 
@@ -53,10 +55,6 @@
 * Fascist AI peace logic added for when some tags conquer Greece
 * Democratic and Communist peace AI discouraged from releasing/puppeting Bravia post-Yalta 
 
-
-**Models**
-* Bulgarian light plane
-* Generic version of the Panzer IV (used by Bulgaria and nationalist Spain at the moment)
 
 **Fixes**
 * Fix Argentinian texts
