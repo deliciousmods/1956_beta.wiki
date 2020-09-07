@@ -14,7 +14,7 @@
 * Focus tree for Korea
 * Improved democratic Hungary (DoD)
 * Improved the Molotov-Ribentropp pact, it will take into account the transfer of Vilnius and will grant the territory to Belarus or Ukraine if they are puppets of the USSR.
-
+* Add indian focus to attack Hyderabad.
 
 **Balance/Tweaks**
 * Adjusted Soviet Union focuses and ideas (nerfed start date, buffed tree) 
