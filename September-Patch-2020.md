@@ -44,7 +44,7 @@
 * Improved Indian Civil war
 * Moved continuous focus in Pakistan
 * New loading screen quotes added
-* Bolivia and Paraguay given the surprisingly large amount of planes that had historically. Something to do with them fighting each other.
+* Bolivia and Paraguay given the surprisingly large amount of planes that they had historically. Something to do with them fighting each other.
 
 
 **Map**
