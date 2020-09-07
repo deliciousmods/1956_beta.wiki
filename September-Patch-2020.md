@@ -14,7 +14,8 @@
 * Focus tree for Korea
 * Improved democratic Hungary (DoD)
 * Improved the Molotov-Ribentropp pact, it will take into account the transfer of Vilnius and will grant the territory to Belarus or Ukraine if they are puppets of the USSR.
-* Add indian focus to attack Hyderabad.
+* Add indian focus to attack Hyderabad
+* Add VP for Nicosia.
 
 **Balance/Tweaks**
 * Adjusted Soviet Union focuses and ideas (nerfed start date, buffed tree) 
@@ -35,6 +36,12 @@
 * Told the resistance fighters that yes resource-producing factories are also sabotaged targets
 * Brought back generic faction membership as default
 * Brought back the German MEFO bills
+* Nerfed Chinese lure them in national spirit
+* Made France not do a useless focus when at war
+* Prevented Hungary from Faction jumping
+* Improved Indian Civil war
+* Moved continuous focus in Pakistan
+
 
 **Map**
 
@@ -80,3 +87,7 @@
 * South African cooperation with Britain will work if Britain does the king's party
 * Fix a Tibetan officer being impossible to recruit
 * Fix bad Chinese ace portrait
+* Fix numerous typos (and probably caused others)
+* USA should not have AI value to support non democratic UK.
+* Added relevant icons to some decision categories (for Germany mostly)
+* Fix typo swiss tooltip scripting
