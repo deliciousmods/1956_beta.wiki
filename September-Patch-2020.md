@@ -48,7 +48,8 @@
 
 
 **Map**
-* Add VP for Nicosia.
+* Added VP for Nicosia.
+* Added VP's to the middle east
 
 **Graphical/UI**
 * Added pictures to Argentine events
