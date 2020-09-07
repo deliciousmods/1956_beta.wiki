@@ -14,8 +14,7 @@
 * Focus tree for Korea
 * Improved democratic Hungary (DoD)
 * Improved the Molotov-Ribentropp pact, it will take into account the transfer of Vilnius and will grant the territory to Belarus or Ukraine if they are puppets of the USSR.
-* Add indian focus to attack Hyderabad
-* Add VP for Nicosia.
+* Add Indian focus to attack Hyderabad
 * Added Turkish Generals
 * Added new Turkish political advisers
 
@@ -43,9 +42,11 @@
 * Prevented Hungary from Faction jumping
 * Improved Indian Civil war
 * Moved continuous focus in Pakistan
+* New loading screen quotes added
 
 
 **Map**
+* Add VP for Nicosia.
 
 **Graphical/UI**
 * Added pictures to Argentine events
@@ -63,6 +64,7 @@
 * Fascist AI peace logic added for when some tags conquer Turkey
 * Fascist AI peace logic added for when some tags conquer Greece
 * Democratic and Communist peace AI discouraged from releasing/puppeting Bravia post-Yalta 
+* AI weights for alt-history focus paths around the world changed 
 
 
 **Fixes**
@@ -72,12 +74,12 @@
 * Fix a focus tree about irredentism in Siam it can now grant wargoals to multiple countries, useful if the territory has been split between multiple countries
 * Fix Albanian focus being hidden behind another one
 * Croatian focuses now truly ideology locked
-* Fix a bunch of swiss Honduran triggers
+* Fix a bunch of Honduran focus conditions that was switched by mistakes
 * Fix Turkey being able to get a national spirit twice
 * A congo event is now truly locked for Belgium or the Congo
 * Add a trigger to a Bulgarian event
 * Fix DoD Croatian revolt
-* Fix some Albanian text mentionning Mussolini even when he is not in power
+* Fix some Albanian text mentioning Mussolini even when he is not in power
 * Fix typo in Chile
 * Added impassable effect between two tiles linked by one pixel so much so that they don't look connected
 * Fix typo in South Africa
@@ -94,3 +96,4 @@
 * Added relevant icons to some decision categories (for Germany mostly)
 * Fix typo swiss tooltip scripting
 * Fix Turkish Civil War not firing correctly
+* Improved punchlines of some of the silly quotes
