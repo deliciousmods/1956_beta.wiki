@@ -13,6 +13,7 @@
 * Danzig has been given focus to declare themselves the heir to the country of Prussia. 
 * Focus tree for Korea
 * Improved democratic Hungary (DoD)
+* Improved the Molotov-Ribentropp pact, it will take into account the transfer of Vilnius and will grant the territory to Belarus or Ukraine if they are puppets of the USSR.
 
 
 **Balance/Tweaks**
