@@ -2,6 +2,7 @@
 **Patch Highlights**
 * Korean Focus Tree
 * Danzig has been given focus to declare themselves the heir to the country of Prussia. 
+* Extensive country names overhaul, alongside abrasive flag updates.
 
 **Content Additions**
 * Korean Focus Tree
