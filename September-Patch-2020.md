@@ -18,6 +18,7 @@
 * Add Indian focus to attack Hyderabad
 * Added Turkish Generals
 * Added new Turkish political advisers
+* More decisions to move factories to the Urals for the USSR
 
 **Balance/Tweaks**
 * Adjusted Soviet Union focuses and ideas (nerfed start date, buffed tree) 
