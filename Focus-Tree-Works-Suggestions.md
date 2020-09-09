@@ -2,7 +2,7 @@ Hello there fellow Rt56 Developer! If you're stumped on what you're next big or 
 
 Sheet: https://docs.google.com/spreadsheets/d/116_OMY7Flyw_xx8eI0gWH327_n4TOjlUoR0f59gLrok/edit?usp=sharing
 
-Sheet Last Updated: 6/26/2020 
+Sheet Last Updated: 9/9/2020 
 
 If the sheet needs to be updated please contact SpicyAlfredo on discord. 
 
