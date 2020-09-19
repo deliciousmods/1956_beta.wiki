@@ -2,7 +2,7 @@
 
 * better event pic for the Rome Protocols 
 
-* Revolt will happen when revolt will reach 80%
+* Revolt level lowered from 90 to 80%
 
 * more dynamic soviet-russian name and adjective in a few events
 
@@ -17,3 +17,21 @@
 * Fix molotov ribbentropp pact I botched earlier
 
 * Fix Norway leaving the Northern Lights because of a minor reform
+
+* New mission for operatives: attack officers (wounds a commander)
+
+* Added extra agency upgrade to unlock an extra operative slot
+
+* Some countries will be able to fusion their factions if they have exactly the same idea: form their own faction and therefore be stuck alone (currently available for DoD Hungary and Yugoslavia)
+
+*Improved Greek fascist focuses
+
+*Fix clones in Spain (for those without LaR)
+
+*Added Radar level 7 and boosted late game radar techs
+
+*Some improvements in the Czech tree
+
+*Cycling variant for majors and Poland
+
+*Fix a bug in Bhutan
