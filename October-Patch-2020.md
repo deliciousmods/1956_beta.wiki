@@ -16,6 +16,10 @@
 
 * Fix molotov ribbentropp pact I botched earlier
 
+* Tweaked election events for Costa Rica and Panama
+
+* Replaced old portraits of Central America
+
 * Fix Norway leaving the Northern Lights because of a minor reform
 
 * New mission for operatives: attack officers (wounds a commander)
