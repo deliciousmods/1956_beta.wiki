@@ -14,6 +14,7 @@
 * Added democratic leader for the Congo
 * Danzig has been given focus to declare themselves the heir to the country of Prussia. 
 * Focus tree for Korea
+* 1940 Costa Rican elections event
 * Improved democratic Hungary (DoD)
 * Improved the Molotov-Ribentropp pact, it will take into account the transfer of Vilnius and will grant the territory to Belarus or Ukraine if they are puppets of the USSR.
 * Add Indian focus to attack Hyderabad
@@ -35,6 +36,7 @@
 * USA AI will do the decision to change to fascism when over 50% popularity after the civil war instead of staying as non aligned forever
 * British focus to conquer the whole of India now also include Hyderabad
 * Gave a better generic portrait to a rare Finnish leader
+* Improved portraits of Central America
 * Event so if Hyderabad is a puppet of India it will tend to be annexed by them
 * Fix an Italian focus not granting its reward under certain conditions
 * Told the resistance fighters that yes resource-producing factories are also sabotaged targets
