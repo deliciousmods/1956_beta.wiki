@@ -39,3 +39,7 @@
 *Cycling variant for majors and Poland
 
 *Fix a bug in Bhutan
+
+*Added more extraction decisions, mostly in the USA
+
+*Added the possibility to worship Washington instead instead of recreating the confederate states of America
