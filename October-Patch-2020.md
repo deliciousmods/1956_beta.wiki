@@ -40,6 +40,8 @@
 
 *Fix a bug in Bhutan
 
-*Added more extraction decisions, mostly in the USA
+*Added more extraction decisions
 
 *Added the possibility to worship Washington instead instead of recreating the confederate states of America
+
+*Added event to warn the player when a spying mission has been completed, your vacations are over 007, Britain needs you.
