@@ -45,3 +45,15 @@
 *Added the possibility to worship Washington instead instead of recreating the confederate states of America
 
 *Added event to warn the player when a spying mission has been completed, your vacations are over 007, Britain needs you.
+
+*Added Harold Harmsworth, founder of the Daily Heil...mmh the Daily Mail as a British advisor.
+
+*Added News event in case of a resistance rebellion
+
+*Resistance rebellion will boost resistance in all core states of the same country that are not currently rebelling (if they are controlled by another country)
+
+*Tweaked resistance level necessary to get a revolt to 85 (tested with 80, base game is 90)
+
+*Add conditions to the Uruguayan focus to join the allies
+*Rewrote the effect of a faulty Austrian focus to demand Slovakia
+*Fix Honduras not being able to get an extra research slot
