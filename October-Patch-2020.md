@@ -57,3 +57,17 @@
 *Add conditions to the Uruguayan focus to join the allies
 *Rewrote the effect of a faulty Austrian focus to demand Slovakia
 *Fix Honduras not being able to get an extra research slot
+*Add national spirit for Peru and Bolivia
+*Fix Lev Prchala not being appointable to the Czech high command
+*Improved some text for Latvia
+*picked a better picture for a Finnish news event that was implying that Finns are Japanese
+*Oswald Mosley will be less likely to guarantee Eastern European countries
+*Killing an ace will remove 1 manpower
+*Improved the few mining companies in the game with more unique effects
+*One more south american ace portrait (so you can kill him and lose 1 manpower)
+*Added traits for French leaders so they will be less likely to cooperate with fascists (may cause problems with the Stressa front?)
+*The whole of Ukraine will get resistance in case of a Russian civil war.
+*Add a bypass for an Australian focus to conquer New Zealand if you already have New Zealand
+*Improved the intervention mendate system of the USA so it can create a warning if Germany attack the Dutch or the British early on.
+Add decline of tungsten mining in Malaya
+*Added an event to warn that an operation has been completed without incident, meaning that your operatives are once a gain available
