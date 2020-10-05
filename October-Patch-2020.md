@@ -71,3 +71,13 @@
 *Improved the intervention mendate system of the USA so it can create a warning if Germany attack the Dutch or the British early on.
 Add decline of tungsten mining in Malaya
 *Added an event to warn that an operation has been completed without incident, meaning that your operatives are once a gain available
+*Fixed Mexico losing its historical fascist leader when the General Cedillo revolts (MtG)
+*Fixed some events where the title was printed over the first line of the descriptions
+*Fixed Azerbaijan now owning its own territory when released through decision
+*Gold related national spirits will show gold ingots icon
+*Fix USA being able to found a faction while being a puppet
+*Fix Honduras being able to join the allies while being a puppet
+*Add global flag to tell the game that there is a second American Civil War, should prevent some effects only possible before its beginning (MtG)
+*Fix fascist laos generic portrait
+*Fix bug in Greenland history file
+*Made the confederate cosmetic tag only available if you do the honor the confederacy focus or for the rebels of the communist civil war.
