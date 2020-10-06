@@ -10,6 +10,6 @@ Hello there Rt56 Artist. Have assets requests dried up like my love life? No wor
 
 5. This isn't a "you have to do this' only suggestions!
 
-Sheet last updated: 9/15
+Sheet last updated: 10/6
 
 Sheet: https://docs.google.com/spreadsheets/d/1hx4Jnas0eqnV1KHEkBgmLvVq3dDoikWuoeNQxtZfLvc/edit?usp=sharing
