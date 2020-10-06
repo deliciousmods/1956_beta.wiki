@@ -24,6 +24,12 @@
 
 * Added an event to warn that an operation has been completed without incident, meaning that your operatives are once a gain available
 
+* Added Japanese Focuses to take into account their efforts to convince the people of the East Asia that they were "freed".
+
+* Added a Japanese Focus about the Kempetai for those who didn't agree that the people of East Asia have been freed.
+
+* Added conditions to Hideki Tojo so he wouldn't fight himself; added a communist as a chief of the army to ensure that there is someone to appoint after the revolution.
+
 **Skins**
 
 * jets for GRE IRE ITA MEX POL ROM YUG HOL NOR BEL BRA SWE FRA TUR
