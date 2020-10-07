@@ -38,6 +38,8 @@
 
 **Fixes**
 
+* Fixed issues regarding Peru-Bolivia,
+
 * Fix molotov ribbentropp pact I botched earlier
 
 * Fix Norway leaving the Northern Lights because of a minor reform
@@ -127,3 +129,11 @@
 * Gold related national spirits will show gold ingots icon
 
 * Made the confederate cosmetic tag only available if you do the honor the confederacy focus or for the rebels of the communist civil war.
+
+* Added a unique flag for the rebels in the fascist civil war for the USA.
+
+* Added four new releasables for the Soviet Union; Karelia, Tatarstan, Buriat-Mongolia and Green Ukraine.
+
+* Added Hispanoamérica as a formable for Latin America.
+
+* Further name and flag changes.
