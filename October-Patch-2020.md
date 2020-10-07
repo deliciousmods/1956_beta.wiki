@@ -55,6 +55,8 @@
 
 * Added Hispanoamérica as a formable for Latin America.
 
+* Added a new general to Vietnam tag
+
 
 
 **GFX**
