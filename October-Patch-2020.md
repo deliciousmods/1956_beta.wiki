@@ -71,6 +71,54 @@
 
 * New Awesome Focus and Portraits GFX across the world 
 
+* One new South American ace portrait 
+
+
+**Adjustments**
+
+* Nicaragua Improvements 
+
+* Better event pic for the Rome Protocols 
+
+* More dynamic Soviet-Russian name and adjective in a few events
+
+* Some improvements in the Czech tree
+
+* Tweaked election events for Costa Rica and Panama
+
+* Replaced old portraits of Central America
+
+* Added extra agency upgrades: such as one that unlocks an extra operative slot
+
+* Some countries will be able to fusion their factions if they have exactly the same idea: form their own faction and therefore be stuck alone (currently available for DoD Hungary and Yugoslavia)
+
+* Improved Greek fascist focuses
+
+* Picked a better picture for a Finnish news event so it's not implying that Finns are Chinese
+
+* Improved the few mining companies in the game with more unique effects
+
+* Added traits for French leaders so they will be less likely to cooperate with fascists 
+
+* The whole of Ukraine will get resistance in case of a Russian civil war.
+
+* Add a bypass for an Australian focus to conquer New Zealand if you already have New Zealand
+
+* Improved the intervention mandate system of the USA so it can create a warning if Germany attacks the Dutch or the British early on.
+
+* Added a unique flag for the rebels in the fascist civil war for the USA.
+
+
+**Balance** 
+
+* Revolt level lowered from 90 to 85%
+
+* Soviet Focus 'Social Welfare' now takes 70 days, up from 35.
+
+* Killing an ace will remove 1 manpower
+
+* Oswald Mosley will be less likely to guarantee Eastern European countries
+
 
 **Fixes**
 
@@ -111,55 +159,6 @@
 * Add national spirit for Peru and Bolivia
 
 * Made the confederate cosmetic tag only available if you do the honor the confederacy focus or for the rebels of the communist civil war.
-
-
-
-
-**Adjustments**
-
-* Nicaragua Improvements 
-
-* Better event pic for the Rome Protocols 
-
-* More dynamic Soviet-Russian name and adjective in a few events
-
-* Some improvements in the Czech tree
-
-* Tweaked election events for Costa Rica and Panama
-
-* Replaced old portraits of Central America
-
-* Added extra agency upgrades: such as one that unlocks an extra operative slot
-
-* Some countries will be able to fusion their factions if they have exactly the same idea: form their own faction and therefore be stuck alone (currently available for DoD Hungary and Yugoslavia)
-
-* Improved Greek fascist focuses
-
-* Picked a better picture for a Finnish news event so it's not implying that Finns are Chinese
-
-* Improved the few mining companies in the game with more unique effects
-
-* Added traits for French leaders so they will be less likely to cooperate with fascists 
-
-* The whole of Ukraine will get resistance in case of a Russian civil war.
-
-* Add a bypass for an Australian focus to conquer New Zealand if you already have New Zealand
-
-* Improved the intervention mandate system of the USA so it can create a warning if Germany attacks the Dutch or the British early on.
-
-* Added a unique flag for the rebels in the fascist civil war for the USA.
-
-*Balance* 
-
-* Revolt level lowered from 90 to 85%
-
-* Soviet Focus 'Social Welfare' now takes 70 days, up from 35.
-
-* Killing an ace will remove 1 manpower
-
-* One more south American ace portrait (so you can kill him and lose 1 manpower)
-
-* Oswald Mosley will be less likely to guarantee Eastern European countries
 
 
 
