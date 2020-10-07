@@ -67,6 +67,10 @@
 
 * Gold related national spirits will show gold ingots icon
 
+* Some leader portraits of poor quality have been replaced with better ones
+
+* New Awesome Focus and Portraits GFX across the world 
+
 
 **Fixes**
 
