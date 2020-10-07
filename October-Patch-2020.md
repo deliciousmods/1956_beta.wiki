@@ -8,6 +8,8 @@
 * New Awesome Focus and Portraits GFX across the world 
 
 * Added four new releases for the Soviet Union; Karelia, Tatarstan, Buriat-Mongolia, and Green Ukraine.
+
+*AI option for 'Old School' mod AI behavior 
  
 
 **Content Additions**
