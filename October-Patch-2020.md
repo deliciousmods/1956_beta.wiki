@@ -9,7 +9,7 @@
 
 * Added four new releases for the Soviet Union; Karelia, Tatarstan, Buriat-Mongolia, and Green Ukraine.
 
-* AI option for 'Old School' mod AI behavior 
+* AI option for 'Old School' AI behavior 
  
 
 **Content Additions**
