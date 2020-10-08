@@ -11,6 +11,7 @@
 
 * AI option for 'Old School' AI behavior 
  
+* Improved Hungarian democratic and communist paths (DoD)
 
 **Content Additions**
 
@@ -30,7 +31,7 @@
 
 * Added the possibility to worship Washington instead of recreating the confederate states of America (Mtg Owners) 
 
-* Added event to warn the player when a spying mission has been completed, your vacations are over 007, Britain needs you.
+* Added an event to warn the player when a spying mission has been completed, your vacations are over 007, Britain needs you.
 
 * Added Harold Harmsworth, founder of the Daily Heil...mmh the Daily Mail as a British advisor.
 
