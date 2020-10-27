@@ -1,1 +1,29 @@
 asdf
+
+* integration of Battle for the Bosporus DLC
+* Moved Bftb operatives to more logical places
+* Added post unification focuses for Scandinavian and Austro-Hungarian countries
+* improved icons of a lot of decisions
+
+* Fix the name of a Uyghur warlord instead of calling him by his Chinese nickname
+
+* improvements a PRC focus so Japan won't be compelled to invade China every time 
+
+* added decision to unlock camels, if you happen to find some
+
+forming Austria hungary grants core on the whole of Slovenia (but not the Italian slovene territory)
+
+Added an Iran specialist operative to Britain
+ 
+Italy, Russia, Republican Spain, Austria-Hungary and Scandinavia should have more fitting plane models (if Paradox fixed cosmetic plane system)
+
+Fix the gender of a British operative who crossdressed a bit too much to the point that it would threaten his cover.
+
+-ai guideline for Germany to send volunteers to Italy if Mussolini is contested
+-liaison conference now grants +1 coordination to naval commanders
+-reworked naval and air Branches for Yugoslavia, Serbia, croatia
+-removed partial mobilization for portugal
+
+* new british naval focus 
+
+* Added Yugoslav admirals
