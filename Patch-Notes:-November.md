@@ -27,3 +27,7 @@ Fix the gender of a British operative who crossdressed a bit too much to the poi
 * new british naval focus 
 
 * Added Yugoslav admirals
+
+* Romanian focus "secure the Bosporus" now grants a claim and a wargoal against Istanbul's controller if it is not Turkey and not a puppet or in a faction with Romania.
+
+* Added japanese focus about evil secret society working with the secret service, making them doubly secret.
