@@ -1,6 +1,7 @@
 asdf
 
 * integration of Battle for the Bosporus DLC
+* Integrated most of the softcoding progress of the 1.10.2 BETA patch, the mod still runs on 1.10.1
 * Moved Bftb operatives to more logical places
 * Added post unification focuses for Scandinavian and Austro-Hungarian countries
 * improved icons of a lot of decisions
@@ -35,3 +36,6 @@ Fix the gender of a British operative who crossdressed a bit too much to the poi
 
 * Added japanese focus about evil secret society working with the secret service, making them doubly secret.
 * Integrated the ready industrial and army branches for Peru to create a semi generic tree.
+* Monarchist France will try to join the Cordon Sanitaire before forming the anti german front alone.
+* Add soviet focus to reduce the cost of infantry equipment in the late game. Increasing the chance that they will stop and reverse the tide.
+* Added Victor Baydalakov as default Soviet non aligned leader.
