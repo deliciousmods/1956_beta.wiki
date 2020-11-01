@@ -11,9 +11,7 @@
 * (BftB) Focus tree swap game rule for Greece
 * (BftB) Focus tree swap game rule for Bulgaria 
 * (BftB) Focus tree swap game rule for Turkey
-* Post-unification focuses on Scandinavian and Austro-Hungarian countries
-* Added new British naval focus 
-* Unique Industry and Army focus tree branches for Peru 
+* Added new British naval focus
 * (LaR) Added an Iran specialist operative to Britain
 * (BftB) Added decision to unlock camels for all tags, if you happen to find some.
 * Added Japanese focus about evil secret society working with the secret service, making them doubly secret.
@@ -23,10 +21,11 @@
 * Added new USA Focus 'Three Dimensional Assualt Force'
 * Added traits to all Venitian leaders, because I can.
 * Added Yugoslav Admirals
-
+* (LaR) Added historical collaborators to some collaboration government (especially China, the protectorate of Bohemia-Moravia)
 
 **Balance/Tweaks/Improvements**
 * Integrated most of the softcoding progress of the 1.10.2 BETA patch, the mod still runs on 1.10.1
+* Added extra conditions to a lot of Bftb focuses so it's slightly more restrictive but also avoid your ally suddenly leaving to create their own faction just because they can.
 * Further Nicaragua content improvements
 * (Rt56) Greece events has been given crisis missions for clarity
 * Paraguay coup event has been given a crisis mission for clarity
@@ -39,16 +38,17 @@
 * Liaison conference now grants +1 coordination to naval commanders
 * (Rt56)Tooltips improvements to the Spanish Civil War
 * (DoD) Romanian focus "Secure the Bosporus" now grants a claim and war goals against Istanbul's controller if it is not Turkey and not a puppet or in a faction with Romania.
+* Soviet focus "Claim the Straits" now grants a claim and war goals against Istanbul's controller if it is not Turkey and not a puppet or in a faction with the USSR.
 * Removed partial mobilization from Portugal's start
 * Greenland content improvements 
 * Other smaller adjustments not documented 
 
 **GFX**
 * A lot of new GFX around the world
-* Italy, Russia, Republican Spain, Austria-Hungary, and Scandinavia should have more fitting plane models (if Paradox fixed cosmetic plane system)
+* Italy, Russia, Republican Spain, Austria-Hungary, and Scandinavia should have more fitting plane models (if Paradox fixed cosmetic plane system NOTE should be the case only in 1.10.2)
 
 **Map** 
-* New Adjancies 
+* New Adjacancies 
 
 **Fixes** 
 * (LaR) 'Expand Departments' agency upgrade unlocks under the correct conditions 
