@@ -5,6 +5,7 @@
 * Post-unification focuses for Scandinavian and Austro-Hungarian countries
 * Unique Industry and Army focus tree branches for Peru 
 * New GFX sprinkled throughout the world
+
 **Content Additions**
 * (BftB) Focus tree swap game rule for Greece
 * (BftB) Focus tree swap game rule for Bulgaria 
