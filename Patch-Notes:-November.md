@@ -35,11 +35,9 @@
 * Reworked naval and air Branches for Yugoslavia, Serbia, Croatia
 * (BftB + LaR) Moved Bftb operatives to more logical places
 * Improved icons of a lot of decisions
-* Fix the name of an Uyghur warlord instead of calling him by his Chinese nickname
 * Improvements a PRC focus so Japan won't be compelled to invade China every time 
 * Forming Austria Hungary grants core on the whole of Slovenia (but not the Italian Slovene territory)
 * Liaison conference now grants +1 coordination to naval commanders
-* (LaR) Fix the gender of a British operative who crossdressed a bit too much to the point that it would threaten his cover.
 * (Rt56)Tooltips improvements to the Spanish Civil War
 * (DoD) Romanian focus "Secure the Bosporus" now grants a claim and war goals against Istanbul's controller if it is not Turkey and not a puppet or in a faction with Romania.
 * Removed partial mobilization from Portugal's start
@@ -51,6 +49,11 @@
 
 **Map** 
 * New Adjancies 
+
+**Fixes** 
+* (LaR) Fix the gender of a British operative who crossdressed a bit too much to the point that it would threaten his cover.
+* Fix the name of an Uyghur warlord instead of calling him by his Chinese nickname
+* Russian and India Fragmation game rules will now divide troops among the tags
 
 
  **AI**
