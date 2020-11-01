@@ -43,6 +43,7 @@
 * (Rt56)Tooltips improvements to the Spanish Civil War
 * (DoD) Romanian focus "Secure the Bosporus" now grants a claim and war goals against Istanbul's controller if it is not Turkey and not a puppet or in a faction with Romania.
 * Removed partial mobilization from Portugal's start
+* Greenland content improvements 
 
 **GFX**
 * A lot of new GFX around the world
