@@ -42,6 +42,7 @@
 * (DoD) Romanian focus "Secure the Bosporus" now grants a claim and war goals against Istanbul's controller if it is not Turkey and not a puppet or in a faction with Romania.
 * Removed partial mobilization from Portugal's start
 * Greenland content improvements 
+* Other smaller adjustments not documented 
 
 **GFX**
 * A lot of new GFX around the world
@@ -55,6 +56,7 @@
 * (LaR) Fix the gender of a British operative who crossdressed a bit too much to the point that it would threaten his cover.
 * Fix the name of an Uyghur warlord instead of calling him by his Chinese nickname
 * Russian and India Fragmation game rules will now divide troops among the tags
+* Other smaller fixes not documented
 
 
  **AI**
