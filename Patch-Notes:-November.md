@@ -51,7 +51,7 @@
 
  **AI**
 * AI guideline for Germany to send volunteers to Italy if Mussolini is contested
-* England told to chill a little on kicking Italy's ass in Africa 
+* AI England told to chill a little on kicking AI Italy's ass in Africa 
 * AI weights added to prevent the Soviets from going to war with the Allies over Eastern Poland 
 * AI peace adjustments
 
