@@ -51,6 +51,7 @@
 * New Adjancies 
 
 **Fixes** 
+* (LaR) 'Expand Departments' agency upgrade unlocks under the correct conditions 
 * (LaR) Fix the gender of a British operative who crossdressed a bit too much to the point that it would threaten his cover.
 * Fix the name of an Uyghur warlord instead of calling him by his Chinese nickname
 * Russian and India Fragmation game rules will now divide troops among the tags
