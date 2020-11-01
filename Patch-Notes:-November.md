@@ -49,6 +49,9 @@
 * A lot of new GFX around the world
 * Italy, Russia, Republican Spain, Austria-Hungary, and Scandinavia should have more fitting plane models (if Paradox fixed cosmetic plane system)
 
+**Map** 
+* New Adjancies 
+
 
  **AI**
 * AI guideline for Germany to send volunteers to Italy if Mussolini is contested
