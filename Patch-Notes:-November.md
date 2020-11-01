@@ -20,13 +20,14 @@
 * Added Victor Baydalakov as default Soviet non-aligned leader.
 * Added new Soviet focus to reduce the cost of infantry equipment in the late game. 
 * Added Venitian decision to core a new state
-* Added new USA Focus
+* Added new USA Focus 'Three Dimensional Assualt Force'
 * Added traits to all Venitian leaders, because I can.
 * Added Yugoslav Admirals
 
 
 **Balance/Tweaks/Improvements**
 * Integrated most of the softcoding progress of the 1.10.2 BETA patch, the mod still runs on 1.10.1
+* (Rt56) Small improvements to Greece events
 * Further Nicaragua content improvements
 * Monarchist France will try to join the Cordon Sanitaire before forming the anti german front alone.
 * Reworked naval and air Branches for Yugoslavia, Serbia, Croatia
