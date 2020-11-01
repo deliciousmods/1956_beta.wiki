@@ -41,7 +41,8 @@
 * Soviet focus "Claim the Straits" now grants a claim and war goals against Istanbul's controller if it is not Turkey and not a puppet or in a faction with the USSR.
 * Removed partial mobilization from Portugal's start
 * Greenland content improvements 
-* Other smaller adjustments not documented 
+* Other smaller adjustments not documented
+* Causing a civil war after dividing your army will cause the creation of a generic units on both sides.
 
 **GFX**
 * A lot of new GFX around the world
