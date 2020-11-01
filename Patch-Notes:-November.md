@@ -2,8 +2,9 @@
 **Highlights**
 * Mod updated to Patch 1.10.1
 * Integration of Battle for the Bosporus DLC
+* New Austria Communist Branch
 * Post-unification focuses for Scandinavian and Austro-Hungarian countries
-* Unique Industry and Army focus tree branches for Peru 
+* Unique Industry and Army branches for Peru 
 * New GFX sprinkled throughout the world
 
 **Content Additions**
@@ -27,8 +28,9 @@
 
 **Balance/Tweaks/Improvements**
 * Integrated most of the softcoding progress of the 1.10.2 BETA patch, the mod still runs on 1.10.1
-* (Rt56) Small improvements to Greece events
 * Further Nicaragua content improvements
+* (Rt56) Greece events has been given crisis missions for clarity
+* Paraguay coup event has been given a crisis mission for clarity
 * Monarchist France will try to join the Cordon Sanitaire before forming the anti german front alone.
 * Reworked naval and air Branches for Yugoslavia, Serbia, Croatia
 * (BftB + LaR) Moved Bftb operatives to more logical places
