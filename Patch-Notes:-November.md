@@ -1,9 +1,14 @@
-asdf
+# August Patch 2020
+* Mod updated to Patch 1.10.1
+* Integration of Battle for the Bosporus DLC
+* Post-unification focuses for Scandinavian and Austro-Hungarian countries
+* Unique Industry and Army branches for Peru 
+* New GFX sprinkled throughout the world
+****
 
-* integration of Battle for the Bosporus DLC
 * Integrated most of the softcoding progress of the 1.10.2 BETA patch, the mod still runs on 1.10.1
 * Moved Bftb operatives to more logical places
-* Added post unification focuses for Scandinavian and Austro-Hungarian countries
+
 * improved icons of a lot of decisions
 
 * Fix the name of a Uyghur warlord instead of calling him by his Chinese nickname
