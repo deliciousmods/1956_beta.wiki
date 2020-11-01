@@ -1,4 +1,5 @@
 # August Patch 2020
+**Highlights**
 * Mod updated to Patch 1.10.1
 * Integration of Battle for the Bosporus DLC
 * Post-unification focuses for Scandinavian and Austro-Hungarian countries
