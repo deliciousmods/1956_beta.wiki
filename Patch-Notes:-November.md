@@ -20,6 +20,7 @@
 * Added Victor Baydalakov as default Soviet non-aligned leader.
 * Added new Soviet focus to reduce the cost of infantry equipment in the late game. 
 * Added Venitian decision to core a new state
+* Added new USA Focus
 * Added traits to all Venitian leaders, because I can.
 * Added Yugoslav Admirals
 
@@ -39,6 +40,7 @@
 * (Rt56)Tooltips improvements to the Spanish Civil War
 * (DoD) Romanian focus "Secure the Bosporus" now grants a claim and war goals against Istanbul's controller if it is not Turkey and not a puppet or in a faction with Romania.
 * Removed partial mobilization from Portugal's start
+
 **GFX**
 * A lot of new GFX around the world
 * Italy, Russia, Republican Spain, Austria-Hungary, and Scandinavia should have more fitting plane models (if Paradox fixed cosmetic plane system)
