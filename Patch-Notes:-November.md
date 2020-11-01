@@ -12,7 +12,6 @@
 * (BftB) Focus tree swap game rule for Bulgaria 
 * (BftB) Focus tree swap game rule for Turkey
 * Post-unification focuses on Scandinavian and Austro-Hungarian countries
-* Post-unification focuses on Scandinavian and Austro-Hungarian countries
 * Added new British naval focus 
 * Unique Industry and Army focus tree branches for Peru 
 * (LaR) Added an Iran specialist operative to Britain
