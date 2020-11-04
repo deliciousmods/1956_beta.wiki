@@ -42,7 +42,13 @@
 * Removed partial mobilization from Portugal's start
 * Greenland content improvements 
 * Other smaller adjustments not documented
-* Causing a civil war after dividing your army will cause the creation of a generic units on both sides.
+* Causing a civil war after deleting your army will cause the creation of generic units on both sides.
+* Added special force training tech boost to special forces focuses.
+* Added a Soviet focus about shocktroops and improved a couple of focuses.
+* Added an oil field in Ukraine
+* Germany should avoid declaring war on Denmark if it's not in a position to crush them
+* Fixed missing tech when doing the attack officers operation
+* Improved the text of an event about American pilots landing in Asia.
 
 **GFX**
 * A lot of new GFX around the world
