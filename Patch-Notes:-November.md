@@ -63,6 +63,7 @@
 * Fix the name of an Uyghur warlord instead of calling him by his Chinese nickname
 * Russian and India Fragmation game rules will now divide troops among the tags
 * Other smaller fixes not documented
+* Juan I now no longer elects himself to president in the authoritarian Republic of Honduras.
 
 
  **AI**
