@@ -22,6 +22,8 @@
 * Added traits to all Venitian leaders, because I can.
 * Added Yugoslav Admirals
 * (LaR) Added historical collaborators to some collaboration government (especially China, the protectorate of Bohemia-Moravia)
+* (LaR) Added a mysterious operative.
+
 
 **Balance/Tweaks/Improvements**
 * Integrated most of the softcoding progress of the 1.10.2 BETA patch, the mod still runs on 1.10.1
@@ -49,6 +51,8 @@
 * Germany should avoid declaring war on Denmark if it's not in a position to crush them
 * Fixed missing tech when doing the attack officers operation
 * Improved the text of an event about American pilots landing in Asia.
+* Some advisors for Hungary
+
 
 **GFX**
 * A lot of new GFX around the world
