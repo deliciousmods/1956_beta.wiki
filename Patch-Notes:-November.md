@@ -54,6 +54,9 @@
 * Improved the text of an event about American pilots landing in Asia.
 * Some advisors for Hungary
 * Better use of focus filters
+* Some improvements to Monarchist Brazil
+* Added a focus filter for espionage related focuses
+* Expanded the use of some focus filters such as the Spanish civil war.
 
 **GFX**
 * A lot of new GFX around the world
