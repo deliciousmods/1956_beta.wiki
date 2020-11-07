@@ -1,7 +1,7 @@
 # November Patch 2020
 **Highlights**
 * Mod updated to Patch 1.10.1
-* Integration of Battle for the Bosporus DLC
+* Integration of Battle for the Bosporus DLC (with bespoke improvements)
 * New Austria Communist Branch
 * Post-unification focuses for Scandinavian and Austro-Hungarian countries
 * Unique Industry and Army branches for Peru 
@@ -23,6 +23,7 @@
 * Added Yugoslav Admirals
 * (LaR) Added historical collaborators to some collaboration government (especially China, the protectorate of Bohemia-Moravia)
 * (LaR) Added a mysterious operative.
+* (LaR) If Brazil is Monarchist you can ally instead of causing a revolution against themselves
 
 
 **Balance/Tweaks/Improvements**
@@ -52,7 +53,7 @@
 * Fixed missing tech when doing the attack officers operation
 * Improved the text of an event about American pilots landing in Asia.
 * Some advisors for Hungary
-
+* Better use of focus filters
 
 **GFX**
 * A lot of new GFX around the world
