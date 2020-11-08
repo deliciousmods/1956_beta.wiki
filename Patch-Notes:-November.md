@@ -53,10 +53,12 @@
 * Fixed missing tech when doing the attack officers operation
 * Improved the text of an event about American pilots landing in Asia.
 * Some advisors for Hungary
-* Better use of focus filters, new filters for espionage and oil.
+* Better use of focus filters, new filters for espionage and resources
 * Some improvements to Monarchist Brazil
 * Added a focus filter for espionage related focuses
 * Expanded the use of some focus filters such as the Spanish civil war.
+* Adding missing A-H cores related to some added states
+* (LaR) Fixed the Trotsky traits
 
 **GFX**
 * A lot of new GFX around the world
@@ -79,6 +81,7 @@
 * AI England told to chill a little on kicking AI Italy's ass in Africa 
 * AI weights added to prevent the Soviets from going to war with the Allies over Eastern Poland 
 * AI peace adjustments
+* Communist France won't declare war on Britain and Germany at the same time.
 
 
 
