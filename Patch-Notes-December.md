@@ -15,3 +15,5 @@
  [DoD]Increased AI willingness to accept licenses
 
  Added other historical collaborators
+
+ Added Spanish operatives
