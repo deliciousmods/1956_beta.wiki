@@ -17,3 +17,17 @@
  Added other historical collaborators
 
  Added Spanish operatives
+
+ Fixed giving dividing CZE between Germany and Hungary now grants Czechia to Germany
+
+ Fixed a but in a Bftb greek event
+
+ Göring is now a famous aviator
+
+ Germany should not attack CZE if it is already at war
+
+ Fascist iran gets a paniranism compliance bonus
+
+ Added a Mongol operative serving the Japanese
+
+ Added Turkish divisions and some techs
