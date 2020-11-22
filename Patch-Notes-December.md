@@ -31,3 +31,23 @@
  Added a Mongol operative serving the Japanese
 
  Added Turkish divisions and some techs
+
+ Added more Indian portraits (mostly for people without dlc but also some currently unused ones as generic)
+
+ [DoD]Hungary will get access to bicycle unit through its focus tree
+
+ Some minor improvements in Estonia: Historical operatives, leader traits, fixed a focus not working properly, improved a military focus
+
+ [LaR]Added effects creating intelligence agencies in some trees when it was relevant
+
+ [BftB]Improved Balkan entente path in the Turkish tree
+
+ Improvements to Japan if you support the Kodoha faction, focuses to ally anti communist Turkey or Scandinavia, Hirohito will also gain opposed to communism in that case.
+
+ Fixed some generic portraits not showing in China
+
+ [LaR]Used some generic commanders as generic operatives
+
+ Göring is now considered a famous aviator, although he should probably get the trait corrupt too...
+
+ [BftB]Adapted BftB Greek planes so the interwar plane would only show up if it's an interwar plane (it seems obvious said like that)
