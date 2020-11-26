@@ -51,3 +51,7 @@
  Göring is now considered a famous aviator, although he should probably get the trait corrupt too...
 
  [BftB]Adapted BftB Greek planes so the interwar plane would only show up if it's an interwar plane (it seems obvious said like that)
+
+ [LaR] Anarchist, Carlist planes
+
+ Free French (British) planes and if it works Vichy French fighters
