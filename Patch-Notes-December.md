@@ -67,3 +67,7 @@
  Puppeting monarchist countries with a monarch will tend to restore the Monarchy (for example in Brazil)
 
  Spanish civil war and Free French planes (note sadly during civil wars only the main tags type of planes are shown)
+
+ Added generic chief of the navy for Mengukuo
+
+ Mongol spies will tend to share nationalities of other mongol tags
