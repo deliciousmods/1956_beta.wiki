@@ -55,3 +55,15 @@
  [LaR] Anarchist, Carlist planes
 
  Free French (British) planes and if it works Vichy French fighters
+
+ Added more diplomatic options for Carlist Spain (in both trees)
+
+ Added minor shale oil resources exploited during the war
+
+ Added historical Tuvan advisors
+
+ Khrutchev shouldn't come back to life under very specific circumstances
+
+ Puppeting monarchist countries with a monarch will tend to restore the Monarchy (for example in Brazil)
+
+ Spanish civil war and Free French planes (note sadly during civil wars only the main tags type of planes are shown)
