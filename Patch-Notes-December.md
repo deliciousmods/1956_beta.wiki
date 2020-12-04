@@ -87,5 +87,3 @@
  [WTT] Maghreb countries (and Al Andalus if you don't have LaR) can now form Arabia
 
  The Oster Conspiracy will put the general Beck in power. Every non communist ways to fight the nazis will bring back Werner von Fritch and Werner von Blomberg.
- 
- Extra prospecting decisions in Sweden and Germany, added one oil in Spain.
