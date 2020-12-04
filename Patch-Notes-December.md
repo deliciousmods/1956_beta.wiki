@@ -71,3 +71,21 @@
  Added generic chief of the navy for Mengukuo
 
  Mongol spies will tend to share nationalities of other mongol tags
+
+ [MTG] Added more naval module tech boosts in trees without them (continuing a previous effort)
+
+ Added a focus for tank variants for Britain
+
+ [LaR] Added a British/allies spying operation in order to convince Roosevelt and the Americans that Hitlers wants to rule over the world, as if that wasn't the point of the fucking game or something, by creating a false map of South America under nazi dominance.
+
+ [DoD] Fixed a bug where communist Yugoslavia would not get a national spirit.
+
+ [Tfv] Fixed the model of the New Zealand "Big Bob" tank not appearing
+
+ Improved New Zealand tree with extra research slots and changed some effects.
+
+ [WTT] Maghreb countries (and Al Andalus if you don't have LaR) can now form Arabia
+
+ The Oster Conspiracy will put the general Beck in power. Every non communist ways to fight the nazis will bring back Werner von Fritch and Werner von Blomberg.
+ 
+ Extra prospecting decisions in Sweden and Germany, added one oil in Spain.
