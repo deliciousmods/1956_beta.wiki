@@ -87,3 +87,5 @@
  [WTT] Maghreb countries (and Al Andalus if you don't have LaR) can now form Arabia
 
  The Oster Conspiracy will put the general Beck in power. Every non communist ways to fight the nazis will bring back Werner von Fritch and Werner von Blomberg.
+
+ [LaR] Added Peter Tennant, head of the SOE in Scandinavia as a historical British operative.
