@@ -70,7 +70,7 @@
 
  Added generic chief of the navy for Mengukuo
 
- Mongol spies will tend to share nationalities of other mongol tags
+ Mongol spies will tend to share nationalities of other Mongol tags
 
  [MTG] Added more naval module tech boosts in trees without them (continuing a previous effort)
 
@@ -89,3 +89,5 @@
  The Oster Conspiracy will put the general Beck in power. Every non communist ways to fight the nazis will bring back Werner von Fritch and Werner von Blomberg.
 
  [LaR] Added Peter Tennant, head of the SOE in Scandinavia as a historical British operative.
+
+ Added a decision for Serbia to gain cores on Montenegro (if they are not already there).
