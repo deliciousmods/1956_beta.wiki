@@ -91,3 +91,7 @@
  [LaR] Added Peter Tennant, head of the SOE in Scandinavia as a historical British operative.
 
  Added a decision for Serbia to gain cores on Montenegro (if they are not already there).
+
+ Added Generic city fall events for Berlin, London and Ottawa
+
+ The resistance revolt news event will now mention who is revolting.
