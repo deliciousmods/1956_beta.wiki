@@ -46,7 +46,7 @@
 
  Fixed some generic portraits not showing in China
 
- [LaR]Used some generic commanders as generic operatives
+ [LaR]Used some generic commanders as generic operatives portraits
 
  Göring is now considered a famous aviator, although he should probably get the trait corrupt too...
 
