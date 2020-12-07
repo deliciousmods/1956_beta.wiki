@@ -20,7 +20,7 @@
 
  Fixed giving dividing CZE between Germany and Hungary now grants Czechia to Germany
 
- Fixed a but in a Bftb greek event
+ Fixed a bug in a Bftb greek event
 
  Göring is now a famous aviator
 
