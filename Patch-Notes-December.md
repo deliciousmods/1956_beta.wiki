@@ -1,28 +1,32 @@
 # November Patch 2020
 **Highlights** 
 
-**Content Additions**
  * Added political branch and other content for Al-Andalus  (accessible via game rule)
- * Added decisions for Wallonia Quebec and Palestine in order to move their capital.
  * Added more diplomatic focuses to the "Support the Kodoha faction" focus branch.
- * Added more diplomatic options for Carlist Spain (in both trees)
+ * Added Japanese focuses regarding the Free Indian Army. 
+ * Added Generic city fall events for Berlin, London, Ottawa, Buenos Aires, Mexico, Rio and Delhi.
+ * Added Jim Crow laws across the USA and decisions to fight segregation.
  * Added historical Tuvan advisors
+ * [LaR] Added a British/allies spying operation in order to convince Roosevelt and the Americans that Hitlers wants to rule over the world, as if that wasn't the point of the fucking game or something, by creating a false map of South America under nazi dominance.
+
+**Content Additions**
+
+ * Added decisions for Wallonia Quebec and Palestine in order to move their capital.
+ * Added more diplomatic options for Carlist Spain (in both trees)
  * Added minor shale oil resources exploited during the war
  * Added generic chief of the navy for Mengukuo
  * Added a focus for tank variants for Britain
  * Improved New Zealand tree with extra research slots focuses and changed some effects of existing focuses.
  * The Oster Conspiracy will put the general Beck in power. Every non communist ways to fight the nazis will bring back Werner von Fritch and Werner von Blomberg.
  * Added a decision for Serbia to gain cores on Montenegro (if they are not already there).
- * Added Generic city fall events for Berlin, London, Ottawa, Buenos Aires, Mexico, Rio and Delhi.
- * Added Jim Crow laws across the USA and decisions to fight segregation.
- * Added Japanese focuses regarding the Free Indian Army.
+
  * [DoD] Improved splitting Czechoslovakia and dismantling Yugoslavia as Romania with extra decisions and events
  * [LaR (mostly)]Added more historical collaborators
  * [LaR] Added Spanish operatives
  * [LaR] Added Christopher Lee
  * [LaR] Added a Mongol operative serving the Japanese
  * [LaR] Added Peter Tennant, head of the SOE in Scandinavia as a historical British operative.
- * [LaR] Added a British/allies spying operation in order to convince Roosevelt and the Americans that Hitlers wants to rule over the world, as if that wasn't the point of the fucking game or something, by creating a false map of South America under nazi dominance.
+ 
 
 
 **GFX**
