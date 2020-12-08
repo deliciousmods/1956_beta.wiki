@@ -1,4 +1,4 @@
-# November Patch 2020
+# December Patch 2020
 **Highlights** 
 
  * Added political branch and other content for Al-Andalus  (accessible via game rule)
