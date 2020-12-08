@@ -15,9 +15,11 @@
  * Added a decision for Serbia to gain cores on Montenegro (if they are not already there).
  * Added Generic city fall events for Berlin, London, Ottawa, Buenos Aires, Mexico, Rio and Delhi.
  * Added Jim Crow laws across the USA and decisions to fight segregation.
-
+ * Added Japanese focuses regarding the Free Indian Army.
+ * [DoD] Improved splitting Czechoslovakia and dismantling Yugoslavia as Romania with extra decisions and events
  * [LaR (mostly)]Added more historical collaborators
  * [LaR] Added Spanish operatives
+ * [LaR] Added Christopher Lee
  * [LaR] Added a Mongol operative serving the Japanese
  * [LaR] Added Peter Tennant, head of the SOE in Scandinavia as a historical British operative.
  * [LaR] Added a British/allies spying operation in order to convince Roosevelt and the Americans that Hitlers wants to rule over the world, as if that wasn't the point of the fucking game or something, by creating a false map of South America under nazi dominance.
@@ -57,10 +59,13 @@
  * [WTT] Maghreb countries (and Al Andalus if you don't have LaR) can now form Arabia
  * The resistance revolt news event will now mention who is revolting.
  * Improved various elements of the Norwegian focus tree
+ * Releasing Croatia along the Dalmatian coast will release Dalmatia instead
+ * Added Scottish Admirals
 
 **Map** 
  * Fixed the course of a river in Romania
  * Added 2 states in Sweden, made Orkney island into a state
+ * Added Victory Points in the United States
 
 **Fixes** 
  * [DoD] Fixed giving dividing CZE between Germany and Hungary now grants Czechia to Germany
