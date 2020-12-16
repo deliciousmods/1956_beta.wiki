@@ -5,22 +5,23 @@
 * Small oil field in Syria
 
 **FIX**
-* Moved Japanese continuous focus so the non WTT players can enjoy the latest additions
+* [Not WTT] Moved Japanese continuous focus so the non WTT players can enjoy the latest additions
 * Spain will not become Anarcho Monarchist anymore
 * Latvian Naval tree will now work as designed
 * [Bftb] Kemalist Turkey will use other plane models than Polish interwar fighters
 * Fix Alemannia formable not taking a R56 German state into account
-* Fix Hungary being able to get a core on Malaya
-* Fix lots of inconsistent cores in formable decisions (like Arabia not getting Qatar)
-* Fix rare crash when Nepal create motorized units for non Man the Guns owners
+* [DoD] Fix Hungary being able to get a core on Malaya
+* [WTT, BftB]Fix lots of inconsistent cores in formable decisions (like Arabia not getting Qatar)
+* [Not MtG]Fix rare crash when Nepal create motorized units for non Man the Guns owners
 
 **TWEAKS**
 * German Submarine high command guy actually boosts submarines rather than boosting hunting submarines
 * city fall events for a lot cities and the Panama canal
 * Fly Swatter trait made may easier to unlock for admirals
 * Puppets having a resistance rebellion will become free if the overlord has capitulated
-
+* [LaR] Expanded departments will grant 2 spy slots instead of 1 and be slightly cheaper
 
 **GFX**
 * Portraits for US admirals
 * Less blank portraits for players without DLC in MP.
+* Celtic planes
