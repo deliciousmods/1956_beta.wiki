@@ -5,6 +5,11 @@
 * Small oil field in Syria
 * [MtG]Focuses to increase the efficiency of the propaganda mission in some focus trees
 * New focuses for Communist Chile in order to increase the chance that their communist neighbours will join them.
+* Added non aligned leaders and flags for Czecchoslovakia
+* Puppeting Iran may cause the Shah to abdicate
+* Added a focus for Spain to unite the country if played in fragmented world
+* Expanded Chilean communist diplomatic options. Increasing the chances it will form a faction.
+
 
 **FIX**
 * [Not WTT] Moved Japanese continuous focus so the non WTT players can enjoy the latest additions
@@ -15,6 +20,7 @@
 * [DoD] Fix Hungary being able to get a core on Malaya
 * [WTT, BftB]Fix lots of inconsistent cores in formable decisions (like Arabia not getting Qatar)
 * [Not MtG]Fix rare crash when Nepal create motorized units for non Man the Guns owners
+* Fix the Imperial Conference in the British tree
 
 **TWEAKS**
 * German Submarine high command guy actually boosts submarines rather than boosting hunting submarines
@@ -22,6 +28,7 @@
 * Fly Swatter trait made may easier to unlock for admirals
 * Puppets having a resistance rebellion will become free if the overlord has capitulated
 * [LaR] Expanded departments will grant 2 spy slots instead of 1 and be slightly cheaper
+* [LaR] Increased the efficiency of ideology boost spying mission
 
 **GFX**
 * Portraits for US admirals
