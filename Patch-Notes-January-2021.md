@@ -9,7 +9,9 @@
 * Puppeting Iran may cause the Shah to abdicate
 * Added a focus for Spain to unite the country if played in fragmented world
 * Expanded Chilean communist diplomatic options. Increasing the chances it will form a faction.
-
+* More nazi historical spies so you can waste them and still plays with only historical spies
+* new country: Grand Duchy of Baden (fragmentation game rules only)
+* [MtG] Communist Britain will get more spies to actually do something, maybe.
 
 **FIX**
 * [Not WTT] Moved Japanese continuous focus so the non WTT players can enjoy the latest additions
@@ -21,6 +23,7 @@
 * [WTT, BftB]Fix lots of inconsistent cores in formable decisions (like Arabia not getting Qatar)
 * [Not MtG]Fix rare crash when Nepal create motorized units for non Man the Guns owners
 * Fix the Imperial Conference in the British tree
+* Fix légitimiste France not being able to remove disjointed under specific circumstances. 
 
 **TWEAKS**
 * German Submarine high command guy actually boosts submarines rather than boosting hunting submarines
@@ -29,8 +32,17 @@
 * Puppets having a resistance rebellion will become free if the overlord has capitulated
 * [LaR] Expanded departments will grant 2 spy slots instead of 1 and be slightly cheaper
 * [LaR] Increased the efficiency of ideology boost spying mission
+* [DoD] improved the Hungarian decision to integrate puppet Czechoslovakia when forming Austria Hungary.
+* Ensured that Trotsky will get a spying agency
+* Ban communism generic decision will remove the Brazilian communist influence national spirit
+* Add 3rd research slot to Carpatho Ukraine
+
 
 **GFX**
 * Portraits for US admirals
 * Less blank portraits for players without DLC in MP.
 * Celtic planes
+* Some extra event pics
+* [MtG] generic portrait for head of intelligence
+* Post civil war nationalist Spanish fighter
+* [MtG] CSA planes will happear if you "honor the confederacy"
