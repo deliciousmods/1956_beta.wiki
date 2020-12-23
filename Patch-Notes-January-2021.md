@@ -3,7 +3,7 @@
 * Releasing a puppet would still enable the overlord to keep cores (or add them in some cases) (not automatic because it has to be done on a case by case basis)
 * [MtG and LaR]Communist Britain gets small improvements
 * Small oil field in Syria
-* [MtG]Focuses to increase the efficiency of the propaganda mission in some focus trees
+* [LaR]Focuses to increase the efficiency of the propaganda mission in some focus trees
 * New focuses for Communist Chile in order to increase the chance that their communist neighbours will join them.
 * Added non aligned leaders and flags for Czecchoslovakia
 * Puppeting Iran may cause the Shah to abdicate
