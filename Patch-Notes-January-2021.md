@@ -17,7 +17,7 @@
 
 **FIX**
 * [Not WTT] Moved Japanese continuous focus so the non WTT players can enjoy the latest additions
-* Spain will not become Anarcho Monarchist anymore
+* [LaR]Spain will not become Anarcho Monarchist anymore
 * Latvian Naval tree will now work as designed
 * [Bftb] Kemalist Turkey will use other plane models than Polish interwar fighters
 * Fix Alemannia formable not taking a R56 German state into account
