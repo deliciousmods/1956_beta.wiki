@@ -12,6 +12,7 @@
 * More nazi historical spies so you can waste them and still plays with only historical spies
 * new country: Grand Duchy of Baden (fragmentation game rules only)
 * [MtG] Communist Britain will get more spies to actually do something, maybe.
+* [WTT] Inflexible strategist or brilliant strategists with high skills may unlock some abilities normally locked behind certain traits
 
 **FIX**
 * [Not WTT] Moved Japanese continuous focus so the non WTT players can enjoy the latest additions
@@ -24,7 +25,7 @@
 * [Not MtG]Fix rare crash when Nepal create motorized units for non Man the Guns owners
 * Fix the Imperial Conference in the British tree
 * Fix légitimiste France not being able to remove disjointed under specific circumstances. 
-
+* Fix various typos.
 **TWEAKS**
 * German Submarine high command guy actually boosts submarines rather than boosting hunting submarines
 * city fall events for a lot cities and the Panama canal
