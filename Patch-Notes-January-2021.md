@@ -26,6 +26,7 @@
 * Fix the Imperial Conference in the British tree
 * Fix légitimiste France not being able to remove disjointed under specific circumstances. 
 * Fix various typos.
+
 **TWEAKS**
 * German Submarine high command guy actually boosts submarines rather than boosting hunting submarines
 * city fall events for a lot cities and the Panama canal
