@@ -14,7 +14,7 @@
 * [MtG] Communist Britain will get more spies to actually do something, maybe.
 * [WTT] Inflexible strategist or brilliant strategists with high skills may unlock some abilities normally locked behind certain traits
 * [WTT] Added new leader abilities: "reserve transfer" and "extra fuel reserves"
-
+* [WTT] New focuses for Japan
 **FIX**
 * [Not WTT] Moved Japanese continuous focus so the non WTT players can enjoy the latest additions
 * [LaR]Spain will not become Anarcho Monarchist anymore
