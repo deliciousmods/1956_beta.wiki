@@ -15,6 +15,8 @@
 * [WTT] Inflexible strategist or brilliant strategists with high skills may unlock some abilities normally locked behind certain traits
 * [WTT] Added new leader abilities: "reserve transfer" and "extra fuel reserves"
 * [WTT] New focuses for Japan
+* [TfV] New focuses for India
+* Decisions to guide the AI of your allies
 **FIX**
 * [Not WTT] Moved Japanese continuous focus so the non WTT players can enjoy the latest additions
 * [LaR]Spain will not become Anarcho Monarchist anymore
@@ -27,6 +29,7 @@
 * Fix the Imperial Conference in the British tree
 * Fix légitimiste France not being able to remove disjointed under specific circumstances. 
 * Fix various typos.
+* [not DoD] Fix bad plane model for Austria after forming Austria Hungary
 
 **TWEAKS**
 * German Submarine high command guy actually boosts submarines rather than boosting hunting submarines
