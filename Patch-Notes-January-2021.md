@@ -17,7 +17,11 @@
 * [WTT] New focuses for Japan
 * [TfV] New focuses for India
 * Decisions to guide the AI of your allies
+* Cosmetic tag for Lithuania to become Memel if it's stuck in that city.
+
+
 **FIX**
+
 * [Not WTT] Moved Japanese continuous focus so the non WTT players can enjoy the latest additions
 * [LaR]Spain will not become Anarcho Monarchist anymore
 * Latvian Naval tree will now work as designed
