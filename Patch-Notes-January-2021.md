@@ -34,6 +34,9 @@
 * Fix légitimiste France not being able to remove disjointed under specific circumstances. 
 * Fix various typos.
 * [not DoD] Fix bad plane model for Austria after forming Austria Hungary
+* Fix Guatemala being able to make a faction become at war against itself under specific circumstances
+* Fix multiple potential paradoxes caused by the Austrian focus tree, such as making an agreement with an non existing country.
+* Fix Russia being Russia and bullying neighboring countries even when they are a puppet and in the same faction as the other country.
 
 **TWEAKS**
 * German Submarine high command guy actually boosts submarines rather than boosting hunting submarines
