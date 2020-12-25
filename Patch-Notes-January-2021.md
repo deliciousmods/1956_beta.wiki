@@ -5,7 +5,7 @@
 * Small oil field in Syria
 * [LaR]Focuses to increase the efficiency of the propaganda mission in some focus trees
 * New focuses for Communist Chile in order to increase the chance that their communist neighbours will join them.
-* Added non aligned leaders and flags for Czecchoslovakia
+* Added non aligned leaders and flags for Czechoslovakia
 * Puppeting Iran may cause the Shah to abdicate
 * Added a focus for Spain to unite the country if played in fragmented world
 * Expanded Chilean communist diplomatic options. Increasing the chances it will form a faction.
