@@ -14,10 +14,11 @@
 * [MtG] Communist Britain will get more spies to actually do something, maybe.
 * [WTT] Inflexible strategist or brilliant strategists with high skills may unlock some abilities normally locked behind certain traits
 * [WTT] Added new leader abilities: "reserve transfer" and "extra fuel reserves"
-* [WTT] New focuses for Japan
+* New focuses and advisors for Japan
 * [TfV] New focuses for India
 * Decisions to guide the AI of your allies
 * Cosmetic tag for Lithuania to become Memel if it's stuck in that city.
+* Cosmetic tag for Portugal to become the Azores if it's stuck in that archipelago.
 
 
 **FIX**
