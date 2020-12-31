@@ -1,9 +1,12 @@
 **Additions**
 * New Mongol names, made by somebody who actually knows the Mongol language.
-* Releasing a puppet would still enable the overlord to keep cores (or add them in some cases) (not automatic because it has to be done on a case by case basis)
-* [MtG and LaR]Communist Britain gets small improvements
-* Small oil field in Syria
-* [LaR]Focuses to increase the efficiency of the propaganda mission in some focus trees
+* Releasing a puppet would still enable the overlord to keep cores (or add them in some cases) (not automatic because it has to be done on a case by case basis).
+* [MtG and LaR]Communist Britain gets small improvements.
+* Small oil field in Syria.
+* Reshaped Bohuslän's provinces back to a more historical, sleek shape.
+* Added coring effects to Norwegian focuses still missing this for new states that have been added.
+* Added new effects to the At Any Cost focus in the Norwegian focus tree to make it less mediocre, including a new idea.
+* [LaR]Focuses to increase the efficiency of the propaganda mission in some focus trees.
 * New focuses for Communist Chile in order to increase the chance that their communist neighbours will join them.
 * Added non aligned leaders and flags for Czechoslovakia
 * Puppeting Iran may cause the Shah to abdicate
@@ -22,13 +25,14 @@
 
 
 **FIX**
-
-* [Not WTT] Moved Japanese continuous focus so the non WTT players can enjoy the latest additions
-* [LaR]Spain will not become Anarcho Monarchist anymore
-* Latvian Naval tree will now work as designed
-* [Bftb] Kemalist Turkey will use other plane models than Polish interwar fighters
-* Fix Alemannia formable not taking a R56 German state into account
-* [DoD] Fix Hungary being able to get a core on Malaya
+* [Not WTT] Moved Japanese continuous focus so the non WTT players can enjoy the latest additions.
+* [LaR]Spain will not become Anarcho Monarchist anymore.
+* Latvian Naval tree will now work as designed.
+* [Bftb] Kemalist Turkey will use other plane models than Polish interwar fighters.
+* Corrected building graphics, airport placements and rocketsite placements, for Jamtland, Norrland, Bohuslän and Västergötland.
+* Fix to which provinces should belong to Jamtland, and which should belong to Norrland.
+* Fix Alemannia formable not taking a R56 German state into account.
+* [DoD] Fix Hungary being able to get a core on Malaya.
 * [WTT, BftB]Fix lots of inconsistent cores in formable decisions (like Arabia not getting Qatar)
 * [Not MtG]Fix rare crash when Nepal create motorized units for non Man the Guns owners
 * Fix the Imperial Conference in the British tree
@@ -41,15 +45,20 @@
 
 **TWEAKS**
 * German Submarine high command guy actually boosts submarines rather than boosting hunting submarines
-* city fall events for a lot cities and the Panama canal
+* City fall events for a lot cities and the Panama canal.
+* Norwegian faction choosing event for Monarchists now loopable, in case you passed by the faction name you wanted. The AI is now also smarter, always creating a faction to not block themselves from certain focuses, and also more varied in it's choices among the remaining ones. New follow up events with even more factions also added. A slightly smaller event chain was added for the fascist path, to see some variation and player choice apart from "Northern Lights" too.
 * Fly Swatter trait made may easier to unlock for admirals
+* Norwegian AI on advisors improved, so AI Norway will be a bit more sensible in this regard from now on.
 * Puppets having a resistance rebellion will become free if the overlord has capitulated
 * [LaR] Expanded departments will grant 2 spy slots instead of 1 and be slightly cheaper
 * [LaR] Increased the efficiency of ideology boost spying mission
 * [DoD] improved the Hungarian decision to integrate puppet Czechoslovakia when forming Austria Hungary.
 * Ensured that Trotsky will get a spying agency
 * Ban communism generic decision will remove the Brazilian communist influence national spirit
-* Add 3rd research slot to Carpatho Ukraine
+* A few Norwegian idea tweaks: La Résistance effects added in a few relevant places, the Naval Industry ideas now has a less brutal finisher, by slightly nerfing the consumer goods on the penultimate idea, and slightly buffing the consumer goods on the final one. Timed consumer goods effects from focuses now generally last longer and thus hamper the industry for a bit longer too.
+* The Norwegian Army starter focus now gives some old equipment rather than command power, as that wasn't too useful in the early game.
+* Moved Continuous Focuses and certain focus icons in the Norwegian focus tree for easier accessibility and a nicer visual.
+* Add 3rd research slot to Carpatho Ukraine.
 
 
 **GFX**
