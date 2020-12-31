@@ -46,8 +46,8 @@
 **TWEAKS**
 * German Submarine high command guy actually boosts submarines rather than boosting hunting submarines
 * City fall events for a lot cities and the Panama canal.
-* Norwegian faction choosing event for Monarchists now loopable, in case you passed by the faction name you wanted. The AI is now also smarter, always creating a faction to not block themselves from certain focuses, and also more varied in it's choices among the remaining ones. New follow up events with even more factions also added. A slightly smaller event chain was added for the fascist path, to see some variation and player choice apart from "Northern Lights" too.
-* Fly Swatter trait made may easier to unlock for admirals
+* Norwegian faction choosing event for Monarchists now loopable, in case you passed by the faction name you wanted. The AI is now also smarter, always creating a faction to not block themselves from certain focuses, and also more varied in its choices among the remaining ones. New follow up events with even more factions also added. A slightly smaller event chain was added for the fascist path, to see some variation and player choice apart from "Northern Lights" too.
+* Fly Swatter trait made may easier to unlock for admirals.
 * Norwegian AI on advisors improved, so AI Norway will be a bit more sensible in this regard from now on.
 * Puppets having a resistance rebellion will become free if the overlord has capitulated
 * [LaR] Expanded departments will grant 2 spy slots instead of 1 and be slightly cheaper
