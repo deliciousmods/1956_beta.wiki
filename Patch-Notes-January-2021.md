@@ -23,6 +23,7 @@
 * Cosmetic tag for Lithuania to become Memel if it's stuck in that city.
 * Cosmetic tag for Portugal to become the Azores if it's stuck in that archipelago.
 * New States for Mongolia, Cambodia, Laos, Vietnam, Korea, Xinjang, and Mexico.
+* Italy can be reformed by its many breakways.
 
 
 **FIX**
@@ -60,6 +61,7 @@
 * The Norwegian Army starter focus now gives some old equipment rather than command power, as that wasn't too useful in the early game.
 * Moved Continuous Focuses and certain focus icons in the Norwegian focus tree for easier accessibility and a nicer visual.
 * Add 3rd research slot to Carpatho Ukraine.
+* More tweaks to country names, and cosmetic names as well.
 
 
 **GFX**
@@ -70,3 +72,4 @@
 * [MtG] generic portrait for head of intelligence
 * Post civil war nationalist Spanish fighter
 * [MtG] CSA planes will happear if you "honor the confederacy"
+* Even more flag fixes, changes and additions.
