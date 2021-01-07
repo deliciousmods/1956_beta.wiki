@@ -65,7 +65,7 @@
 * Moved Continuous Focuses and certain focus icons in the Norwegian focus tree for easier accessibility and a nicer visual.
 * Add 3rd research slot to Carpatho Ukraine.
 * More tweaks to country names, and cosmetic names as well.
-
+* Removed excessive research slots for Manchuria.
 
 **GFX**
 * Portraits for US admirals
