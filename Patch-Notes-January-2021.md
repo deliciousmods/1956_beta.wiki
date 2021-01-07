@@ -24,7 +24,7 @@
 * Cosmetic tag for Portugal to become the Azores if it's stuck in that archipelago.
 * New States for Mongolia, Cambodia, Laos, Vietnam, Korea, Xinjang, and Mexico.
 * Italy can be reformed by its many breakaways.
-
+* Japanese communist advisors.
 
 **FIX**
 * [Not WTT] Moved Japanese continuous focus so the non WTT players can enjoy the latest additions.
