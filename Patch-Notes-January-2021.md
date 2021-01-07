@@ -22,9 +22,9 @@
 * Decisions to guide the AI of your allies
 * Cosmetic tag for Lithuania to become Memel if it's stuck in that city.
 * Cosmetic tag for Portugal to become the Azores if it's stuck in that archipelago.
+* Cosmetic tag for China to become Macau or Hong Kong.
 * New States for Mongolia, Cambodia, Laos, Vietnam, Korea, Xinjang, and Mexico.
 * Italy can be reformed by its many breakaways.
-* Japanese communist advisors.
 
 **FIX**
 * [Not WTT] Moved Japanese continuous focus so the non WTT players can enjoy the latest additions.
@@ -39,11 +39,14 @@
 * [Not MtG]Fix rare crash when Nepal create motorized units for non Man the Guns owners
 * Fix the Imperial Conference in the British tree
 * Fix légitimiste France not being able to remove disjointed under specific circumstances. 
+* [not LaR] Fix légitimiste France not being able to support the Spanish nationalists
 * Fix various typos.
 * [not DoD] Fix bad plane model for Austria after forming Austria Hungary
 * Fix Guatemala being able to make a faction become at war against itself under specific circumstances
 * Fix multiple potential paradoxes caused by the Austrian focus tree, such as making an agreement with an non existing country.
 * Fix Russia being Russia and bullying neighboring countries even when they are a puppet and in the same faction as the other country.
+
+
 
 **TWEAKS**
 * German Submarine high command guy actually boosts submarines rather than boosting hunting submarines
