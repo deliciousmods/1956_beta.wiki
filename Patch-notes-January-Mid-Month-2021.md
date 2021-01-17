@@ -3,7 +3,7 @@
 * Other minor additions not noted
 
 # **Balance**
-* German focuses 'Volksgemeinschaft', 'Befriend Sweeden', and 'Befriend Finland'are now 35 days. Down from 70.
+* German focuses 'Volksgemeinschaft', 'Befriend Sweeden', and 'Befriend Finland' are now 35 days. Down from 70.
 * 'Decided Planer' General personality trait adjusted (Buff)
 * Communist China's 'Praitisan beyond enemy lines' ideas nerfed 
 * Generic Ideogly influence ideas drift are now 0.03. Down from 0.1
