@@ -5,8 +5,13 @@
 # **Balance**
 * German focuses 'Volksgemeinschaft', 'Befriend Sweeden', and 'Befriend Finland' are now 35 days. Down from 70.
 * 'Decided Planer' General personality trait adjusted (Buff)
-* Communist China's 'Praitisan beyond enemy lines' ideas nerfed 
-* Generic Ideogly influence ideas drift are now 0.03. Down from 0.1
+* Communist China's 'Partisan beyond enemy lines' ideas nerfed 
+* Generic Ideologly influence ideas drift are now 0.03. Down from 0.1
+
+
+# **GFX**
+* Planes for Ukraine
+* Stahlhelm infantry for Argentina
 
 # **AI**
 * German Historical Focus list made more Historical (Will go to war with Soviets in the summer of 1941 if not acted upon)
@@ -19,7 +24,5 @@
 * Fixed Generic Army tree branch being locked behind WIP Chinese Warlord content.
 * Fixed some broken GFX file references within the mod
 * Other minor fixes not noted
-
-
 
 
