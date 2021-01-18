@@ -1,4 +1,5 @@
 # **Additions**
+* Added a Russian American nazi as a potential collaborator
 * Minor localization additions
 * Other minor additions not noted
 
@@ -24,6 +25,7 @@
 * Fixed Generic Army tree branch being locked behind WIP Chinese Warlord content.
 * Fixed some broken GFX file references within the mod
 * Fixed a plane having 10 times less range than expected.
+* Fixed a Kiwi advisor who was not unlockable before
 * Other minor fixes not noted
 
 
