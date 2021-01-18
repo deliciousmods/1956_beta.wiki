@@ -23,7 +23,7 @@
 * Fixed not being able to remove 'Jim Crow' state modifier from Louisiana
 * Fixed Generic Army tree branch being locked behind WIP Chinese Warlord content.
 * Fixed some broken GFX file references within the mod
-* Fixed a plane having 10 times less range than designed.
+* Fixed a plane having 10 times less range than expected.
 * Other minor fixes not noted
 
 
