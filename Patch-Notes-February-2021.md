@@ -13,20 +13,30 @@
 * Islamic Marxist focus for Al Andalus in order to allow Revolutionary Jihad.
 * British exile focuses for commonwealth countries and Britain goes communist. 
 * Unique air force focuses for Lithuania
-* Communist countries will search for a non Soviet faction instead of forming their own faction all the time.
+
 
 **Balance**
 
 * Adjusted Focus Times for Pakistan
+* Communist countries will search for a non Soviet faction instead of forming their own faction all the time.
+
 
 **FIX**
 
 * Fix fall of Paris event triggering if Vichy France took the city.
 * Fix an issue with Austria being promised 300 tankettes from the Italians and not receiving any.
 * Fixed Bug where Bangladeshi Liberation Interface would keep popping up after being dealt with
+* Fixed incorrect claims for Armenia
+* [DoD] Removed mutual exclusivity between Handle the king and King Michael's coup in Romania
+* Fix a land fort in Mexico being put in the wrong province
+* Fix Hungarian Motorization advisor who had no effect
+* Fixed Greek focus trees for everybody (at least I hope)
+* Fixed Italian admiral who had the wrong skill level compared to his abilities
+* Fixed the Imperial conference (yes I did that a few patches ago already)
 
 **TWEAKS**
-* 
+* Removed some problematic sea crossing in the Agean Sea and between Okinawa and Kyushu
+* Renamed some R56 technologies
 
 **GFX**
-* 
+* Portrait for Infante Jaime, claimant to the Throne of Spain and France (also available for Nicaragua)
