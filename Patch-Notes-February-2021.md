@@ -6,6 +6,7 @@ Additions
 
 * More Decisions for Pakistan to influence the Bangladeshi Liberation War
 * After approximately two years Bangladesh will have lost its will to fight.
+* Unique State Modifier to represent the Colony of Burma
 
 Balance
 
