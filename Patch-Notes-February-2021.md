@@ -33,6 +33,7 @@
 * Fixed Greek focus trees for everybody (at least I hope)
 * Fixed Italian admiral who had the wrong skill level compared to his abilities
 * Fixed the Imperial conference (yes I did that a few patches ago already)
+* Fixed broken gfx in Pakistan tree
 
 **TWEAKS**
 * Removed some problematic sea crossing in the Agean Sea and between Okinawa and Kyushu
