@@ -7,6 +7,7 @@ Additions
 * More Decisions for Pakistan to influence the Bangladeshi Liberation War
 * After approximately two years Bangladesh will have lost its will to fight.
 * Unique State Modifier to represent the Colony of Burma
+* Added a unique flag and name for Bangladesh as a Pakistani puppet
 
 Balance
 
