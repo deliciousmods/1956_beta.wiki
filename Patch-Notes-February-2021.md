@@ -1,6 +1,7 @@
 **Highlights**
 
 * Complete Overhaul of the Indian Focus Tree with multiple unique game mechanics
+* Loads of new Victory Points all over the Indian subcontinent 
 * British DLC free Communist focus tree branch
 
 **Additions**
