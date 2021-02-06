@@ -6,7 +6,8 @@
 * British Communist focus tree branch for non MtG owners 
 
 **Additions**
-Complete Overhaul of the Indian Focus Tree with a unique election interface and indepence mechanic among others (non-TfV!)
+
+* Complete Overhaul of the Indian Focus Tree with a unique election interface and indepence mechanic among others (non-TfV!)
 * More Decisions for Pakistan to influence the Bangladeshi Liberation War
 * After approximately two years Bangladesh will have lost its will to fight.
 * Unique State Modifier to represent the Colony of Burma
@@ -23,7 +24,7 @@ Complete Overhaul of the Indian Focus Tree with a unique election interface and 
 * Communist countries will search for a non Soviet faction instead of forming their own faction all the time.
 
 
-**FIX**
+**Adjustments and Fixes**
 
 * Fix fall of Paris event triggering if Vichy France took the city.
 * Fix an issue with Austria being promised 300 tankettes from the Italians and not receiving any.
@@ -36,10 +37,10 @@ Complete Overhaul of the Indian Focus Tree with a unique election interface and 
 * Fixed Italian admiral who had the wrong skill level compared to his abilities
 * Fixed the Imperial conference (yes I did that a few patches ago already)
 * Fixed broken gfx in Pakistan tree
-
-**TWEAKS**
 * Removed some problematic sea crossing in the Agean Sea and between Okinawa and Kyushu
 * Renamed some R56 technologies
 
 **GFX**
+* New Focus and Idea GFX across the mod
 * Portrait for Infante Jaime, claimant to the Throne of Spain and France (also available for Nicaragua)
+* Moe Breg given spy protrait. 
