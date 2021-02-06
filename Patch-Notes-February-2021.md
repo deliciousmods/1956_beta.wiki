@@ -21,7 +21,8 @@
 **Balance**
 
 * Adjusted Focus Times for Pakistan
-* Communist countries will search for a non Soviet faction instead of forming their own faction all the time.
+* Communist countries will search for a non Soviet faction instead of forming their own faction all the time. 
+
 
 
 **Adjustments and Fixes**
@@ -33,14 +34,21 @@
 * [DoD] Removed mutual exclusivity between Handle the king and King Michael's coup in Romania
 * Fix a land fort in Mexico being put in the wrong province
 * Fix Hungarian Motorization advisor who had no effect
-* Fixed Greek focus trees for everybody (at least I hope)
+* Fixed Greek focus trees for everybody (this time for sure)
 * Fixed Italian admiral who had the wrong skill level compared to his abilities
 * Fixed the Imperial conference (yes I did that a few patches ago already)
 * Fixed broken gfx in Pakistan tree
 * Removed some problematic sea crossing in the Agean Sea and between Okinawa and Kyushu
 * Renamed some R56 technologies
 
+**AI** 
+* Siam that's in a faction with Japan and at war with China will no longer send it's entire army to fight in China
+* Siam and Japan handle the Burma front better when at war with the Allies 
+* Great Britain will no longer send so many troops to fight in Burma before 1942 and let it's puppets try to handle it first
+
+
 **GFX**
+
 * New Focus and Idea GFX across the mod
 * Portrait for Infante Jaime, claimant to the Throne of Spain and France (also available for Nicaragua)
-* Moe Breg given spy protrait. 
+* Moe Breg given a spy protrait. Batter up! 
