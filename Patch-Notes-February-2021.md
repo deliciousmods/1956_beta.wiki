@@ -1,8 +1,9 @@
 **Highlights**
 
-* Complete Overhaul of the Indian Focus Tree with multiple unique game mechanics
+* Complete Overhaul of the Indian Focus Tree with multiple unique game mechanics (non-TfV!) 
+* Complete Overhaul for the Canadian focus tree (non-TfV!)
 * Loads of new Victory Points all over the Indian subcontinent 
-* British DLC free Communist focus tree branch
+* British Communist focus tree branch for non MtG owners 
 
 **Additions**
 
