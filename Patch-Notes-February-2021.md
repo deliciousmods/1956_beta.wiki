@@ -21,7 +21,7 @@
 **Balance**
 
 * Adjusted Focus Times for Pakistan
-* Communist countries will search for a non Soviet faction instead of forming their own faction all the time. 
+* Communist countries will search for a non Soviet faction instead of forming their own faction all the time.
 
 
 
