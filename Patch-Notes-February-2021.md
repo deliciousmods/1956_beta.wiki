@@ -23,7 +23,8 @@
 **Balance**
 
 * Adjusted Focus Times for Pakistan
-* Communist countries will search for a non Soviet faction instead of forming their own faction all the time.
+* Communist countries will search for a non-Soviet faction instead of forming their own faction all the time.
+* Nerf research times and stats of some Rt56 Infantry tech
 
 
 
@@ -43,6 +44,7 @@
 * Removed some problematic sea crossing in the Agean Sea and between Okinawa and Kyushu
 * Renamed some R56 technologies
 * [BftB] Fix some Turkish Advisors
+* Other fixes not noted
 
 **AI** 
 * Siam that's in a faction with Japan and at war with China will no longer send it's entire army to fight in China
