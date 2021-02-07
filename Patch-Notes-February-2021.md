@@ -28,7 +28,7 @@
 * Adjusted Focus Times for Pakistan
 * Communist countries will search for a non-Soviet faction instead of forming their own faction all the time.
 * Nerf research times and stats of some Rt56 Infantry tech
-* Historical AI adjustments for the Soviet and USA
+* Historical AI adjustments for the Soviets and USA
 
 
 
