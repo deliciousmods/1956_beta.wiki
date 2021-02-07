@@ -11,7 +11,7 @@
 * More Decisions for Pakistan to influence the Bangladeshi Liberation War
 * After approximately two years Bangladesh will have lost its will to fight.
 * Unique State Modifier to represent the Colony of Burma
-* New Company Icons for India
+* New non-TfV Companies for India
 * Swaths of new Indian Ministers
 * Loads of new Victory Points all over the Indian subcontinent 
 * Added a unique flag and name for Bangladesh as a Pakistani puppet
@@ -61,3 +61,4 @@
 * New Focus and Idea GFX across the mod
 * Portrait for Infante Jaime, claimant to the Throne of Spain and France (also available for Nicaragua)
 * Moe Breg has been given a spy portrait. Batter up! 
+* New Company Icons for India
