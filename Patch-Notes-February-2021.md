@@ -49,6 +49,7 @@
 * Removed some problematic sea crossing in the Agean Sea and between Okinawa and Kyushu
 * Renamed some R56 technologies
 * [BftB] Fix some Turkish Advisors
+* Fixed bad bypass in the Houndours focus tree 
 * Various localization fixes
 * Other fixes not noted
 
