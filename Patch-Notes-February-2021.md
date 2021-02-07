@@ -18,8 +18,8 @@
 * Islamic Marxist focus for Al Andalus in order to allow Revolutionary Jihad.
 * British exile focuses for commonwealth countries and Britain goes communist. 
 * Unique air force focuses for Lithuania
-* Added some focuses for Bhutan
-* Added some focuses for Korea
+* Added some new focuses to Bhutan tree
+* Added some new focuses to Korea tree
 
 
 **Balance**
@@ -46,12 +46,13 @@
 * Removed some problematic sea crossing in the Agean Sea and between Okinawa and Kyushu
 * Renamed some R56 technologies
 * [BftB] Fix some Turkish Advisors
+* Various localization fixes
 * Other fixes not noted
 
 **AI** 
-* Siam that's in a faction with Japan and at war with China will no longer send it's entire army to fight in China
+* Siam that's in a faction with Japan and at war with China will no longer send its entire army to fight in China
 * Siam and Japan handle the Burma front better when at war with the Allies 
-* Great Britain will no longer send so many troops to fight in Burma before 1942 and let it's puppets try to handle it first
+* Great Britain will no longer send so many troops to fight in Burma before 1942 and let its puppets try to handle it first
 
 
 **GFX**
