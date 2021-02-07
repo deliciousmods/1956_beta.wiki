@@ -6,6 +6,8 @@
 
 **Additions**
 * Complete Overhaul of the Indian Focus Tree with a unique election interface and independence mechanic among others (non-TfV!)
+* Complete Overhaul for the Canadian focus tree (non-TfV!)
+* British Communist focus tree branch for non MtG owners 
 * More Decisions for Pakistan to influence the Bangladeshi Liberation War
 * After approximately two years Bangladesh will have lost its will to fight.
 * Unique State Modifier to represent the Colony of Burma
@@ -56,4 +58,4 @@
 
 * New Focus and Idea GFX across the mod
 * Portrait for Infante Jaime, claimant to the Throne of Spain and France (also available for Nicaragua)
-* Moe Breg given a spy protrait. Batter up! 
+* Moe Breg has been given a spy portrait. Batter up! 
