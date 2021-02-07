@@ -5,7 +5,7 @@
 * British Communist focus tree branch for non MtG owners 
 
 **Additions**
-* Complete Overhaul of the Indian Focus Tree with a unique election interface and indepence mechanic among others (non-TfV!)
+* Complete Overhaul of the Indian Focus Tree with a unique election interface and independence mechanic among others (non-TfV!)
 * More Decisions for Pakistan to influence the Bangladeshi Liberation War
 * After approximately two years Bangladesh will have lost its will to fight.
 * Unique State Modifier to represent the Colony of Burma
