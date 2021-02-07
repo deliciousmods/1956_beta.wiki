@@ -2,15 +2,15 @@
 
 * Complete Overhaul of the Indian Focus Tree with multiple unique game mechanics (non-TfV!) 
 * Complete Overhaul for the Canadian focus tree (non-TfV!)
-* Loads of new Victory Points all over the Indian subcontinent 
 * British Communist focus tree branch for non MtG owners 
 
 **Additions**
-
 * Complete Overhaul of the Indian Focus Tree with a unique election interface and indepence mechanic among others (non-TfV!)
 * More Decisions for Pakistan to influence the Bangladeshi Liberation War
 * After approximately two years Bangladesh will have lost its will to fight.
 * Unique State Modifier to represent the Colony of Burma
+* New Company Icons for India
+* Loads of new Victory Points all over the Indian subcontinent 
 * Added a unique flag and name for Bangladesh as a Pakistani puppet
 * Death of Trotsky and the establishment of Leonid Serebryakov as his successor 
 * Islamic Marxist focus for Al Andalus in order to allow Revolutionary Jihad.
