@@ -27,7 +27,7 @@
 
 **Balance**
 
-* Adjusted Focus Times for Pakistan
+* Adjusted Focus and Decision Times for Pakistan
 * Communist countries will search for a non-Soviet faction instead of forming their own faction all the time.
 * Nerf research times and stats of some Rt56 Infantry tech
 * Law Enforcement National characters PP cost increased to better-reflected the value of the stats given
