@@ -12,6 +12,7 @@
 * After approximately two years Bangladesh will have lost its will to fight.
 * Unique State Modifier to represent the Colony of Burma
 * New Company Icons for India
+* Swaths of new Indian Ministers
 * Loads of new Victory Points all over the Indian subcontinent 
 * Added a unique flag and name for Bangladesh as a Pakistani puppet
 * Death of Trotsky and the establishment of Leonid Serebryakov as his successor 
