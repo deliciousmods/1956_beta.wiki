@@ -56,6 +56,8 @@
 * Siam that's in a faction with Japan and at war with China will no longer send its entire army to fight in China
 * Siam and Japan handle the Burma front better when at war with the Allies 
 * Great Britain will no longer send so many troops to fight in Burma before 1942 and let its puppets try to handle it first
+* Historical AI adjustments to USA and Soviets
+* The Soviet AI will treat Poland a little nicer before 1940 
 
 
 **GFX**
