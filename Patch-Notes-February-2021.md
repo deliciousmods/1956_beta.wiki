@@ -2,6 +2,7 @@
 
 * Complete Overhaul of the Indian Focus Tree with multiple unique game mechanics (non-TfV!) 
 * Complete Overhaul for the Canadian focus tree (non-TfV!)
+* New Soviet Post War Focuses for the Stalin path
 * British Communist focus tree branch for non MtG owners 
 
 **Additions**
