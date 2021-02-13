@@ -1,5 +1,14 @@
+* The KPD will no longer cosplay as the CPI
+* Authoritarian World Leaders no longer get kidnapped and replaced by Indian ones
+
 * Custom Tooltip for the Declare Independence Decision for India
 * Fixed Dominion of India for non-TfV owners
 * Added Free India Generals for India released by Asian Decolonization Game Rule
 * India, Bhutan and Nepal now leave the Allies with the Asian Decolonization Game Rule
 * Post Independence Indian Leaders now all have Traits
+* Hyderabad Tag now more likely to spawn
+* Indian Strikes Decision now permanently increases Influence
+* Corrected Princely States idea tooltip
+* Rebalanced Agrarian Economy Ideas
+* India now again breaks away if Edward VII stays
+* Foreign support in the Bengal famine will now consistently arrive
