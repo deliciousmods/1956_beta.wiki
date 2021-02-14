@@ -1,6 +1,7 @@
 * The KPD will no longer cosplay as the CPI
 * Authoritarian World Leaders no longer get kidnapped and replaced by Indian ones
 
+* India cannot declare Independence while capitulated
 * Custom Tooltip for the Declare Independence Decision for India
 * Fixed Dominion of India for non-TfV owners
 * Added Free India Generals for India released by Asian Decolonization Game Rule
