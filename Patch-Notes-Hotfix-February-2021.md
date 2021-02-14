@@ -1,7 +1,7 @@
 * The KPD will no longer cosplay as the CPI
 * Authoritarian World Leaders no longer get kidnapped and replaced by Indian ones
 
-* India will stay under the British Raj when Historical Focuses are on
+* India will now stay under the British Raj when Historical Focuses are on
 * India cannot declare Independence while capitulated
 * Custom Tooltip for the Declare Independence Decision for India
 * Fixed Dominion of India for non-TfV owners
