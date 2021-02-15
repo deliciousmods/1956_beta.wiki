@@ -5,9 +5,9 @@
 * Lithuania Naval branch added
 
 **Additions**
-
 * Lithuania Naval Branch added
 * Lithuania given start date navy OOB and Naval Commander
+* Post Independence Indian Leaders now all have Traits
 
 **Adjustments**
 * India will now stay under the British Raj when Historical Focuses are on
@@ -15,12 +15,13 @@
 * Custom Tooltip for the Declare Independence Decision for India
 * Hyderabad Tag now more likely to spawn
 * The 'informal' British Empire will no longer stay with an Edwardarin England
-
+* India, Bhutan and Nepal now leave the Allies with the Asian Decolonization Game Rule
+* Added Free India Generals for India released by Asian Decolonization Game Rule
 
 * Fixed Dominion of India for non-TfV owners
-* Added Free India Generals for India released by Asian Decolonization Game Rule
-* India, Bhutan and Nepal now leave the Allies with the Asian Decolonization Game Rule
-* Post Independence Indian Leaders now all have Traits
+
+
+
 
 * Indian Strikes Decision now permanently increases Influence
 * Corrected Princely States idea tooltip
