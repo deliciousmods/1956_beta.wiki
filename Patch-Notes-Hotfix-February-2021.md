@@ -45,7 +45,6 @@
 
 **AI** 
 * Indian given Historical AI logic
-* Some AI Focus Weights adjusted
 * Minor Improvements to Peace AI in some cases
 * Minor Improvements to some AI strategy scripts 
 
