@@ -27,6 +27,7 @@
 * Indian Strikes Decision now permanently increases Influence
 * Rebalanced Agrarian Economy Ideas
 * Netherlands events involving fascist adultery rebalanced
+* Two Candian focuses have had their times reduced to 35 days. 
 
 
 **Fixes** 
