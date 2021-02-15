@@ -30,3 +30,4 @@
 * India can now consistently reintegrate Northern Pakistan 
 * More descriptive Focus Descriptions
 * Better Tooltips for the Liberation of South Asia
+* Burma now has a starting army when released by event
