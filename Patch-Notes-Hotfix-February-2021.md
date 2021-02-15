@@ -12,7 +12,6 @@
 * Burma now has a starting army when released by event
 
 **Adjustments**
-* India will now stay under the British Raj when Historical Focuses are on
 * Germany Danzig or War branch adjusted 
 * India cannot declare Independence while capitulated
 * Custom Tooltip for the Declare Independence Decision for India
