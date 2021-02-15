@@ -27,6 +27,8 @@
 
 
 **Fixes** 
+* The KPD will no longer cosplay as the CPI
+* Authoritarian World Leaders no longer get kidnapped and replaced by Indian ones
 * Unit and Equipment Stat inconstancies fixed
 * Fixed Dominion of India for non-TfV owners
 * Corrected Princely States idea tooltip
