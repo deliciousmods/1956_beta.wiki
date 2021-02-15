@@ -1,5 +1,17 @@
+**Highlights**
+* Tons of Indian content fixes and adjustments 
 * The KPD will no longer cosplay as the CPI
 * Authoritarian World Leaders no longer get kidnapped and replaced by Indian ones
+* Lithuania Naval branch added
+
+**Additions**
+
+* Lithuania Naval Branch added
+* Lithuania given start date navy OOB and Naval Commander
+
+**Adjustments**
+ 
+
 
 
 * India will now stay under the British Raj when Historical Focuses are on
