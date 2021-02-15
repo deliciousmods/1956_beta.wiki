@@ -34,6 +34,7 @@
 * Fixed Dominion of India for non-TfV owners
 * Corrected Princely States idea tooltip
 * Bhutan war goal focus and decision bugs fixed 
+* Fixed Continuity Errors with some country names and flags
 
 
 
