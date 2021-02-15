@@ -15,3 +15,4 @@
 * India now again breaks away if Edward VII stays
 * Foreign support in the Bengal famine will now consistently arrive
 * India can now consistently reintegrate Northern Pakistan 
+* More descriptive Focus Descriptions
