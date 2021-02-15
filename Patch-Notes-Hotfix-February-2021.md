@@ -37,12 +37,13 @@
 * Corrected Princely States idea tooltip
 * Bhutan war goal focus and decision bugs fixed 
 * Fixed Continuity Errors with some country names and flags
+* GFX error in the Infantry tech page
 
 **AI** 
 * Indian given Historical AI logic
 * Some AI Focus Weights adjusted
 * Minor Improvements to Peace AI in some cases
-* Minor Improvements to AI scripts 
+* Minor Improvements to some AI strategy scripts 
 
 
 
