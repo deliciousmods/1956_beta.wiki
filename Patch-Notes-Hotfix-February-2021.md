@@ -26,6 +26,7 @@
 * Foreign support in the Bengal famine will now consistently arrive
 * Indian Strikes Decision now permanently increases Influence
 * Rebalanced Agrarian Economy Ideas
+* Netherlands events involving fascist adultery rebalanced
 
 
 **Fixes** 
@@ -37,6 +38,13 @@
 * Corrected Princely States idea tooltip
 * Bhutan war goal focus and decision bugs fixed 
 * Fixed Continuity Errors with some country names and flags
+
+**AI** 
+* Indian given Historical AI logic
+* Some AI Focus Weights adjusted
+* Minor Improvements to Peace AI in some cases
+* Minor Improvements to AI scripts 
+
 
 
 
