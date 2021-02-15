@@ -22,7 +22,7 @@
 * Added Free India Generals for India released by Asian Decolonization Game Rule
 * Better Tooltips for the Liberation of South Asia
 * India can now consistently reintegrate Northern Pakistan 
-* More descriptive Focus Descriptions
+* More descriptive Focus Descriptions for India
 * Foreign support in the Bengal famine will now consistently arrive
 * Indian Strikes Decision now permanently increases Influence
 * Rebalanced Agrarian Economy Ideas
