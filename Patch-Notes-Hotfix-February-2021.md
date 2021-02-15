@@ -13,6 +13,7 @@
 
 **Adjustments**
 * Germany Danzig or War branch adjusted 
+* Some Naval traits now require 300 XP to earn
 * India cannot declare Independence while capitulated
 * Custom Tooltip for the Declare Independence Decision for India
 * Hyderabad Tag now more likely to spawn
@@ -31,6 +32,7 @@
 **Fixes** 
 * The KPD will no longer cosplay as the CPI
 * Authoritarian World Leaders no longer get kidnapped and replaced by Indian ones
+* Fixed positioning of Rt56 British alt paths
 * Greece can imprison the King again (BftB)
 * Unit and Equipment Stat inconstancies fixed
 * Fixed Dominion of India for non-TfV owners
