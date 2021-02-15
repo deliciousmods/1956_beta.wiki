@@ -3,6 +3,7 @@
 * The KPD will no longer cosplay as the CPI
 * Authoritarian World Leaders no longer get kidnapped and replaced by Indian ones
 * Lithuania Naval branch added
+* Germany Danzig or War branch adjusted 
 
 **Additions**
 * Lithuania Naval Branch added
@@ -12,6 +13,7 @@
 
 **Adjustments**
 * India will now stay under the British Raj when Historical Focuses are on
+* Germany Danzig or War branch adjusted 
 * India cannot declare Independence while capitulated
 * Custom Tooltip for the Declare Independence Decision for India
 * Hyderabad Tag now more likely to spawn
