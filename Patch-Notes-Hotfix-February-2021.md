@@ -14,6 +14,7 @@
 * India cannot declare Independence while capitulated
 * Custom Tooltip for the Declare Independence Decision for India
 * Hyderabad Tag now more likely to spawn
+* The 'informal' British Empire will no longer stay with an Edwardarin England
 
 
 * Fixed Dominion of India for non-TfV owners
