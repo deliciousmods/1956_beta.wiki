@@ -13,7 +13,7 @@
 
 **Adjustments**
 * Germany Danzig or War branch adjusted 
-* Some Naval traits now require 300 XP to earn
+* Some Naval traits now require only 300 XP to earn
 * India cannot declare Independence while capitulated
 * Custom Tooltip for the Declare Independence Decision for India
 * Hyderabad Tag now more likely to spawn
