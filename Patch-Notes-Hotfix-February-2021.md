@@ -32,6 +32,7 @@
 **Fixes** 
 * The KPD will no longer cosplay as the CPI
 * Authoritarian World Leaders no longer get kidnapped and replaced by Indian ones
+* Kurdistan should no longer breakaway 10 tens before learning their lesson
 * Fixed positioning of Rt56 British alt paths
 * Greece can imprison the King again (BftB)
 * Unit and Equipment Stat inconstancies fixed
@@ -39,7 +40,7 @@
 * Corrected Princely States idea tooltip
 * Bhutan war goal focus and decision bugs fixed 
 * Fixed Continuity Errors with some country names and flags
-* GFX error in the Infantry tech page
+* GFX error in the Infantry tech page fixed
 
 **AI** 
 * Indian given Historical AI logic
