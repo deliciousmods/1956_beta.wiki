@@ -8,6 +8,7 @@
 * Lithuania Naval Branch added
 * Lithuania given start date navy OOB and Naval Commander
 * Post Independence Indian Leaders now all have Traits
+* Burma now has a starting army when released by event
 
 **Adjustments**
 * India will now stay under the British Raj when Historical Focuses are on
@@ -17,17 +18,19 @@
 * The 'informal' British Empire will no longer stay with an Edwardarin England
 * India, Bhutan, and Nepal now leave the Allies with the Asian Decolonization Game Rule
 * Added Free India Generals for India released by Asian Decolonization Game Rule
-* Unit and Equipment Stat inconstancies fixed
-* Fixed Dominion of India for non-TfV owners
-**Fixes** 
-
-
-
-* Indian Strikes Decision now permanently increases Influence
-* Corrected Princely States idea tooltip
-* Rebalanced Agrarian Economy Ideas
-* Foreign support in the Bengal famine will now consistently arrive
+* Better Tooltips for the Liberation of South Asia
 * India can now consistently reintegrate Northern Pakistan 
 * More descriptive Focus Descriptions
-* Better Tooltips for the Liberation of South Asia
-* Burma now has a starting army when released by event
+* Foreign support in the Bengal famine will now consistently arrive
+* Indian Strikes Decision now permanently increases Influence
+* Rebalanced Agrarian Economy Ideas
+
+
+**Fixes** 
+* Unit and Equipment Stat inconstancies fixed
+* Fixed Dominion of India for non-TfV owners
+* Corrected Princely States idea tooltip
+
+
+
+
