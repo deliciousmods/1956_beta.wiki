@@ -15,9 +15,9 @@
 * Custom Tooltip for the Declare Independence Decision for India
 * Hyderabad Tag now more likely to spawn
 * The 'informal' British Empire will no longer stay with an Edwardarin England
-* India, Bhutan and Nepal now leave the Allies with the Asian Decolonization Game Rule
+* India, Bhutan, and Nepal now leave the Allies with the Asian Decolonization Game Rule
 * Added Free India Generals for India released by Asian Decolonization Game Rule
-
+* Unit and Equipment Stat inconstancies fixed
 * Fixed Dominion of India for non-TfV owners
 
 
