@@ -29,9 +29,11 @@
 **Fixes** 
 * The KPD will no longer cosplay as the CPI
 * Authoritarian World Leaders no longer get kidnapped and replaced by Indian ones
+* Greece can imprison the King again (BftB)
 * Unit and Equipment Stat inconstancies fixed
 * Fixed Dominion of India for non-TfV owners
 * Corrected Princely States idea tooltip
+* Bhutan war goal focus and decision bugs fixed 
 
 
 
