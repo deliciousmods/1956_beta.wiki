@@ -41,6 +41,8 @@
 * Bhutan war goal focus and decision bugs fixed 
 * Fixed Continuity Errors with some country names and flags
 * GFX error in the Infantry tech page fixed
+* Soviet fixes to cold war focuses 
+* Minor Canadian fixes
 * Other minor fixes not noted
 
 **AI** 
