@@ -10,18 +10,17 @@
 * Lithuania given start date navy OOB and Naval Commander
 
 **Adjustments**
- 
-
-
-
 * India will now stay under the British Raj when Historical Focuses are on
 * India cannot declare Independence while capitulated
 * Custom Tooltip for the Declare Independence Decision for India
+* Hyderabad Tag now more likely to spawn
+
+
 * Fixed Dominion of India for non-TfV owners
 * Added Free India Generals for India released by Asian Decolonization Game Rule
 * India, Bhutan and Nepal now leave the Allies with the Asian Decolonization Game Rule
 * Post Independence Indian Leaders now all have Traits
-* Hyderabad Tag now more likely to spawn
+
 * Indian Strikes Decision now permanently increases Influence
 * Corrected Princely States idea tooltip
 * Rebalanced Agrarian Economy Ideas
