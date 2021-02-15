@@ -41,6 +41,7 @@
 * Bhutan war goal focus and decision bugs fixed 
 * Fixed Continuity Errors with some country names and flags
 * GFX error in the Infantry tech page fixed
+* Other minor fixes not noted
 
 **AI** 
 * Indian given Historical AI logic
