@@ -51,6 +51,9 @@
 * Minor Improvements to Peace AI in some cases
 * Minor Improvements to some AI strategy scripts 
 
+**GFX** 
+* Pedro Cerda given new Portrait 
+
 
 
 
