@@ -10,6 +10,8 @@
 * Unique name for the Argentine intelligence agency
 * Changed the Estonian fascist leader to Artur Sirk, the other guy Hjalmar Mae can appear if the country is a puppet of Germany
 * Added historical spies for Japan, Germany, Afghanistan
+* Extra naval and air focuses for France
+* Reworked diplomatic focuses for Brazil
 
 **Balance**
 * Reduced the cost of the decision to influence your AI allies from 25 to 10 command points
