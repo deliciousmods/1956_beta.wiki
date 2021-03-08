@@ -1,6 +1,6 @@
 **Highlights**
 
-* 
+* Repurposed Focus Tree for Azad Hind
 
 **Additions**
 * Added more niche glider manufacturers to boost your paratroopers for the para dropping enthusiasts playing Italy or Sweden
@@ -12,11 +12,15 @@
 * Added historical spies for Japan, Germany, Afghanistan
 * Extra naval and air focuses for France
 * Reworked diplomatic focuses for Brazil
+* Decision for Azad Hind to stage an uprising in Bombay
+* If Azad Hind wins Nepal and Bhutan will gain freedom
+
 
 **Balance**
 * Reduced the cost of the decision to influence your AI allies from 25 to 10 command points
 * Restored Cruiser subs for Japan
 [* Country revolts will now spawn militia divisions rather than standard infantry divisions] on hold for now.
+* Early game construction debuff for India
 
 
 
@@ -45,6 +49,11 @@
 * Fix the stupidly low production cost of medium AA tanks
 * Fix a detail in a Greek event
 * Fix a bug regarding the name of Québec
+* The British Raj can now reliably recore the Azad Hind states if they win
+* India will no longer be stuck with strikes indefinitly
+* India won't be locked out of their focus tree after the election if they gained independence
+* India will always switch government after the election now
+* General improvements to the Indian Focus Tree
 
 **AI** 
 * The USA should join the allies only in late 1941 if it's not attacked earlier
