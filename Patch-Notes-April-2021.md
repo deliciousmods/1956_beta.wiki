@@ -1,6 +1,6 @@
 **Highlights**
 
-* 
+* Fixed the position of various VPs on the map, especially Memel and Kirkenes as they appeared to be on the neighbouring tile.
 
 **Additions**
 * Added decisions if you have Yugoslavia and Yugoslavian sub countries as puppets, allowing you to fix border gore without commands.
