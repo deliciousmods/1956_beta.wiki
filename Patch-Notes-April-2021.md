@@ -29,5 +29,5 @@
 
 **GFX**
 
-*Reworked A-H generals
-*Swiss jets
+* Reworked A-H generals
+* Swiss jets
