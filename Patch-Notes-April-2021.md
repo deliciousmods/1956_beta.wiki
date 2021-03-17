@@ -7,7 +7,7 @@
 * Added 2 Belgian fascist diplomatic focuses, giving you the option to join fascist Britain or Italy
 
 **Balance**
-* 
+* Al Andalus game rule will now grant 2 extra factories to Andalusia
 
 * Adjusted a communist Chilean idea
 
@@ -20,6 +20,8 @@
 * Fix country names for Kurdistan and Occitania
 * Fix an Andalusian decision granting cores on Algeria instead of Tunisia
 * Repairing revolts as it doesn't work with militias for reasons I can't really understand, reduced the quality of the rebel infantry instead.
+* Adding text of hidden game rule ideas adding operatives as their names can appear in the interface.
+* Fix decisions to recruit German generals as Austria after forming the HRE. Added checks to not get SS generals. 
 
 **AI** 
 * 
@@ -27,3 +29,4 @@
 
 **GFX**
 *Reworked A-H generals
+*Swiss jets
