@@ -4,11 +4,12 @@
 
 **Additions**
 * Added decisions if you have Yugoslavia and Yugoslavian sub countries as puppets, allowing you to fix border gore without commands.
-* Added 2 Belgian fascist diplomatic focuses, giving you the option to join fascist Britain or Italy
+* Added Belgian fascist diplomatic focuses, giving you the option to join other rising fascist powers
+* Added Swedish fascist focuses
 
-**Balance**
+*Balance**
 * Al Andalus game rule will now grant 2 extra factories to Andalusia
-
+* Increased the efficiency of Swedish industrial focuses
 * Adjusted a communist Chilean idea
 
 
@@ -22,9 +23,13 @@
 * Repairing revolts as it doesn't work with militias for reasons I can't really understand, reduced the quality of the rebel infantry instead.
 * Adding text of hidden game rule ideas adding operatives as their names can appear in the interface.
 * Fix decisions to recruit German generals as Austria after forming the HRE. Added checks to not get SS generals. 
+* Fixed some Swedish focuses that would break without a certain dlc or if the country is occupied.
+* Fixed misplaced victory point.
 
 **AI** 
-* 
+* Germany should now send some troops to Africa to help the Italians if the situation requires it.
+* Rewrote the Yalta Conference
+* Made the Italian AI more efficient in Africa
 
 
 **GFX**
