@@ -1,12 +1,12 @@
 **Highlights**
 
-* Fixed the position of various VPs on the map, especially Memel and Kirkenes as they appeared to be on the neighbouring tile.
+* Fixed the position of various VPs on the map, especially Memel and Kirkenes as they appeared to be on the neighboring tile.
 
 **Additions**
 * Added decisions if you have Yugoslavia and Yugoslavian sub countries as puppets, allowing you to fix border gore without commands.
 * Added Belgian fascist diplomatic focuses, giving you the option to join other rising fascist powers
 * Added Swedish fascist focuses
-
+* [not WTT]Added a focus for SWE, DEN and NOR to form Scandinavia
 *Balance**
 * Al Andalus game rule will now grant 2 extra factories to Andalusia
 * Increased the efficiency of Swedish industrial focuses
