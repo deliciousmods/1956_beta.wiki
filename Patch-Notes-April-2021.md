@@ -29,7 +29,6 @@
 * Fix the mobilize reserve ability as I realized that I confused two effects
 * Fix some details for Bulgaria
 
-
 **AI** 
 * Germany should now send some troops to Africa to help the Italians if the situation requires it.
 * Rewrote the Yalta Conference
