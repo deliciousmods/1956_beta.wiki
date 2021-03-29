@@ -27,8 +27,8 @@
 * Fix misplaced victory points.
 * Fix a Branch of NZ tree where you would lose the ideology of your master, slowly making your democratic independent NZ less democratic, with no possible recovery
 * Fix the mobilize reserve ability as I realized that I confused two effects
-* Fix some details for Bulgaria
-
+* [Bftb]Fix some details for Bulgaria
+* [Bftb]Fix some details for Turkey
 **AI** 
 * Germany should now send some troops to Africa to help the Italians if the situation requires it.
 * Rewrote the Yalta Conference
