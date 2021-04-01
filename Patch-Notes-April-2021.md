@@ -47,7 +47,7 @@
 * Adjustments to how England AI views early WW2 fronts
 * AI Siam should again want to ally Japan over Germany in most cases
 * Small Historical AI focuses adjustments for USA and Soviets 
-* Soviet AI will now stockpile infantry equipment (previously ran it's self into large deficients for no good reason) 
+* Soviet AI will now stockpile infantry equipment after 1939 (previously ran itself into large deficits for no good reason) 
 
 
 **GFX**
