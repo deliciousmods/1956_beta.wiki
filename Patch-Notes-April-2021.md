@@ -20,7 +20,7 @@
 
 
 **Adjustments and Fixes**
-* Germany 
+* Germany Volkssturm focus removed, given a event instead. 
 * Fix a base game bug where fascist Indonesia winning a civil war would be automatically become a puppet of Australia
 * Fix some focuses for Al-Andalus
 * Turkey releasing Syria should keep Alexandretta
