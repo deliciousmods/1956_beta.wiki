@@ -41,6 +41,11 @@ AI
     Made the Italian AI more efficient in Africa
     AI will be able to do the Soviet counter-coup correctly
 
+Balance
+
+    Forcibly Taking a Princely State now has a higher chance of going well
+
+
 GFX
 
     Reworked A-H generals
