@@ -15,6 +15,9 @@ Additions
     Adjusted a communist Chilean idea
     Added effects offering the Carlists the opportunity to create the Holy Alliance, potentially allying with catholic monarchs and finally crush the anti-papists or something
     Game rules to define FT paths for the Soviet Union
+    Unionist India now gains 5 Destroyers in their focus tree
+    Azad Hind now establishes a puppet in Burma
+    
 
 Adjustments and Fixes
 
@@ -33,6 +36,8 @@ Adjustments and Fixes
     Fix the mobilize reserve ability as I realized that I confused two effects
     [Bftb]Fix some details for Bulgaria
     [Bftb]Fix some details for Turkey
+    Improved Tooltips for India
+    More Advisors for Azad Hind
 
 AI
 
@@ -43,12 +48,16 @@ AI
 
 Balance
 
+    Increased focus times for the Lord Linlinthgow path
     Forcibly Taking a Princely State now has a higher chance of going well
-
+    Added additional Decisions to guide India towards independence
+    Slightly weakend the Burmese Army
+    Removed Political Power Effects of Princely State Integration
+    
 
 GFX
 
     Reworked A-H generals
     Swiss jets
     [Not Bftb] if you play Bftb Bulgaria in MP, its head will serve as portrait for the regency council
-
+    Added Icons to all Indian independence decisions
