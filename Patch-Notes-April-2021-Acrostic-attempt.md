@@ -51,12 +51,15 @@ Balance
     Increased focus times for the Lord Linlinthgow path
     Forcibly Taking a Princely State now has a higher chance of going well
     Slightly weakend the Burmese Army
-    Removed Political Power Effects of Princely State Integration
+    Removed political power effects of Princely State Integration
     
 
 GFX
 
-    Reworked A-H generals
+    Remake of Austria & Hungary generals portraits
+    Remake of Darlin's portrait
+    New tech icons for Portugal, Pain and you're going to Brazil
+    [LaR] New scout planes icons
     Swiss jets
-    [Not Bftb] if you play Bftb Bulgaria in MP, its head will serve as portrait for the regency council
-    Added Icons to all Indian independence decisions
+    [Not Bftb] If you play Bftb Bulgaria in MP, its head will serve as portrait for the regency council
+    Added icons to all Indian independence decisions
