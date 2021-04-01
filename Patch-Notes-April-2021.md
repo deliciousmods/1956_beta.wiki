@@ -35,7 +35,8 @@
 * [Bftb]Fix some details for Turkey
 
 **AI** 
-* Germany should now send some troops to Africa to help the Italians in some cases
+* Germany AI will send more troops to defend core Germany states instead of conquered territory when loosing 
+* Germany AI should now send some troops to Africa to help the Italians in some cases
 * Made the Italian AI more efficient in Africa
 * Soviet AI will be able to do the counter-coup correctly
 * Added AI logic to Germany that makes them less likely to invite South American counties to the Axis 
