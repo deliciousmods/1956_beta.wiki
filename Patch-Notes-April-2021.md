@@ -2,7 +2,7 @@
 
 * Fixed the position of various VPs on the map, especially Memel and Kirkenes as they appeared to be on the neighboring tile.
 * Game rules to define AI FT paths for the Soviet Union
-* Changed how Yalta Conference effects work and fire 
+* Changed how Yalta Conference effects fire
 
 **Additions**
 * Added decisions if you have Yugoslavia and Yugoslavian sub countries as puppets, allowing you to fix border gore without commands.
