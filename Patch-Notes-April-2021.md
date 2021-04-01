@@ -1,6 +1,8 @@
 **Highlights**
 
 * Fixed the position of various VPs on the map, especially Memel and Kirkenes as they appeared to be on the neighboring tile.
+* Game rules to define AI FT paths for the Soviet Union
+* Changed Yalta Conference how effects work  
 
 **Additions**
 * Added decisions if you have Yugoslavia and Yugoslavian sub countries as puppets, allowing you to fix border gore without commands.
@@ -12,17 +14,17 @@
 * Increased the efficiency of Swedish industrial focuses
 * Adjusted a communist Chilean idea
 * Added effects offering the Carlists the opportunity to create the Holy Alliance, potentially allying with catholic monarchs and finally crush the anti-papists or something
-* Game rules to define FT paths for the Soviet Union
+* Game rules to define AI FT paths for the Soviet Union
 
 
 **Adjustments and Fixes**
 * Fix a base game bug where fascist Indonesia winning a civil war would be automatically become a puppet of Australia
 * Fix some focuses for Al-Andalus
 * Turkey releasing Syria should keep Alexandretta
-* Beria can't serve under himself
+* Beria can't serve under himself anymore
 * Fix country names for Kurdistan and Occitania
 * Fix an Andalusian decision granting cores on Algeria instead of Tunisia
-* Repairing revolts as it doesn't work with militias for reasons I can't really understand, reduced the quality of the rebel infantry instead.
+* Repaired revolts
 * Adding text of hidden game rule ideas adding operatives as their names can appear in the interface.
 * Fix decisions to recruit German generals as Austria after forming the HRE. Added checks to not get SS generals. 
 * Fix some Swedish focuses that would break without a certain dlc or if the country is occupied.
@@ -33,10 +35,13 @@
 * [Bftb]Fix some details for Turkey
 
 **AI** 
-* Germany should now send some troops to Africa to help the Italians if the situation requires it.
-* Rewrote the Yalta Conference
+* Germany should now send some troops to Africa to help the Italians in some cases
 * Made the Italian AI more efficient in Africa
-* AI will be able to do the Soviet counter-coup correctly
+* Soviet AI will be able to do the counter-coup correctly
+* Added AI logic to Germany that makes them less likely to invite South American counties to the Axis 
+* AI Italy will be less inclined to invite Venezuela to the Axis after Germany has capulated
+* Adjustments to how England AI views early WW2 fronts
+* AI Siam should again want to ally Japan over Germany in most cases
 
 
 **GFX**
