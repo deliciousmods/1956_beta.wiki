@@ -35,12 +35,12 @@
 * [Bftb]Fix some details for Turkey
 
 **AI** 
-* Germany AI will send more troops to defend core Germany states instead of conquered territory when loosing 
+* Germany AI will send more troops to defend core German states instead of conquered territory when loosing 
 * Germany AI should now send some troops to Africa to help the Italians in some cases
 * Made the Italian AI more efficient in Africa
 * Soviet AI will be able to do the counter-coup correctly
 * Added AI logic to Germany that makes them less likely to invite South American counties to the Axis 
-* AI Italy will be less inclined to invite Venezuela to the Axis after Germany has capulated
+* AI Italy will be less inclined to invite Venezuela to the Axis after Germany has capitulated
 * Adjustments to how England AI views early WW2 fronts
 * AI Siam should again want to ally Japan over Germany in most cases
 
