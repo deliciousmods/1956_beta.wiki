@@ -9,18 +9,31 @@
 * Added Belgian fascist diplomatic focuses, giving you the option to join other rising fascist powers
 * Added Swedish fascist focuses
 * [not WTT] Added a focus for SWE, DEN, and NOR to form Scandinavia
+
 *Balance**
+* Rt56 infantry techs nerfed 
+* Nerfed some China idea and focus rewards
+* Etax tech 'Small Arms' and 'Heavy Firepower' no longer give max planning
+* Grand Battle Plan land doctrine buffed slightly 
+* Mass Assault land doctrine buffed slightly
+* Asymmetrical Warfare land doctrine nerfed
+* Maintenance, Logistics, Field Hospitals, and Military police support companies upgrades have been given slight buffs
+* Radio Direction Finding Techs now give small suppression bonuses to Military Police and a Unit type on research.
+* Motorized Shock Troops gain stats in land doctrines techs when motorized do, though much less.
+* Climate Infantry given 5% more attack on their prefered terrain type.  
+* Militia Infranty buffed
 * Al Andalus game rule will now grant 2 extra factories to Andalusia
 * Increased the efficiency of Swedish industrial focuses
 * Adjusted a communist Chilean idea
 * Added effects offering the Carlists the opportunity to create the Holy Alliance, potentially allying with catholic monarchs and finally crush the anti-papists or something
 * Game rules to define AI FT paths for the Soviet Union
-* Nerfed some China idea and focus rewards
 * Some USA focus times have been halved 
+* China no longer starts with a ton of free guns 
+
 
 
 **Adjustments and Fixes**
-* Germany Volkssturm focus removed, given a event instead. 
+* Germany Volkssturm focus removed, given an event instead. 
 * Fix a base game bug where fascist Indonesia winning a civil war would be automatically become a puppet of Australia
 * Fix some focuses for Al-Andalus
 * Turkey releasing Syria should keep Alexandretta
