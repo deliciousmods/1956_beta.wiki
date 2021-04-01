@@ -17,7 +17,7 @@ Additions
     Game rules to define FT paths for the Soviet Union
     Unionist India now gains 5 Destroyers in their focus tree
     Azad Hind now establishes a puppet in Burma
-    
+    Added additional Decisions to guide India towards independence
 
 Adjustments and Fixes
 
@@ -50,7 +50,6 @@ Balance
 
     Increased focus times for the Lord Linlinthgow path
     Forcibly Taking a Princely State now has a higher chance of going well
-    Added additional Decisions to guide India towards independence
     Slightly weakend the Burmese Army
     Removed Political Power Effects of Princely State Integration
     
