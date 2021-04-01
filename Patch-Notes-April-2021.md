@@ -37,17 +37,18 @@
 **AI** 
 * Germany AI will send more troops to defend core German states instead of conquered territory when loosing 
 * Germany AI should now send some troops to Africa to help the Italians in some cases
-* Made the Italian AI more efficient in Africa
+* Made the Italian AI more efficient in Africa in some cases
 * Soviet AI will be able to do the counter-coup correctly
-* Added AI logic to Germany that makes them less likely to invite South American counties to the Axis 
+* Added AI logic to Germany that makes them less likely to invite South American counties to the Axis before they've asked nicely
 * AI Italy will be less inclined to invite Venezuela to the Axis after Germany has capitulated
 * Adjustments to how England AI views early WW2 fronts
 * AI Siam should again want to ally Japan over Germany in most cases
+* Small Historical AI focuses adjustments for USA and Soviets 
 
 
 **GFX**
 
 * Reworked A-H generals
 * Swiss jets
-* [Not Bftb] if you play Bftb Bulgaria in MP, its head will serve as portrait for the regency council
+* [Not Bftb] if you play Bftb Bulgaria in MP, its head will serve as a portrait for the regency council
 * Added some Russian focus icons
