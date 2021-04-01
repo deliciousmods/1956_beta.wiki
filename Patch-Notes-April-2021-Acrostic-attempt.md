@@ -56,7 +56,7 @@ Balance
 
 GFX
 
-    Remake of Austria & Hungary generals portraits
+    Remake of Austrians & Hungarians commanders portraits
     Remake of Darlin's portrait
     New tech icons for Portugal, Pain and you're going to Brazil
     [LaR] New scout planes icons
