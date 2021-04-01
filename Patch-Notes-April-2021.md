@@ -9,6 +9,7 @@
 * Added Belgian fascist diplomatic focuses, giving you the option to join other rising fascist powers
 * Added Swedish fascist focuses
 * [not WTT] Added a focus for SWE, DEN, and NOR to form Scandinavia
+* USA given new start date national spirt
 
 **Balance**
 * Rt56 infantry techs nerfed 
@@ -35,6 +36,7 @@
 
 **Adjustments and Fixes**
 * Germany Volkssturm focus removed, given an event instead. 
+* Changed how Yalta Conference effects fire 
 * Fix a base game bug where fascist Indonesia winning a civil war would be automatically become a puppet of Australia
 * Fix some focuses for Al-Andalus
 * Turkey releasing Syria should keep Alexandretta
