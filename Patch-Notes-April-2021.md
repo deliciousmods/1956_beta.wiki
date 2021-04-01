@@ -10,7 +10,7 @@
 * Added Swedish fascist focuses
 * [not WTT] Added a focus for SWE, DEN, and NOR to form Scandinavia
 
-*Balance**
+**Balance**
 * Rt56 infantry techs nerfed 
 * Nerfed some China idea and focus rewards
 * Etax tech 'Small Arms' and 'Heavy Firepower' no longer give max planning
