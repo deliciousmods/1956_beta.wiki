@@ -44,3 +44,4 @@
 * Reworked A-H generals
 * Swiss jets
 * [Not Bftb] if you play Bftb Bulgaria in MP, its head will serve as portrait for the regency council
+* Added some Russian focus icons
