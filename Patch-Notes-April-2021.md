@@ -15,9 +15,12 @@
 * Adjusted a communist Chilean idea
 * Added effects offering the Carlists the opportunity to create the Holy Alliance, potentially allying with catholic monarchs and finally crush the anti-papists or something
 * Game rules to define AI FT paths for the Soviet Union
+* Nerfed some China idea and focus rewards
+* Some USA focus times have been halved 
 
 
 **Adjustments and Fixes**
+* Germany 
 * Fix a base game bug where fascist Indonesia winning a civil war would be automatically become a puppet of Australia
 * Fix some focuses for Al-Andalus
 * Turkey releasing Syria should keep Alexandretta
@@ -27,7 +30,7 @@
 * Repaired revolts
 * Adding text of hidden game rule ideas adding operatives as their names can appear in the interface.
 * Fix decisions to recruit German generals as Austria after forming the HRE. Added checks to not get SS generals. 
-* Fix some Swedish focuses that would break without a certain dlc or if the country is occupied.
+* Fix some Swedish focuses that would break without a certain DLC or if the country is occupied.
 * Fix misplaced victory points.
 * Fix a Branch of NZ tree where you would lose the ideology of your master, slowly making your democratic independent NZ less democratic, with no possible recovery
 * Fix the mobilize reserve ability as I realized that I confused two effects
@@ -35,7 +38,7 @@
 * [Bftb]Fix some details for Turkey
 
 **AI** 
-* Germany AI will send more troops to defend core German states instead of conquered territory when loosing 
+* Germany AI will send more troops to defend core German states instead of conquered territory when losing against the Soviets
 * Germany AI should now send some troops to Africa to help the Italians in some cases
 * Made the Italian AI more efficient in Africa in some cases
 * Soviet AI will be able to do the counter-coup correctly
@@ -44,6 +47,7 @@
 * Adjustments to how England AI views early WW2 fronts
 * AI Siam should again want to ally Japan over Germany in most cases
 * Small Historical AI focuses adjustments for USA and Soviets 
+* Soviet AI will now stockpile infantry equipment (previously ran it's self into large deficients for no good reason) 
 
 
 **GFX**
