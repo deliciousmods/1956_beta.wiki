@@ -57,7 +57,7 @@
 * Germany AI will send more troops to defend core German states instead of conquered territory when losing against the Soviets
 * Germany AI should now send some troops to Africa to help the Italians in some cases
 * Made the Italian AI more efficient in Africa in some cases
-* Italian AI will delay joining Germany in wars in some cases
+* Italian AI will delay joining Germany in wars in some cases (Allows them to better prepare fronts) 
 * Soviet AI will be able to do the counter-coup correctly
 * Added AI logic to Germany that makes them less likely to invite South American counties to the Axis before they've asked nicely
 * AI Italy will be less inclined to invite Venezuela to the Axis after Germany has capitulated
@@ -70,6 +70,6 @@
 **GFX**
 
 * Reworked A-H generals
-* Swiss jets
-* [Not Bftb] if you play Bftb Bulgaria in MP, its head will serve as a portrait for the regency council
+* Swiss jets GFX
+* [Not BftB] if you play BftB Bulgaria in MP, its head will serve as a portrait for the regency council
 * Added some Russian focus icons
