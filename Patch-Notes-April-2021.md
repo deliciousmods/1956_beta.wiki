@@ -36,7 +36,7 @@
 
 **Adjustments and Bug Fixes**
 * Germany's 'Volkssturm' focus removed, given an 'Endsieg' event that triggers automatically instead. 
-* Changed how Yalta Conference effects fire 
+* Changed how Yalta Conference effects fire (More Yalta, less border gore)
 * Fix a base game bug where fascist Indonesia winning a civil war would be automatically become a puppet of Australia
 * Fix some focuses for Al-Andalus
 * Turkey releasing Syria should keep Alexandretta
