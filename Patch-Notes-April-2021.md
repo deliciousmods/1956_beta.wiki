@@ -21,7 +21,7 @@
 * Maintenance, Logistics, Field Hospitals, and Military police support companies upgrades have been given slight buffs
 * Radio Direction Finding Techs now give small suppression bonuses to Military Police and a Unit type on research.
 * Motorized Shock Troops gain stats in land doctrines techs when motorized do, though much less.
-* Climate Infantry given 5% more attack on their preferred terrain type.  
+* Climate Infantry given 5% more attack bonus on their preferred terrain type.  
 * Militia Infranty buffed
 * Al Andalus game rule will now grant 2 extra factories to Andalusia
 * Increased the efficiency of Swedish industrial focuses
