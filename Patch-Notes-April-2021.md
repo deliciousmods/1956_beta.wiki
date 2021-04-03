@@ -34,8 +34,8 @@
 
 
 
-**Adjustments and Fixes**
-* Germany Volkssturm focus removed, given an event instead. 
+**Adjustments and Bug Fixes**
+* Germany's 'Volkssturm' focus removed, given an 'Endsieg' event that triggers automatically instead. 
 * Changed how Yalta Conference effects fire 
 * Fix a base game bug where fascist Indonesia winning a civil war would be automatically become a puppet of Australia
 * Fix some focuses for Al-Andalus
