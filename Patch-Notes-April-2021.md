@@ -4,12 +4,14 @@
 * Game rules to define AI FT paths for the Soviet Union
 * Changed how Yalta Conference effects fire
 
+
 **Additions**
 * Added decisions if you have Yugoslavia and Yugoslavian sub countries as puppets, allowing you to fix border gore without commands.
 * Added Belgian fascist diplomatic focuses, giving you the option to join other rising fascist powers
 * Added Swedish fascist focuses
 * [not WTT] Added a focus for SWE, DEN, and NOR to form Scandinavia
-* USA given new start date national spirt
+* USA given new start date national spirit
+* Added white Russians who can become generals or lead non-communist Russia(s)
 
 **Balance**
 * Rt56 infantry techs nerfed 
@@ -50,8 +52,11 @@
 * Fix misplaced victory points.
 * Fix a Branch of NZ tree where you would lose the ideology of your master, slowly making your democratic independent NZ less democratic, with no possible recovery
 * Fix the mobilize reserve ability as I realized that I confused two effects
+* Improved End of the occupation focus of Vichy France
+* Improved South Africa demanding British colonies
 * [Bftb]Fix some details for Bulgaria
 * [Bftb]Fix some details for Turkey
+
 
 **AI** 
 * Germany AI will send more troops to defend core German states instead of conquered territory when losing against the Soviets
