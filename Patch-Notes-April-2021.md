@@ -37,6 +37,9 @@
 * Some USA focus times have been halved 
 * China no longer starts with a ton of free guns 
 * Slight Soviet Nerfs in various areas. 
+* Added theorists for Finland and focus to integrate Iceland into Nordic Union
+* Added Advisor for Albania
+* Adjust Restrictions on Albanian Diplomatic Focustree
 
 
 
@@ -56,6 +59,7 @@
 * Fix misplaced victory points.
 * Fix a Branch of NZ tree where you would lose the ideology of your master, slowly making your democratic independent NZ less democratic, with no possible recovery
 * Fix the mobilize reserve ability as I realized that I confused two effects
+* Improved Iraq/China tree focus positions for better visibility
 * Improved End of the occupation focus of Vichy France
 * Improved South Africa demanding British colonies
 * [Bftb]Fix some details for Bulgaria
@@ -83,3 +87,9 @@
 * [Not BftB] if you play BftB Bulgaria in MP, its head will serve as a portrait for the regency council
 * Added some Russian focus icons
 * Added an Afghanistan general portrait
+
+**Localisation**
+
+* Added Localisation for Soviet Focuses and National Spirits
+* Added Localisation for Iran, Iraq, Latvia, South Africa
+* Better Localisation for the Generic Focus Tree
