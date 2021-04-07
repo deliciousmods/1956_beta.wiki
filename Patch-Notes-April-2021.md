@@ -12,6 +12,7 @@
 * [not WTT] Added a focus for SWE, DEN, and NOR to form Scandinavia
 * USA given new start date national spirit
 * Added white Russians who can become generals or lead non-communist Russia(s)
+* Added more victory points for Algeria, Tunisia, Morocco and the Western Sahara
 
 **Balance**
 * Rt56 infantry techs nerfed 
@@ -78,3 +79,4 @@
 * Swiss jets GFX
 * [Not BftB] if you play BftB Bulgaria in MP, its head will serve as a portrait for the regency council
 * Added some Russian focus icons
+* Added an Afghanistan general portrait
