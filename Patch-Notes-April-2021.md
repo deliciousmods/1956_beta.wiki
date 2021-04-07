@@ -18,6 +18,7 @@
 * Added another generic European portrait
 * Added theorists for Finland and focus to integrate Iceland into Nordic Union
 * Added Advisor for Albania
+* [MtG]Added potential leaders for CSA and Unaligned States of America
 
 **Balance**
 * Rt56 infantry techs nerfed 
