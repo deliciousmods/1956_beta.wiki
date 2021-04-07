@@ -12,7 +12,10 @@
 * [not WTT] Added a focus for SWE, DEN, and NOR to form Scandinavia
 * USA given new start date national spirit
 * Added white Russians who can become generals or lead non-communist Russia(s)
-* Added more victory points for Algeria, Tunisia, Morocco and the Western Sahara
+* Added more victory points for Algeria, Tunisia, Morocco, and the Western Sahara
+* Added a second decision for Germany to get another paratrooper general
+* [LaR] Added a British officer who was serving Japan as a spy
+* Added another generic European portrait
 
 **Balance**
 * Rt56 infantry techs nerfed 
@@ -57,7 +60,7 @@
 * Improved South Africa demanding British colonies
 * [Bftb]Fix some details for Bulgaria
 * [Bftb]Fix some details for Turkey
-
+* [DoD] Added effects to unlock the Hungarian communist focuses if they become a communist puppet
 
 **AI** 
 * Germany AI will send more troops to defend core German states instead of conquered territory when losing against the Soviets
