@@ -16,6 +16,8 @@
 * Added a second decision for Germany to get another paratrooper general
 * [LaR] Added a British officer who was serving Japan as a spy
 * Added another generic European portrait
+* Added theorists for Finland and focus to integrate Iceland into Nordic Union
+* Added Advisor for Albania
 
 **Balance**
 * Rt56 infantry techs nerfed 
@@ -37,8 +39,6 @@
 * Some USA focus times have been halved 
 * China no longer starts with a ton of free guns 
 * Slight Soviet Nerfs in various areas. 
-* Added theorists for Finland and focus to integrate Iceland into Nordic Union
-* Added Advisor for Albania
 * Adjust Restrictions on Albanian Diplomatic Focustree
 
 
