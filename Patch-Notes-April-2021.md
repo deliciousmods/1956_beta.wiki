@@ -66,6 +66,7 @@
 * [Bftb]Fix some details for Bulgaria
 * [Bftb]Fix some details for Turkey
 * [DoD] Added effects to unlock the Hungarian communist focuses if they become a communist puppet
+* The Banana empire hired an artist to find the perfect yellow to make very sought after Banana monochromes
 
 **AI** 
 * Germany AI will send more troops to defend core German states instead of conquered territory when losing against the Soviets
