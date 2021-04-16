@@ -1,8 +1,11 @@
 -Focus tree for Hazad Hind if you launch of Indian fascist revolt
 
 -Some Italian diplomatic focuses have been reduced to 35 days
+
 -One extra naval focus for Colombia
+
 -Added extra focuses for Kodoha Japan in order to ally Poland or a potential Baltic league such as the Romanian Cordon Sanitaire if it's at war with the USSR.
+
 -Added events serving as alerts in case of a naval or air invasion on your territory, because somebody has to tell you that you suddenly lost control of 3 of your most important cities.
 
 -[MtG]American fascist expansionist focuses will not be possible if you are a puppet
