@@ -72,7 +72,7 @@
 * Less blank portraits for players without DLC in MP.
 * Celtic planes
 * Some extra event pics
-* [MtG] generic portrait for head of intelligence
+* [MtG] generic portrait for the head of intelligence
 * Post civil war nationalist Spanish fighter
-* [MtG] CSA planes will happear if you "honor the confederacy"
+* [MtG] CSA planes will appear if you "honor the confederacy"
 * Even more flag fixes, changes and additions.
