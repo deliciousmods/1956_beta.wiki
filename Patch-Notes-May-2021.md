@@ -1,16 +1,23 @@
--Focus tree for Hazad Hind if you launch of Indian fascist revolt
+**Additions**
 
--[LaR] National Resistance reaching an average of 45% will grant an extra operative to the occupied country if its government exists.
+* Focus tree for Hazad Hind if you launch of Indian fascist revolt
 
--Some Italian diplomatic focuses have been reduced to 35 days
+* [LaR] National Resistance reaching an average of 45% will grant an extra operative to the occupied country if its government exists.
 
--One extra naval focus for Colombia
+* Some Italian diplomatic focuses have been reduced to 35 days
 
--Added extra focuses for Kodoha Japan in order to ally Poland or a potential Baltic league such as the Romanian Cordon Sanitaire if it's at war with the USSR.
+* One extra naval focus for Colombia
 
--Added events serving as alerts in case of a naval or air invasion on your territory, because somebody has to tell you that you suddenly lost control of 3 of your most important cities.
+* Added extra focuses for Kodoha Japan in order to ally Poland or a potential Baltic league such as the Romanian Cordon Sanitaire if it's at war with the USSR.
 
--[MtG]American fascist expansionist focuses will not be possible if you are a puppet
+* Added events serving as alerts in case of a naval or air invasion on your territory, because somebody has to tell you that you suddenly lost control of 3 of your most important cities.
 
--Planes for Honduras, Chile, Colombia, Mexico. Heavy bombers for Scandinavian countries
--Honduras will use Polish tanks (why not?)
+**FIX**
+
+* [MtG]American fascist expansionist focuses will not be possible if you are a puppet
+
+**GFX**
+
+* Planes for Honduras, Chile, Colombia, Mexico. Heavy bombers for Scandinavian countries
+
+* Honduras will use Polish tanks (why not?)
