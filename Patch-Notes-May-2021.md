@@ -1,5 +1,7 @@
 -Focus tree for Hazad Hind if you launch of Indian fascist revolt
 
+-[LaR] National Resistance reaching an average of 45% will grant an extra operative to the occupied country if its government exists.
+
 -Some Italian diplomatic focuses have been reduced to 35 days
 
 -One extra naval focus for Colombia
