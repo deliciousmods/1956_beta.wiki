@@ -1,6 +1,8 @@
 **Additions**
 
-* Focus tree for Hazad Hind if you launch of Indian fascist revolt
+* Focus tree for Azad Hind if you launch of Indian fascist revolt
+
+[DoD] Communist Yugoslavia can send volunteers to support the communist uprisings in the Balkan countries and then form the Balkan Federation. 
 
 * [LaR] National Resistance reaching an average of 45% will grant an extra operative to the occupied country if its government exists.
 
@@ -15,8 +17,10 @@
 **FIX**
 
 * [MtG]American fascist expansionist focuses will not be possible if you are a puppet
+* Improved Austrian events regarding annexing Transylvania
 
 **GFX**
+* Added pictures to Austrian events without pictures
 
 * Planes for Honduras, Chile, Colombia, Mexico. Heavy bombers for Scandinavian countries
 
