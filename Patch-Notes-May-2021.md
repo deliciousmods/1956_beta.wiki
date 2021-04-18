@@ -2,7 +2,7 @@
 
 * Focus tree for Azad Hind if you launch of Indian fascist revolt
 
-[DoD] Communist Yugoslavia can send volunteers to support the communist uprisings in the Balkan countries and then form the Balkan Federation. 
+* [DoD] Communist Yugoslavia can send volunteers to support the communist uprisings in the Balkan countries and then form the Balkan Federation. 
 
 * [LaR] National Resistance reaching an average of 45% will grant an extra operative to the occupied country if its government exists.
 
@@ -14,10 +14,20 @@
 
 * Added events serving as alerts in case of a naval or air invasion on your territory, because somebody has to tell you that you suddenly lost control of 3 of your most important cities.
 
+* Added the fall of Dublin for non-British forces, enjoy your Argentine occupation!
+
+* Callsigns for Dutch pilots, more Polish names. 
+
 **FIX**
 
 * [MtG]American fascist expansionist focuses will not be possible if you are a puppet
 * Improved Austrian events regarding annexing Transylvania
+* The focus to spread communism in South America for Brazil won't affect countries at war with Brazil
+* The USSR will not be so obsessed with rocket focus until 1942
+* The Fall of Rio event now has a picture of Rio instead of Athens
+* Wilhelm Pieck will now despise democracy and fascism and will not be marked as "exiled"
+* Fixed the spelling of "Gyumri"
+* Vichy France will not be created if Occitania exists.
 
 **GFX**
 * Added pictures to Austrian events without pictures
@@ -25,3 +35,5 @@
 * Planes for Honduras, Chile, Colombia, Mexico. Heavy bombers for Scandinavian countries
 
 * Honduras will use Polish tanks (why not?)
+
+* [not Bftb] if you don't have Bftb and play in multiplayer, the Ottoman Sultan will be represented by Messali Hajj, because that was the only old guy with a fez available.
