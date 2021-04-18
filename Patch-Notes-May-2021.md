@@ -18,6 +18,8 @@
 
 * Callsigns for Dutch pilots, more Polish names. 
 
+* Decision for Morocco to core Mauritania and Western Sahara
+
 **FIX**
 
 * [MtG]American fascist expansionist focuses will not be possible if you are a puppet
