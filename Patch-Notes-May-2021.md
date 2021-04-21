@@ -20,6 +20,8 @@
 
 * Decision for Morocco to core Mauritania and Western Sahara
 
+* Decision to drill a small oil field in eastern Slovakia
+
 **FIX**
 
 * [MtG]American fascist expansionist focuses will not be possible if you are a puppet
@@ -34,8 +36,9 @@
 **GFX**
 * Added pictures to Austrian events without pictures
 
-* Planes for Honduras, Chile, Colombia, Mexico. Heavy bombers for Scandinavian countries
+* Planes for Honduras, Chile, Colombia, Mexico, slovakia, Finland. Heavy bombers for Scandinavian countries.
 
 * Honduras will use Polish tanks (why not?)
 
-* [not Bftb] if you don't have Bftb and play in multiplayer, the Ottoman Sultan will be represented by Messali Hajj, because that was the only old guy with a fez available.
+* [LaR] Fixed a detail with the use of Spanish tanks
+* [not Bftb] if you don't have Bftb and play in multiplayer, the Ottoman Sultan will be represented by Messali Hajj, Venizelos will have a portrait
