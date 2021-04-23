@@ -22,6 +22,12 @@
 
 * Decision to drill a small oil field in eastern Slovakia
 
+* Countries like Yemen and Afghanistan will gain the Great war tanks they had. The quest continues...
+
+* Russian counter-coup is available up to 1939 because the ai had problems with it.
+
+* Events to warn the player when he reaches maximum army navy and air XP.
+
 **FIX**
 
 * [MtG]American fascist expansionist focuses will not be possible if you are a puppet
