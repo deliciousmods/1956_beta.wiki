@@ -28,6 +28,8 @@
 
 * Events to warn the player when he reaches maximum army navy and air XP.
 
+* Added historical oil production in Bahrain (Qatar) and on Ceram island (Moluccas) + decision to increase oil production on Sumatra.
+
 **FIX**
 
 * [MtG]American fascist expansionist focuses will not be possible if you are a puppet
