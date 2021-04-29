@@ -30,6 +30,8 @@
 
 * Added historical oil production in Bahrain (Qatar) and on Ceram island (Moluccas) + decision to increase oil production on Sumatra.
 
+* Added more Dutch first names
+
 **FIX**
 
 * [MtG]American fascist expansionist focuses will not be possible if you are a puppet
@@ -40,11 +42,15 @@
 * Wilhelm Pieck will now despise democracy and fascism and will not be marked as "exiled"
 * Fixed the spelling of "Gyumri"
 * Vichy France will not be created if Occitania exists.
+* Improved some city fall events
+* The Blum-Violette Agreement now requires to control Algeria
+* The full name of the Islands of St-Pierre & Miquelon will now be displayed fully
+* Communist France will be able to deploy more volunteers
 
 **GFX**
 * Added pictures to Austrian events without pictures
 
-* Planes for Honduras, Chile, Colombia, Mexico, slovakia, Finland. Heavy bombers for Scandinavian countries.
+* Planes for Honduras, Chile, Colombia, Mexico, Slovakia, Finland. Heavy bombers for Scandinavian countries.
 
 * Honduras will use Polish tanks (why not?)
 
