@@ -1,5 +1,7 @@
 **Additions**
 
+* Focus tree for Algeria
+
 * Focus tree for Azad Hind if you launch of Indian fascist revolt
 
 * [DoD] Communist Yugoslavia can send volunteers to support the communist uprisings in the Balkan countries and then form the Balkan Federation. 
@@ -8,7 +10,7 @@
 
 * Some Italian diplomatic focuses have been reduced to 35 days
 
-* One extra naval focus for Colombia
+* [MtG] One extra naval focus for Colombia
 
 * Added extra focuses for Kodoha Japan in order to ally Poland or a potential Baltic league such as the Romanian Cordon Sanitaire if it's at war with the USSR.
 
@@ -16,7 +18,7 @@
 
 * Added the fall of Dublin for non-British forces, enjoy your Argentine occupation!
 
-* Callsigns for Dutch pilots, more Polish names. 
+* More Dutch and Polish names. 
 
 * Decision for Morocco to core Mauritania and Western Sahara
 
@@ -30,10 +32,9 @@
 
 * Added historical oil production in Bahrain (Qatar) and on Ceram island (Moluccas) + decision to increase oil production on Sumatra.
 
-* Added more Dutch first names
 
 **FIX**
-
+* [DoD] Boosted some Romanian military focuses and added one
 * [MtG]American fascist expansionist focuses will not be possible if you are a puppet
 * Improved Austrian events regarding annexing Transylvania
 * The focus to spread communism in South America for Brazil won't affect countries at war with Brazil
@@ -47,7 +48,7 @@
 * The full name of the Islands of St-Pierre & Miquelon will now be displayed fully
 * Communist France will be able to deploy more volunteers
 * Fixed some bugs in Argentina, like the military missions being always refused
-* Maghreb and Arab countries will start with desert infantry researched
+* Arab countries will start with desert infantry researched
 
 **GFX**
 * Added pictures to Austrian events without pictures
@@ -55,6 +56,6 @@
 * Planes for Honduras, Chile, Colombia, Mexico, Slovakia, Finland. Heavy bombers for Scandinavian countries.
 
 * Honduras will use Polish tanks (why not?)
-
+* Romanian heavy tank 1 will now use the French B1 model as it's fitting a 1936 tank.
 * [LaR] Fixed a detail with the use of Spanish tanks
 * [not Bftb] if you don't have Bftb and play in multiplayer, the Ottoman Sultan will be represented by Messali Hajj, Venizelos will have a portrait
