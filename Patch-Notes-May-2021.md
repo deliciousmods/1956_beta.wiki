@@ -32,6 +32,8 @@
 
 * Added historical oil production in Bahrain (Qatar) and on Ceram island (Moluccas) + decision to increase oil production on Sumatra.
 
+* Added tooltips to most of the Czechoslovakia focuses so now you see what you will get after their completion.
+
 
 **FIX**
 * [DoD] Boosted some Romanian military focuses and added one
@@ -44,11 +46,15 @@
 * Fixed the spelling of "Gyumri"
 * Vichy France will not be created if Occitania exists.
 * Improved some city fall events
+* Improved Russian counter-coup and Colombian events.
 * The Blum-Violette Agreement now requires to control Algeria
 * The full name of the Islands of St-Pierre & Miquelon will now be displayed fully
 * Communist France will be able to deploy more volunteers
 * Fixed some bugs in Argentina, like the military missions being always refused
 * Arab countries will start with desert infantry researched
+* Updated "Secure Interests in Africa" event for South Africa to give only that British colonies which are fully controlled by Britain.
+* Fixed an event for Warlords which forced player to join the United Front against Japan.
+* "Reaffirm Albanian Protectorate" for Italy will now fire properly.
 
 **GFX**
 * Added pictures to Austrian events without pictures
