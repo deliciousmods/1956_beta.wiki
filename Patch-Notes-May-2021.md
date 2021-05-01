@@ -53,7 +53,7 @@
 **GFX**
 * Added pictures to Austrian events without pictures
 
-* Planes for Honduras, Chile, Colombia, Mexico, Slovakia, Finland. Heavy bombers for Scandinavian countries.
+* Planes for Honduras, Chile, Colombia, Mexico, Slovakia, Finland. Heavy bombers for Scandinavian countries and Lithuania.
 
 * Honduras will use Polish tanks (why not?)
 * Romanian heavy tank 1 will now use the French B1 model as it's fitting a 1936 tank.
