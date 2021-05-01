@@ -46,6 +46,8 @@
 * The Blum-Violette Agreement now requires to control Algeria
 * The full name of the Islands of St-Pierre & Miquelon will now be displayed fully
 * Communist France will be able to deploy more volunteers
+* Fixed some bugs in Argentina, like the military missions being always refused
+* Maghreb and Arab countries will start with desert infantry researched
 
 **GFX**
 * Added pictures to Austrian events without pictures
