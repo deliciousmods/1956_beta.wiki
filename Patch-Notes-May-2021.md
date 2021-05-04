@@ -6,6 +6,8 @@
 
 * [DoD] Communist Yugoslavia can send volunteers to support the communist uprisings in the Balkan countries and then form the Balkan Federation. 
 
+* [DoD] Boosted some Romanian military focuses and added a new one
+
 * [LaR] National Resistance reaching an average of 45% will grant an extra operative to the occupied country if its government exists.
 
 * Some Italian diplomatic focuses have been reduced to 35 days
@@ -32,11 +34,13 @@
 
 * Added historical oil production in Bahrain (Qatar) and on Ceram island (Moluccas) + decision to increase oil production on Sumatra.
 
-* Added tooltips to most of the Czechoslovakia focuses so now you see what you will get after their completion.
+* Added tooltips to most of the Czechoslovakian focuses so now you see what you will get after their completion.
+
+* Made some minor improvements to the Philippine tree
 
 
 **FIX**
-* [DoD] Boosted some Romanian military focuses and added one
+
 * [MtG]American fascist expansionist focuses will not be possible if you are a puppet
 * Improved Austrian events regarding annexing Transylvania
 * The focus to spread communism in South America for Brazil won't affect countries at war with Brazil
@@ -55,11 +59,14 @@
 * Updated "Secure Interests in Africa" event for South Africa to give only that British colonies which are fully controlled by Britain.
 * Fixed an event for Warlords which forced player to join the United Front against Japan.
 * "Reaffirm Albanian Protectorate" for Italy will now fire properly.
+* Fixed the fall of Bogota and the fall of Dublin having mistakes that would make a dynamic name invisible
+
 
 **GFX**
 * Added pictures to Austrian events without pictures
 * Added a portrait for Tunisia 
-* Planes for Honduras, Chile, Colombia, Mexico, Slovakia, Finland. Heavy bombers for Scandinavian countries and Lithuania.
+* Planes for Honduras, Chile, Colombia, Mexico, Slovakia, Finland, Lithuania, Poland-Lithuania. Heavy bombers for Scandinavian countries.
+* Geared up the commonwealth with extra generic commanders
 
 * Honduras will use Polish tanks (why not?)
 * Romanian heavy tank 1 will now use the French B1 model as it's fitting a 1936 tank.
