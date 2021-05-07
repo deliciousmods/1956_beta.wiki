@@ -68,7 +68,7 @@
 **GFX**
 * Added pictures to Austrian events without pictures
 * Added a portrait for Tunisia 
-* Planes for Honduras, Chile, Colombia, Mexico, Slovakia, Finland, Lithuania, Poland-Lithuania. Fighter for Mongolia, Jet for communist China, Heavy bombers for Scandinavian countries.
+* Planes for Honduras, Chile, Colombia, Mexico, Slovakia, Finland, Lithuania, Poland-Lithuania. Fighter and medium bomber for Mongolia, Jet for communist China, Heavy bombers for Scandinavian countries.
 * Geared up the commonwealth with extra generic commanders
 
 * Honduras will use Polish tanks (why not?)
