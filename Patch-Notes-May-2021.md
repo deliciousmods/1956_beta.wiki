@@ -40,6 +40,7 @@
 
 * Made some minor improvements to the Philippine tree
 
+* Historical Nigerian leaders
 
 **FIX**
 
