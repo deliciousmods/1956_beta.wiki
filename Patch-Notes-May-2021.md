@@ -14,6 +14,8 @@
 
 * [MtG] One extra naval focus for Colombia
 
+* [WTT] Focus for communist Japan to restart the Chinese civil war if its allied with the Chinese communists
+
 * Added extra focuses for Kodoha Japan in order to ally Poland or a potential Baltic league such as the Romanian Cordon Sanitaire if it's at war with the USSR.
 
 * Added events serving as alerts in case of a naval or air invasion on your territory, because somebody has to tell you that you suddenly lost control of 3 of your most important cities.
@@ -57,15 +59,15 @@
 * Fixed some bugs in Argentina, like the military missions being always refused
 * Arab countries will start with desert infantry researched
 * Updated "Secure Interests in Africa" event for South Africa to give only that British colonies which are fully controlled by Britain.
-* Fixed an event for Warlords which forced player to join the United Front against Japan.
+* Fixed an event for Warlords which forced them to join the United Front against Japan.
 * "Reaffirm Albanian Protectorate" for Italy will now fire properly.
 * Fixed the fall of Bogota and the fall of Dublin having mistakes that would make a dynamic name invisible
-
+* The Canadian focus to form an alliance with America will now free Canada instead of Australia
 
 **GFX**
 * Added pictures to Austrian events without pictures
 * Added a portrait for Tunisia 
-* Planes for Honduras, Chile, Colombia, Mexico, Slovakia, Finland, Lithuania, Poland-Lithuania. Heavy bombers for Scandinavian countries.
+* Planes for Honduras, Chile, Colombia, Mexico, Slovakia, Finland, Lithuania, Poland-Lithuania. Fighter for Mongolia, Jet for communist China, Heavy bombers for Scandinavian countries.
 * Geared up the commonwealth with extra generic commanders
 
 * Honduras will use Polish tanks (why not?)
