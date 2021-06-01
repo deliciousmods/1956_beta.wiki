@@ -27,7 +27,7 @@
 * Readjusted positions of Belgian political branches for better visibility. Also adjusted air and equipped navy focuses with few extra dockyards
 * Developing the colonies for France now requires to own said territories or have them as puppets
 * Austrian territorial demands now have higher chances to succeed
-* Finland will now ceede all states claimed by the Soviets instead of just Karelia
+* Finland will now cede all states claimed by the Soviets instead of just Karelia
 
 
 **GFX**
