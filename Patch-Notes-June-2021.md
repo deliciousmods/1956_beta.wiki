@@ -8,22 +8,25 @@
 * Added 2 focuses for Slovakia
 * [MtG] 2 new names for generic intelligence agencies
 * One extra starting research slot for Liberia. Enjoy your new African scientist heaven
-* Mengkukuo can now choose an alternative to remain under Chinese protection
+* Mengkukuo can now choose as an alternative to remain under Chinese protection
+* Added 5 focuses for fascist Sweden for extra interactions with your allies
+* Game rule options for China
+* Two extra focuses for Soviet Iron Curtin path. Also readjusted it a bit
 
 **Balance & Adjustments**
 * Better (more historical selection) of advisors for the Netherlands
 * Lord Debug now becomes a political dancer as he leads every ideology of that strange unknown named "somewhere abroad" 
+* Added missing cores to formable nations. Also adjusted descriptions so that the list is fully visible for 1366x768-desktop resolutions
 **AI**
 * Romania should be more willing to build infrastructure in oil-rich regions
 * reduced the cost of two Argentine focuses
 * Iran receiving weapons from the USSR will make Iran like the USSR
-* Adjusted requirements  for a few focuses involving Gran Colombia
+* Adjusted requirements and effects for a few focuses involving Gran Colombia
 * Democratic Soviets will now remove claims on Baltics, Poland an Finland if MR is signed and said countries are invited into Soviet new faction
-* Added missing cores to formable nations. Also adjusted descriptions so that the list is fully visible for 1366x768-desktop resolutions
-* Danzig is not extremely reliant on its miitia
-* Readjusted positions of Belgian political branches for better visibility. Also adjusted air and navy focuses with few extra dockyards
+* Danzig is now extremely reliant on its miitia
+* Readjusted positions of Belgian political branches for better visibility. Also adjusted air and equipped navy focuses with few extra dockyards
 * Developing the colonies for France now requires to own said territories or have them as puppets
-* Austrian demands now have higher chances to succeed
+* Austrian territorial demands now have higher chances to succeed
 * Finland will now ceede all states claimed by the Soviets instead of just Karelia
 
 
@@ -44,19 +47,27 @@
 * Fixed some Czech focuses which had effects displayed but no actual effects.
 * [WTT] Filling the states missing to form the Roman Empire and gain its cores
 * Fixed an Albanian general with inconsistent stats
-* Fix Austria being granted a wargoal against itself
-* Many focuses involving Italian-Ethiopian war will be bypassed if countries sign premature peace
+* Fix Austria being granted a wargoal against itself and territories ceded by Yugoslavia via event
+* Improved effects and tooltips for Austrian industrial focuses 
+* Many focuses involving Italian-Ethiopian war will be bypassed for Ethiopia if countries sign premature peace
 * "German Guns" event for Ethiopia will fire correctly giving you options to choose. Hopefully
 * "German Pressure towards BeNeLux" event will now fire accordingly
 * Congolese "Plea for Autonomy" will no longer feature Canadian patriation
 * "Invite Foreign Investors" will no longer feature Hungary for various countries
 * Iraq will no longer join the Allies in 1939 on historical settings
 * Romania shall now properly turn fascist like they historically did
-* Marco Polo event chain now highlights correct transferred states and involves Mengkukuo if it is not a Japanese puppet
+* Marco Polo event chain now highlights correct transferred states and involves Mengkukuo too if it is not a Japanese puppet
+* "Escalate War with China" is no longer bypassed automatically - no more operation Ichi Go in 1939
 * Ernst Thälmann is no longer opposed to communism
+* British decolonisation focuses regarding India wil now be properly cancelled if Britain becomes puppet
+* Fixed conditions and requirments for several Soviet anti-fascist political focuses
+* Fixed "Demand Slovenia" and "Fate of Yugoslavia" event chain to prevent bordergore if Yugoslavia starts releasing puppets
+* Netherlands tree slightly adjusted for better visibility and buffed some industrial focuses
 
 **Localization**
-* Improved descriptions for Belgium ivolving BeNeLux and military scientific cooperation
+* Improved descriptions for Belgium involving BeNeLux and military scientific cooperation with major factions
 * Expanded event options are added more lore to Colombian events
-* More description flavor for Soviet Iron Curtain focuses
+* More description flavor for Soviet Iron Curtain events and focuses
 * Drastically expanded focus descriptions for Bhutan tree. As if someone would read those anyways...
+* Improved news report for Albanian occupation: not only Zog will now submit to Italy
+* Better descriptions featuring lore behind the London Conference
