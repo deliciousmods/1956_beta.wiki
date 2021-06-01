@@ -28,6 +28,7 @@
 * Developing the colonies for France now requires to own said territories or have them as puppets
 * Austrian territorial demands now have higher chances to succeed
 * Finland will now cede all states claimed by the Soviets instead of just Karelia
+* Netherlands tree slightly adjusted for better visibility and buffed some industrial focuses
 
 
 **GFX**
@@ -62,7 +63,6 @@
 * British decolonisation focuses regarding India wil now be properly cancelled if Britain becomes puppet
 * Fixed conditions and requirments for several Soviet anti-fascist political focuses
 * Fixed "Demand Slovenia" and "Fate of Yugoslavia" event chain to prevent bordergore if Yugoslavia starts releasing puppets
-* Netherlands tree slightly adjusted for better visibility and buffed some industrial focuses
 
 **Localization**
 * Improved descriptions for Belgium involving BeNeLux and military scientific cooperation with major factions
