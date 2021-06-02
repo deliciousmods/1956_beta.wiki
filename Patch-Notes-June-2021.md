@@ -12,6 +12,7 @@
 * Added 5 focuses for fascist Sweden for extra interactions with your allies
 * Game rule options for China
 * Two extra focuses for the Soviet Iron Curtain path. Also readjusted it a bit
+* New generic decision to use scraps to reduce the penalty for lacking resources
 
 **Balance & Adjustments**
 * Better (more historical selection) of advisors for the Netherlands
