@@ -1,6 +1,7 @@
 **Highlights**
 
 **Additions**
+* Political focuses for Lithuania
 * A focus about gold mining in Korea
 * Soviet focus branch about the death of Stalin to render that transition clear instead of random
 * New focus filters
