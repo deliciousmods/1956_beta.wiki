@@ -1,4 +1,5 @@
 **Highlights**
+* Now supports 1.10.6!
 * Several new focuses for multiple countries! Details down below
 * New AI Behavior options for China and one for Italy!
 * New generic decision to use scraps to reduce the penalty for lacking resources
