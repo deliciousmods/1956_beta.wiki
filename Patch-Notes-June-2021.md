@@ -20,6 +20,7 @@
 * New generic decision to use scraps to reduce the penalty for lacking resources
 * [DoD] Focus for Yugoslavia to choose between the Balkan Worker's Congress and another European power, making you form the faction if you really want to. Fixed the Balkan federation focus
 * [LaR] Two new names for generic intelligence agencies. Shoutouts to the brother of the Waffle!
+* East and West African Unions as formable countries
 
 **Balance & Adjustments**
 * Added missing cores to formable nations. Also adjusted descriptions so that the list is fully visible for 1366x768-desktop resolutions
@@ -36,8 +37,9 @@
 
 **AI**
 * Romania should be more willing to build infrastructure in oil-rich regions
-* Democratic Soviets will now remove claims on Baltics, Poland and Finland if MR is signed and said countries are invited into Soviet new faction
+* Democratic Soviets will now remove claims on Baltics, Poland, and Finland if MR is signed and said countries are invited into Soviet new faction
 * Readjusted positions of Belgian political branches for better visibility. Also adjusted air and equipped navy focuses with few extra dockyards
+* AI should protest less about other countries attachés, spending PP on more useful things
 
 **GFX**
 * Planes for the united baltic state, some planes for Estonia and Latvia
@@ -46,6 +48,7 @@
 * Planes for Iran
 * Portrait for Li Shouxin
 * [LaR] Effect to create an intelligence agency will now be yellow to be in line with the rest of the game
+* Better use of decision gfx
 
 **Fixes**
 * Fix to add the contribution of one of the team members to Battle for the Bosporus
@@ -82,3 +85,5 @@
 * Drastically expanded focus descriptions for Bhutan tree. As if someone would read those anyways...
 * Improved news report for Albanian occupation: not only Zog will now submit to Italy
 * Better descriptions featuring lore behind the London Conference
+* Improved news event for the creation of non-aligned factions
+* Two new "tips" for those reading while the game is loading
