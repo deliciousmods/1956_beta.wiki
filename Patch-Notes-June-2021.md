@@ -14,12 +14,8 @@
 * Five new focuses for fascist Sweden for extra interactions with your allies
 * Soviet focus branch about the death of Stalin to render that transition clear instead of random
 * Two extra focuses for the Soviet Iron Curtain path. Also readjusted it a bit
-* New focus tree filters
 * One extra starting research slot for Liberia. Enjoy your new African scientist heaven
 * Mengkukuo can now choose to remain under Chinese protection
-* New AI Behavior options for China and one for Italy!
-* New generic decision to use scraps to reduce the penalty for lacking resources
-* East and West African Unions as formable countries
 * [DoD] Focus for Yugoslavia to choose between the Balkan Worker's Congress and another European power, making you form the faction if you really want to. Fixed the Balkan federation focus
 * [LaR] Two new names for generic intelligence agencies. Shoutouts to the brother of the Waffle!
 
@@ -34,7 +30,6 @@
 * Austrian territorial demands now have higher chances to succeed
 * Finland will now cede all states claimed by the Soviets instead of just Karelia
 * Iran receiving weapons from the Soviets will make Iran like the Soviets more
-* Lord Debug now becomes a political dancer as he leads every ideology of that strange unknown named "somewhere abroad" 
 
 **AI**
 * Romania should be more willing to build infrastructure in oil-rich regions
