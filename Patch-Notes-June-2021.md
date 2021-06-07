@@ -31,11 +31,11 @@
 * Austrian territorial demands now have higher chances to succeed
 * Finland will now cede all states claimed by the Soviets instead of just Karelia
 * Iran receiving weapons from the Soviets will make Iran like the Soviets more
+* Readjusted positions of Belgian political branches for better visibility. Also adjusted air and equipped navy focuses with few extra dockyards
+* Democratic Soviets will now remove claims on Baltics, Poland, and Finland if MR is signed and said countries are invited into Soviet new faction
 
 **AI**
 * Romania should be more willing to build infrastructure in oil-rich regions
-* Democratic Soviets will now remove claims on Baltics, Poland, and Finland if MR is signed and said countries are invited into Soviet new faction
-* Readjusted positions of Belgian political branches for better visibility. Also adjusted air and equipped navy focuses with few extra dockyards
 * AI should protest less about other countries attachés, spending PP on more useful things
 
 **GFX**
