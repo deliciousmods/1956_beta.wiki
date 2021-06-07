@@ -1,5 +1,6 @@
 **Highlights**
 * Now supports 1.10.7!
+* New NATO focuses for the USA
 * Several new focuses for multiple countries! Details down below
 * New AI Behavior options for China and one for Italy!
 * New generic decision to use scraps to reduce the penalty for lacking resources
