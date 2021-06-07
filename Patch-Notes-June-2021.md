@@ -8,7 +8,7 @@
 
 **Additions**
 * New political focuses for Lithuania
-* New focus about gold mining in Korea
+* New focus on gold mining in Korea
 * Two new focuses for Slovakia
 * Five new focuses for fascist Sweden for extra interactions with your allies
 * Soviet focus branch about the death of Stalin to render that transition clear instead of random
@@ -47,8 +47,8 @@
 * Planes for Mongolia
 * Planes for Iran
 * Portrait for Li Shouxin
+* Better use of decision GFX
 * [LaR] Effect to create an intelligence agency will now be yellow to be in line with the rest of the game
-* Better use of decision gfx
 
 **Fixes**
 * Fix to add the contribution of one of the team members to Battle for the Bosporus
@@ -69,7 +69,7 @@
 * Congolese "Plea for Autonomy" will no longer feature Canadian patriation
 * "Invite Foreign Investors" will no longer feature Hungary for various countries
 * Iraq will no longer join the Allies in 1939 on historical settings
-* Romania shall now properly turn fascist, like they historically did
+* Romania shall now properly turn fascist-like they historically did
 * Marco Polo event chain now highlights correct transferred states and involves Mengkukuo too if it is not a Japanese puppet
 * "Escalate War with China" is no longer bypassed automatically - no more operation Ichi Go in 1939
 * Ernst Thälmann is no longer opposed to communism
@@ -86,4 +86,4 @@
 * Improved news report for Albanian occupation: not only Zog will now submit to Italy
 * Better descriptions featuring lore behind the London Conference
 * Improved news event for the creation of non-aligned factions
-* Two new "tips" for those reading while the game is loading
+* Three new "tips" for those reading while the game is loading
