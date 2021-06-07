@@ -3,6 +3,7 @@
 * Several new focuses for multiple countries! Details down below
 * New AI Behavior options for China and one for Italy!
 * New generic decision to use scraps to reduce the penalty for lacking resources
+* East and West African Unions as formable countries
 * New focus tree filters
 * Lord Debug now becomes a political dancer as he leads every ideology of that strange unknown named "somewhere abroad" 
 
@@ -18,9 +19,9 @@
 * Mengkukuo can now choose to remain under Chinese protection
 * New AI Behavior options for China and one for Italy!
 * New generic decision to use scraps to reduce the penalty for lacking resources
+* East and West African Unions as formable countries
 * [DoD] Focus for Yugoslavia to choose between the Balkan Worker's Congress and another European power, making you form the faction if you really want to. Fixed the Balkan federation focus
 * [LaR] Two new names for generic intelligence agencies. Shoutouts to the brother of the Waffle!
-* East and West African Unions as formable countries
 
 **Balance & Adjustments**
 * Added missing cores to formable nations. Also adjusted descriptions so that the list is fully visible for 1366x768-desktop resolutions
