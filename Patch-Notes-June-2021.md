@@ -6,7 +6,7 @@
 * New generic decision to use scraps to reduce the penalty for lacking resources
 * East and West African Unions as formable countries
 * New focus tree filters
-* Lord Debug now becomes a political dancer as he leads every ideology of that strange unknown named "somewhere abroad" 
+* Lord Debug now becomes a political dancer as he leads every ideology of that strange unknown named "somewhere abroad"
 
 **Additions**
 * New political focuses for Lithuania
@@ -33,6 +33,7 @@
 * Iran receiving weapons from the Soviets will make Iran like the Soviets more
 * Readjusted positions of Belgian political branches for better visibility. Also adjusted air and equipped navy focuses with few extra dockyards
 * Democratic Soviets will now remove claims on Baltics, Poland, and Finland if MR is signed and said countries are invited into Soviet new faction
+* Slightly less war support for democratic France
 
 **AI**
 * Romania should be more willing to build infrastructure in oil-rich regions
