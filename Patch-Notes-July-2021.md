@@ -14,10 +14,15 @@
 **GFX**
 
 **Fixes**
+* Fix the light bug introduced by the last patch
+* [not MtG] moved USA continuous focus box that was blocking the new Nato focuses.
 * Venezuelan fascist leader now has the correct portrait
 * Fix bad conditions for some extraction decisions
 * Non-communist Russia should not suffer from the anti-Comintern pact.
 * Mengjiang will not do a collaboration government in Mongolia as that would create Mongolian Mongolia and they should core the region instead.
 * Algerian focus to join the Axis will bypass if you are in a faction with Germany, crazy right?
 * Fix a weird theorist of the Guanxi Clique
+* Updated the effect in Chile that has a small chance to cause a problem.
+
 **Localisation**
+* Fixed typos and other bad event option texts
