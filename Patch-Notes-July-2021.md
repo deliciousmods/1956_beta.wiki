@@ -9,10 +9,11 @@
 
 **Balance & Adjustments**
 * "American Caesar" Douglas Mac Arthur son of a Union civil war veteran will not be able to honor the confederacy and move the government to Richmond for no reason whatsoever
+
 **AI**
 
 **GFX**
-Planes for South Africa
+* Planes for South Africa
 
 **Fixes**
 * Fix the light bug introduced by the last patch
