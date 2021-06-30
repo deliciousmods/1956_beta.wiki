@@ -1,6 +1,7 @@
 **Highlights**
 
 **Additions**
+* New countries: Swaziland and Lesotho.
 * New generals and advisors for Venezuela
 * [LaR] Yet more Soviet historical spies
 * Alliance focus filter (probably not yet fully implemented on release)
