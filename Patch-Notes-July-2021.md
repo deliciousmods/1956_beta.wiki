@@ -12,6 +12,7 @@
 **AI**
 
 **GFX**
+Planes for South Africa
 
 **Fixes**
 * Fix the light bug introduced by the last patch
