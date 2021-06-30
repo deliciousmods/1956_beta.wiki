@@ -7,6 +7,7 @@
 * Alliance focus filter (probably not yet fully implemented on release)
 * More post-unification mini trees
 * Three German Admirals
+* Turkmenistan now has historical oil and can achieve the American dream: more oil.
 
 **Balance & Adjustments**
 * "American Caesar" Douglas Mac Arthur son of a Union civil war veteran will not be able to honor the confederacy and move the government to Richmond for no reason whatsoever
