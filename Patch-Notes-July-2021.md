@@ -10,7 +10,7 @@
 * Turkmenistan now has historical oil and can achieve the American dream: more oil.
 * Advisors and commanders for Israel
 * Revamped the PRC focus tree, making it easier to understand and follow the desired path.
-* Decommunisation will noew affect even more Russian cities and regions.
+* Decommunisation will now affect even more Russian cities and regions.
 
 **Balance & Adjustments**
 * "American Caesar" Douglas Mac Arthur son of a Union civil war veteran will not be able to honor the confederacy and move the government to Richmond for no reason whatsoever
