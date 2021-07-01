@@ -9,11 +9,19 @@
 * Three German Admirals
 * Turkmenistan now has historical oil and can achieve the American dream: more oil.
 * Advisors and commanders for Israel
+* Revamped the PRC focus tree, making it easier to understand and follow the desired path.
+* Decommunisation will noew affect even more Russian cities and regions.
 
 **Balance & Adjustments**
 * "American Caesar" Douglas Mac Arthur son of a Union civil war veteran will not be able to honor the confederacy and move the government to Richmond for no reason whatsoever
+* Generic industrial focuses are tweaked to give factories in core states.
+* [DoD] Hungary now receives dynamic wargoals if going for Austria-Hungary.
+* Added new decision to "Settle the Question of the Capital" for PRC.
+* Nerfed and buffed several national spirits and ideas of PRC.
+* USSR will now gain cores on Eastern Poland should Poland complete "Accept Border Realignment".
 
 **AI**
+* United Front shall now form more often.
 
 **GFX**
 * Planes for South Africa
@@ -21,6 +29,7 @@
 **Fixes**
 * Fix the light bug introduced by the last patch
 * [not MtG] moved USA continuous focus box that was blocking the new Nato focuses.
+* USA Nato focuses no longer require LaR focus thus being available for everybody. Freedom for everyone!
 * Venezuelan fascist leader now has the correct portrait
 * Fix bad conditions for some extraction decisions
 * Non-communist Russia should not suffer from the anti-Comintern pact.
@@ -28,6 +37,12 @@
 * Algerian focus to join the Axis will bypass if you are in a faction with Germany, crazy right?
 * Fix a weird theorist of the Guanxi Clique
 * Updated the effect in Chile that has a small chance to cause a problem.
+* Fixed few Chinese designers being unavailable for warlords and vice versa.
+* Iceland shall no longer be "Disloyal Subject" if it is already independent.
+* "Victors of the Great War" for France will no longer be removed via the civil war.
+* Added missing core for Polish-Lithuanian Commonwealth.
+* Fixed formable Greater Syria not getting its cores.
 
 **Localisation**
 * Fixed typos and other bad event option texts
+* Expanded the lore of some vanilla events.
