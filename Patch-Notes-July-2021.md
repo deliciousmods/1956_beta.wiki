@@ -25,6 +25,7 @@
 
 **GFX**
 * Planes for South Africa
+* Adding pics for some Canadian events
 
 **Fixes**
 * Fix the light bug introduced by the last patch
