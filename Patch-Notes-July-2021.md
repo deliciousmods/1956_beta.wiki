@@ -11,6 +11,7 @@
 * Advisors and commanders for Israel
 * Revamped the PRC focus tree, making it easier to understand and follow the desired path.
 * Decommunisation will now affect even more Russian cities and regions.
+* Historical communist for Madagascar (maybe it was 14 in 1936)
 
 **Balance & Adjustments**
 * "American Caesar" Douglas Mac Arthur son of a Union civil war veteran will not be able to honor the confederacy and move the government to Richmond for no reason whatsoever
@@ -29,6 +30,7 @@
 
 **Fixes**
 * Fix the light bug introduced by the last patch
+* Fix a bug where Luxembourg would try to join a non-existant faction.
 * [not MtG] moved USA continuous focus box that was blocking the new Nato focuses.
 * USA Nato focuses no longer require LaR focus thus being available for everybody. Freedom for everyone!
 * Venezuelan fascist leader now has the correct portrait
