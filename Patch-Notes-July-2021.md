@@ -13,9 +13,10 @@
 * Decommunisation will now affect even more Russian cities and regions.
 * Historical communist for Madagascar (maybe it was 14 in 1936)
 * Added fuel silos in Palestine and Lebanon to represent the two ends of the Kirkuk - Haifa and the Kirkuk - Tripoli pipelines that should make resistance a bit more dangerous in the middle east and justify why keeping the area is important.
+* More late-game American election events.
 
 **Balance & Adjustments**
-* "American Caesar" Douglas Mac Arthur son of a Union civil war veteran will not be able to honor the confederacy and move the government to Richmond for no reason whatsoever
+* "American Caesar" Douglas Mac Arthur, son of a Union civil war veteran, will not be able to honor the confederacy and move the government to Richmond for no reason whatsoever
 * Generic industrial focuses are tweaked to give factories in core states.
 * [DoD] Hungary now receives dynamic war goals if going for Austria-Hungary.
 * Added a new decision to "Settle the Question of the Capital" for PRC.
