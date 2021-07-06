@@ -13,6 +13,7 @@
 * Decommunisation will now affect even more Russian cities and regions.
 * Historical communist for Madagascar (maybe it was 14 in 1936)
 * Added fuel silos in Palestine and Lebanon to represent the two ends of the Kirkuk - Haifa and the Kirkuk - Tripoli pipelines that should make resistance a bit more dangerous in the middle east and justify why keeping the area is important.
+* Other historical fuel silos in Japan, USA, Germany (some unlocked through focuses)
 * More late-game American election events.
 
 **Balance & Adjustments**
