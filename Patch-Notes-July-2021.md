@@ -13,6 +13,7 @@
 * Decommunisation will now affect even more Russian cities and regions.
 * Historical communist for Madagascar (maybe it was 14 in 1936)
 * Added fuel silos in Palestine and Lebanon to represent the two ends of the Kirkuk - Haifa and the Kirkuk - Tripoli pipelines that should make resistance a bit more dangerous in the middle east and justify why keeping the area is important.
+* Added free building slots in Palestine in order to allow the presence of the fuel silo.
 * Other historical fuel silos in Japan, USA, Germany (some unlocked through focuses)
 * More late-game American election events.
 
@@ -48,6 +49,7 @@
 * "Victors of the Great War" for France will no longer be removed via the civil war.
 * Added missing core for Polish-Lithuanian Commonwealth.
 * Fixed formable Greater Syria not getting its cores.
+* Fixed a bug caused by a confusion between a tech name and the unit it unlocks
 
 **Localisation**
 * Fixed typos and other bad event option texts
