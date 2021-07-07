@@ -16,6 +16,8 @@
 * Added free building slots in Palestine in order to allow the presence of the fuel silo.
 * Other historical fuel silos in Japan, USA, Germany (some unlocked through focuses)
 * More late-game American election events.
+* Alliance focus filter
+
 
 **Balance & Adjustments**
 * "American Caesar" Douglas Mac Arthur, son of a Union civil war veteran, will not be able to honor the confederacy and move the government to Richmond for no reason whatsoever
@@ -24,6 +26,7 @@
 * Added a new decision to "Settle the Question of the Capital" for PRC.
 * Nerfed and buffed several national spirits and ideas of PRC.
 * USSR will now gain cores on Eastern Poland should Poland complete "Accept Border Realignment".
+* Removed the naval/paradrop invasion alert due to the difficulty to trigger an event for the previous controller of a state
 
 **AI**
 * United Front shall now form more often.
