@@ -4,7 +4,7 @@
 * New countries: Swaziland and Lesotho.
 * New generals and advisors for Venezuela
 * [LaR] Yet more Soviet and Italian historical spies
-* Alliance focus filter (probably not yet fully implemented on release)
+* Alliance focus filter
 * More post-unification mini trees
 * Three German admirals
 * Turkmenistan now has historical oil and can achieve the American dream: more oil.
