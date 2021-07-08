@@ -57,3 +57,4 @@
 **Localisation**
 * Fixed typos and other bad event option texts
 * Expanded the lore of some vanilla events.
+* Fix some Turkish events lacking text.
