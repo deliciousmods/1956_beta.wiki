@@ -7,7 +7,7 @@
 * Added 1 oil and a decision to drill oil in Cuba.
 * Added decisions to get Aluminium all over the world, mainly in the late game and in the Caribbean.
 * Moved Aluminium from Venetia to Istria and a bit from Montenegro to Dalmatia
-* Added more unification trees for Arabia, the Caribbeans and La Plata.
+* Added more unification trees for Arabia, the Caribbeans, and La Plata.
 
 **Balance & Adjustments**
 * Changed mining focus for Tibet (needs to add the chromium filter)
@@ -18,6 +18,7 @@
 **Fixes**
 * Unlocked the base game event 'The Fall of Singapore' if Japan or one of its allies take Singapore from Britain or British Malaya
 * Removed South Carolina from the Colombian FT.
+* [DoD] Fixing communist uprising decisions for communist Yugoslavia
 
 **AI**
 * [MTG] told the AI to use some advanced naval traits.
