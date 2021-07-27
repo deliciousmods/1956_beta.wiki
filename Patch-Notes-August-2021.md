@@ -6,7 +6,8 @@
 * Added the traits Vigorous and Fortunate (added that trait to Zhukov considering the number of times he escaped serious wounds if not worse)
 * Added 1 oil and a decision to drill oil in Cuba.
 * Added decisions to get Aluminium all over the world, mainly in the late game and in the Caribbean.
-* Moved Aluminium from Venetia to Istria and a bit from Montenegro to Dalmatia
+* Moved aluminium in Italy (and a little bit in Yugoslavia) to fit the actual geological situation
+* Replaced aluminium with Aluminium Plants in Norway, Japan and partially Italy and Switzerland.
 * Added more unification trees for Arabia, the Caribbeans, and La Plata.
 
 **Balance & Adjustments**
@@ -15,6 +16,7 @@
 * [WTT] Boosted the trait "winter expert"
 * Unlocked the Caribbean unification decision for more countries. You can now try to spread Rastafarianism as Greater Jamaica I guess...
 * Norway (and other countries) will produce its aluminium through factories and not through mining as they imported Bauxite the output was the finished product.
+* Reduced the range of flying boats as they filled the North Atlantic gap too easily
 
 **Fixes**
 * Unlocked the base game event 'The Fall of Singapore' if Japan or one of its allies take Singapore from Britain or British Malaya
