@@ -10,6 +10,7 @@
 * Replaced aluminium with Aluminium Plants in Norway, Japan and partially Italy and Switzerland.
 * Added more unification trees for Arabia, the Caribbeans, and La Plata.
 * [DoD]Added a Hungarian focus about their 1941-44 historical mining plan in North Transylvania
+* Added fascist branch for Cuba
 
 **Balance & Adjustments**
 * Changed mining focus for Tibet (needs to add the chromium filter)
