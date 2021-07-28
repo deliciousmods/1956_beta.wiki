@@ -20,6 +20,7 @@
 * [WTT] Boosted the trait "winter expert"
 * Unlocked the Caribbean unification decision for more countries. You can now try to spread Rastafarianism as Greater Jamaica I guess...
 * Norway (and other countries) will produce its aluminium through factories and not through mining as they imported Bauxite the output was the finished product.
+* Reduced the amount of time for the commonwealth development focuses.
 * Reduced the range of flying boats as they filled the North Atlantic gap too easily
 * Improvements for Lithuania (some branches are still locked though)
 
