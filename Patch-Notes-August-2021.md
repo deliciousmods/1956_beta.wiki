@@ -1,5 +1,7 @@
 **Highlights**
 
+* Focus tree for Venezuela
+
 **Additions**
 * Added leaders for Kosovo
 * [LaR] added Ivan Agayants as a Soviet operative
