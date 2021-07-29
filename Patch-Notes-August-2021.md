@@ -1,6 +1,7 @@
 **Highlights**
 
 * Focus tree for Venezuela
+* Added fascist branch for Cuba
 
 **Additions**
 * Added leaders for Kosovo
@@ -12,7 +13,7 @@
 * Replaced aluminium with Aluminium Plants in Norway, Japan and partially Italy and Switzerland.
 * Added more unification trees for Arabia, the Caribbeans, and La Plata.
 * [DoD]Added a Hungarian focus about their 1941-44 historical mining plan in North Transylvania
-* Added fascist branch for Cuba
+* Added a decision for Danzig to join Germany, solving some weird peace conferences.
 
 **Balance & Adjustments**
 * Changed mining focus for Tibet (needs to add the chromium filter)
