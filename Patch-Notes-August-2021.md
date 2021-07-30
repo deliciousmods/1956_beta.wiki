@@ -41,7 +41,7 @@
 **GFX**
 * Kurdish planes.
 * Portrait of Abdallah I of Jordan.
-* Improve Portraits of multiple Chinese commanders.
+* Improve portraits of multiple Chinese commanders.
 * New portraits of two existing Italian commanders.
 
 **Localisation**
