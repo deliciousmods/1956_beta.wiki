@@ -28,6 +28,7 @@
 * [BftB] Adolfos died in the Aegean sea. The true Basileus is not a Komnenoi but a direct descendent of Manuel Palaiologos, taking the regnal name of Tiberios IV.
 
 **Fixes**
+* Ships docked in Northern Panama will no longer vanish into the void, dragging the game with it. 
 * Unlocked the base game event 'The Fall of Singapore' if Japan or one of its allies take Singapore from Britain or British Malaya
 * Removed South Carolina from the Colombian FT.
 * [DoD] Fixing communist uprising decisions for communist Yugoslavia
