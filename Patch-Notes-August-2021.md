@@ -25,7 +25,7 @@
 * Reduced the range of flying boats as they filled the North Atlantic gap too easily
 * Improvements for Lithuania (some branches are still locked though)
 * Eisenhower won't be able to lead the army and be president
-* [BftB] Adolfos died in the Aegean sea. The true Basileus is not a Komnenoi but a direct descendent of Manuel Palaiologos, taking the regnal name of Tiberios IV.
+* [BftB] Adolfos died in the Aegean sea. The true Basileus is not a Komnenoi but a direct descendent of the Palaiologoi, taking the regnal name of Tiberios IV.
 
 **Fixes**
 * Ships docked in Northern Panama will no longer vanish into the void, dragging the game with it. 
