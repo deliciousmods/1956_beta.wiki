@@ -14,6 +14,8 @@
 * Added more unification trees for Arabia, the Caribbeans, and La Plata.
 * [DoD]Added a Hungarian focus about their 1941-44 historical mining plan in North Transylvania
 * Added a decision for Danzig to join Germany, solving some weird peace conferences.
+* Added two focuses for fascist Sweden
+* Added an Haitian general 
 
 **Balance & Adjustments**
 * Changed mining focus for Tibet (needs to add the chromium filter)
@@ -24,7 +26,7 @@
 * Reduced the amount of time for the commonwealth development focuses.
 * Reduced the range of flying boats as they filled the North Atlantic gap too easily
 * Improvements for Lithuania (some branches are still locked though)
-* Eisenhower won't be able to lead the army and be president
+* Eisenhower and Mac Arthur won't be able to lead the army and be president
 * [BftB] Adolfos died in the Aegean sea. The true Basileus is not a Komnenoi but a direct descendent of the Palaiologoi, taking the regnal name of Tiberios IV.
 
 **Fixes**
@@ -32,6 +34,7 @@
 * Unlocked the base game event 'The Fall of Singapore' if Japan or one of its allies take Singapore from Britain or British Malaya
 * Removed South Carolina from the Colombian FT.
 * [DoD] Fixing communist uprising decisions for communist Yugoslavia
+* Fix a problem where Cuba could join non aligned Britain through a focus
 
 **AI**
 * [MTG] told the AI to use some advanced naval traits.
