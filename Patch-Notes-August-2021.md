@@ -25,6 +25,7 @@
 * Reduced the range of flying boats as they filled the North Atlantic gap too easily
 * Improvements for Lithuania (some branches are still locked though)
 * Eisenhower won't be able to lead the army and be president
+* [BftB] Adolfos died in the Aegean sea. The true Basileus is not a Komnenoi but a direct descendent of Manuel Palaiologos, taking the regnal name of Tiberios IV.
 
 **Fixes**
 * Unlocked the base game event 'The Fall of Singapore' if Japan or one of its allies take Singapore from Britain or British Malaya
