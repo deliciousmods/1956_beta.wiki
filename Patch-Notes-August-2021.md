@@ -37,7 +37,7 @@
 * Fixed missing Turkish armor icons.
 * [DoD] Fixing communist uprising decisions for communist Yugoslavia
 * Fix base game bug blocking war propaganda decisions when a war was ended too quickly
-* [WTT] Disabled the spammy and broken communist threat defeated event
+* [WTT] Disabled the spammy and broken 'Communist Threat Defeated' event
 
 **AI**
 * [MTG] told the AI to use some advanced naval traits.
