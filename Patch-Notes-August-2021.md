@@ -29,6 +29,7 @@
 * [WTT] Boosted the trait "winter expert".
 * [WTT] All Imperial Autonomy level will give less factories to overlord.
 * [BftB] Adolfos died in the Aegean sea. The true Basileus is not a Komnenoi but a direct descendent of Manuel Palaiologos, taking the regnal name of Tiberios IV.
+* [BftB] Restructured Turkey's Ottoman branch further.
 
 **Fixes**
 * Unlocked the base game event 'The Fall of Singapore' if Japan or one of its allies take Singapore from Britain or British Malaya
@@ -36,6 +37,7 @@
 * Fixed missing Turkish armor icons.
 * [DoD] Fixing communist uprising decisions for communist Yugoslavia
 * Fix base game bug blocking war propaganda decisions when a war was ended too quickly
+* [WTT] Disabled the spammy and broken communist threat defeated event
 
 **AI**
 * [MTG] told the AI to use some advanced naval traits.
