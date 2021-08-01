@@ -14,6 +14,7 @@
 * Added a decision for Danzig to join Germany, solving some weird peace conferences.
 * [DoD] Added a Hungarian focus about their 1941-44 historical mining plan in North Transylvania
 * [LaR] added Ivan Agayants as a Soviet operative
+* Added Historical mountain range and states for Manchuria
 
 **Balance & Adjustments**
 * Changed mining focus for Tibet (needs to add the chromium filter)
@@ -34,12 +35,14 @@
 * Removed South Carolina from the Colombian FT.
 * Fixed missing Turkish armor icons.
 * [DoD] Fixing communist uprising decisions for communist Yugoslavia
+* Fix base game bug blocking war propaganda decisions when a war was ended too quickly
 
 **AI**
 * [MTG] told the AI to use some advanced naval traits.
 
 **GFX**
-* Kurdish planes.
+* Kurdish planes
+* East German planes
 * Portrait of Abdallah I of Jordan.
 * Improve portraits of multiple Chinese commanders.
 * New portraits of two existing Italian commanders.
