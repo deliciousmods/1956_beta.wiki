@@ -17,7 +17,7 @@
 * Added Historical mountain range and states for Manchuria
 
 **Balance & Adjustments**
-* Changed mining focus for Tibet (needs to add the chromium filter)
+* Changed mining focus for Tibet
 * Replaced Hanns Benda with Rolf Carls for Germany as one of those actually commanded ships.
 * Unlocked the Caribbean unification decision for more countries. You can now try to spread Rastafarianism as Greater Jamaica I guess...
 * Norway (and other countries) will produce its aluminium through factories and not through mining as they imported Bauxite the output was the finished product.
