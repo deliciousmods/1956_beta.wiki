@@ -40,6 +40,8 @@
 * [DoD] Fixing communist uprising decisions and a civil war decision for Bulgaria triggering an uprising in Turkey for communist Yugoslavia 
 * Fix base game bug blocking war propaganda decisions when a war was ended too quickly
 * [WTT] Disabled the spammy and broken 'Communist Threat Defeated' event for China
+* Fix a problem with the communist revolutionary for Czechoslovakia
+* Removed Korea's ability to get 7 research slots
 
 **AI**
 * [MTG] told the AI to use some advanced naval traits.
