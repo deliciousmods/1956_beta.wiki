@@ -4,7 +4,7 @@
 
 **Additions**
 * Added leaders for Kosovo
-* Added commanders for China and Gaungxi Clique
+* Added commanders for China and Guangxi Clique
 * Added the traits Vigorous and Fortunate (added that trait to Zhukov considering the number of times he escaped serious wounds if not worse)
 * Added 1 oil and a decision to drill oil in Cuba.
 * Added decisions to get Aluminium all over the world, mainly in the late game and in the Caribbean.
@@ -26,8 +26,8 @@
 * Improvements for Lithuania. (some branches are still locked though)
 * Eisenhower won't be able to lead the army and be president.
 * Improvements of China and warlords starting OOB.
-* [WTT] Boosted the trait "winter expert".
-* [WTT] All Imperial Autonomy level will give less factories to overlord.
+* [WTT] Boosted the trait "winter expert" in order to offer refreshment considering the theme of this update.
+* [WTT] All Imperial Autonomy levels will give fewer factories to the overlord.
 * [BftB] Adolfos died in the Aegean sea. The true Basileus is not a Komnenoi but a direct descendent of Manuel Palaiologos, taking the regnal name of Tiberios IV.
 * [BftB] Restructured Turkey's Ottoman branch further.
 * Made the monetary reforms to fix Hyperinflation as Nationalist China a bit easier to do
@@ -55,4 +55,4 @@
 
 **Localisation**
 * Added descriptions in the Korean Focus Tree.
-* All level of Japanese subject Manchuria will be name as "Empire of Manchuria".
+* All levels of Japanese subject Manchuria will be named as "Empire of Manchuria".
