@@ -30,12 +30,14 @@
 * [WTT] All Imperial Autonomy level will give less factories to overlord.
 * [BftB] Adolfos died in the Aegean sea. The true Basileus is not a Komnenoi but a direct descendent of Manuel Palaiologos, taking the regnal name of Tiberios IV.
 * [BftB] Restructured Turkey's Ottoman branch further.
+* Made the monetary reforms to fix Hyperinflation as Nationalist China a bit easier to do
 
 **Fixes**
 * Unlocked the base game event 'The Fall of Singapore' if Japan or one of its allies take Singapore from Britain or British Malaya
 * Removed South Carolina from the Colombian FT.
+* Fixed some bonuses of continuous focuses being stackable for Senate level unlimited power.
 * Fixed missing Turkish armor icons.
-* [DoD] Fixing communist uprising decisions for communist Yugoslavia
+* [DoD] Fixing communist uprising decisions and a civil war decision for Bulgaria triggering an uprising in Turkey for communist Yugoslavia 
 * Fix base game bug blocking war propaganda decisions when a war was ended too quickly
 * [WTT] Disabled the spammy and broken 'Communist Threat Defeated' event for China
 
