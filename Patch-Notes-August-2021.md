@@ -3,7 +3,9 @@
 * Added fascist branch for Cuba
 
 **Additions**
+* Added a game rule to remove starting factions
 * Added leaders for Kosovo
+* Added a historical communist leader for Angola 
 * Added commanders for China and Guangxi Clique
 * Added the traits Vigorous and Fortunate (added that trait to Zhukov considering the number of times he escaped serious wounds if not worse)
 * Added 1 oil and a decision to drill oil in Cuba, increasing the game carbon footprint and accelerating global warming.
