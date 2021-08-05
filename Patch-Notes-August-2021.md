@@ -34,6 +34,7 @@
 * [BftB] Restructured Turkey's Ottoman branch further.
 * Made the monetary reforms to fix Hyperinflation as Nationalist China a bit easier to do.
 * All chinese warlords except PRC recieve weak NRA army debuffs.
+* Milita required same manpower as infantry but lesser training time, equipments and supplies.
 
 **Fixes**
 * Unlocked the base game event 'The Fall of Singapore' if Japan or one of its allies take Singapore from Britain or British Malaya
