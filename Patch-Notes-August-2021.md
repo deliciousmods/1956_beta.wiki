@@ -53,7 +53,6 @@
 * East German planes
 * Portrait of Abdallah I of Jordan.
 * Improve portraits of multiple Chinese commanders.
-* New portraits of two existing Italian commanders.
 
 **Localisation**
 * Added descriptions in the Korean Focus Tree.
