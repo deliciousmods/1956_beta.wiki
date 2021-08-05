@@ -19,7 +19,7 @@
 * Added Historical mountain range and states for Manchuria
 
 **Balance & Adjustments**
-* Changed mining focus for Tibet
+* Changed mining focus for Tibet.
 * Replaced Hanns Benda with Rolf Carls for Germany as he actually commanded ships.
 * Unlocked the Caribbean unification decision for more countries. You can now try to spread Rastafarianism as Greater Jamaica I guess...
 * Norway (and other countries) will produce its aluminium through factories and not through mining as they imported Bauxite the output was the finished product.
@@ -27,12 +27,13 @@
 * Reduced the range of flying boats as they filled the North Atlantic gap too easily.
 * Improvements for Lithuania. (some branches are still locked though)
 * Eisenhower won't be able to lead the army and be president.
-* Improvements of China and warlords starting OOB.
+* Improvements of China and warlords starting OOB(aka starting unit/templates).
 * [WTT] Boosted the trait "winter expert" in order to offer refreshment considering the theme of this update.
 * [WTT] All Imperial Autonomy levels will give fewer factories to the overlord.
 * [BftB] Adolfos died in the Aegean sea. The true Basileus is not a Komnenoi but a direct descendent of the Palaiologoi, taking the regnal name of Tiberios IV.
 * [BftB] Restructured Turkey's Ottoman branch further.
-* Made the monetary reforms to fix Hyperinflation as Nationalist China a bit easier to do
+* Made the monetary reforms to fix Hyperinflation as Nationalist China a bit easier to do.
+* All chinese warlords except PRC recieve weak NRA army debuffs.
 
 **Fixes**
 * Unlocked the base game event 'The Fall of Singapore' if Japan or one of its allies take Singapore from Britain or British Malaya
@@ -53,6 +54,7 @@
 * East German planes
 * Portrait of Abdallah I of Jordan.
 * Improve portraits of multiple Chinese commanders.
+* Portrait of U Nu of Burma.
 
 **Localisation**
 * Added descriptions in the Korean Focus Tree.
