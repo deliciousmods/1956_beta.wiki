@@ -14,7 +14,7 @@
 * Replaced aluminium with Aluminium Plants in Norway, Japan and partially Italy and Switzerland.
 * [partially WTT] Added more unification trees for Arabia, the Caribbeans, and La Plata.
 * Added a decision for Danzig to join Germany, solving some weird peace conferences.
-* Germany now has a focus to invite Venezuela to their faction.
+* Added a focus for Germany to invite Venezuela to their faction.
 * [DoD] Added a Hungarian focus about their 1941-44 historical mining plan in North Transylvania
 * [LaR] added Ivan Agayants as a Soviet operative
 * Added Historical mountain range and states for Manchuria
