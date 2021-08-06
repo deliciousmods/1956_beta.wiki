@@ -14,6 +14,7 @@
 * Replaced aluminium with Aluminium Plants in Norway, Japan and partially Italy and Switzerland.
 * [partially WTT] Added more unification trees for Arabia, the Caribbeans, and La Plata.
 * Added a decision for Danzig to join Germany, solving some weird peace conferences.
+* Germany now has a focus to invite Venezuela to their faction.
 * [DoD] Added a Hungarian focus about their 1941-44 historical mining plan in North Transylvania
 * [LaR] added Ivan Agayants as a Soviet operative
 * Added Historical mountain range and states for Manchuria
@@ -24,6 +25,7 @@
 * Unlocked the Caribbean unification decision for more countries. You can now try to spread Rastafarianism as Greater Jamaica I guess...
 * Norway (and other countries) will produce its aluminium through factories and not through mining as they imported Bauxite the output was the finished product.
 * Reduced the amount of time for the commonwealth development focuses.
+* Reduced the effect of Brazil's Constructing Contracting national spirit.
 * Reduced the range of flying boats as they filled the North Atlantic gap too easily.
 * Improvements for Lithuania. (some branches are still locked though)
 * Eisenhower won't be able to lead the army and be president.
@@ -56,6 +58,7 @@
 * Portrait of Abdallah I of Jordan.
 * Improve portraits of multiple Chinese commanders.
 * Portrait of U Nu of Burma.
+* New focus icons for Honduras.
 
 **Localisation**
 * Added descriptions in the Korean Focus Tree.
