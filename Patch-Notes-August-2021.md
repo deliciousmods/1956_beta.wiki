@@ -37,6 +37,7 @@
 * Made the monetary reforms to fix Hyperinflation as Nationalist China a bit easier to do.
 * All chinese warlords except PRC recieve weak NRA army debuffs.
 * Milita required same manpower as infantry but lesser training time, equipments and supplies.
+* Tweaked events outcomes for getting The General Who Did Not Resist in PRC focus tree.
 
 **Fixes**
 * Unlocked the base game event 'The Fall of Singapore' if Japan or one of its allies take Singapore from Britain or British Malaya
@@ -61,5 +62,6 @@
 * New focus icons for Honduras.
 
 **Localisation**
+* New Venezuelan Focus Tree comes up with localisation.
 * Added descriptions in the Korean Focus Tree.
 * All levels of Japanese subject Manchuria will be named as "Empire of Manchuria".
