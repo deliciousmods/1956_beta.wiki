@@ -19,6 +19,7 @@
 * [LaR] added Ivan Agayants as a Soviet operative
 * Added Historical mountain range and states for Manchuria
 * Added a South African metallurgy focus for the countries able to form the Monomotapa
+* Added a focus for Ethiopia to ally Japan
 
 **Balance & Adjustments**
 * Changed mining focus for Tibet.
