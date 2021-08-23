@@ -4,11 +4,14 @@
 
 * Added a historical advisor for Haiti
 * Added bauxite in Krasnoyarsk in the late game
+* Expansion to the democratic Japan path
+* New Venezuelan Caribbean and Gran Colombia unification trees
 
 **Balance & Adjustments**
 
 * Created a category for the industry relocation decisions and reduce their cost to make those interesting.
 * French La Cagoule Coup has been nerfed
+* Venezuelan "National Recovery" industrial path has been buffed.
 
 
 **Fixes**
@@ -23,5 +26,6 @@
 **GFX**
 * Portrait of Chinese collaborator Liang Hongzhi
 * Added portraits for some Estonian advisors 
+* Added a portrait for a Venezuelan general
 
 **Localisation**
