@@ -9,6 +9,7 @@
 * Added three historical advisors for Venezuela.
 * Added a state to Venezuela.
 * Added historical leader names and political parties to Guyana.
+* [MtG] Added diplomatic alternative to expand as the fascist USA.
 
 **Balance & Adjustments**
 
@@ -35,4 +36,4 @@
 * Added portraits for some Venezuelan advisors.
 
 **Localisation**
-* Various fixes to Venezuelan localisation.
+* Various fixes to Venezuelan localization.
