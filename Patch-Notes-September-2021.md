@@ -29,7 +29,7 @@
 
 **AI**
 * Made Napoleonic France a bit less prone to declare a new war after the first one.
-
+* Made sure the AI has enough equipment ratio to get a somewhat decent army before picking a focus starting a war.
 
 **GFX**
 * Portrait of Chinese collaborator Liang Hongzhi.
