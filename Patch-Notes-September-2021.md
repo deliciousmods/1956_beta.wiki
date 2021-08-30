@@ -18,7 +18,7 @@
 * Venezuelan "National Recovery" industrial path has been buffed.
 * Democratic Japan now starts with more divisions at the start of the civil war.
 * Bombay (Mumbai) is now 20 victory points instead of 10.
-
+* Reactivated a small Brazilian production in Brazil.
 
 **Fixes**
 * Fix Austrian intervention in the Italian civil war if Italy starts a monarchic coup first.
