@@ -28,6 +28,8 @@
 * Fix the location of Dover, Rhodes Island, USA.
 
 **AI**
+* Made Napoleonic France a bit less prone to declare a new war after the first one.
+
 
 **GFX**
 * Portrait of Chinese collaborator Liang Hongzhi.
