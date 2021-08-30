@@ -36,6 +36,7 @@
 * Added portraits for some Estonian advisors. 
 * Added a portrait for a Venezuelan general.
 * Added portraits for some Venezuelan advisors.
+* Changed some Lithuanian portraits using other people's portraits instead of generics.
 
 **Localisation**
 * Various fixes to Venezuelan localization.
