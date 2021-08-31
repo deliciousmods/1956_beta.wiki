@@ -26,7 +26,7 @@
 * "Striking communist bandits" for RoC will now grant wargoal on PRC and all communist warlords.
 * Reshuffled and tweaked few focuses regarding war with Japan for the RoC. 
 * Many political monarchist Austrian focuses regarding Czechoslovakia have requirements improved.
-* "Stabilise Hungary" shall now include all cores and claims of Hungary, greatly expanding players territorial ambitions.
+* "Stabilise Hungary" shall now include all cores and claims of Hungary, thus greatly expanding players territorial ambitions.
 * France now affected by deflation instead of inflation, reinforcing the historical accuracy of the mod.
 
 **Fixes**
