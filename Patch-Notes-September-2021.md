@@ -25,6 +25,9 @@
 * Heavily nerfed suppression ability of RoC if Blueshirts come to power.
 * "Striking communist bandits" for RoC will now grant wargoal on PRC and all communist warlords.
 * Reshuffled and tweaked few focuses regarding war with Japan for the RoC. 
+* Many political monarchist Austrian focuses regarding Czechoslovakia have requirements improved.
+* "Stabilise Hungary" shall now include all cores and claims of Hungary, greatly expanding players territorial ambitions.
+* France now affected by deflation instead of inflation, reinforcing the historical accuracy of the mod.
 
 **Fixes**
 * Fix Austrian intervention in the Italian civil war if Italy starts a monarchic coup first.
@@ -39,6 +42,9 @@
 * Fixed Honduras claiming South Carolina. How many other countries can possibly claim those lands for themselves?
 * Tweaked few focuses requirements to mention only one German focus tree at the time.
 * Fixed "Soviet Cooperation" focus for PRC by removing the removal of cores which didn't exist in first place.
+* Fixed some wrongly applied national ideas of Argentina, Chile, France, Ireland, Lithuania, Luxembourg, New Zealand, Poland, PRC and Russia.
+* Fix for "Growing Movement" applied wrongly.
+* Added appropriate traits for one of the Vichy France generals.
 
 
 **AI**
@@ -57,3 +63,4 @@
 * Added name for the Qing Dynasty if Manchukou proclaims its independence under Puyi.
 * Ostmark is renamed to Neumark to match its historical role for Germany.
 * One shall now properly know that the Lithuanian monarchist branch is unavailable for now.
+* Few extra localizations to Ethiopian tree and corresponding events.
