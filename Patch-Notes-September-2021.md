@@ -19,6 +19,12 @@
 * Democratic Japan now starts with more divisions at the start of the civil war.
 * Bombay (Mumbai) is now 20 victory points instead of 10.
 * Reactivated a small Brazilian production in Brazil.
+* Communist China shall now get a max of 6 research slots.
+* Industrial focuses for Venezuela will be more resistant to give factories in occupied states.
+* Expanded core states which Republic of Venice shall get if Italy starts fragmentised.
+* Heavily nerfed suppression ability of RoC if Blueshirts come to power.
+* "Striking communist bandits" for RoC will now grant wargoal on PRC and all communist warlords.
+* Reshuffled and tweaked few focuses regarding war with Japan for the RoC. 
 
 **Fixes**
 * Fix Austrian intervention in the Italian civil war if Italy starts a monarchic coup first.
@@ -26,6 +32,14 @@
 * Fix an inconsequential bug in the Finnish focus tree, just because somebody reported it accurately.
 * Fix a typo in a loading quote.
 * Fix the location of Dover, Rhodes Island, USA.
+* Fixed Zhang Xueliang portrait not appearing if PRC goes fascist.
+* "Cultural Revolution" is only available if Great Chairman is leading PRC.
+* Trade relations between USA and Colombia will suffer more if the latter proclaims Gran Colombia.
+* Fascist Greece [r56 tree] can now demand Dodecanese from everyone, not just Italy.
+* Fixed Honduras claiming South Carolina. How many other countries can possibly claim those lands for themselves?
+* Tweaked few focuses requirements to mention only one German focus tree at the time.
+* Fixed "Soviet Cooperation" focus for PRC by removing the removal of cores which didn't exist in first place.
+
 
 **AI**
 * Made Napoleonic France a bit less prone to declare a new war after the first one.
@@ -40,3 +54,6 @@
 
 **Localisation**
 * Various fixes to Venezuelan localization.
+* Added name for the Qing Dynasty if Manchukou proclaims its independence under Puyi.
+* Ostmark is renamed to Neumark to match its historical role for Germany.
+* One shall now properly know that the Lithuanian monarchist branch is unavailable for now.
