@@ -33,6 +33,8 @@
 * Improved requirements and rewards for many focuses of Belgian Congo.
 * Rajani Palme Dutt and Emilio Frugoni will now also benefit from additional leaders traits.
 * Adjusted North American Alliance the Trans-Pacific treaty and the Anzus Treaty to potentially work together and form a large Pacific faction.
+* France can no longer rush 7 research slots from the game start
+* The MtG Dutch focus tree has the trade war and political focuses seperated, allowing for a lot more flexibility if Germany or Britain change ideology
 
 **Fixes**
 * Fix Austrian intervention in the Italian civil war if Italy starts a monarchic coup first.
@@ -52,6 +54,9 @@
 * Added appropriate traits for one of the Vichy France generals.
 * Fixed an icon for the French "Monarchist Support" national spirit.
 * Fixed PRC name reverting back to "Communist China".
+* French Indochina should now properly transfer if successfully demanded by nationalist China
+* Poland will not perceive Germany owning Danzig as a threat for their Soviet Alliance focus if Germany did Danzig for Guarantees
+* Fixed the extend button in the industry tab being in the wrong place
 
 
 **AI**
@@ -71,4 +76,5 @@
 * Ostmark is renamed Neumark to match its historical role for Germany.
 * One shall now properly know that the Lithuanian monarchist branch is unavailable for now.
 * Few extra localizations to Ethiopian tree and corresponding events.
+* Some improved/fixed localization for French and Communist China's events and focuses
 + Flemish and Walloon generals now have proper descriptions of their true alliances.
