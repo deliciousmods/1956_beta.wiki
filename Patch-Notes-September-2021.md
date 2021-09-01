@@ -12,6 +12,7 @@
 * [MtG] Added diplomatic alternative to expand as the fascist USA.
 * New "Defense of the Motherland" branch for the USSR.
 * 6 additional loading tips for those who enjoy Civilized HOI4.
+* [DoD] Focus for Romania to get Polish Cyclometers
 
 **Balance & Adjustments**
 
@@ -25,10 +26,10 @@
 * Reactivated a small Brazilian production in Brazil.
 * Communist China shall now get a max of 6 research slots.
 * Industrial focuses for Venezuela will be more resistant to give factories in occupied states.
-* Venezuela's starting oil national spirit will now send less recourses to market.
+* Venezuela's starting oil national spirit will now send fewer resourses to market.
 * Expanded core states which the Republic of Venice shall get if Italy starts fragmented.
 * Heavily nerfed suppression ability of RoC if Blueshirts come to power.
-* "Striking communist bandits" for RoC will now grant war goal on PRC and all communist warlords.
+* "Striking communist bandits" for RoC will now grant war goals on PRC and all communist warlords.
 * Reshuffled and tweaked few focuses regarding war with Japan for the RoC. 
 * Many political monarchist Austrian focuses regarding Czechoslovakia have requirements improved.
 * "Stabilise Hungary" shall now include all cores and claims of Hungary, thus greatly expanding the players' territorial ambitions.
@@ -38,7 +39,8 @@
 * Rajani Palme Dutt and Emilio Frugoni will now also benefit from additional leaders traits.
 * Adjusted North American Alliance the Trans-Pacific treaty and the Anzus Treaty to potentially work together and form a large Pacific faction.
 * France can no longer rush 7 research slots from the game start
-* The MtG Dutch focus tree has the trade war and political focuses seperated, allowing for a lot more flexibility if Germany or Britain change ideology
+* The MtG Dutch focus tree has the trade war and political focuses separated, allowing for a lot more flexibility if Germany or Britain change ideology
+* [LaR] Lots of cryptology focuses such as the ones related to the Polish cyclometer have been improved to provide free intelligence agency upgrades.
 
 **Fixes**
 * Fix Austrian intervention in the Italian civil war if Italy starts a monarchic coup first.
@@ -53,8 +55,8 @@
 * Fascist Greece [r56 tree] can now demand the Dodecanese from everyone, not just Italy.
 * Fixed Honduras claiming South Carolina. How many other countries can possibly claim those lands for themselves?
 * Tweaked few focuses requirements to mention only one German focus tree at the time.
-* Fixed "Soviet Cooperation" focus for PRC by removing the removal of cores which didn't exist in first place.
-* Fixed some wrongly applied national ideas of Argentina, Chile, France, Ireland, Lithuania, Luxembourg, New Zealand, Poland, PRC and Russia.
+* Fixed "Soviet Cooperation" focus for PRC by removing the removal of cores that didn't exist in the first place.
+* Fixed some wrongly applied national ideas of Argentina, Chile, France, Ireland, Lithuania, Luxembourg, New Zealand, Poland, PRC, and Russia.
 * Fix for "Growing Movement" applied wrongly.
 * Added appropriate traits for one of the Vichy France generals.
 * Fixed an icon for the French "Monarchist Support" national spirit.
@@ -62,7 +64,7 @@
 * French Indochina should now properly transfer if successfully demanded by nationalist China
 * Poland will not perceive Germany owning Danzig as a threat for their Soviet Alliance focus if Germany did Danzig for Guarantees
 * Fixed the extend button in the industry tab being in the wrong place
-
+* It will no longer be possible for Czechoslovakia to be at war with Germany and accept German rule
 
 **AI**
 * Made Napoleonic France a bit less prone to declare a new war after the first one.
