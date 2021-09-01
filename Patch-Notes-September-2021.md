@@ -6,10 +6,11 @@
 * Added bauxite in Krasnoyarsk in the late game.
 * [WTT] Expanded the democratic Japanese tree.
 * New Venezuelan Caribbean and Gran Colombia unification trees.
-* Added three historical advisors for Venezuela.
+* Added five historical advisors for Venezuela.
 * Added a state to Venezuela.
 * Added historical leader names and political parties to Guyana.
 * [MtG] Added diplomatic alternative to expand as the fascist USA.
+* New "Defense of the Motherland" branch for the USSR.
 * 6 additional loading tips for those who enjoy Civilized HOI4.
 
 **Balance & Adjustments**
@@ -19,9 +20,12 @@
 * Venezuelan "National Recovery" industrial path has been buffed.
 * Democratic Japan now starts with more divisions at the start of the civil war.
 * Bombay (Mumbai) is now 20 victory points instead of 10.
+*Kharkov is now 20 victory points instead of 10.
+*Rostov is now 20 victory points instead of 15.
 * Reactivated a small Brazilian production in Brazil.
 * Communist China shall now get a max of 6 research slots.
 * Industrial focuses for Venezuela will be more resistant to give factories in occupied states.
+* Venezuela's starting oil national spirit will now send less recourses to market.
 * Expanded core states which the Republic of Venice shall get if Italy starts fragmented.
 * Heavily nerfed suppression ability of RoC if Blueshirts come to power.
 * "Striking communist bandits" for RoC will now grant war goal on PRC and all communist warlords.
@@ -42,6 +46,7 @@
 * Fix an inconsequential bug in the Finnish focus tree, just because somebody reported it accurately.
 * Fix a typo in a loading quote.
 * Fix the location of Dover, Rhodes Island, USA.
+* Fixed France getting an ahead of time bonus for a tank that doesn't exist.
 * Fixed Zhang Xueliang portrait not appearing if PRC goes fascist.
 * "Cultural Revolution" is only available if Great Chairman is leading PRC.
 * Trade relations between USA and Colombia will suffer more if the latter proclaims Gran Colombia.
@@ -66,7 +71,7 @@
 **GFX**
 * Portrait of Chinese collaborator Liang Hongzhi.
 * Added portraits for some Estonian advisors. 
-* Added a portrait for a Venezuelan general.
+* Added a portrait for a Venezuelan general and admiral. 
 * Added portraits for some Venezuelan advisors.
 * Changed some Lithuanian portraits using other people's portraits instead of generics.
 
@@ -78,3 +83,4 @@
 * Few extra localizations to Ethiopian tree and corresponding events.
 * Some improved/fixed localization for French and Communist China's events and focuses
 + Flemish and Walloon generals now have proper descriptions of their true alliances.
+* Some Venezuelan leaders now have their own description.
