@@ -10,6 +10,7 @@
 * Added a state to Venezuela.
 * Added historical leader names and political parties to Guyana.
 * [MtG] Added diplomatic alternative to expand as the fascist USA.
+* 6 additional loading tips for those of you who enjoy Civilizied HOI4.
 
 **Balance & Adjustments**
 
@@ -28,6 +29,9 @@
 * Many political monarchist Austrian focuses regarding Czechoslovakia have requirements improved.
 * "Stabilise Hungary" shall now include all cores and claims of Hungary, thus greatly expanding players territorial ambitions.
 * France now affected by deflation instead of inflation, reinforcing the historical accuracy of the mod.
+* [LaR] Communsit Portugal can no longer annex Spain via "Iberian Union" focus if Spain is a puppet of another nation.
+* Improved requirements and rewards for many focuses of Belgian Congo.
+* Rajani Palme Dutt and Emilio Frugoni will now also benefit from additional leaders traits.
 
 **Fixes**
 * Fix Austrian intervention in the Italian civil war if Italy starts a monarchic coup first.
@@ -45,6 +49,8 @@
 * Fixed some wrongly applied national ideas of Argentina, Chile, France, Ireland, Lithuania, Luxembourg, New Zealand, Poland, PRC and Russia.
 * Fix for "Growing Movement" applied wrongly.
 * Added appropriate traits for one of the Vichy France generals.
+* Fixed an icon for French "Monatchist Support" national spirit.
+* Fixed PRC name reverting back to "Communist China".
 
 
 **AI**
@@ -64,3 +70,4 @@
 * Ostmark is renamed to Neumark to match its historical role for Germany.
 * One shall now properly know that the Lithuanian monarchist branch is unavailable for now.
 * Few extra localizations to Ethiopian tree and corresponding events.
++ Flemish and Waloon generals now have proper descriptions of their true alliances.
