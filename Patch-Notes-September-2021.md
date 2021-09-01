@@ -4,13 +4,13 @@
 
 * Added a historical advisor for Haiti.
 * Added bauxite in Krasnoyarsk in the late game.
-* Expanded the democratic Japanese tree.
+* [WTT] Expanded the democratic Japanese tree.
 * New Venezuelan Caribbean and Gran Colombia unification trees.
 * Added three historical advisors for Venezuela.
 * Added a state to Venezuela.
 * Added historical leader names and political parties to Guyana.
 * [MtG] Added diplomatic alternative to expand as the fascist USA.
-* 6 additional loading tips for those who enjoy Civilizied HOI4.
+* 6 additional loading tips for those who enjoy Civilized HOI4.
 
 **Balance & Adjustments**
 
@@ -22,14 +22,14 @@
 * Reactivated a small Brazilian production in Brazil.
 * Communist China shall now get a max of 6 research slots.
 * Industrial focuses for Venezuela will be more resistant to give factories in occupied states.
-* Expanded core states which Republic of Venice shall get if Italy starts fragmentised.
+* Expanded core states which the Republic of Venice shall get if Italy starts fragmented.
 * Heavily nerfed suppression ability of RoC if Blueshirts come to power.
-* "Striking communist bandits" for RoC will now grant wargoal on PRC and all communist warlords.
+* "Striking communist bandits" for RoC will now grant war goal on PRC and all communist warlords.
 * Reshuffled and tweaked few focuses regarding war with Japan for the RoC. 
 * Many political monarchist Austrian focuses regarding Czechoslovakia have requirements improved.
-* "Stabilise Hungary" shall now include all cores and claims of Hungary, thus greatly expanding players territorial ambitions.
-* France now affected by deflation instead of inflation, reinforcing the historical accuracy of the mod.
-* [LaR] Communsit Portugal can no longer annex Spain via "Iberian Union" focus if Spain is a puppet of another nation.
+* "Stabilise Hungary" shall now include all cores and claims of Hungary, thus greatly expanding the players' territorial ambitions.
+* France is now affected by deflation instead of inflation, reinforcing the historical accuracy of the mod.
+* [LaR] Communist Portugal can no longer annex Spain via the "Iberian Union" focus if Spain is a puppet of another nation.
 * Improved requirements and rewards for many focuses of Belgian Congo.
 * Rajani Palme Dutt and Emilio Frugoni will now also benefit from additional leaders traits.
 
@@ -42,14 +42,14 @@
 * Fixed Zhang Xueliang portrait not appearing if PRC goes fascist.
 * "Cultural Revolution" is only available if Great Chairman is leading PRC.
 * Trade relations between USA and Colombia will suffer more if the latter proclaims Gran Colombia.
-* Fascist Greece [r56 tree] can now demand Dodecanese from everyone, not just Italy.
+* Fascist Greece [r56 tree] can now demand the Dodecanese from everyone, not just Italy.
 * Fixed Honduras claiming South Carolina. How many other countries can possibly claim those lands for themselves?
 * Tweaked few focuses requirements to mention only one German focus tree at the time.
 * Fixed "Soviet Cooperation" focus for PRC by removing the removal of cores which didn't exist in first place.
 * Fixed some wrongly applied national ideas of Argentina, Chile, France, Ireland, Lithuania, Luxembourg, New Zealand, Poland, PRC and Russia.
 * Fix for "Growing Movement" applied wrongly.
 * Added appropriate traits for one of the Vichy France generals.
-* Fixed an icon for French "Monatchist Support" national spirit.
+* Fixed an icon for the French "Monarchist Support" national spirit.
 * Fixed PRC name reverting back to "Communist China".
 
 
@@ -67,7 +67,7 @@
 **Localisation**
 * Various fixes to Venezuelan localization.
 * Added name for the Qing Dynasty if Manchukou proclaims its independence under Puyi.
-* Ostmark is renamed to Neumark to match its historical role for Germany.
+* Ostmark is renamed Neumark to match its historical role for Germany.
 * One shall now properly know that the Lithuanian monarchist branch is unavailable for now.
 * Few extra localizations to Ethiopian tree and corresponding events.
-+ Flemish and Waloon generals now have proper descriptions of their true alliances.
++ Flemish and Walloon generals now have proper descriptions of their true alliances.
