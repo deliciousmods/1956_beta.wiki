@@ -32,6 +32,7 @@
 * [LaR] Communist Portugal can no longer annex Spain via the "Iberian Union" focus if Spain is a puppet of another nation.
 * Improved requirements and rewards for many focuses of Belgian Congo.
 * Rajani Palme Dutt and Emilio Frugoni will now also benefit from additional leaders traits.
+* Adjusted North American Alliance the Trans-Pacific treaty and the Anzus Treaty to potentially work together and form a large Pacific faction.
 
 **Fixes**
 * Fix Austrian intervention in the Italian civil war if Italy starts a monarchic coup first.
