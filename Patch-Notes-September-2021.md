@@ -10,7 +10,7 @@
 * Added a state to Venezuela.
 * Added historical leader names and political parties to Guyana.
 * [MtG] Added diplomatic alternative to expand as the fascist USA.
-* 6 additional loading tips for those of you who enjoy Civilizied HOI4.
+* 6 additional loading tips for those who enjoy Civilizied HOI4.
 
 **Balance & Adjustments**
 
