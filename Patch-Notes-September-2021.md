@@ -76,6 +76,8 @@
 * Added a portrait for a Venezuelan general and admiral. 
 * Added portraits for some Venezuelan advisors.
 * Changed some Lithuanian portraits using other people's portraits instead of generics.
+* Changed some Chinese planes
+* Unlocked German destroyer and light cruiser models which were in the base game but unused, allowed Prussia, Bavaria, and the east and west Germanies to use them.
 
 **Localisation**
 * Various fixes to Venezuelan localization.
