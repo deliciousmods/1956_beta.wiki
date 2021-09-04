@@ -21,8 +21,8 @@
 * Venezuelan "National Recovery" industrial path has been buffed.
 * Democratic Japan now starts with more divisions at the start of the civil war.
 * Bombay (Mumbai) is now 20 victory points instead of 10.
-*Kharkov is now 20 victory points instead of 10.
-*Rostov is now 20 victory points instead of 15.
+* Kharkov is now 20 victory points instead of 10.
+* Rostov is now 20 victory points instead of 15.
 * Reactivated a small Brazilian production in Brazil.
 * Communist China shall now get a max of 6 research slots.
 * Industrial focuses for Venezuela will be more resistant to give factories in occupied states.
@@ -38,8 +38,9 @@
 * Improved requirements and rewards for many focuses of Belgian Congo.
 * Rajani Palme Dutt and Emilio Frugoni will now also benefit from additional leaders traits.
 * Adjusted North American Alliance the Trans-Pacific treaty and the Anzus Treaty to potentially work together and form a large Pacific faction.
-* France can no longer rush 7 research slots from the game start
+* France can no longer rush 7 research slots from the game start.
 * The MtG Dutch focus tree has the trade war and political focuses separated, allowing for a lot more flexibility if Germany or Britain change ideology
+* China will start with historical divisions which increase survivability.
 * [LaR] Lots of cryptology focuses such as the ones related to the Polish cyclometer have been improved to provide free intelligence agency upgrades.
 
 **Fixes**
@@ -76,8 +77,10 @@
 * Added a portrait for a Venezuelan general and admiral. 
 * Added portraits for some Venezuelan advisors.
 * Changed some Lithuanian portraits using other people's portraits instead of generics.
-* Changed some Chinese planes
+* Changed some Chinese planes.
+* Edited some generic icons.
 * Unlocked German destroyer and light cruiser models which were in the base game but unused, allowed Prussia, Bavaria, and the east and west Germanies to use them.
+* Usage Policy which make Kaiserreich is Awesome™ like us, if you reading this, subscribe and try it now.
 
 **Localisation**
 * Various fixes to Venezuelan localization.
