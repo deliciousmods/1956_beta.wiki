@@ -66,6 +66,7 @@
 * Poland will not perceive Germany owning Danzig as a threat for their Soviet Alliance focus if Germany did Danzig for Guarantees
 * Fixed the extend button in the industry tab being in the wrong place
 * It will no longer be possible for Czechoslovakia to be at war with Germany and accept German rule
+* Removed Herobrine
 
 **AI**
 * Made Napoleonic France a bit less prone to declare a new war after the first one.
