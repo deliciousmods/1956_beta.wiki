@@ -39,7 +39,8 @@
 * Rajani Palme Dutt and Emilio Frugoni will now also benefit from additional leaders traits.
 * Adjusted North American Alliance the Trans-Pacific treaty and the Anzus Treaty to potentially work together and form a large Pacific faction.
 * France can no longer rush 7 research slots from the game start.
-* The MtG Dutch focus tree has the trade war and political focuses separated, allowing for a lot more flexibility if Germany or Britain change ideology
+* Set the default tree for the Netherlands to the MtG one and enabled its AI behaviour game rule from the base game.
+* The MtG focus tree for the Netherlands has the trade war and political focuses separated, allowing for a lot more flexibility if Germany or Britain change ideology.
 * China will start with historical divisions which increase survivability.
 * [LaR] Lots of cryptology focuses such as the ones related to the Polish cyclometer have been improved to provide free intelligence agency upgrades.
 
