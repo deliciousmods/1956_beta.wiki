@@ -68,10 +68,13 @@
 * Fixed the extend button in the industry tab being in the wrong place
 * It will no longer be possible for Czechoslovakia to be at war with Germany and accept German rule
 * Removed Herobrine
+* Fixed some problematic elements of the R56 Greek Focus tree (like the focus to demand Eastern Thrace only granting claims).
+* Locked an American chief of the air force who was supposed to be locked, added a tooltip to explain the situation
 
 **AI**
 * Made Napoleonic France a bit less prone to declare a new war after the first one.
 * Made sure the AI has enough equipment ratio to get a somewhat decent army before picking a focus starting a war.
+* Made the British AI able to use the R56 fascist path on its own rather than pick the first focus and do nothing with it.
 
 **GFX**
 * Portrait of Chinese collaborator Liang Hongzhi.
@@ -81,8 +84,7 @@
 * Changed some Lithuanian portraits using other people's portraits instead of generics.
 * Changed some Chinese planes.
 * Edited some generic icons.
-* Unlocked German destroyer and light cruiser models which were in the base game but unused, allowed Prussia, Bavaria, and the east and west Germanies to use them.
-* Usage Policy which make Kaiserreich is Awesome™ like us, if you reading this, subscribe and try it now.
+* Usage Policy which makes Kaiserreich is Awesome™ like us, if you reading this, subscribe and try it now.
 
 **Localisation**
 * Various fixes to Venezuelan localization.
