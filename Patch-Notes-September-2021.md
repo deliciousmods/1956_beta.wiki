@@ -13,6 +13,7 @@
 * New "Defense of the Motherland" branch for the USSR.
 * 6 additional loading tips for those who enjoy Civilized HOI4.
 * [DoD] Focus for Romania to get Polish Cyclometers
+* Added the CSA to please the neo confederates and allow others to split the USA, in a silly twist and an ironic nod to the Daughters of the Confederacy they were granted lots of feminine advisors. The CSA also has a unique industrial branch but can't remove the Jim Crow laws.
 
 **Balance & Adjustments**
 
@@ -26,7 +27,7 @@
 * Reactivated a small Brazilian production in Brazil.
 * Communist China shall now get a max of 6 research slots.
 * Industrial focuses for Venezuela will be more resistant to give factories in occupied states.
-* Venezuela's starting oil national spirit will now send fewer resourses to market.
+* Venezuela's starting oil national spirit will now send fewer resources to market.
 * Expanded core states which the Republic of Venice shall get if Italy starts fragmented.
 * Heavily nerfed suppression ability of RoC if Blueshirts come to power.
 * "Striking communist bandits" for RoC will now grant war goals on PRC and all communist warlords.
@@ -43,6 +44,7 @@
 * [MtG] The focus tree for the Netherlands has the trade war and political focuses separated, allowing for a lot more flexibility if Germany or Britain change ideology.
 * China will start with historical divisions which increase survivability.
 * [LaR] Lots of cryptology focuses such as the ones related to the Polish cyclometer have been improved to provide free intelligence agency upgrades.
+* Added a base game French news event to the French Focus tree and granted it a more unique event picture. 
 
 **Fixes**
 * Fix Austrian intervention in the Italian civil war if Italy starts a monarchic coup first.
