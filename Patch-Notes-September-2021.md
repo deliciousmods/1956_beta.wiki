@@ -14,6 +14,8 @@
 * 6 additional loading tips for those who enjoy Civilized HOI4.
 * [DoD] Focus for Romania to get Polish Cyclometers
 * Added the CSA to please the neo confederates and allow others to split the USA, in a silly twist and an ironic nod to the Daughters of the Confederacy they were granted lots of feminine advisors. The CSA also has a unique industrial branch but can't remove the Jim Crow laws.
+* [MtG] Added an American spy who was active in Rome and played a role in its capture.
+
 
 **Balance & Adjustments**
 
@@ -44,10 +46,12 @@
 * [MtG] The focus tree for the Netherlands has the trade war and political focuses separated, allowing for a lot more flexibility if Germany or Britain change ideology.
 * China will start with historical divisions which increase survivability.
 * [LaR] Lots of cryptology focuses such as the ones related to the Polish cyclometer have been improved to provide free intelligence agency upgrades.
-* Added a base game French news event to the French Focus tree and granted it a more unique event picture. 
+* Added a base game French news event to the French Focus tree and granted it a more unique event picture.
+* In the Austrian trees ideas with no effects to mark wars have been replaced by flags.
 
 **Fixes**
 * Fix Austrian intervention in the Italian civil war if Italy starts a monarchic coup first.
+* Fix Austrian weird wargoal against Romania (at least I hope)
 * Fix the Central American Unification tree being locked from time to time.
 * Fix an inconsequential bug in the Finnish focus tree, just because somebody reported it accurately.
 * Fix a typo in a loading quote.
@@ -72,6 +76,7 @@
 * Removed Herobrine
 * Fixed some problematic elements of the R56 Greek Focus tree (like the focus to demand Eastern Thrace only granting claims).
 * Locked an American chief of the air force who was supposed to be locked, added a tooltip to explain the situation
+* Hid some focuses requiring DLC-specific actions by some countries to avoid frustrating those playing with a different tree.
 
 **AI**
 * Made Napoleonic France a bit less prone to declare a new war after the first one.
@@ -87,6 +92,8 @@
 * Changed some Chinese planes.
 * Edited some generic icons.
 * Usage Policy which makes Kaiserreich is Awesome™ like us, if you reading this, subscribe and try it now.
+* Better use of city fall event pictures in some base game events.
+* Fixed a South American event picture because two letters were in the wrong order, the devil is in the details.
 
 **Localisation**
 * Various fixes to Venezuelan localization.
