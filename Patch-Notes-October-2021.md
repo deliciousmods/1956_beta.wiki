@@ -16,6 +16,7 @@
 * Made the German AI slightly smarter in its choice of advisor
 * Made the Siamese fascist and communist leaders less likely to cooperate with their ideological opposites.
 * [MtG] Adjustment to the "honor the confederacy decisions" considering that you can now play the neo confederates by releasing them.
+* [BtfB] Improved Turkey's diplomatic section, guarantees now have events and alliances will be easier to get(/through more sensible paths) in alt history scenarios.
 
 **Fixes**
 * Fix an unselectable advisor for Venezuela
