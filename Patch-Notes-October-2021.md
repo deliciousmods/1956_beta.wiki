@@ -43,3 +43,4 @@
 * Added a generic Italian portrait
 
 **Localisation**
+* Added and edited historical division name list
