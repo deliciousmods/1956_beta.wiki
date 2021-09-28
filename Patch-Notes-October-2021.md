@@ -13,6 +13,7 @@
 * [LaR] Added a focus for the Spanish nationalists to ally the French, if they want to.
 * Puppeting Greece as a fascist will unlock historical collaborationist prime ministers.
 * Fortunate commanders will have an extra chance to cheat fate and escape wounds
+* Added traits to many country leaders.
 
 
 **Balance & Adjustments**
@@ -21,11 +22,12 @@
 * Made the Siamese fascist and communist leaders less likely to cooperate with their ideological opposites.
 * [MtG] Adjustment to the "honor the confederacy decisions" considering that you can now play the neo confederates by releasing them.
 * [BtfB] Improved Turkey's diplomatic section, guarantees now have events and alliances will be easier to get(/through more sensible paths) in alt history scenarios.
+* If Finland forms Nordic Union via the focus tree, it will gain also cores on Iceland and Greenland.
 
 **Fixes**
 * Fix an unselectable advisor for Venezuela
 * Fix the oil curse of Venezuela which is finally removable
-* Fix some bad event pictures
+* Fix many bad event pictures
 * Fix some Venezuelan manufacturer
 * Fix a typo in a Greek event in which, to insult the Turks, they spelled Constantinople Instabul.
 * Fix Argentina doing a focus to claim Chile and hate it even if it's in a faction with Chile.
@@ -35,6 +37,13 @@
 * Fix the Baltic unification focus I inadvertently broke last month
 * Granted a generic portrait to a Scottish leader
 * Fix a bug in the Polish focus to invite Romania
+* Fixed Ma Bufang being recruited into NRA with wrong stats and no picture
+* Fixed an event for Nicaraguan elections not triggering for Guatemala. Yes, it is important.
+* Fixed the Zog-Zog civil war in Albania.
+* Fixed an event popup for fascist PRC if it pressures Korea.
+* Fixed a bug where Quebec infantry won't spawn after completing a specific focus.
+* Fix for a "Great Purge" bypass condition being not properly defined.
+* Metaxas shall noe be properly dead after his death.
 
 **AI**
 * Made the German AI slightly smarter at picking advisors and not pick the wunderwaffe focus too early
@@ -48,6 +57,11 @@
 * Added a generic Italian portrait
 * Added Catalan leaders/commanders
 * Added a generic middle eastern portrait
+* Added a new icon for Liberian "Supernatural Warfare".
+* Added Albanian pro-Italian fascist leader portrait.
 
 **Localisation**
 * Added and edited historical division namelist
+* Fixed events localization for a few Manchurian events.
+* Edited localization for some rare Chilean events.
+* Localization fixes for Belgian and Dutch events.
