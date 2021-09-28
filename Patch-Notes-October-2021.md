@@ -43,7 +43,7 @@
 * Fixed an event popup for fascist PRC if it pressures Korea.
 * Fixed a bug where Quebec infantry won't spawn after completing a specific focus.
 * Fix for a "Great Purge" bypass condition being not properly defined.
-* Metaxas shall noe be properly dead after his death.
+* Metaxas shall now be properly dead after his death.
 
 **AI**
 * Made the German AI slightly smarter at picking advisors and not pick the wunderwaffe focus too early
