@@ -1,9 +1,13 @@
 **Highlights**
 * [MtG] Added more naval technologies, naval nuclear power tech unlocks the nuclear engine for heavy ships.
+* Added a transport plane level II, for advanced paradropped operations.
 
 **Additions**
 
 * Added the fall of Caracas
+* Added the fall of Leningrad
+* Added the fall of Stalingrad
+* Added the fall of Tehran
 * Added the fall of Baku and its historical cake.
 * Game rule to start with an alternative universe where the American Civil War ended with a white peace and will certainly not restart in the following four years due to the rise of a radical movement and strangely smart unit moves.
 * [Bftb] Unlocked an event to get Paul as a successor to George II of Greece in the late game for the Bftb players
@@ -23,7 +27,7 @@
 * [MtG] Adjustment to the "honor the confederacy decisions" considering that you can now play the neo confederates by releasing them.
 * [BtfB] Improved Turkey's diplomatic section, guarantees now have events and alliances will be easier to get(/through more sensible paths) in alt history scenarios.
 * If Finland forms Nordic Union via the focus tree, it will gain also cores on Iceland and Greenland.
-
+* Adjusted the starting French fortifications, making them a bit more historical by including the Sarre gap of the Maginot Line
 **Fixes**
 * Fix an unselectable advisor for Venezuela
 * Fix the oil curse of Venezuela which is finally removable
