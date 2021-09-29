@@ -1,6 +1,7 @@
 **Highlights**
+* Added an experimental straight of Malacca which may break naval balance in the far east. If it's too much of a hassle under the current naval zones, I am ready to deactivate it for the monthly release. I highly invite you to test this feature during the beta week.
 * [MtG] Added more naval technologies, naval nuclear power tech unlocks the nuclear engine for heavy ships.
-* Added a transport plane level II, for advanced paradropped operations.
+* Added a transport plane level II, for advanced paradropped operations. 
 
 **Additions**
 
@@ -12,11 +13,12 @@
 * Added a Polish focus about the 303 Kosciuszko squadron (even after all these years I can't spell his name from memory)
 * Game rule to start with an alternative universe where the American Civil War ended with a white peace and will certainly not restart in the following four years due to the rise of a radical movement and strangely smart unit moves.
 * [Bftb] Unlocked an event to get Paul as a successor to George II of Greece in the late game for the Bftb players
-* Added a news event for the rise of the third French empire
-* Added a French focus for France to buy weapons in the USA
-* Added an option for fascist France to get Pétain instead of Doriot, that for you gerontophiles.
+* Added a news event for the rise of the third French Empire
+* Added a French focus to buy weapons in the USA
+* Added an option for fascist France to get Pétain instead of Doriot, that's for you, the gerontophiles of this community.
 * [LaR] Added a focus for the Spanish nationalists to ally the French, if they want to.
 * Puppeting Greece as a fascist will unlock historical collaborationist prime ministers.
+* Added some British puppet leaders in Greece/Denmark and Venezuela 
 * Fortunate commanders will have an extra chance to cheat fate and escape wounds
 * Added traits to many country leaders.
 
@@ -27,7 +29,7 @@
 * Made the Siamese fascist and communist leaders less likely to cooperate with their ideological opposites.
 * [MtG] Adjustment to the "honor the confederacy decisions" considering that you can now play the neo confederates by releasing them.
 * [BtfB] Improved Turkey's diplomatic section, guarantees now have events and alliances will be easier to get(/through more sensible paths) in alt history scenarios.
-* If Finland forms Nordic Union via the focus tree, it will gain also cores on Iceland and Greenland.
+* If Finland forms the Nordic Union via the focus tree, it will gain also cores on Iceland and Greenland.
 * Adjusted the starting French fortifications, making them a bit more historical by including the Sarre gap of the Maginot Line
 
 **Fixes**
@@ -46,12 +48,12 @@
 * Fix a bug in the Polish focus to invite Romania
 * Fixed Ma Bufang being recruited into NRA with wrong stats and no picture
 * Fixed an event for Nicaraguan elections not triggering for Guatemala. Yes, it is important.
-* Fixed the Zog-Zog civil war in Albania.
+* Fixed the Zog vs Zog civil war in Albania. You know the true one won against his even evil twin because he has the suspiciously specific talent to kill his regretful aspiring assassins.
 * Fixed an event popup for fascist PRC if it pressures Korea.
 * Fixed a bug where Quebec infantry won't spawn after completing a specific focus.
-* Fix for a "Great Purge" bypass condition being not properly defined.
+* Fix for a "Great Purge" bypass condition being improperly defined.
 * Metaxas shall now be properly dead after his death.
-* Fix a Romanian focus where a detail targeted Greece instead of Germany because of the two interverted letters
+* Fix a Romanian focus where a detail targeted Greece instead of Germany because of the two inverted letters
 
 **AI**
 * Made the German AI slightly smarter at picking advisors and not pick the wunderwaffe focus too early
