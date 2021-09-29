@@ -9,6 +9,7 @@
 * Added the fall of Stalingrad
 * Added the fall of Tehran
 * Added the fall of Baku and its historical cake.
+* Added a Polish focus about the 303 Kosciuszko squadron (even after all these years I can't spell his name from memory)
 * Game rule to start with an alternative universe where the American Civil War ended with a white peace and will certainly not restart in the following four years due to the rise of a radical movement and strangely smart unit moves.
 * [Bftb] Unlocked an event to get Paul as a successor to George II of Greece in the late game for the Bftb players
 * Added a news event for the rise of the third French empire
@@ -36,6 +37,7 @@
 * Fix a typo in a Greek event in which, to insult the Turks, they spelled Constantinople Instabul.
 * Fix Argentina doing a focus to claim Chile and hate it even if it's in a faction with Chile.
 * [DoD]Fix Yugoslav peasant rebellions decisions
+* [DoD]Made the Hungarian transition towards fascism or democracy a bit easier
 * [MtG]Fix a small bug with the government in exile decisions
 * Fix an Irish manufacturer which had the wrong research boost
 * Fix the Baltic unification focus I inadvertently broke last month
