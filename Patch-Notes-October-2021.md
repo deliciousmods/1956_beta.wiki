@@ -53,11 +53,13 @@
 * Fixed a bug where Quebec infantry won't spawn after completing a specific focus.
 * Fix for a "Great Purge" bypass condition being improperly defined.
 * Metaxas shall now be properly dead after his death.
-* Fix a Romanian focus where a detail targeted Greece instead of Germany because of the two inverted letters
+* Fixed a Romanian focus where a detail targeted Greece instead of Germany because of the two inverted letters.
 
 **AI**
-* Made the German AI slightly smarter at picking advisors and not pick the wunderwaffe focus too early
+* Made the German AI slightly smarter at picking advisors and not pick the wunderwaffe focus too early.
 * Told Italy that no if you are fighting France or Germany you should probably not attack Greece.
+* Told base game tree Germany not to take "War with the Soviets" while bordering an uncapitulated enemy by land.
+* Manchuria won't ask the USA for independence support if the USA has a communist or fascist advisor.
 * [LaR] Made the Spanish nationalist AI more aware that yes fusing the parties require to handle the Carlists if you want to avoid the Carlist uprising. Basically if will increase the chances of a historical Spanish civil war in non-historical mode.
 * Added more conditions to make the AI a bit smarter when researching naval techs, lots of potentials for improvements there.
 
@@ -71,7 +73,8 @@
 * Added Albanian pro-Italian fascist leader portrait.
 
 **Localisation**
-* Added and edited historical division namelist
+* Added and edited historical division namelist.
 * Fixed events localization for a few Manchurian events.
 * Edited localization for some rare Chilean events.
 * Localization fixes for Belgian and Dutch events.
+* A couple of the most obvious Lithuania missing strings added.
