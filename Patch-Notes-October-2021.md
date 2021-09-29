@@ -29,6 +29,7 @@
 * [BtfB] Improved Turkey's diplomatic section, guarantees now have events and alliances will be easier to get(/through more sensible paths) in alt history scenarios.
 * If Finland forms Nordic Union via the focus tree, it will gain also cores on Iceland and Greenland.
 * Adjusted the starting French fortifications, making them a bit more historical by including the Sarre gap of the Maginot Line
+
 **Fixes**
 * Fix an unselectable advisor for Venezuela
 * Fix the oil curse of Venezuela which is finally removable
@@ -50,6 +51,7 @@
 * Fixed a bug where Quebec infantry won't spawn after completing a specific focus.
 * Fix for a "Great Purge" bypass condition being not properly defined.
 * Metaxas shall now be properly dead after his death.
+* Fix a Romanian focus where a detail targeted Greece instead of Germany because of the two interverted letters
 
 **AI**
 * Made the German AI slightly smarter at picking advisors and not pick the wunderwaffe focus too early
