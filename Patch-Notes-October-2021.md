@@ -1,29 +1,32 @@
 **Highlights**
 * Added experimental straits in the East Indies which may break naval balance in the far east. If it's too much of a hassle under the current naval zones, I am ready to deactivate/rework some for the monthly release. I, therefore, invite you to test this feature during the beta week.
 * [MtG] Added more naval technologies, naval nuclear power tech unlocks the nuclear engine for heavy ships.
+* Added three new Venezuelan political branches.
 * Added a transport plane level II, for advanced paradropped operations.
 
 **Additions**
-* Added the fall of Caracas
-* Added the fall of Leningrad
-* Added the fall of Stalingrad
-* Added the fall of Tehran
+* Added the fall of Caracas.
+* Added the fall of Leningrad.
+* Added the fall of Stalingrad.
+* Added the fall of Tehran.
 * Added the fall of Baku and its historical cake.
-* Added a Polish focus about the 303 Kosciuszko squadron (even after all these years I can't spell his name from memory)
+* Added a Polish focus about the 303 Kosciuszko squadron (even after all these years I can't spell his name from memory).
 * Game rule to start with an alternative universe where the American Civil War ended with a white peace and will certainly not restart in the following four years due to the rise of a radical movement and strangely smart unit moves.
-* [Bftb] Unlocked an event to get Paul as a successor to George II of Greece in the late game for the Bftb players
-* Added a news event for the rise of the third French Empire
-* Added a French focus to buy weapons in the USA
+* [Bftb] Unlocked an event to get Paul as a successor to George II of Greece in the late game for the Bftb players.
+* Added a news event for the rise of the third French Empire.
+* Added a French focus to buy weapons in the USA.
 * Added an option for fascist France to get Pétain instead of Doriot, that's for you, the gerontophiles of this community.
 * [LaR] Added a focus for the Spanish nationalists to ally the French, if they want to.
 * Puppeting Greece as a fascist will unlock historical collaborationist prime ministers.
-* Added some British puppet leaders in Greece/Denmark and Venezuela 
-* Fortunate commanders will have an extra chance to cheat fate and escape wounds
+* Added some British puppet leaders in Greece/Denmark and Venezuela.
+* Fascist Germany puppeting Venezuela will now empower the local Nazi party.
+* Fortunate commanders will have an extra chance to cheat fate and escape wounds.
 * Added traits to many country leaders.
 
 
 **Balance & Adjustments**
-* Colombia should not go fascist/communist as often in non-historical mode
+* Colombia should not go fascist/communist as often in non-historical mode.
+* Venezuela is more reluctant to go communist on non-historical mode.
 * Made the German AI slightly smarter in its choice of advisor
 * Made the Siamese fascist and communist leaders less likely to cooperate with their ideological opposites.
 * [MtG] Adjustment to the "honor the confederacy decisions" considering that you can now play the neo confederates by releasing them.
@@ -32,20 +35,21 @@
 * Adjusted the starting French fortifications, making them a bit more historical by including the Sarre gap of the Maginot Line
 
 **Fixes**
-* Fix an unselectable advisor for Venezuela
-* Fix the oil curse of Venezuela which is finally removable
-* Fix many bad event pictures
-* Fix some Venezuelan manufacturer
-* Fix a typo in a Greek event in which, to insult the Turks, they spelled Constantinople Instabul.
-* Fix Argentina doing a focus to claim Chile and hate it even if it's in a faction with Chile.
+* Fixed an unselectable advisor for Venezuela.
+* Fixed 'lift the oil curse' not removing Venezuelan oil spirit.
+* Fixed many bad event pictures.
+* Fixed some Venezuelan manufacturer.
+* Attempted to fix the big head general in Venezuela, he's too powerful.
+* Fixed a typo in a Greek event in which, to insult the Turks, they spelled Constantinople Instabul.
+* Fixed Argentina doing a focus to claim Chile and hate it even if it's in a faction with Chile.
 * [DoD]Fix Yugoslav peasant rebellions decisions
 * [DoD]Made the Hungarian transition towards fascism or democracy a bit easier
-* [MtG]Fix a small bug with the government in exile decisions
-* Fix an Irish manufacturer which had the wrong research boost
-* Fix the Baltic unification focus I inadvertently broke last month
-* Granted a generic portrait to a Scottish leader
-* Fix a bug in the Polish focus to invite Romania
-* Fixed Ma Bufang being recruited into NRA with wrong stats and no picture
+* [MtG]Fix a small bug with the government in exile decisions.
+* Fix an Irish manufacturer which had the wrong research boost.
+* Fix the Baltic unification focus I inadvertently broke last month.
+* Granted a generic portrait to a Scottish leader.
+* Fix a bug in the Polish focus to invite Romania.
+* Fixed Ma Bufang being recruited into NRA with wrong stats and no picture.
 * Fixed an event for Nicaraguan elections not triggering for Guatemala. Yes, it is important.
 * Fixed the Zog vs Zog civil war in Albania. You know the true one won against his even evil twin because he has the suspiciously specific talent to kill his regretful aspiring assassins.
 * Fixed an event popup for fascist PRC if it pressures Korea.
@@ -63,11 +67,11 @@
 * Added more conditions to make the AI a bit smarter when researching naval techs, lots of potentials for improvements there.
 
 **GFX**
-* Added news event pictures
+* Added news event pictures.
 * Confederate infantry, because why not?
-* Added a generic Italian portrait
-* Added Catalan leaders/commanders
-* Added a generic middle eastern portrait
+* Added a generic Italian portrait.
+* Added Catalan leaders/commanders.
+* Added a generic middle eastern portrait.
 * Added a new icon for Liberian "Supernatural Warfare".
 * Added Albanian pro-Italian fascist leader portrait.
 
