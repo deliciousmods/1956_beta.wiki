@@ -42,13 +42,13 @@
 * Attempted to fix the big head general in Venezuela, he's too powerful.
 * Fixed a typo in a Greek event in which, to insult the Turks, they spelled Constantinople Instabul.
 * Fixed Argentina doing a focus to claim Chile and hate it even if it's in a faction with Chile.
-* [DoD]Fix Yugoslav peasant rebellions decisions
+* [DoD]Fixed Yugoslav peasant rebellions decisions
 * [DoD]Made the Hungarian transition towards fascism or democracy a bit easier
-* [MtG]Fix a small bug with the government in exile decisions.
-* Fix an Irish manufacturer which had the wrong research boost.
-* Fix the Baltic unification focus I inadvertently broke last month.
+* [MtG]Fixed a small bug with the government in exile decisions.
+* Fixed an Irish manufacturer which had the wrong research boost.
+* Fixed the Baltic unification focus I inadvertently broke last month.
 * Granted a generic portrait to a Scottish leader.
-* Fix a bug in the Polish focus to invite Romania.
+* Fixed a bug in the Polish focus to invite Romania.
 * Fixed Ma Bufang being recruited into NRA with wrong stats and no picture.
 * Fixed an event for Nicaraguan elections not triggering for Guatemala. Yes, it is important.
 * Fixed the Zog vs Zog civil war in Albania. You know the true one won against his even evil twin because he has the suspiciously specific talent to kill his regretful aspiring assassins.
