@@ -1,8 +1,7 @@
 **Highlights**
-* Added an experimental straight of Malacca which may break naval balance in the far east. If it's too much of a hassle under the current naval zones, I am ready to deactivate it for the monthly release. I highly invite you to test this feature during the beta week.
+* Added experimental straits in the East Indies which may break naval balance in the far east. If it's too much of a hassle under the current naval zones, I am ready to deactivate/rework some for the monthly release. I, therefore, invite you to test this feature during the beta week.
 * [MtG] Added more naval technologies, naval nuclear power tech unlocks the nuclear engine for heavy ships.
-* Added a transport plane level II, for advanced paradropped operations. 
-
+* Added a transport plane level II, for advanced paradropped operations.
 **Additions**
 
 * Added the fall of Caracas
