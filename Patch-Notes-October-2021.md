@@ -1,5 +1,5 @@
 **Highlights**
-* Added experimental straits in the East Indies which may break naval balance in the far east. If it's too much of a hassle under the current naval zones, I am ready to deactivate/rework some for the monthly release. I, therefore, invite you to test this feature during the beta week.
+* Added experimental straits in the East Indies which may break the naval balance in the far east. If it's too much of a hassle under the current naval zones, I am ready to deactivate/rework some for the monthly release. I, therefore, invite you to test this feature during the beta week.
 * [MtG] Added more naval technologies, naval nuclear power tech unlocks the nuclear engine for heavy ships.
 * Added three new Venezuelan political branches.
 * Added a transport plane level II, for advanced paradropped operations.
@@ -38,6 +38,8 @@
 * Rebalancing of several Indian focus times
 * Made it harder for independent India to up its Conscription Laws
 * Pakistan is now released more often when India goes independent
+* [DoD] Added a steel industry tech boost to Romania as they have a steel industry focus
+* [DoD] Increased the fascism bonus in the Hungarian tree
 
 **Fixes**
 * Fixed an unselectable advisor for Venezuela.
@@ -62,17 +64,21 @@
 * Fix for a "Great Purge" bypass condition being improperly defined.
 * Metaxas shall now be properly dead after his death.
 * Fixed a Romanian focus where a detail targeted Greece instead of Germany because of the two inverted letters.
+* Fixed a Swedish focus communist bypassing when you are not communist
+* Fixed some Polish content confusing Danzig and Gdynia
+* Fixed some R56 Greek focuses lacking proper conditions, creating frustrating paradoxes
 
 **AI**
 * Made the German AI slightly smarter at picking advisors and not pick the wunderwaffe focus too early.
 * Told Italy that no if you are fighting France or Germany you should probably not attack Greece.
 * Told base game tree Germany not to take "War with the Soviets" while bordering an uncapitulated enemy by land.
 * Manchuria won't ask the USA for independence support if the USA has a communist or fascist advisor.
-* [LaR] Made the Spanish nationalist AI more aware that yes fusing the parties require to handle the Carlists if you want to avoid the Carlist uprising. Basically if will increase the chances of a historical Spanish civil war in non-historical mode.
+* [LaR] Made the Spanish nationalist AI more aware that yes fusing the parties require to handle the Carlists if you want to avoid the Carlist uprising. Basically, it will increase the chances of a historical (read without Carlists) Spanish civil war in non-historical mode.
 * Added more conditions to make the AI a bit smarter when researching naval techs, lots of potentials for improvements there.
 
 **GFX**
 * Added news event pictures.
+* Added new focus icons.
 * Confederate infantry, because why not?
 * Added a generic Italian portrait.
 * Added Catalan leaders/commanders.
@@ -86,3 +92,4 @@
 * Edited localization for some rare Chilean events.
 * Localization fixes for Belgian and Dutch events.
 * A couple of the most obvious Lithuania missing strings added.
+* Changed the name of the wife of Stauffenberg if the communists abolish the nobility titles
