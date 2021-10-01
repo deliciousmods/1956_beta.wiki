@@ -45,7 +45,7 @@
 * Fixed an unselectable advisor for Venezuela.
 * Fixed 'lift the oil curse' not removing Venezuelan oil spirit.
 * Fixed many bad event pictures.
-* Fixed some Venezuelan manufacturer.
+* Fixed some Venezuelan manufacturers.
 * Attempted to fix the big head general in Venezuela, he's too powerful.
 * Fixed a typo in a Greek event in which, to insult the Turks, they spelled Constantinople Instabul.
 * Fixed Argentina doing a focus to claim Chile and hate it even if it's in a faction with Chile.
@@ -53,7 +53,7 @@
 * [DoD]Made the Hungarian transition towards fascism or democracy a bit easier
 * [MtG]Fixed a small bug with the government in exile decisions.
 * Fixed an Irish manufacturer which had the wrong research boost.
-* Fixed the Baltic unification focus I inadvertently broke last month.
+* Fixed the Baltic unification focus I, Thinking_waffle, inadvertently broke last month.
 * Granted a generic portrait to a Scottish leader.
 * Fixed a bug in the Polish focus to invite Romania.
 * Fixed Ma Bufang being recruited into NRA with wrong stats and no picture.
