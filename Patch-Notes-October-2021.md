@@ -22,6 +22,8 @@
 * Fascist Germany puppeting Venezuela will now empower the local Nazi party.
 * Fortunate commanders will have an extra chance to cheat fate and escape wounds.
 * Added traits to many country leaders.
+* Increased the usefulness of the Indian Asian Anti Colonialism Focus.
+* Expanded the Indian Foreign Investments Decisions 
 
 
 **Balance & Adjustments**
@@ -33,6 +35,9 @@
 * [BtfB] Improved Turkey's diplomatic section, guarantees now have events and alliances will be easier to get(/through more sensible paths) in alt-history scenarios.
 * If Finland forms the Nordic Union via the focus tree, it will gain also cores on Iceland and Greenland.
 * Adjusted the starting French fortifications, making them a bit more historical by including the Sarre gap of the Maginot Line
+* Rebalancing of several Indian Focus Times
+* Made it harder for Independent India to up its Conscription Laws
+* Pakistan is now released more often when India goes Independent
 
 **Fixes**
 * Fixed an unselectable advisor for Venezuela.
