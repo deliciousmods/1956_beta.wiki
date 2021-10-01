@@ -40,6 +40,7 @@
 * Pakistan is now released more often when India goes independent
 * [DoD] Added a steel industry tech boost to Romania as they have a steel industry focus
 * [DoD] Increased the fascism bonus in the Hungarian tree
+* Removed the maluses Japan suffers at the beginning of the war against China
 
 **Fixes**
 * Fixed an unselectable advisor for Venezuela.
