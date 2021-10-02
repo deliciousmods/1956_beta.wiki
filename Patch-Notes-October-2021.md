@@ -9,12 +9,13 @@
 * Added the fall of Leningrad.
 * Added the fall of Stalingrad.
 * Added the fall of Tehran.
+* Added the fall of Sevastopol.
 * Added the fall of Baku and its historical cake.
 * Added a Polish focus about the 303 Kosciuszko squadron (even after all these years I can't spell his name from memory).
 * Game rule to start with an alternative universe where the American Civil War ended with a white peace and will certainly not restart in the following four years due to the rise of a radical movement and strangely smart unit moves.
 * [Bftb] Unlocked an event to get Paul as a successor to George II of Greece in the late game for the Bftb players.
-* Added a news event for the rise of the third French Empire.
-* Added a French focus to buy weapons in the USA.
+* Added a news event for the rise of the Third French Empire.
+* Added a French focus about buying weapons in the USA.
 * Added an option for fascist France to get Pétain instead of Doriot, that's for you, the gerontophiles of this community.
 * [LaR] Added a focus for the Spanish nationalists to ally the French, if they want to.
 * Puppeting Greece as a fascist will unlock historical collaborationist prime ministers.
@@ -88,10 +89,10 @@
 * Added a generic middle eastern portrait.
 * Added a new icon for Liberian "Supernatural Warfare".
 * Added Albanian pro-Italian fascist leader portrait.
-* Replace Walter Dauge portrait.
+* Replace Walter Dauge's portrait.
 
 **Localisation**
-* Added and edited historical division namelist.
+* Added and edited historical division name list.
 * Fixed events localization for a few Manchurian events.
 * Edited localization for some rare Chilean events.
 * Localization fixes for Belgian and Dutch events.
