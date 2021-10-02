@@ -29,18 +29,18 @@
 **Balance & Adjustments**
 * Colombia should not go fascist/communist as often in non-historical mode.
 * Venezuela is more reluctant to go communist on non-historical mode.
-* Made the German AI slightly smarter in its choice of advisor
+* Made the German AI slightly smarter in its choice of advisor.
 * Made the Siamese fascist and communist leaders less likely to cooperate with their ideological opposites.
 * [MtG] Adjustment to the "honor the confederacy decisions" considering that you can now play the neo confederates by releasing them.
 * [BtfB] Improved Turkey's diplomatic section, guarantees now have events and alliances will be easier to get(/through more sensible paths) in alt-history scenarios.
 * If Finland forms the Nordic Union via the focus tree, it will gain also cores on Iceland and Greenland.
-* Adjusted the starting French fortifications, making them a bit more historical by including the Sarre gap of the Maginot Line
-* Rebalancing of several Indian focus times
-* Made it harder for independent India to up its Conscription Laws
-* Pakistan is now released more often when India goes independent
-* [DoD] Added a steel industry tech boost to Romania as they have a steel industry focus
-* [DoD] Increased the fascism bonus in the Hungarian tree
-* Removed the maluses Japan suffers at the beginning of the war against China
+* Adjusted the starting French fortifications, making them a bit more historical by including the Sarre gap of the Maginot Line.
+* Rebalancing of several Indian focus times.
+* Made it harder for independent India to up its Conscription Laws.
+* Pakistan is now released more often when India goes independent.
+* [DoD] Added a steel industry tech boost to Romania as they have a steel industry focus.
+* [DoD] Increased the fascism bonus in the Hungarian tree.
+* Removed the maluses Japan suffers at the beginning of the war against China.
 
 **Fixes**
 * Fixed an unselectable advisor for Venezuela.
@@ -65,9 +65,9 @@
 * Fix for a "Great Purge" bypass condition being improperly defined.
 * Metaxas shall now be properly dead after his death.
 * Fixed a Romanian focus where a detail targeted Greece instead of Germany because of the two inverted letters.
-* Fixed a Swedish focus communist bypassing when you are not communist
-* Fixed some Polish content confusing Danzig and Gdynia
-* Fixed some R56 Greek focuses lacking proper conditions, creating frustrating paradoxes
+* Fixed a Swedish focus communist bypassing when you are not communist.
+* Fixed some Polish content confusing Danzig and Gdynia.
+* Fixed some R56 Greek focuses lacking proper conditions, creating frustrating paradoxes.
 
 **AI**
 * Made the German AI slightly smarter at picking advisors and not pick the wunderwaffe focus too early.
@@ -86,6 +86,7 @@
 * Added a generic middle eastern portrait.
 * Added a new icon for Liberian "Supernatural Warfare".
 * Added Albanian pro-Italian fascist leader portrait.
+* Replace Walter Dauge portrait.
 
 **Localisation**
 * Added and edited historical division namelist.
