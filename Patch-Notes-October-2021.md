@@ -43,6 +43,7 @@
 * Removed the maluses Japan suffers at the beginning of the war against China.
 
 **Fixes**
+* Fixed the Soviet AI not using its defense of the Motherland tools because its AI guidelines was badly written
 * Fixed an unselectable advisor for Venezuela.
 * Fixed 'lift the oil curse' not removing Venezuelan oil spirit.
 * Fixed many bad event pictures.
