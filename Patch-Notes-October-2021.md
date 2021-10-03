@@ -102,3 +102,4 @@
 * Localization fixes for Belgian and Dutch events.
 * A couple of the most obvious Lithuania missing strings added.
 * Changed the name of the wife of Stauffenberg if the communists abolish the nobility titles
+* Added German capital ship names, primarily carriers, as well as battleships and heavy cruisers
