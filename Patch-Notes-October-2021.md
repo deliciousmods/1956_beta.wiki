@@ -65,7 +65,7 @@
 * Fixed an event for Nicaraguan elections not triggering for Guatemala. Yes, it is important.
 * Fixed the Zog vs Zog civil war in Albania. You know the true one won against his even evil twin because he has the suspiciously specific talent to kill his regretful aspiring assassins.
 * Fixed an event popup for fascist PRC if it pressures Korea.
-* Fixed a bug where Quebec infantry won't spawn after completing a specific focus.
+* Fixed a bug where Quebec infantry wouldn't spawn after completing a specific focus.
 * Fix for a "Great Purge" bypass condition being improperly defined.
 * Metaxas shall now be properly dead after his death.
 * Fixed a Romanian focus where a detail targeted Greece instead of Germany because of the two inverted letters.
