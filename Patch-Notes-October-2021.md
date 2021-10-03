@@ -73,6 +73,8 @@
 * Fixed some Polish content confusing Danzig and Gdynia.
 * Fixed some R56 Greek focuses lacking proper conditions, creating frustrating paradoxes.
 * Fixed the focus to sabotage the Anschluss which was not working under some conditions (it still has a chance to fail though).
+* Removed Herobrine.
+* Added Spook.
 
 **AI**
 * Made the German AI slightly smarter at picking advisors and not pick the wunderwaffe focus too early.
