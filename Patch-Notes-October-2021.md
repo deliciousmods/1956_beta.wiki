@@ -10,6 +10,8 @@
 * Added the fall of Stalingrad.
 * Added the fall of Tehran.
 * Added the fall of Sevastopol.
+* Added the fall of Sydney.
+* Added the fall of Gibraltar.
 * Added the fall of Baku and its historical cake.
 * Added a Polish focus about the 303 Kosciuszko squadron (even after all these years I can't spell his name from memory).
 * Game rule to start with an alternative universe where the American Civil War ended with a white peace and will certainly not restart in the following four years due to the rise of a radical movement and strangely smart unit moves.
