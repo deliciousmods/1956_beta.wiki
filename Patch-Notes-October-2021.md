@@ -1,6 +1,6 @@
 **Highlights**
 * Added experimental straits in the East Indies which may break the naval balance in the far east. If it's too much of a hassle under the current naval zones, I am ready to deactivate/rework some for the monthly release. I, therefore, invite you to test this feature during the beta week.
-* [MtG] Added more naval technologies, naval nuclear power tech unlocks the nuclear engine for heavy ships.
+* Added more naval technologies, [MtG] naval nuclear power tech unlocks the nuclear engine for heavy ships.
 * Added three new Venezuelan political branches.
 * Added a transport plane level II, for advanced paradropped operations.
 
@@ -27,7 +27,8 @@
 * Added traits to many country leaders.
 * Increased the usefulness of the Indian Asian Anti Colonialism focus.
 * Expanded the Indian Foreign Investments decisions 
-
+* Added two focuses for Turkestan, you would need to unify Central Asia first of course.
+* [WTT] Added Persian Imperial rebirth tree, you would need to conquer the Middle East first of course.
 
 **Balance & Adjustments**
 * Colombia should not go fascist/communist as often in non-historical mode.
@@ -44,6 +45,8 @@
 * [DoD] Added a steel industry tech boost to Romania as they have a steel industry focus.
 * [DoD] Increased the fascism bonus in the Hungarian tree.
 * Removed the maluses Japan suffers at the beginning of the war against China.
+* Moving the Soviet government to Sverdlovsk will increase that city's significance, making its capture almost mandatory.
+* Adjustments to some Persian focuses (ensuring that a Tehran focus builds factories there, adjusting manpower necessary to get some wargoals)
 
 **Fixes**
 * Fixed the Soviet AI not using its defense of the Motherland tools because its AI guidelines was badly written
@@ -59,7 +62,7 @@
 * [MtG]Fixed a small bug with the government in exile decisions.
 * Fixed an Irish manufacturer which had the wrong research boost.
 * Fixed the Baltic unification focus I, Thinking_waffle, inadvertently broke last month.
-* Granted a generic portrait to a Scottish leader.
+* Granted generic portraits to two Scottish and Brazilian leaders.
 * Fixed a bug in the Polish focus to invite Romania.
 * Fixed Ma Bufang being recruited into NRA with wrong stats and no picture.
 * Fixed an event for Nicaraguan elections not triggering for Guatemala. Yes, it is important.
@@ -83,6 +86,7 @@
 * Manchuria won't ask the USA for independence support if the USA has a communist or fascist advisor.
 * [LaR] Made the Spanish nationalist AI more aware that yes fusing the parties require to handle the Carlists if you want to avoid the Carlist uprising. Basically, it will increase the chances of a historical (read without Carlists) Spanish civil war in non-historical mode.
 * Added more conditions to make the AI a bit smarter when researching naval techs, lots of potentials for improvements there.
+* if Germany is not fascist, the Japanese Kodoha faction will try to join another country, especially if that country is at war with the USSR. 
 
 **GFX**
 * Added news event pictures.
@@ -94,6 +98,7 @@
 * Added a new icon for Liberian "Supernatural Warfare".
 * Added Albanian pro-Italian fascist leader portrait.
 * Replace Walter Dauge's portrait.
+* Operative events now indicate that they are secret before self destructing
 
 **Localisation**
 * Added and edited historical division name list.
