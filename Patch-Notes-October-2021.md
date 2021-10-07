@@ -102,7 +102,7 @@
 
 **Localisation**
 * Added and edited historical division name list.
-* Fixed events localization for a few Manchurian events.
+* Fixed localization for a few Manchurian events.
 * Edited localization for some rare Chilean events.
 * Localization fixes for Belgian and Dutch events.
 * A couple of the most obvious Lithuania missing strings added.
