@@ -8,7 +8,7 @@
 * Added "Promising" a background trait helping generals to reach level 3 more quickly.
 * Added Vilmos Roder as a Hungarian leader if Romania puppet the country
 * Added game rule to divide Romania
-* Added collaborator leaders for Romania
+* Added collaborator leaders for Romania (Horia Sima and a communist)
 * Added an extra general for Romania
 * News events for the Italian Civil war
 * Decision for the Szekelys to join Hungary
@@ -23,6 +23,8 @@
 * Enlarged the number of general portraits for Romania as the number of Romanian portraits was too narrow
 * Fixed Brazil being able to declare war on its puppets
 * [DoD] Split Czechoslovakia Romanian Focus will work if Prussia exists instead of Germany
+* [LaR] Fixed a bunch of Spanish civil war bugs when playing in fragmented mode
+* [LaR] Fixed Anarchist Spain not getting its upgrades if some focuses bypass, breaking the chain of "idea swaps". Instead you will get all of them if you complete the focus "All must Bear the Torch". 
 
 **AI**
 * [DoD] Told the AI to make more troops if Romania does Balkans' Dominance focus, so they have a chance to do some of their expansionist focuses.
@@ -32,4 +34,7 @@
 * Added leader portraits
 
 **Localisation**
-* Added unique faction names for Romania
+* Added unique AI faction names for Romania and Byzantine (that is if the AI creates a dynamic faction it will still have a unique name)
+* Add Slovak non-aligned party name
+* Fixed some typo in a Moldavian event
+* Probably other details
