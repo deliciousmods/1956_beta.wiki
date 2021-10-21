@@ -12,6 +12,7 @@
 * Added an extra general for Romania
 * News events for the Italian Civil war
 * Decision for the Szekelys to join Hungary
+* Added a couple Lithuania focuses, configured and made available a few previously blocked industry focuses, added some descriptions and missing icons, etc., monarchist branch is still unavailable even though it was tweaked a bit.
 
 **Balance & Adjustments**
 * [DoD] Adjusted the troop requirements for Balkans' Dominance for the AI
@@ -32,6 +33,7 @@
 
 **GFX**
 * Added leader portraits
+* New material designer icons for the Netherlands for both DLC and non-DLC. (requirements for them are now also fixed)
 
 **Localisation**
 * Added unique AI faction names for Romania and Byzantine (that is if the AI creates a dynamic faction it will still have a unique name)
