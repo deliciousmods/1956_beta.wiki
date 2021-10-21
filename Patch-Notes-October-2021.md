@@ -76,7 +76,7 @@
 * Fixed some Polish content confusing Danzig and Gdynia.
 * Fixed some R56 Greek focuses lacking proper conditions, creating frustrating paradoxes.
 * Fixed the focus to sabotage the Anschluss which was not working under some conditions (it still has a chance to fail though).
-*Fixed a bug where the Latvian navy's submarines would spawn without a template and thus, no torpedos making them useless.
+
 * Removed Herobrine.
 * Invited Skeltal.
 
