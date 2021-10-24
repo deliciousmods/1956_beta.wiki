@@ -5,7 +5,7 @@
 * Some focus branches and a starting national spirit for Israel  (and now the neighbouring Arab countries don't like them).
 
 **Additions**
-* Added "Promising" a background trait helping generals to reach level 3 more quickly.
+* Added "Promising" a background trait helping generals to reach the level 3 more quickly.
 * Added Vilmos Roder as a Hungarian leader if Romania puppets the country.
 * Added a game rule to divide Romania.
 * Added collaborator leaders for Romania (Horia Sima and a communist).
@@ -43,7 +43,7 @@
 * Philippino planes.
 * Missing anarchist planes.
 * Venezuelan idea icons.
-* [BftB] The Ottoman Empire will now use the default Turkish planes instead of having light planes stuck with imported interwar Polish fighters. That model has been replaced by a custom of lesser quality but ensures total compatibility for non dlc owners.
+* [BftB] The Ottoman Empire will now use the default Turkish planes instead of having light planes stuck with imported interwar Polish fighters. That model has been replaced by a custom of lesser quality but ensures total compatibility for non-dlc owners.
 
 **Localisation**
 * Added unique AI faction names for Romania and Byzantine (that is if the AI creates a dynamic faction it will still have a unique name).
