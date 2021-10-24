@@ -22,6 +22,7 @@
 * Slightly adjusted the Argentine focus tree
 
 **Fixes**
+* Fixed a bug where very late-game infantry equipment wouldn't take over older weapons.
 * Fixed the States not being transferred when Siam causes revolutions in Indochina.
 * [BftB] Fixed the game rule to establish the Ottoman Empire 
 * Made the British focus Balkan Strategy take into account more scenarios rather than just fascist Germany or fascist Italy, it will also not punish Bulgaria every time, even without a reason to sanction them
@@ -40,7 +41,7 @@
 * New material designer icons for the Netherlands for both DLC and non-DLC. (requirements for them are now also fixed)
 * Philippino planes
 * Missing anarchist planes
-
+* [BftB] The Ottoman Empire will now use the default Turkish planes instead of having light planes stuck with imported interwar Polish fighters. That model has been replaced by a custom of lesser quality but ensures total compatibility for non dlc owners.
 
 **Localisation**
 * Added unique AI faction names for Romania and Byzantine (that is if the AI creates a dynamic faction it will still have a unique name)
