@@ -8,18 +8,27 @@
 * Added "Promising" a background trait helping generals to reach the level 3 more quickly.
 * Added Vilmos Roder as a Hungarian leader if Romania puppets the country.
 * Added a game rule to divide Romania.
-* Added collaborator leaders for Romania (Horia Sima and a communist).
+* Added collaborating leaders for Romania (Horia Sima and a communist).
 * Added an extra general for Romania.
 * News events for the Italian Civil war.
 * Decision for the Szekelys to join Hungary.
 * Added a couple of Lithuania focuses, configured and made available a few previously blocked industry focuses, added some descriptions and missing icons, etc., monarchist branch is still unavailable even though it was tweaked a bit.
-* Added anti-air gun, line artillery, and amphibious armor tech categories, reducing clutter in focus tree rewards. Additionally, amphibious tank tech boosts will take into account extra amphibious tank techs
+* Added anti-air gun, line artillery, and amphibious armor tech categories, reducing clutter in focus tree rewards. 
+* [MtG] Amphibious tank tech boosts will take into account extra amphibious tank techs
 * Landing craft manufacturers for USA, CSA, UK, Japan (still looking for those commonwealth landing craft manufacturers btw)
+* Austria can now reliably recruit Austrian generals after forming Austria Hungary
+* Added a Military theorist for Australia
+* A focus for Korea if they are a puppet for another country than Japan
 
 **Balance & Adjustments**
 * [DoD] Adjusted the troop requirements for Balkans' Dominance for the AI
 * Rebalanced some r56 additional laws to make anarchism a bit more logical. (basically disabled divinely inspired anarchy)
 * Slightly adjusted the Argentine focus tree
+* Adjusted the conditions to trap the French fleet at Mers el Kebir
+* [WTT] the Manchu plan to steal Japanese weapons will automatically activate if you declare independence, otherwise, they will know that they are at war and you will lose the benefit surprise.
+* Peace event with Japan will only fire once for China and once for Manchuria. It means that if you reattack Japan (or if Japan reattacks you), that second war will be without quarters.
+* Added effects in the German and Japanese tree to quickly unlock the "order above all" security law, in case you didn't know who were the bad guys.
+* Doing wargoals focuses as Napoleonic France should require a large army, delaying the French road to ~~suicide~~ war a little bit.
 
 **Fixes**
 * Fixed a bug where very late-game infantry equipment wouldn't take over older weapons.
@@ -32,10 +41,15 @@
 * [DoD] Split Czechoslovakia Romanian Focus will work if Prussia exists instead of Germany.
 * [LaR] Fixed a bunch of Spanish civil war bugs when playing in the fragmented mode.
 * [LaR] Fixed Anarchist Spain not getting its upgrades if some focuses bypass, breaking the chain of "idea swaps". Instead, you will get all of them if you complete the focus "All must Bear the Torch". 
+* [Bftb] adjusted some elements of the Turkish tree that were wrongly different from the base game.
+* Moved the nuclear research technology down a bit so it's aligned with the year 1940.
 
 **AI**
 * [DoD] Told the AI to make more troops if Romania does Balkans' Dominance focus, so they have a chance to do some of their expansionist focuses.
 * Told the Bulgarian AI that if they want to enter the tripartite pact, maybe it could be a good idea to offer a drink to Mr. Hitler and Mr. Ribbentropp.
+* The British AI is now more likely to do the Mers el Kebir raid
+* The AI will now research more advanced flying boats (especially majors)
+* Adjusted the Japanese focus tree order to be a bit more efficient.
 
 **GFX**
 * Added leader portraits.
@@ -44,6 +58,8 @@
 * Missing anarchist planes.
 * Venezuelan idea icons.
 * [BftB] The Ottoman Empire will now use the default Turkish planes instead of having light planes stuck with imported interwar Polish fighters. That model has been replaced by a custom of lesser quality but ensures total compatibility for non-dlc owners.
+* Fixed the portrait of Liang Hongzhi not being used because collaboration leaders are stored in a very specific file
+* [not LaR] Added generic portraits for two Portuguese generals who didn't have any.
 
 **Localisation**
 * Added unique AI faction names for Romania and Byzantine (that is if the AI creates a dynamic faction it will still have a unique name).
