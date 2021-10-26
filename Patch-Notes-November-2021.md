@@ -43,6 +43,7 @@
 * [LaR] Fixed Anarchist Spain not getting its upgrades if some focuses bypass, breaking the chain of "idea swaps". Instead, you will get all of them if you complete the focus "All must Bear the Torch". 
 * [Bftb] adjusted some elements of the Turkish tree that were wrongly different from the base game.
 * Moved the nuclear research technology down a bit so it's aligned with the year 1940.
+* [LaR] The Spanish fragmented modes will remove the autonomous states from now independent states and apply the solidified civil war fronts only to Spanish states and not Catalonia or the Basque country.
 
 **AI**
 * [DoD] Told the AI to make more troops if Romania does Balkans' Dominance focus, so they have a chance to do some of their expansionist focuses.
@@ -50,6 +51,7 @@
 * The British AI is now more likely to do the Mers el Kebir raid
 * The AI will now research more advanced flying boats (especially majors)
 * Adjusted the Japanese focus tree order to be a bit more efficient.
+* Fixed a Malaysian bauxite deposit that was mistakenly mined in Eastern Aragon
 
 **GFX**
 * Added leader portraits.
