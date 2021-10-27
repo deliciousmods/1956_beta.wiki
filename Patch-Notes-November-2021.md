@@ -5,6 +5,7 @@
 * Some focus branches and a starting national spirit for Israel  (and now the neighbouring Arab countries don't like them).
 
 **Additions**
+* Improved Bonapartist France with new focuses
 * Added "Promising" a background trait helping generals to reach the level 3 more quickly.
 * Added Vilmos Roder as a Hungarian leader if Romania puppets the country.
 * Added a game rule to divide Romania.
