@@ -20,6 +20,7 @@
 * Austria can now reliably recruit Austrian generals after forming Austria Hungary
 * Added a Military theorist for Australia
 * A focus for Korea if they are a puppet for another country than Japan
+* [WTT] Extra focuses if you form the Majapahit
 
 **Balance & Adjustments**
 * [DoD] Adjusted the troop requirements for Balkans' Dominance for the AI
@@ -47,6 +48,7 @@
 * [LaR] The Spanish fragmented modes will remove the autonomous states from now independent states and apply the solidified civil war fronts only to Spanish states and not Catalonia or the Basque country.
 
 **AI**
+* Told the communists that maybe supporting people who were vehemently anticommunists was not a very good idea (sadly it works country by country but we are trying to cover the most problematic and common cases).
 * [DoD] Told the AI to make more troops if Romania does Balkans' Dominance focus, so they have a chance to do some of their expansionist focuses.
 * Told the Bulgarian AI that if they want to enter the tripartite pact, maybe it could be a good idea to offer a drink to Mr. Hitler and Mr. Ribbentropp.
 * The British AI is now more likely to do the Mers el Kebir raid
