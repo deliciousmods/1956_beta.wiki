@@ -3,6 +3,7 @@
 * [DoD] Added a Romanian focus branch where Corneliu Codreanu lead the Iron Guard against the monarchy. 
 * [DoD] Added a Hungarian focus branch allowing Otto von Habsburg to not become a conquering psychopath and become blessed instead. 
 * Some focus branches and a starting national spirit for Israel  (and now the neighbouring Arab countries don't like them).
+* Improved the Bonapartist French focuses, with an extra option to split Europe with moustache man
 
 **Additions**
 * Improved Bonapartist France with new focuses
@@ -20,7 +21,8 @@
 * Austria can now reliably recruit Austrian generals after forming Austria Hungary
 * Added a Military theorist for Australia
 * A focus for Korea if they are a puppet for another country than Japan
-* [WTT] Extra focuses if you form the Majapahit
+* [WTT] Extra focuses if you form the Majapahit.
+* [LaR] Added a Secret British collaborator (should this be here if it's supposed to be secret?)
 
 **Balance & Adjustments**
 * [DoD] Adjusted the troop requirements for Balkans' Dominance for the AI
