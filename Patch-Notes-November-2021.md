@@ -23,6 +23,7 @@
 * A focus for Korea if they are a puppet for another country than Japan
 * [WTT] Extra focuses if you form the Majapahit.
 * [LaR] Added a Secret British collaborator (should this be here if it's supposed to be secret?)
+* Added a Turkish Cypriot leader if you puppet Cyprus as Turkey.
 
 **Balance & Adjustments**
 * [DoD] Adjusted the troop requirements for Balkans' Dominance for the AI
