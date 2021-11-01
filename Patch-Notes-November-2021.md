@@ -3,7 +3,7 @@
 * [DoD] Added a Romanian focus branch where Corneliu Codreanu lead the Iron Guard against the monarchy. 
 * [DoD] Added a Hungarian focus branch allowing Otto von Habsburg to not become a conquering psychopath and become blessed instead. 
 * Some focus branches and a starting national spirit for Israel  (and now the neighbouring Arab countries don't like them).
-* Improved the Bonapartist French focuses, with an extra option to split Europe with moustache man
+* Improved the Bonapartist French focuses, with an extra option to split Europe with moustache man.
 
 **Additions**
 * Improved Bonapartist France with new focuses
@@ -34,6 +34,10 @@
 * Peace event with Japan will only fire once for China and once for Manchuria. It means that if you reattack Japan (or if Japan reattacks you), that second war will be without quarters.
 * Added effects in the German and Japanese tree to quickly unlock the "order above all" security law, in case you didn't know who were the bad guys.
 * Doing wargoals focuses as Napoleonic France should require a large army, delaying the French road to ~~suicide~~ war a little bit.
+* French Indochian will stay with Vichy France after a fall of France.
+* Narrowed focuses positions in Venezuelan focus tree.
+* USSR shall now enjoy more dynamic wargoals. Right on time...
+* Added dynamic wargoals for democratic France and French Commune - why only Germany has to suffer with that regard?
 
 **Fixes**
 * Fixed a bug where very late-game infantry equipment wouldn't take over older weapons.
@@ -49,6 +53,7 @@
 * [Bftb] adjusted some elements of the Turkish tree that were wrongly different from the base game.
 * Moved the nuclear research technology down a bit so it's aligned with the year 1940.
 * [LaR] The Spanish fragmented modes will remove the autonomous states from now independent states and apply the solidified civil war fronts only to Spanish states and not Catalonia or the Basque country.
+* [MtG] "Honor the Confederacy" and "Cult of Washington" decisions shall now correctly appear.
 
 **AI**
 * Told the communists that maybe supporting people who were vehemently anticommunists was not a very good idea (sadly it works country by country but we are trying to cover the most problematic and common cases).
@@ -68,9 +73,12 @@
 * [BftB] The Ottoman Empire will now use the default Turkish planes instead of having light planes stuck with imported interwar Polish fighters. That model has been replaced by a custom of lesser quality but ensures total compatibility for non-dlc owners.
 * Fixed the portrait of Liang Hongzhi not being used because collaboration leaders are stored in a very specific file
 * [not LaR] Added generic portraits for two Portuguese generals who didn't have any.
+* Fixed an icon of the Van den Bergen plan not appearing properly.
 
 **Localisation**
 * Added unique AI faction names for Romania and Byzantine (that is if the AI creates a dynamic faction it will still have a unique name).
 * Added a name for the Slovak non-aligned party.
 * Fixed some typo in a Moldavian event.
-* Probably other details.
+* Fixed a few text overlaps for various events featuring country names.
+* Corrected typos in many German, Japanese, Italian, Irish focuses and events.
+* Fixed a typo in a vanilla ships stats description.
