@@ -55,8 +55,12 @@
 * Moved the nuclear research technology down a bit so it's aligned with the year 1940.
 * [LaR] The Spanish fragmented modes will remove the autonomous states from now independent states and apply the solidified civil war fronts only to Spanish states and not Catalonia or the Basque country.
 * [MtG] "Honor the Confederacy" and "Cult of Washington" decisions shall now correctly appear.
-* [BftB] Fixed few errors in a Turkish army branch which actually could've leadto an infrastructure/air bases bug.
-* Fixing some condition triggers have reactivated a few forgottten country-specific events. Try to find them all!
+* [BftB] Fixed few errors in a Turkish army branch which actually could've lead to an infrastructure/air bases bug.
+* Fixing some condition triggers have reactivated a few forgotten country-specific events. Try to find them all!
+* [WTT] Hopefully fixed Manchuria and Japan spamming white peace if Manchuria is in a faction that is also at war with Japan.
+* Austria's HRE branch will now give Czech resistance to Germany and not itself as it should, cancel conditions were also added so it isn't permanent, this idea might later be removed in favor of state modifiers.
+* As Austria, owning Transylvania, most likely from successfully demanding it, will block a white peace event with Romania intended for when the demanding was unsuccessful.
+* Disabled the Brazilian event where Vargas commits suicide, it made people get stuck in several branches of the tree.
 
 **AI**
 * Told the communists that maybe supporting people who were vehemently anticommunists was not a very good idea (sadly it works country by country but we are trying to cover the most problematic and common cases).
