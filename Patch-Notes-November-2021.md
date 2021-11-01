@@ -24,6 +24,7 @@
 * [WTT] Extra focuses if you form the Majapahit.
 * [LaR] Added a Secret British collaborator (should this be here if it's supposed to be secret?)
 * Added a Turkish Cypriot leader if you puppet Cyprus as Turkey.
+* [WTT] Added a desired leader trait to Xuantong.
 
 **Balance & Adjustments**
 * [DoD] Adjusted the troop requirements for Balkans' Dominance for the AI
@@ -50,10 +51,12 @@
 * [DoD] Split Czechoslovakia Romanian Focus will work if Prussia exists instead of Germany.
 * [LaR] Fixed a bunch of Spanish civil war bugs when playing in the fragmented mode.
 * [LaR] Fixed Anarchist Spain not getting its upgrades if some focuses bypass, breaking the chain of "idea swaps". Instead, you will get all of them if you complete the focus "All must Bear the Torch". 
-* [Bftb] adjusted some elements of the Turkish tree that were wrongly different from the base game.
+* [BftB] adjusted some elements of the Turkish tree that were wrongly different from the base game.
 * Moved the nuclear research technology down a bit so it's aligned with the year 1940.
 * [LaR] The Spanish fragmented modes will remove the autonomous states from now independent states and apply the solidified civil war fronts only to Spanish states and not Catalonia or the Basque country.
 * [MtG] "Honor the Confederacy" and "Cult of Washington" decisions shall now correctly appear.
+* [BftB] Fixed few errors in a Turkish army branch which actually could've leadto an infrastructure/air bases bug.
+* Fixing some condition triggers have reactivated a few forgottten country-specific events. Try to find them all!
 
 **AI**
 * Told the communists that maybe supporting people who were vehemently anticommunists was not a very good idea (sadly it works country by country but we are trying to cover the most problematic and common cases).
