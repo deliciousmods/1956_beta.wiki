@@ -3,7 +3,7 @@
 * [DoD] Added a Romanian focus branch where Corneliu Codreanu lead the Iron Guard against the monarchy. 
 * [DoD] Added a Hungarian focus branch allowing Otto von Habsburg to not become a conquering psychopath and become blessed instead. 
 * Some focus branches and a starting national spirit for Israel  (and now the neighbouring Arab countries don't like them).
-* Improved the Bonapartist French focuses, with an extra option to split Europe with moustache man.
+* Improved the Bonapartist French focuses, with an extra option to split Europe with mustache man.
 
 **Additions**
 * Improved Bonapartist France with new focuses
@@ -16,15 +16,16 @@
 * Decision for the Szekelys to join Hungary.
 * Added a couple of Lithuania focuses, configured and made available a few previously blocked industry focuses, added some descriptions and missing icons, etc., monarchist branch is still unavailable even though it was tweaked a bit.
 * Added anti-air gun, line artillery, and amphibious armor tech categories, reducing clutter in focus tree rewards. 
-* [MtG] Amphibious tank tech boosts will take into account extra amphibious tank techs
-* Landing craft manufacturers for USA, CSA, UK, Japan (still looking for those commonwealth landing craft manufacturers btw)
-* Austria can now reliably recruit Austrian generals after forming Austria Hungary
-* Added a Military theorist for Australia
-* A focus for Korea if they are a puppet for another country than Japan
+* [MtG] Amphibious tank tech boosts will take into account extra amphibious tank techs.
+* Landing craft manufacturers for USA, CSA, UK, Japan (still looking for those commonwealth landing craft manufacturers btw).
+* Hungary can now reliably recruit Austrian generals after forming Austria-Hungary.
+* Added a Military theorist for Australia.
+* A focus for Korea if they are a puppet for another country than Japan.
 * [WTT] Extra focuses if you form the Majapahit.
-* [LaR] Added a Secret British collaborator (should this be here if it's supposed to be secret?)
+* [LaR] Added a Secret British collaborator. (should this be here if it's supposed to be secret?)
 * Added a Turkish Cypriot leader if you puppet Cyprus as Turkey.
-* [WTT] Added a desired leader trait to Xuantong.
+* [WTT] Added a leader trait to Xuantong.
+* Added a leader and Flag for Turkish Cyprus.
 
 **Balance & Adjustments**
 * [DoD] Adjusted the troop requirements for Balkans' Dominance for the AI
@@ -34,11 +35,11 @@
 * [WTT] the Manchu plan to steal Japanese weapons will automatically activate if you declare independence, otherwise, they will know that they are at war and you will lose the benefit surprise.
 * Peace event with Japan will only fire once for China and once for Manchuria. It means that if you reattack Japan (or if Japan reattacks you), that second war will be without quarters.
 * Added effects in the German and Japanese tree to quickly unlock the "order above all" security law, in case you didn't know who were the bad guys.
-* Doing wargoals focuses as Napoleonic France should require a large army, delaying the French road to ~~suicide~~ war a little bit.
-* French Indochian will stay with Vichy France after a fall of France.
+* Doing war goals focuses as Bonapartist France should require a large army, delaying the French road to ~~suicide~~ war a little bit.
+* French Indochina will stay with Vichy France after the fall of France.
 * Narrowed focuses positions in Venezuelan focus tree.
-* USSR shall now enjoy more dynamic wargoals. Right on time...
-* Added dynamic wargoals for democratic France and French Commune - why only Germany has to suffer with that regard?
+* USSR shall now enjoy more dynamic war goals. Right on time...
+* Added dynamic war goals for democratic France and the French Commune.
 
 **Fixes**
 * Fixed a bug where very late-game infantry equipment wouldn't take over older weapons.
@@ -46,7 +47,7 @@
 * [BftB] Fixed the game rule to establish the Ottoman Empire.
 * Made the British focus Balkan Strategy take into account more scenarios rather than just fascist Germany or fascist Italy, it will also not punish Bulgaria every time, even without a reason to sanction them.
 * Enlarged the number of general portraits for Romania as the number of Romanian portraits was too narrow.
-* Fixed Venezuelan "Under Soviet Dominion" firing the wrong event
+* Fixed Venezuelan "Under Soviet Dominion" firing the wrong event.
 * Fixed Brazil being able to declare war on its puppets.
 * [DoD] Split Czechoslovakia Romanian Focus will work if Prussia exists instead of Germany.
 * [LaR] Fixed a bunch of Spanish civil war bugs when playing in the fragmented mode.
@@ -55,8 +56,8 @@
 * Moved the nuclear research technology down a bit so it's aligned with the year 1940.
 * [LaR] The Spanish fragmented modes will remove the autonomous states from now independent states and apply the solidified civil war fronts only to Spanish states and not Catalonia or the Basque country.
 * [MtG] "Honor the Confederacy" and "Cult of Washington" decisions shall now correctly appear.
-* [BftB] Fixed few errors in a Turkish army branch which actually could've lead to an infrastructure/air bases bug.
-* Fixing some condition triggers have reactivated a few forgotten country-specific events. Try to find them all!
+* [BftB] Fixed a few errors in a Turkish army branch which actually could've led to an infrastructure/airbase bug.
+* Fixing some condition triggers has reactivated a few forgotten country-specific events. Try to find them all!
 * [WTT] Hopefully fixed Manchuria and Japan spamming white peace if Manchuria is in a faction that is also at war with Japan.
 * Austria's HRE branch will now give Czech resistance to Germany and not itself as it should, cancel conditions were also added so it isn't permanent, this idea might later be removed in favor of state modifiers.
 * As Austria, owning Transylvania, most likely from successfully demanding it, will block a white peace event with Romania intended for when the demanding was unsuccessful.
