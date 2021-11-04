@@ -40,6 +40,7 @@
 * Narrowed focuses positions in Venezuelan focus tree.
 * USSR shall now enjoy more dynamic war goals. Right on time...
 * Added dynamic war goals for democratic France, French Commune, Napoleonic France and fascist Belgium.
+* Nerfed and buffed few Swiss generals.
 
 **Fixes**
 * Fixed a bug where very late-game infantry equipment wouldn't take over older weapons.
@@ -62,7 +63,6 @@
 * Austria's HRE branch will now give Czech resistance to Germany and not itself as it should, cancel conditions were also added so it isn't permanent, this idea might later be removed in favor of state modifiers.
 * As Austria, owning Transylvania, most likely from successfully demanding it, will block a white peace event with Romania intended for when the demanding was unsuccessful.
 * Disabled the Brazilian event where Vargas commits suicide, it made people get stuck in several branches of the tree.
-* Nerfed and buffed few Swiss generals.
 
 **AI**
 * Told the communists that maybe supporting people who were vehemently anticommunists was not a very good idea (sadly it works country by country but we are trying to cover the most problematic and common cases).
