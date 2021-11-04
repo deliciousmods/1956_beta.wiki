@@ -92,4 +92,4 @@
 * Fixed a few text overlaps for various events featuring country names.
 * Corrected typos in many German, Japanese, Italian, Irish focuses and events.
 * Fixed a typo in a vanilla ships stats description.
-* "Befriend Poland" in German r56 tree will no longer speak of some "Danzig for Slovakia" deal.
+* "Befriend Poland" in German r56 tree will no longer mention some "Danzig for Slovakia" deal.
