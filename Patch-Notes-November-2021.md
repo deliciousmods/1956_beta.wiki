@@ -39,7 +39,7 @@
 * French Indochina will stay with Vichy France after the fall of France.
 * Narrowed focuses positions in Venezuelan focus tree.
 * USSR shall now enjoy more dynamic war goals. Right on time...
-* Added dynamic war goals for democratic France and the French Commune.
+* Added dynamic war goals for democratic France, French Commune, Napoleonic France and fascist Belgium.
 
 **Fixes**
 * Fixed a bug where very late-game infantry equipment wouldn't take over older weapons.
@@ -62,15 +62,17 @@
 * Austria's HRE branch will now give Czech resistance to Germany and not itself as it should, cancel conditions were also added so it isn't permanent, this idea might later be removed in favor of state modifiers.
 * As Austria, owning Transylvania, most likely from successfully demanding it, will block a white peace event with Romania intended for when the demanding was unsuccessful.
 * Disabled the Brazilian event where Vargas commits suicide, it made people get stuck in several branches of the tree.
+* Nerfed and buffed few Swiss generals.
 
 **AI**
 * Told the communists that maybe supporting people who were vehemently anticommunists was not a very good idea (sadly it works country by country but we are trying to cover the most problematic and common cases).
 * [DoD] Told the AI to make more troops if Romania does Balkans' Dominance focus, so they have a chance to do some of their expansionist focuses.
 * Told the Bulgarian AI that if they want to enter the tripartite pact, maybe it could be a good idea to offer a drink to Mr. Hitler and Mr. Ribbentropp.
-* The British AI is now more likely to do the Mers el Kebir raid
+* The British AI is now more likely to do the Mers el Kebir raid.
 * The AI will now research more advanced flying boats (especially majors)
 * Adjusted the Japanese focus tree order to be a bit more efficient.
-* Fixed a Malaysian bauxite deposit that was mistakenly mined in Eastern Aragon
+* Fixed a Malaysian bauxite deposit that was mistakenly mined in Eastern Aragon.
+* [BftB] Bulgarian AI shall now improve relations and join corresponding factions.
 
 **GFX**
 * Added leader portraits.
@@ -90,3 +92,4 @@
 * Fixed a few text overlaps for various events featuring country names.
 * Corrected typos in many German, Japanese, Italian, Irish focuses and events.
 * Fixed a typo in a vanilla ships stats description.
+* "Befriend Poland" in German r56 tree will no longer speak of some "Danzig for Slovakia" deal.
