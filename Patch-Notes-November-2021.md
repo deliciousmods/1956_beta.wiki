@@ -24,6 +24,7 @@
 * A focus for Korea if they are a puppet for another country than Japan.
 * [WTT] Extra focuses if you form the Majapahit.
 * [LaR] Added a Secret British collaborator. (should this be here if it's supposed to be secret?)
+* [LaR] Added a Spanish communist focus to get more spies, thanks to tchekist veterans.
 * Added a Turkish Cypriot leader if you puppet Cyprus as Turkey.
 * [WTT] Added a leader trait to Xuantong.
 * Added a leader and Flag for Turkish Cyprus.
