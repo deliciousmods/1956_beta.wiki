@@ -65,6 +65,8 @@
 * Austria's HRE branch will now give Czech resistance to Germany and not itself as it should, cancel conditions were also added so it isn't permanent, this idea might later be removed in favor of state modifiers.
 * As Austria, owning Transylvania, most likely from successfully demanding it, will block a white peace event with Romania intended for when the demanding was unsuccessful.
 * Disabled the Brazilian event where Vargas commits suicide, it made people get stuck in several branches of the tree.
+* Removed Herobrine.
+* Skeltal drop its doot and left aw.
 
 **AI**
 * Told the communists that maybe supporting people who were vehemently anticommunists was not a very good idea (sadly it works country by country but we are trying to cover the most problematic and common cases).
@@ -77,7 +79,8 @@
 * [BftB] Bulgarian AI shall now improve relations and join corresponding factions.
 
 **GFX**
-* Added leader portraits.
+* Update of Dai Li, Chiang Kai Shek (Army Commander), Chan Chak
+Erich Brandenberger, Ferdinand Schorner, Hernri Guisan, Marcos Perez Jimenez, Xu Xiangqian, Birger Eriksen, Birivoje Mirkovic, Jovan Naumovic and Milojko Jankovic's portrait.
 * New material designer icons for the Netherlands for both DLC and non-DLC. (requirements for them are now also fixed).
 * Philippino planes.
 * Missing anarchist planes.
