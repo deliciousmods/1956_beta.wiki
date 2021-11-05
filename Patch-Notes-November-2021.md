@@ -81,6 +81,8 @@
 **GFX**
 * Update of Dai Li, Chiang Kai Shek (Army Commander), Chan Chak
 Erich Brandenberger, Ferdinand Schorner, Hernri Guisan, Marcos Perez Jimenez, Xu Xiangqian, Birger Eriksen, Birivoje Mirkovic, Jovan Naumovic and Milojko Jankovic's portrait.
+* Added and remake of tons of new goal icons.
+* Revamp of ace pilot icons.
 * New material designer icons for the Netherlands for both DLC and non-DLC. (requirements for them are now also fixed).
 * Philippino planes.
 * Missing anarchist planes.
