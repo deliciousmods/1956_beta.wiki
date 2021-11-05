@@ -4,9 +4,10 @@
 * [DoD] Added a Hungarian focus branch allowing Otto von Habsburg to not become a conquering psychopath and become blessed instead. 
 * Some focus branches and a starting national spirit for Israel  (and now the neighbouring Arab countries don't like them).
 * Improved the Bonapartist French focuses, with an extra option to split Europe with mustache man.
+* [WTT] Added Alliance focuses for democratic Japan and improved slightly improved the democratic civil war.
 
 **Additions**
-* Improved Bonapartist France with new focuses
+* Improved Bonapartist France with new focuses and a new advisor
 * Added "Promising" a background trait helping generals to reach the level 3 more quickly.
 * Added Vilmos Roder as a Hungarian leader if Romania puppets the country.
 * Added a game rule to divide Romania.
@@ -39,8 +40,8 @@
 * French Indochina will stay with Vichy France after the fall of France.
 * Narrowed focuses positions in Venezuelan focus tree.
 * USSR shall now enjoy more dynamic war goals. Right on time...
-* Added dynamic war goals for democratic France, French Commune, Napoleonic France and fascist Belgium.
-* Nerfed and buffed few Swiss generals.
+* Added dynamic war goals for democratic France, French Commune, Bonapartist France, and fascist Belgium.
+* Nerfed and buffed a few Swiss generals.
 
 **Fixes**
 * Fixed a bug where very late-game infantry equipment wouldn't take over older weapons.
@@ -89,7 +90,7 @@
 * Added unique AI faction names for Romania and Byzantine (that is if the AI creates a dynamic faction it will still have a unique name).
 * Added a name for the Slovak non-aligned party.
 * Fixed some typo in a Moldavian event.
-* Fixed a few text overlaps for various events featuring country names.
+* Fixed a few texts overlap for various events featuring country names.
 * Corrected typos in many German, Japanese, Italian, Irish focuses and events.
 * Fixed a typo in a vanilla ships stats description.
 * "Befriend Poland" in German r56 tree will no longer mention some "Danzig for Slovakia" deal.
