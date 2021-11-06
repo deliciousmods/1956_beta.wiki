@@ -103,3 +103,4 @@ Erich Brandenberger, Ferdinand Schorner, Hernri Guisan, Marcos Perez Jimenez, Xu
 * Corrected typos in many German, Japanese, Italian, Irish focuses and events.
 * Fixed a typo in a vanilla ships stats description.
 * "Befriend Poland" in German r56 tree will no longer mention some "Danzig for Slovakia" deal.
+* More German aircraft carrier and light cruiser names
