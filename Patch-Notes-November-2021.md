@@ -67,6 +67,8 @@
 * Disabled the Brazilian event where Vargas commits suicide, it made people get stuck in several branches of the tree.
 * Removed Herobrine.
 * Skeltal drop its doot and left aw.
+* [LaR] "Intervention in West Africa" should now correctly transfer the ownership of Togo to Free France if done successfull.
+* Fixed one specific bypass in Swedish for tree, again.
 
 **AI**
 * Told the communists that maybe supporting people who were vehemently anticommunists was not a very good idea (sadly it works country by country but we are trying to cover the most problematic and common cases).
@@ -91,6 +93,7 @@ Erich Brandenberger, Ferdinand Schorner, Hernri Guisan, Marcos Perez Jimenez, Xu
 * Fixed the portrait of Liang Hongzhi not being used because collaboration leaders are stored in a very specific file
 * [not LaR] Added generic portraits for two Portuguese generals who didn't have any.
 * Fixed an icon of the Van den Bergen plan not appearing properly.
+* New icons for several Russian alternative history focuses. 
 
 **Localisation**
 * Added unique AI faction names for Romania and Byzantine (that is if the AI creates a dynamic faction it will still have a unique name).
