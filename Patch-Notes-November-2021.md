@@ -36,7 +36,7 @@
 * Slightly adjusted the Argentinian focus tree.
 * Adjusted the conditions to trap the French fleet at Mers el Kebir.
 * Peace event with Japan will only fire once for China and once for Manchuria. It means that if you reattack Japan (or if Japan reattacks you), that second war will be without quarters.
-* Added effects in the German and Japanese tree to quickly unlock the "order above all" security law, in case you didn't know who were the bad guys.
+* Added effects in the German, Soviet and Japanese tree to quickly unlock the "order above all" security law, in case you didn't know who were the bad guys.
 * Doing war goals focuses as Bonapartist France should require a large army, delaying the French road to ~~suicide~~ war a little bit.
 * French Indochina will stay with Vichy France after the fall of France.
 * Narrowed focuses positions in Venezuelan focus tree.
