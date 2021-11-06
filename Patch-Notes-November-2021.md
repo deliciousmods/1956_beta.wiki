@@ -30,6 +30,7 @@
 * Added a leader and Flag for Turkish Cyprus.
 
 **Balance & Adjustments**
+* Unused research slots will now store up to 56 days.
 * [DoD] Adjusted the troop requirements for Balkans' Dominance for the AI
 * Rebalanced some r56 additional laws to make anarchism a bit more logical. (basically disabled divinely inspired anarchy)
 * Slightly adjusted the Argentine focus tree
