@@ -67,7 +67,7 @@
 * As Austria, owning Transylvania (most likely from successfully demanding it) will block a white peace event with Romania intended for when the demanding was unsuccessful.
 * Disabled the Brazilian event where Vargas commits suicide, it made people get stuck in several branches of the tree.
 * Removed Herobrine.
-* Skeltal drop its doot and left aw.
+* Skeltal left the party room.
 * Fixed one specific bypass in a Swedish focus tree, again.
 
 **AI**
