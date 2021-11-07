@@ -16,7 +16,7 @@
 * Added "Promising": a background trait helping generals to reach the level 3 more quickly.
 * Added Vilmos Roder as a Hungarian leader if Romania puppets the country.
 * Added a game rule to divide Romania.
-* Added collaborating leaders for Romania (Horia Sima and one communist).
+* Added collaborating leaders for Romania (Horia Sima and a communist).
 * Added an extra general for Romania.
 * News events for the Italian Civil war.
 * Decision for the Szekelys to join Hungary.
