@@ -29,6 +29,7 @@
 * Added a Turkish Cypriot leader if you puppet Cyprus as Turkey.
 * Added a leader and a flag for Turkish Cyprus.
 * Added an Estonian general.
+* Added manufacturers for Indonesia
 
 **Balance & Adjustments**
 * [DoD] Adjusted the troop requirements for Balkans' Dominance for the AI.
