@@ -32,6 +32,7 @@
 * Added manufacturers for Indonesia
 
 **Balance & Adjustments**
+* The focuses "Range Focus" and "Agility Focus" now take only 35 days. The unlocked manufacturers cost 75 instead of 150 pp and finally, the AI has been given some tips to pick the right plane designer.
 * [DoD] Adjusted the troop requirements for Balkans' Dominance for the AI.
 * [WTT] the Manchu plan to steal Japanese weapons will automatically activate if you declare independence, otherwise, they will know that they are at war and you will lose the benefit surprise.
 * Rebalanced some r56 additional laws to make anarchism a bit more logical. (basically disabled divinely inspired anarchy)
@@ -53,7 +54,7 @@
 * [LaR] Fixed a bunch of Spanish civil war bugs when playing in the fragmented mode.
 * [LaR] Fixed Anarchist Spain not getting its upgrades if some focuses bypass, breaking the chain of "idea swaps". Instead, you will get all of them if you complete the focus "All must Bear the Torch". 
 * [LaR] The Spanish fragmented modes will remove the autonomous states from now independent states and apply the solidified civil war fronts only to Spanish states and not Catalonia or the Basque country.
-* [LaR] "Intervention in West Africa" should now correctly transfer the ownership of Togo to Free France if done successfull.
+* [LaR] "Intervention in West Africa" should now correctly transfer the ownership of Togo to Free France if done successfully.
 * [BftB] adjusted some elements of the Turkish tree that were wrongly different from the base game.
 * [BftB] Fixed the game rule to establish the Ottoman Empire.
 * [BftB] Fixed a few errors in a Turkish army branch which actually could've led to an infrastructure/airbase bug.
