@@ -28,6 +28,7 @@
 * A focus for Korea if they are a puppet of another country than Japan.
 * Added a Turkish Cypriot leader if you puppet Cyprus as Turkey.
 * Added a leader and a flag for Turkish Cyprus.
+* Added an Estonian general.
 
 **Balance & Adjustments**
 * [DoD] Adjusted the troop requirements for Balkans' Dominance for the AI.
@@ -94,6 +95,7 @@ Erich Brandenberger, Ferdinand Schorner, Hernri Guisan, Marcos Perez Jimenez, Xu
 * Fixed the portrait of Liang Hongzhi not being used because collaboration leaders are stored in a very specific file.
 * Fixed an icon of the Van den Bergen plan not appearing properly.
 * New icons for several Russian alternative history focuses. 
+* Added an Estonian admiral.
 
 **Localisation**
 * Added unique AI faction names for Romania and Byzantine (that is if the AI creates a dynamic faction it will still have a unique name).
