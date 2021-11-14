@@ -4,7 +4,7 @@
 **Additions**
 
 **Balance & Adjustments**
-* Decisions to influence AI behaviour won't show for players.
+* Decisions to influence AI behaviour won't show for player-controlled nations.
 
 **Fixes**
 * [DoD] Some improvements so a failed Cordeanu coup doesn't lead to issues.
