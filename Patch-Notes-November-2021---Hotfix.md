@@ -1,18 +1,38 @@
 **Highlights**
 * New PLPC-inspired gamerule that gives the player control over peace conferences.
+* A more credible historical path for Austria (although a true historical path would be way less straightforward)
 
 **Additions**
+* Yokohama VP and some factories for Japan
+* Decision to form the Empire of Mâli
+* the city of Gao, Mali
+* Creating a collaboration government in the Czech Republic/Czechoslovakia as Germany will grant you the Sudetenland
+* Added Bonapartist focuses to Ally Imperial Brazil or Tsarist Russia
+* Added Tahitian leaders (it's directly less grandiose and impactful isn't it?)
 
 **Balance & Adjustments**
-* Decisions to influence AI behaviour won't show for player-controlled nations.
+* Decisions to influence AI behaviour won't show for players.
+* Adjusted the security laws
+* The tag for Flanders, VLA has been replaced by FLA to avoid conflicts in 1.11
 
 **Fixes**
+* Fixed an event for the Franco-German influence treaty which triggered at the beginning of the game for Germany 
+* Sent the Australian military theorist back to his homeland
+* Operatives won't be "Promising" anymore 
+* Fixed one last version of Liang Honzhi
 * [DoD] Some improvements so a failed Cordeanu coup doesn't lead to issues.
 * Fixed missing icons for Algeria.
+* The French event to obtain Marie-Pierre Koenig should now fire correctly
+* A monarchist focus for Luxembourg should be accessible
+* Fixed some Japanese democratic alliance focuses
+* Fixed some bugs in both Manchu trees
+* Fixed the decision to recruit Austrian generals
 
 **AI**
 * [BftB] Bulgaria won't do toppling giants when it'd be stupid to do so.
-
-**GFX**
+* The AI should focus more on garrisons
+* Told France to prioritise removing disjointed government
 
 **Localisation**
+* Fixed a typo in the word "Chekist" among others
+* [Bftb] Added a missing event text
