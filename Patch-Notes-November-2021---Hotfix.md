@@ -16,6 +16,7 @@
 * The tag for Flanders, VLA has been replaced by FLA to avoid conflicts in 1.11
 
 **Fixes**
+* Repaired the Indonesian/Dutch East Indies focus tree
 * Fixed an event for the Franco-German influence treaty which triggered at the beginning of the game for Germany 
 * Sent the Australian military theorist back to his homeland
 * Operatives won't be "Promising" anymore 
