@@ -13,7 +13,7 @@
 **Balance & Adjustments**
 * Decisions to influence AI behaviour won't show for players.
 * Adjusted the security laws
-* The tag for Flanders, VLA has been replaced by FLA to avoid conflicts in 1.11
+* The tags for Flanders, VLA has been replaced by FLA. Buryatia change from BUR to BYA to avoid conflicts in 1.11
 
 **Fixes**
 * Repaired the Indonesian/Dutch East Indies focus tree
