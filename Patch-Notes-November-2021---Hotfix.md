@@ -14,6 +14,8 @@
 * Decisions to influence AI behaviour won't show for players.
 * Adjusted the security laws
 * The tags for Flanders, VLA has been replaced by FLA. Buryatia change from BUR to BYA to avoid conflicts in 1.11
+* Reshuffled a few Finnish focuses, hopefully improving the layout of the tree.
+* Improved visibility of a specific Venezuelan focus.
 
 **Fixes**
 * Repaired the Indonesian/Dutch East Indies focus tree
@@ -33,6 +35,7 @@
 * [BftB] Bulgaria won't do toppling giants when it'd be stupid to do so.
 * The AI should focus more on garrisons
 * Told France to prioritise removing disjointed government
+* Finland shall now correctly do focus "German Military Aid" if historicals are on.
 
 **Localisation**
 * Fixed a typo in the word "Chekist" among others
