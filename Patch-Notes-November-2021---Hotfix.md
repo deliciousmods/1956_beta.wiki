@@ -16,6 +16,7 @@
 * The tags for Flanders, VLA has been replaced by FLA. Buryatia changes from BUR to BYA to avoid conflicts in 1.11.
 * Reshuffled a few Finnish focuses, hopefully improving the layout of the tree.
 * Improved visibility of a specific Venezuelan focus.
+* Nerfed some Iraqi fascist focuses.
 
 **Fixes**
 * Repaired the Indonesian/Dutch East Indies focus tree.
