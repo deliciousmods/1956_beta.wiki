@@ -6,7 +6,8 @@
 * Yokohama VP and some factories for Japan.
 * Decision to form the Empire of Mâli.
 * the city of Gao, Mali.
-* Creating a collaboration government in the Czech Republic/Czechoslovakia as Germany will grant you the Sudetenland.
+* [LaR] Creating a collaboration government in the Czech Republic/Czechoslovakia as Germany will grant you the Sudetenland.
+* [LaR] Cosmetic collaboration governments for Macau (Portuguese China), Hong Kong (British China), Gao (Portuguese India), Pondichéry (French India) and finally an hypothetic Portuguese government of the Azores.
 * Added Bonapartist focuses to Ally Imperial Brazil or Tsarist Russia.
 * Added Tahitian leaders (it's directly less grandiose and impactful isn't it?).
 
@@ -38,6 +39,9 @@
 * The AI should focus more on garrisons
 * Told France to prioritise removing disjointed government
 * Finland shall now correctly do focus "German Military Aid" if historicals are on.
+
+**GFX**
+* Planes for Australia, New Zealand and Ethiopia.
 
 **Localisation**
 * Fixed a typo in the word "Chekist" among others
