@@ -17,6 +17,7 @@
 * Reshuffled a few Finnish focuses, hopefully improving the layout of the tree.
 * Improved visibility of a specific Venezuelan focus.
 * Nerfed some Iraqi fascist focuses.
+* Diminished some army bonuses of nationalist China.
 
 **Fixes**
 * Repaired the Indonesian/Dutch East Indies focus tree.
