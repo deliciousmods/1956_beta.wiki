@@ -1,3 +1,6 @@
+**Note**
+This is the last update before 1.11, once that base game update is released you will be able to play the mod only by changing your version of the game back to 1.10. At least until the next update of the mod is released that is.
+
 **Highlights**
 * New PLPC-inspired game rule that gives the player control over peace conferences.
 * A more credible historical path for Austria (although a true historical path would be way less straightforward).
@@ -7,7 +10,7 @@
 * Decision to form the Empire of Mâli.
 * the city of Gao, Mali.
 * [LaR] Creating a collaboration government in the Czech Republic/Czechoslovakia as Germany will grant you the Sudetenland.
-* [LaR] Cosmetic collaboration governments for Macau (Portuguese China), Hong Kong (British China), Goa (Portuguese India), Pondichéry (French India) and finally an hypothetic Portuguese government of the Azores.
+* [LaR] Cosmetic collaboration governments for Macau (Portuguese China), Hong Kong (British China), Goa (Portuguese India), Pondichéry (French India), and finally a hypothetic Portuguese government of the Azores.
 * Added Bonapartist focuses to Ally Imperial Brazil or Tsarist Russia.
 * Added Tahitian leaders (it's directly less grandiose and impactful isn't it?).
 
@@ -37,11 +40,11 @@
 **AI**
 * [BftB] Bulgaria won't do toppling giants when it'd be stupid to do so.
 * The AI should focus more on garrisons
-* Told France to prioritise removing disjointed government
+* Told France to prioritize removing disjointed government
 * Finland shall now correctly do focus "German Military Aid" if historicals are on.
 
 **GFX**
-* Planes for Australia, New Zealand and Ethiopia.
+* Planes for Australia, New Zealand, and Ethiopia.
 
 **Localisation**
 * Fixed a typo in the word "Chekist" among others
