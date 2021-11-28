@@ -6,7 +6,6 @@
 **Additions**
 
 **Balance & Adjustments**
-* Adjusted start-up event for players without the free Poland DLC.
 
 **Fixes**
 
@@ -15,3 +14,4 @@
 **GFX/UI**
 
 **Localization**
+* The Poland DLC requirement mentioned on start-up now only shows for players without it enabled.
