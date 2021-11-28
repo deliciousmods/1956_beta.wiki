@@ -14,4 +14,4 @@
 **GFX/UI**
 
 **Localization**
-* The Poland DLC requirement mentioned on start-up now only shows for players without it enabled.
+* The Poland DLC requirement mentioned on start-up now only shows for players with the DLC disabled.
