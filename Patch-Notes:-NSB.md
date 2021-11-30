@@ -13,7 +13,7 @@
 
 **Fixes**
 * Removed misleading tooltip for Alps Defense Pact in Austrian alternative fascist path.
-* [DoD] One of the option in "Fate of Banat" Yugoslavian event shall now give a core to Hungary and not Romania.
+* [DoD] One of the option in "Fate of Banat" Yugoslavian event shall now give a respective core to Hungary and not Romania.
 
 **AI**
 
