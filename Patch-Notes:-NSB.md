@@ -17,7 +17,7 @@
 * Made "Demand Memel" event chain dynamic and not Lithuania-dependent.
 
 **Fixes**
-* Removed misleading tooltip for Alps Defense Pact in Austrian alternative fascist path.
+* Removed a misleading tooltip for Alps Defense Pact in Austrian alternative fascist path.
 * [DoD] One of the option in "Fate of Banat" Yugoslavian event shall now give a respective core to Hungary and not Romania.
 * "Fate of Yugoslavia" now correctly bypasses if Yugoslavia enters Axis.
 
