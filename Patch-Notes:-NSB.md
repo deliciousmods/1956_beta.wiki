@@ -8,7 +8,7 @@
 
 **Balance & Adjustments**
 * Readjusted focuses positions in Austrian monarchist tree for better visibility.
-* [DoD] Yugoslavian focus "Enforce Neutrality" will bypass if country is at war or in the faction. What sort of neutrality is there?
+* [DoD] Yugoslavian focus "Enforce Neutrality" will bypass if country is at war or in the faction. What sort of neutrality is this?
 
 **Fixes**
 * Removed misleading tooltip for Alps Defense Pact in Austrian alternative fascist path.
