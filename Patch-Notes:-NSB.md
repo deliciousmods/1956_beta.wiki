@@ -8,7 +8,7 @@
 
 **Balance & Adjustments**
 * Readjusted focuses positions in Austrian monarchist tree for better visibility.
-* [DoD] Yugoslavian focus "Enforce Neutrality" will bypass if country is at war or in the faction. What sort of neutrality is this?
+* [DoD] Yugoslavian focus "Enforce Neutrality" will now bypass if country is at war or is in the faction. What sort of neutrality was it before?
 * Expansionist wargoals for Algeria are now dynamic.
 
 **Fixes**
