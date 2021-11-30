@@ -4,7 +4,7 @@
 * Map updated to work with the newest state additions, railways, and supply hubs.
 
 **Additions**
-* [MtG] Added a national focus for Germany to improve its' minelaying capabilities.
+* [MtG] Added a new focus for Germany to improve its' minelaying capabilities.
 
 **Balance & Adjustments**
 * Expansionist war goals for Algeria are now dynamic.
