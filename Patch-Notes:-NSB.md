@@ -7,7 +7,7 @@
 * [MtG] Added a new focus for Germany to improve its' minelaying capabilities.
 
 **Balance & Adjustments**
-* Expansionist war goals for Algeria are now dynamic.
+* Expansionist war goals for Algeria and fascist Netherlands are now dynamic.
 * Replaced "War with Greece" with "Ally Greece" to expand diplomatic options in the region. Italy wouldn't be happy though.
 * Made "Demand Memel" event chain dynamic and not Lithuania-dependent.
 * [DoD] Yugoslavian focus "Enforce Neutrality" will now bypass if the country is at war or is in the faction. What sort of neutrality was it before?
@@ -26,6 +26,7 @@
 * Readjusted focus positions in the Austrian monarchist tree for better visibility.
 * Tweaked layout of multiple German focuses in the vanilla tree.
 * [NSB] New icon for White Russian revolt focus.
+* New icon for German focus tree.
 
 **Localization**
 * The Poland DLC requirement mentioned on start-up now only shows for players with the DLC disabled.
