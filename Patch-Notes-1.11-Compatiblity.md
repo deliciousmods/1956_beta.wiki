@@ -6,7 +6,7 @@
 
 
 **Balance & Adjustments**
-* [NSB] Nerfed the shared industrial Baltic tree 
+* [TODO][NSB] Nerfed the shared industrial Baltic tree 
 
 **Fixes**
 * Added conditions in the new trees to avoid puppet faction switch among other problems
