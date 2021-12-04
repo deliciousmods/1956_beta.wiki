@@ -10,20 +10,22 @@
 * Added customized military tree branch for Eurasian countries around the Arctic circle (Sapmi, Karelia, Nenetsi, etc), centered around cold uniform techs and arctic warfare bonuses.
 
 **Balance & Adjustments**
-* Expansionist war goals for Algeria and fascist Netherlands are now dynamic.
+* Expansionist war goals for Algeria, Italy and fascist Netherlands are now dynamic.
 * Replaced "War with Greece" with "Ally Greece" to expand diplomatic options in the region. Italy wouldn't be happy though.
 * Made "Demand Memel" event chain dynamic and not Lithuania-dependent.
 * The "Revitalize the Railways" focus for Chile now upgrades the rail network instead of giving infrastructure.
 * [DoD] Yugoslavian focus "Enforce Neutrality" will now bypass if the country is at war or is in the faction. What sort of neutrality was it before?
 * [WTT] Monarchist Germany will generate less tension via their focuses.
 * [WTT] Nerfed "Rebuild the Nation" national spirit after a civil war.
-* [TODO][NSB] Nerfed the shared industrial Baltic tree 
+* Soviet event chain on "Demand Bessarabia/Karelia" has made even more dynamic.
+* [TODO][NSB] Nerfed the shared industrial Baltic tree.
 
 **Fixes**
 * Removed a misleading tooltip for Alps Defense Pact in the Austrian alternative fascist path.
 * "Fate of Yugoslavia" now correctly bypasses if Yugoslavia enters the Axis.
 * [DoD] One of the options in the "Fate of Banat" Yugoslavian event shall now give a respective core to Hungary and not Romania.
-* Added conditions in the new trees to avoid puppet faction switch among other problems
+* Added conditions in the new trees to avoid puppet faction switch among other problems.
+* "Endgame-Event" shall now trigger in 1956.
 
 **AI**
 
