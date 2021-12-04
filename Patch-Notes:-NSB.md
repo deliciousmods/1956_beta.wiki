@@ -1,21 +1,19 @@
-**Compatibility**
+**Highlights**
 * Now compatible with 1.11.4 and the No Step Back expansion.
 * Map updated to work with the newest state additions, railways, and supply hubs.
-
-**Highlights**
-* Focus tree for Venice
-* Mod works with 1.11 adding supplies, trains etc.
+* Focus tree for Venice.
 
 **Additions**
-* [MtG] Added a new focus for Germany to improve its minelaying capabilities as well as one to strenghten colonial troops.
-* Added Trans-[formable country]-railways focus in post unification trees
+* [MtG] Added a new focus for Germany to improve its minelaying capabilities as well as one to strengthen colonial troops.
+* Added Trans-[formable country]-railways focus in post-unification trees
 * [LaR] German spies now have a regional nationality, impact on gameplay expected to be minimal
-* Added customized military tree branch for Eurasian countries around the Arctic circle (Sapmi, Karelia, Nenetsi etc), centered around cold uniform techs and arctic warfare bonuses.
+* Added customized military tree branch for Eurasian countries around the Arctic circle (Sapmi, Karelia, Nenetsi, etc), centered around cold uniform techs and arctic warfare bonuses.
 
 **Balance & Adjustments**
 * Expansionist war goals for Algeria and fascist Netherlands are now dynamic.
 * Replaced "War with Greece" with "Ally Greece" to expand diplomatic options in the region. Italy wouldn't be happy though.
 * Made "Demand Memel" event chain dynamic and not Lithuania-dependent.
+* The "Revitalize the Railways" focus for Chile now upgrades the rail network instead of giving infrastructure.
 * [DoD] Yugoslavian focus "Enforce Neutrality" will now bypass if the country is at war or is in the faction. What sort of neutrality was it before?
 * [WTT] Monarchist Germany will generate less tension via their focuses.
 * [WTT] Nerfed "Rebuild the Nation" national spirit after a civil war.
@@ -34,7 +32,7 @@
 * Tweaked layout of multiple German, Soviet and Dutch focuses and focus icons in the vanilla tree.
 * [NSB] New icon for White Russian revolt focus.
 * New icon for German focus tree.
-* Changed the colour of the railway interface to make them more visible.
+* Changed the color of the railway interface to make them more visible.
 
 **Localization**
 * The Poland DLC requirement mentioned on start-up now only shows for players with the DLC disabled.
