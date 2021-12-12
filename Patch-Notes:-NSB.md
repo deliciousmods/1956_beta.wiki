@@ -18,6 +18,7 @@
 * [WTT] Monarchist Germany will generate less tension via their focuses.
 * [WTT] Nerfed "Rebuild the Nation" national spirit after a civil war.
 * Soviet event chain on "Demand Bessarabia/Karelia" has made even more dynamic.
+* Added post-Yalta events that fix bordergore and add Italian political stuff.
 * [TODO][NSB] Nerfed the shared industrial Baltic tree.
 
 **Fixes**
