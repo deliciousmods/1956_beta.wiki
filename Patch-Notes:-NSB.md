@@ -2,12 +2,14 @@
 * Now compatible with 1.11.4 and the No Step Back expansion.
 * Map updated to work with the newest state additions, railways, and supply hubs.
 * Focus tree for Venice.
+* Communist path for Germany's standard tree.
 
 **Additions**
 * [MtG] Added a new focus for Germany to improve its minelaying capabilities as well as one to strengthen colonial troops.
 * Added Trans-[formable country]-railways focus in post-unification trees
 * [LaR] German spies now have a regional nationality, impact on gameplay expected to be minimal
 * Added customized military tree branch for Eurasian countries around the Arctic circle (Sapmi, Karelia, Nenetsi, etc), centered around cold uniform techs and arctic warfare bonuses.
+* Added a military tree to Afghanistan.
 
 **Balance & Adjustments**
 * Expansionist war goals for Algeria, Italy and fascist Netherlands are now dynamic.
