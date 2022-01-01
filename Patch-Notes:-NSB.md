@@ -11,12 +11,13 @@
 * Added customized military tree branch for Eurasian countries around the Arctic circle (Sapmi, Karelia, Nenetsi, etc), centered around cold uniform techs and arctic warfare bonuses.
 * Added a military tree to Afghanistan.
 * Added three new political advisors to Norway and ported all leaders, advisors and commanders to the character system.
+* Gunnar Sønsteby now available for the monarchist path too, although later than for democratic Norway, and with steeper requirements for unlocking.
 * Added the Monarchist Coalition as a leader for early game Monarchist Norway, with portrait and traits (one newly created.) They will help you fight, though they will also cripple your stability and political power gain if they hang around for too long, so caution and decisiveness will need to be weighed against each other here.
 * Added five new focuses for Norway, in the naval, democratic political and monarchist political branches. These also come with new decisions, events, ideas, one time skills gains, flavor texts, etc. where relevant. In any case there's more to see and do.
 * New focus search filters also added.
 * Added two new potential late game ideas to Norway.
 * Historical railroads and civilian trains added to two railroad focuses for Norway, and a railroad integration relation improvement focus in the monarchist path now also integrate the railroads (further) when this happens.
-* Two new state additions, Sørlandet and the Virgin Islands, though not used for much for now.
+* Two new state additions, Sørlandet and the Virgin Islands, though not used for much for now. Vestlandet has been nerfed one step down to a "sparse urban region" since a new state was created from it.
 * Added new city/VP (Haugesund) to Western Norway.
 * 14 additional historical agent names have been added to the list of Norwegian agent names, inspired by cover names for (Norwegian) agents working for XU, Milorg and/or SOE during the Second World War. With the La Résistance DLC and an agent you will see these in use from now on.
 * Added four new unit name lists for Norway, Cavalry Regiment (starting list, also in use at the start), Jäger Division (unlocked by focus), Monarchist Infantry Divisions and Monarchist Mobile Divisions (both unlocked by focus, and ideology-dependent.)
@@ -27,6 +28,7 @@
 * Replaced "War with Greece" with "Ally Greece" to expand diplomatic options in the region. Italy wouldn't be happy though.
 * Made "Demand Memel" event chain dynamic and not Lithuania-dependent.
 * Reworked a country leader trait for Norway's starting leader, so it's more interesting for players to use. Now economy law change cost reduction rather than political drift defense, for instance.
+* Land reintegration decisions/events for Norway that give state cores now require a set amount of compliance before they can be taken, generally 20% compliance for most of these states, encouraging play with the resistance/compliance system. Cores now rarer in the Norwegian focus tree to further emphasize this.
 * District Investments' bonus for dispersed industry technologies in the Norwegian focus tree can now also be used for excavation techs, so it's not completely wasted if deciding to go for concentrated industry.
 * Shortened some focuses to give the player and AI Norway some breathing room to get things done: Coastal Defense Specialization 105 days --> 70 days, Modern Escort Ships 70 days --> 35 days, Mountaineers 70 days --> 35 days and District Investments 70 days --> 35 days.
 * Rebalanced the "National Collectivism"- and "Socialist Collectivism"-ideas for Norway. Now gives increased resource gain, production efficiency retention and infrastructure construction speed instead of monthly population, general building speed and (permanent) political drift. Now timed generic political drift ideas instead give a temporary help in changing ideologies.
@@ -62,7 +64,7 @@
 * New icon for German focus tree.
 * New non-aligned flag for Norway as well as an updated cosmetic tag flag for Norway.
 * New crisp, focus graphics by Arvidus integrated to Norwegian Navy-, Air Force- and Army focuses.
-* Advisor portraits for Norway updated where they were not.
+* Advisor portraits for Norway updated with the latest idea portraits that have been created.
 * Changed the color of the railway interface to make them more visible.
 
 **Localization**
