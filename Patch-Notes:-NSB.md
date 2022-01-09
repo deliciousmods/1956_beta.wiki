@@ -22,6 +22,7 @@
 * 14 additional historical agent names have been added to the list of Norwegian agent names, inspired by cover names for (Norwegian) agents working for XU, Milorg and/or SOE during the Second World War. With the La Résistance DLC and an agent you will see these in use from now on.
 * Added four new unit name lists for Norway, Cavalry Regiment (starting list, also in use at the start), Jäger Division (unlocked by focus), Monarchist Infantry Divisions and Monarchist Mobile Divisions (both unlocked by focus, and ideology-dependent.)
 * Ported super secret Easter Egg country/tag from NaW to R56, with flags, characters and basic functionality. Playing as Norway you may stumble upon this wild decision-formed tag _somewhere_.
+* China can now obtain wargoals via two last focuses of their naval tree as well.
 
 **Balance & Adjustments**
 * Expansionist war goals for Algeria, Italy and fascist Netherlands are now dynamic.
