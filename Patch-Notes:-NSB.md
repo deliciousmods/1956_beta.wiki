@@ -41,6 +41,8 @@
 * Soviet event chain on "Demand Bessarabia/Karelia" has made even more dynamic.
 * Added post-Yalta events that fix bordergore and add Italian political stuff.
 * [TODO][NSB] Nerfed the shared industrial Baltic tree.
+* Buffed Chinese industrial focuses featuring investments into regions.
+* Chinese shall now feature more dynamic wargoals.
 
 **Fixes**
 * Removed a misleading tooltip for Alps Defense Pact in the Austrian alternative fascist path.
@@ -53,6 +55,7 @@
 * [DoD] One of the options in the "Fate of Banat" Yugoslavian event shall now give a respective core to Hungary and not Romania.
 * Added conditions in the new trees to avoid puppet faction switch among other problems.
 * "Endgame-Event" shall now trigger in 1956.
+* Chinese Warlords sending in ultimatums to other warlords via Chinese "Internal Security" branch should now properly interact with each other.
 
 **AI**
 * Better Norwegian AI for picking certain focuses and advisors.
