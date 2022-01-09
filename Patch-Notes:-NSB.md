@@ -23,6 +23,7 @@
 * Added four new unit name lists for Norway, Cavalry Regiment (starting list, also in use at the start), Jäger Division (unlocked by focus), Monarchist Infantry Divisions and Monarchist Mobile Divisions (both unlocked by focus, and ideology-dependent.)
 * Ported super secret Easter Egg country/tag from NaW to R56, with flags, characters and basic functionality. Playing as Norway you may stumble upon this wild decision-formed tag _somewhere_.
 * China can now obtain wargoals via two last focuses of their naval tree as well.
+* Soviet focus tree now features r56 railway delays. If trains are expected on time, maybe it is time to fix it via industrial tree?
 
 **Balance & Adjustments**
 * Expansionist war goals for Algeria, Italy and fascist Netherlands are now dynamic.
