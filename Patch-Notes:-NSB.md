@@ -42,7 +42,7 @@
 * Norwegian (Monarchist) Civil War event now hand out a touch of political power to both sides to get them started, especially now that the monarchist/non-aligned side will suffer a bit because of their leading coalition.
 * Soviet event chain on "Demand Bessarabia/Karelia" has made even more dynamic.
 * Added post-Yalta events that fix bordergore and add Italian political stuff.
-* [TODO][NSB] Nerfed the shared industrial Baltic tree.
+* [NSB] Nerfed the shared industrial Baltic tree.
 * Buffed Chinese industrial focuses featuring investments into regions.
 * Chinese shall now feature more dynamic wargoals.
 
@@ -58,6 +58,7 @@
 * Added conditions in the new trees to avoid puppet faction switch among other problems.
 * "Endgame-Event" shall now trigger in 1956.
 * Chinese Warlords sending in ultimatums to other warlords via Chinese "Internal Security" branch should now properly interact with each other.
+* Fixed vanilla bugs in access to the Turkish straits.
 
 **AI**
 * Better Norwegian AI for picking certain focuses and advisors.
