@@ -50,7 +50,7 @@
 * Buffed Chinese industrial focuses featuring investments into regions.
 * Chinese focus tree shall now feature more dynamic wargoals.
 * Improved Polish resistance branch for MtG, LaR and non-DLC owners.
-* "Commonwealth Ties" and British subject development no longer requires a faction. Also shortened effect descriptions.
+* "Commonwealth Ties" and British subject development is no longer bounded to faction-checks only.
 
 **Fixes**
 * Removed a misleading tooltip for Alps Defense Pact in the Austrian alternative fascist path.
