@@ -1,5 +1,6 @@
 **Highlights**
 * Now compatible with 1.11.4 and the No Step Back expansion.
+* A hybrid focus tree for Poland.
 * Map updated to work with the newest state additions, railways, and supply hubs.
 * Focus tree for Venice.
 * Communist path for Germany's standard tree.
@@ -24,6 +25,9 @@
 * Ported super secret Easter Egg country/tag from NaW to R56, with flags, characters and basic functionality. Playing as Norway you may stumble upon this wild decision-formed tag _somewhere_.
 * China can now obtain wargoals via two last focuses of their naval tree as well.
 * Soviet focus tree now features r56 railway delays. If trains are expected on time, maybe it is time to fix it via industrial tree?
+* Transferred multiple old r56 focuses into new NSB Soviet tree, such as "Mass Immunizations", "Invest in Engineering", "Claim the Straits" etc...
+* Added new decision category "War of Resistance" which replaces multiple Chinese events triggering during Sino-Japanese war with decisions.
+* Added a decision for China to build a supply hub in provisional capital of Chongqing.
 
 **Balance & Adjustments**
 * Expansionist war goals for Algeria, Italy and fascist Netherlands are now dynamic.
@@ -44,7 +48,8 @@
 * Added post-Yalta events that fix bordergore and add Italian political stuff.
 * [NSB] Nerfed the shared industrial Baltic tree.
 * Buffed Chinese industrial focuses featuring investments into regions.
-* Chinese shall now feature more dynamic wargoals.
+* Chinese focus tree shall now feature more dynamic wargoals.
+* Improved Polish resistance branch for MtG, LaR and non-DLC owners.
 
 **Fixes**
 * Removed a misleading tooltip for Alps Defense Pact in the Austrian alternative fascist path.
@@ -59,6 +64,7 @@
 * "Endgame-Event" shall now trigger in 1956.
 * Chinese Warlords sending in ultimatums to other warlords via Chinese "Internal Security" branch should now properly interact with each other.
 * Fixed vanilla bugs in access to the Turkish straits.
+* Fixed a bug where Tunganistan's decisions for "Army Reform" were not visible.
 
 **AI**
 * Better Norwegian AI for picking certain focuses and advisors.
