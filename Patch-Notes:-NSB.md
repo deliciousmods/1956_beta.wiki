@@ -71,7 +71,7 @@
 
 **GFX/UI**
 * Readjusted focus positions in the Austrian monarchist tree for better visibility.
-* Tweaked layout of multiple German, Soviet and Dutch focuses and focus icons in the vanilla tree.
+* Tweaked layout of multiple German, Soviet, Polish and Dutch focuses and focus icons in the vanilla tree.
 * [NSB] New icon for White Russian revolt focus.
 * New icon for German focus tree.
 * New non-aligned flag for Norway as well as an updated cosmetic tag flag for Norway.
