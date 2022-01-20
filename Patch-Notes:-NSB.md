@@ -28,6 +28,7 @@
 * Transferred multiple old r56 focuses into new NSB Soviet tree, such as "Mass Immunizations", "Invest in Engineering", "Claim the Straits" etc...
 * Added new decision category "War of Resistance" which replaces multiple Chinese events triggering during Sino-Japanese war with decisions.
 * Added a decision for China to build a supply hub in provisional capital of Chongqing.
+* Added Ship names for the Ottoman Empire, West Germany, and East Germany. 
 
 **Balance & Adjustments**
 * Expansionist war goals for Algeria, Italy and fascist Netherlands are now dynamic.
