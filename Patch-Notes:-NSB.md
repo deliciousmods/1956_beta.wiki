@@ -4,6 +4,7 @@
 * Map updated to work with the newest state additions, railways, and supply hubs.
 * Focus tree for Venice.
 * Communist path for Germany's standard tree.
+* New menu screen for a new update!
 
 **Additions**
 * [MtG] Added a new focus for Germany to improve its minelaying capabilities as well as one to strengthen colonial troops.
@@ -29,6 +30,7 @@
 * Added new decision category "War of Resistance" which replaces multiple Chinese events triggering during Sino-Japanese war with decisions.
 * Added a decision for China to build a supply hub in provisional capital of Chongqing.
 * Added Ship names for the Ottoman Empire, West Germany, and East Germany. 
+* New decisions for Finland featuring the Winter War and possible peace options when at war with Soviets.
 
 **Balance & Adjustments**
 * Expansionist war goals for Algeria, Italy and fascist Netherlands are now dynamic.
@@ -52,6 +54,8 @@
 * Chinese focus tree shall now feature more dynamic wargoals.
 * Improved Polish resistance branch for MtG, LaR and non-DLC owners.
 * "Commonwealth Ties" and British subject development is no longer bounded to faction-checks only.
+* [NSB] Tweaked the layout of Polish communist/democratic focus tree ofr better visibility.
+* Reduced the cost to form camelry units from 150 to 50 army xp.
 
 **Fixes**
 * Removed a misleading tooltip for Alps Defense Pact in the Austrian alternative fascist path.
@@ -67,6 +71,8 @@
 * Chinese Warlords sending in ultimatums to other warlords via Chinese "Internal Security" branch should now properly interact with each other.
 * Fixed vanilla bugs in access to the Turkish straits.
 * Fixed a bug where Tunganistan's decisions for "Army Reform" were not visible.
+* [DoD] Hungary can now only pick "Low Economic Mobilization" instead of "Partial" one after completing the focus "Secret Rearmament".
+* Generic "Infantry Equipment Manufacturer" is now available again for countries without a unique one.
 
 **AI**
 * Better Norwegian AI for picking certain focuses and advisors.
@@ -80,6 +86,7 @@
 * New crisp, focus graphics by Arvidus integrated to Norwegian Navy-, Air Force- and Army focuses.
 * Advisor portraits for Norway updated with the latest idea portraits that have been created.
 * Changed the color of the railway interface to make them more visible.
+* Added 5 new icons featuring different doctrine types.
 
 **Localization**
 * The Poland DLC requirement mentioned on start-up now only shows for players with the DLC disabled.
