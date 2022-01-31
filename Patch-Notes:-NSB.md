@@ -32,6 +32,7 @@
 * New decisions for Finland featuring the Winter War and possible peace options when at war with Soviets.
 * [WTT] Reawoken a unique focus for Sinkiang and Khotan Clique about developing infrastructure.
 * KMT now has a focus to sign a truce with PRC if civil war is going poorly and so to split China in two. Nice borders might not be included!
+* Break-off os Carpathian Ruthenia is now handled via the new mission and not the seemingly "random" event. Just accept the Munich conference and despair!
 
 **Balance & Adjustments**
 * Expansionist war goals for Algeria, Italy and fascist Netherlands are now dynamic.
@@ -61,7 +62,6 @@
 * Shortened a duration of specific focus featuring anti-revolutionary activities from 350 to 35 days and replaced its effects with decision chain for better flexibility.
 * Chinese events featuring territorial demands in Central Steppe and Indochina are made more dynamic and with clearer tooltips.
 * [WTT] Germany can now invite the "Reformed Ottoman Empire" into the Central Powers. You either need BftB for Turkish path or someone reforming Ottomans. The choice is yours...
-* Break-off os Carpathian Ruthenia is now handled via the mission and not the seemingly "random" event. Just accept the Munich conference and despair!
 * Limited the amount of potential Albanian wargoals to the historical (potential) rivals.
 * Austrian-sponsored civil war in Italy now assures that Northern states remain with the king and that the capital is replaced to a strategic loction.
 * Austrian demands to Italy about former territories now include a bit more revisionism considering the Treaty of 1866.
