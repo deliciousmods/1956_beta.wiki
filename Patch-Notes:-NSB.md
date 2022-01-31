@@ -9,11 +9,10 @@
 **Additions**
 * [MtG] Added a new focus for Germany to improve its minelaying capabilities as well as one to strengthen colonial troops.
 * Added Trans-[formable country]-railways focus in post-unification trees
-* [LaR] German spies now have a regional nationality, impact on gameplay expected to be minimal
+* [LaR] German spies now have a regional nationality, impact on gameplay expected to be minimal.
 * Added customized military tree branch for Eurasian countries around the Arctic circle (Sapmi, Karelia, Nenetsi, etc), centered around cold uniform techs and arctic warfare bonuses.
 * Added a military tree to Afghanistan.
-* Added three new political advisors to Norway and ported all leaders, advisors and commanders to the character system.
-* Gunnar Sønsteby now available for the monarchist path too, although later than for democratic Norway, and with steeper requirements for unlocking.
+* Added three new political advisors to Norway.
 * Added the Monarchist Coalition as a leader for early game Monarchist Norway, with portrait and traits (one newly created.) They will help you fight, though they will also cripple your stability and political power gain if they hang around for too long, so caution and decisiveness will need to be weighed against each other here.
 * Added five new focuses for Norway, in the naval, democratic political and monarchist political branches. These also come with new decisions, events, ideas, one time skills gains, flavor texts, etc. where relevant. In any case there's more to see and do.
 * New focus search filters also added.
@@ -25,14 +24,14 @@
 * Added four new unit name lists for Norway, Cavalry Regiment (starting list, also in use at the start), Jäger Division (unlocked by focus), Monarchist Infantry Divisions and Monarchist Mobile Divisions (both unlocked by focus, and ideology-dependent.)
 * Ported super secret Easter Egg country/tag from NaW to R56, with flags, characters and basic functionality. Playing as Norway you may stumble upon this wild decision-formed tag _somewhere_.
 * China can now obtain wargoals via two last focuses of their naval tree as well.
-* Soviet focus tree now features r56 railway delays. If trains are expected on time, maybe it is time to fix it via industrial tree?
+* Soviet focus tree now features r56 railway delays. If trains are expected on time, maybe it is time to fix it via the industrial tree?
 * Transferred multiple old r56 focuses into new NSB Soviet tree, such as "Mass Immunizations", "Invest in Engineering", "Claim the Straits" etc...
 * Added new decision category "War of Resistance" which replaces multiple Chinese events triggering during Sino-Japanese war with decisions.
 * Added a decision for China to build a supply hub in provisional capital of Chongqing.
 * Added Ship names for the Ottoman Empire, West Germany, and East Germany. 
 * New decisions for Finland featuring the Winter War and possible peace options when at war with Soviets.
 * [WTT] Reawoken a unique focus for Sinkiang and Khotan Clique about developing infrastructure.
-* KMT now has a focus to sign a truce with PRC if civil war is going poorly and split China in two. Nice borders are not included!
+* KMT now has a focus to sign a truce with PRC if civil war is going poorly and so to split China in two. Nice borders might not be included!
 
 **Balance & Adjustments**
 * Expansionist war goals for Algeria, Italy and fascist Netherlands are now dynamic.
@@ -67,6 +66,7 @@
 * Austrian-sponsored civil war in Italy now assures that Northern states remain with the king and that the capital is replaced to a strategic loction.
 * Austrian demands to Italy about former territories now include a bit more revisionism considering the Treaty of 1866.
 * Khotan Clique is not included into the Chinese event chains about annexing warlords.
+* Gunnar Sønsteby now available for the monarchist path too, although later than for democratic Norway, and with steeper requirements for unlocking.
 
 **Fixes**
 * Removed a misleading tooltip for Alps Defense Pact in the Austrian alternative fascist path.
