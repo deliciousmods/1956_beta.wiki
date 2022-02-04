@@ -4,6 +4,7 @@
 * Map updated to work with the newest state additions, railways, and supply hubs.
 * Focus tree for Venice.
 * Communist path for Germany's standard tree.
+* Overhauled democratic path for Russia.
 * New menu screen for a new update!
 
 **Additions**
