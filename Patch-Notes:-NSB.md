@@ -13,6 +13,7 @@
 * [LaR] German spies now have a regional nationality, impact on gameplay expected to be minimal.
 * Added customized military tree branch for Eurasian countries around the Arctic circle (Sapmi, Karelia, Nenetsi, etc), centered around cold uniform techs and arctic warfare bonuses.
 * Added a military tree to Afghanistan.
+* Added 16 white Russian generals and 4 subsequent advisors.
 * Added three new political advisors to Norway.
 * Added the Monarchist Coalition as a leader for early game Monarchist Norway, with portrait and traits (one newly created.) They will help you fight, though they will also cripple your stability and political power gain if they hang around for too long, so caution and decisiveness will need to be weighed against each other here.
 * Added five new focuses for Norway, in the naval, democratic political and monarchist political branches. These also come with new decisions, events, ideas, one time skills gains, flavor texts, etc. where relevant. In any case there's more to see and do.
@@ -34,6 +35,7 @@
 * [WTT] Reawoken a unique focus for Sinkiang and Khotan Clique about developing infrastructure.
 * KMT now has a focus to sign a truce with PRC if civil war is going poorly and so to split China in two. Nice borders might not be included!
 * Break-off os Carpathian Ruthenia is now handled via the new mission and not the seemingly "random" event. Just accept the Munich conference and despair!
+* Added some commanders and leaders to Egypt.
 
 **Balance & Adjustments**
 * Expansionist war goals for Algeria, Italy and fascist Netherlands are now dynamic.
