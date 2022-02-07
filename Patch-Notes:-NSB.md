@@ -3,11 +3,10 @@
 * A hybrid focus tree for Poland.
 * Map updated to work with the newest state additions, railways, and supply hubs.
 * Focus tree for Venice.
-* Communist path for Germany's standard tree.
+* Communist path for Germany's standard tree and overhaul for democratic path of Russia.
 * New menu screen for a new update!
 
 **Additions**
-* Overhauled democratic path for Russia.
 * [MtG] Added a new focus for Germany to improve its minelaying capabilities as well as one to strengthen colonial troops.
 * Added Trans-[formable country]-railways focus in post-unification trees
 * [LaR] German spies now have a regional nationality, impact on gameplay expected to be minimal.
