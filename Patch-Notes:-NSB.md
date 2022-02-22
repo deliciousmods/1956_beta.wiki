@@ -33,7 +33,7 @@
 * New decisions for Finland featuring the Winter War and possible peace options when at war with Soviets.
 * [WTT] Reawoken a unique focus for Sinkiang and Khotan Clique about developing infrastructure.
 * KMT now has a focus to sign a truce with PRC if civil war is going poorly and so to split China in two. Nice borders might not be included!
-* Break-off os Carpathian Ruthenia is now handled via the new mission and not the seemingly "random" event. Just accept the Munich conference and despair!
+* Break-off of Carpathian Ruthenia is now handled via the new mission and not the seemingly "random" event. Just accept the Munich conference and despair!
 * Added some commanders and leaders to Egypt.
 
 **Balance & Adjustments**
@@ -67,7 +67,7 @@
 * Limited the amount of potential Albanian wargoals to the historical (potential) rivals.
 * Austrian-sponsored civil war in Italy now assures that Northern states remain with the king and that the capital is replaced to a strategic loction.
 * Austrian demands to Italy about former territories now include a bit more revisionism considering the Treaty of 1866.
-* Khotan Clique is not included into the Chinese event chains about annexing warlords.
+* Khotan Clique is now included into the Chinese event chains about annexing warlords.
 * Gunnar Sønsteby now available for the monarchist path too, although later than for democratic Norway, and with steeper requirements for unlocking.
 
 **Fixes**
