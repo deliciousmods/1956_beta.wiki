@@ -1,5 +1,5 @@
 **Highlights**
-* Now compatible with 1.11.4 and the No Step Back expansion.
+* Now compatible with 1.11.8 and the No Step Back expansion.
 * A hybrid focus tree for Poland.
 * Map updated to work with the newest state additions, railways, and supply hubs.
 * Focus tree for Venice.
