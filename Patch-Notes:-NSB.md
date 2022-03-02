@@ -19,11 +19,17 @@
 * New focus search filters also added.
 * Added two new potential late game ideas to Norway.
 * Historical railroads and civilian trains added to two railroad focuses for Norway, and a railroad integration relation improvement focus in the monarchist path now also integrate the railroads (further) when this happens.
+* New decision category "Railroad Development" (for Norway) with about 17 decisions which may be available depending on circumstances. These become available after the first railroad focus, and are integrated with both focuses. It counts your overall railroad development, and new projects and (state) benefits become available at higher levels. They cost a lot of industry, but you can build, improve, re-gauge, electrify and extend railroads, in decisions that can be historical, plausible and/or ahistorical. Some plausible ones arguably should have been historical.
+* Added two new dynamic modifiers for states that go with the "Railroad Development"-decisions.
+* Added new technology sharing group for the Norwegian monarchist path, enabled through decisions after some political focuses. These have their own events, effects, decisions for improving the facilities and decisions for inviting even more members after the initial creation.
+* Added a few cooperation decisions with Iceland for them in the same faction and/or a subject state of Norway. Also added a new news event related to one of these.
+* Added two new opinion modifiers used in some of the new decisions/events.
 * Two new state additions, Sørlandet and the Virgin Islands, though not used for much for now. Vestlandet has been nerfed one step down to a "sparse urban region" since a new state was created from it.
-* Added new city/VP (Haugesund) to Western Norway.
+* Added new city/VP (Haugesund) to Western Norway, and also added two older NaW-additions further north, that was not yet integrated to R56.
 * 14 additional historical agent names have been added to the list of Norwegian agent names, inspired by cover names for (Norwegian) agents working for XU, Milorg and/or SOE during the Second World War. With the La Résistance DLC and an agent you will see these in use from now on.
 * Added four new unit name lists for Norway, Cavalry Regiment (starting list, also in use at the start), Jäger Division (unlocked by focus), Monarchist Infantry Divisions and Monarchist Mobile Divisions (both unlocked by focus, and ideology-dependent.)
-* Ported super secret Easter Egg country/tag from NaW to R56, with flags, characters and basic functionality. Playing as Norway you may stumble upon this wild decision-formed tag _somewhere_.
+* Ported super secret Easter Egg country/tag from NaW to R56, with flags, characters and basic functionality. Playing as Norway you may stumble upon this wild decision-formed tag _somewhere_. Now also comes with actually recruited starting characters and all that good stuff that one actually needs to remember to put into the code. Wow.
+* Many new events and event pictures for Norway, such as Nortraship historical and plausible alt-history events, additional Armed Neutrality events.
 * China can now obtain wargoals via two last focuses of their naval tree as well.
 * Soviet focus tree now features r56 railway delays. If trains are expected on time, maybe it is time to fix it via the industrial tree?
 * Transferred multiple old r56 focuses into new NSB Soviet tree, such as "Mass Immunizations", "Invest in Engineering", "Claim the Straits" etc...
@@ -41,7 +47,9 @@
 * Replaced "War with Greece" with "Ally Greece" to expand diplomatic options in the region. Italy wouldn't be happy though.
 * Made "Demand Memel" event chain dynamic and not Lithuania-dependent.
 * Reworked a country leader trait for Norway's starting leader, so it's more interesting for players to use. Now economy law change cost reduction rather than political drift defense, for instance.
+* Handed out more traits to Norway's starting commanders to make it more fair to them, and to avoid commanders with little to no flavor, both starting and later unlockable commanders.
 * Land reintegration decisions/events for Norway that give state cores now require a set amount of compliance before they can be taken, generally 20% compliance for most of these states, encouraging play with the resistance/compliance system. Cores now rarer in the Norwegian focus tree to further emphasize this.
+* Tweaked the Norwegian naval designers a bit to have some interesting bonuses (repair capabilities, design cost, and similar) on top of the basics, inspired by both historical focuses and mirroring recent DLCs. Tweaked surface visibility bonuses down in exchange for torpedo attack on one of them to represent domestic facilities at the time. Destroyer/torpedo boat focus is now a possible alternative to heavy cruiser groups and/or escort focused screens which was mainly encouraged earlier.
 * District Investments' bonus for dispersed industry technologies in the Norwegian focus tree can now also be used for excavation techs, so it's not completely wasted if deciding to go for concentrated industry.
 * Shortened some focuses to give the player and AI Norway some breathing room to get things done: Coastal Defense Specialization 105 days --> 70 days, Modern Escort Ships 70 days --> 35 days, Mountaineers 70 days --> 35 days and District Investments 70 days --> 35 days.
 * Rebalanced the "National Collectivism"- and "Socialist Collectivism"-ideas for Norway. Now gives increased resource gain, production efficiency retention and infrastructure construction speed instead of monthly population, general building speed and (permanent) political drift. Now timed generic political drift ideas instead give a temporary help in changing ideologies.
@@ -77,6 +85,11 @@
 * Much improved tooltips in the Norwegian focus tree. Base game advisor unlocking tooltips with advisor/idea showcase added where relevant, and the old ones have been reworked to supplement these with information instead of doing the job of the base game tooltips like earlier.
 * Commanders given to Norway through focus should now only be handed to one side if in a civil war. If the side that's not the player/the NOR tag takes the focuses while in civil war they will get the other benefits, but not the Commanders/Characters.
 * The "Norsk Hydro" company now gives the appropriate bonuses for a synthetic resource company in the current base game, was lagging from the versions before the research bonus rework.
+* More advisor tooltips in line with base game functionality.
+* More AI considerations for focuses.
+* Other slight focus cleanups.
+* More sensible event picture for the news event on revising the Treaty of Kiel.
+* Norwegian destroyer procurements now show up in Stavanger instead of Kristiansand, which is a better compromise between the UK and Germany location wise.
 * "Fate of Yugoslavia" now correctly bypasses if Yugoslavia enters the Axis.
 * [DoD] One of the options in the "Fate of Banat" Yugoslavian event shall now give a respective core to Hungary and not Romania.
 * Added conditions in the new trees to avoid puppet faction switch among other problems.
@@ -98,6 +111,9 @@
 * New non-aligned flag for Norway as well as an updated cosmetic tag flag for Norway.
 * New crisp, focus graphics by Arvidus integrated to Norwegian Navy-, Air Force- and Army focuses.
 * Advisor portraits for Norway updated with the latest idea portraits that have been created.
+* Added new military advisor portrait/picture for Haakon VII.
+* Added a new military advisor portrait/picture for Otto Ruge.
+* Improved building graphics placements (especially for radars and coastal stuff) in Norway and moved the main airbase to what became the historical location of the main airport in 1939.
 * Changed the color of the railway interface to make them more visible.
 * Added 5 new icons featuring different doctrine types.
 
@@ -106,4 +122,10 @@
 * Replaced localization for multiple German rather-generic vanilla focuses.
 * Reworked several tooltips and a few focuses/events for Norway, mainly for clarity and better language. Some loc activated by moving it from the basic loc-file to a replace loc-file.
 * New character localisation for Norwegian advisors.
+* Switched the localisation between the reintegration of Jamtland and Båhuslen, which was the wrong way around for the flavor text (though effects worked as intended.) These should now be less confusing.
+* Fixed and improved spelling, tag-targeters in the localisation, word use, punctuation-/parenthesis use and made more liberal use of the often superior to TAG.GetName, ROOT.GetName and FROM.GetName where sensible.
+* Added unique subject name for non-aligned Finland as subject of non-aligned Norway, somewhat inspired by EU IV and the geographic situation.
+* Further improved readability of Norwegian focuses through better formatting and further improved tooltips. Also tided up the readability of the "Ski Infantry"-unique tech when it's mentioned.
+* Leader descriptions for all Norwegian country leaders are now in again after figuring out how to do it for the new character system. The old leader descriptions seen some versions ago can once again be read in-game. Also removed some redundant localisation to tidy up the localisation files.
+* Improved the "Changing Turmoil" (timed) idea's localisation/description.
 * Updated the name of the main music theme to the correct song - and fixed the Allies Theme not having a proper name.
