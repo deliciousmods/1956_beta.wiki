@@ -1,3 +1,5 @@
+Changes since Beta 1. Check "NSB Full Release" for everything.
+
 **Highlights**
 * Now compatible with 1.11.8 and the No Step Back expansion.
 * Focus tree for Denmark.
