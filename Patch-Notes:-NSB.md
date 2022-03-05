@@ -1,4 +1,4 @@
-Changes since Beta 1. Check "NSB Full Release" for everything.
+There is also an Only Highlights version of these patch notes available to use!
 
 **Highlights**
 * Now compatible with 1.11.8 and the No Step Back expansion.
