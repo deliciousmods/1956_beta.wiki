@@ -2,8 +2,8 @@ Highlights for the NSB update only. Since the patch notes are incredibly large, 
 
 **Highlights**
 * Now compatible with 1.11.8 "Barbarossa" and the No Step Back expansion.
-* New focus trees for Denmark, Sudan, and Venice.
-* Updated focus trees for Norway.
+* New focus trees for Afghanistan (Army), Denmark, Sudan, and Venice.
+* Updated focus trees for Germany, Norway, Soviets
 * Poland and the Soviets now have hybrid trees that use elements from both the DLC and 56.
 * Added focus tree toggles for Estonia, Latvia, and Lithuania.
 * Map updated to work with all the new state additions, railways, and supply hubs.
