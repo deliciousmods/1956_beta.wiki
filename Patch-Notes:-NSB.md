@@ -1,8 +1,10 @@
 **Highlights**
 * Now compatible with 1.11.8 and the No Step Back expansion.
+* Focus tree for Denmark.
 * A hybrid focus tree for Poland.
 * Map updated to work with the newest state additions, railways, and supply hubs.
 * Focus tree for Venice.
+* Focus tree for Sudan.
 * Communist path for Germany's standard tree and overhaul for democratic path of Russia.
 * New menu screen for a new update!
 
@@ -12,7 +14,8 @@
 * [LaR] German spies now have a regional nationality, impact on gameplay expected to be minimal.
 * Added customized military tree branch for Eurasian countries around the Arctic circle (Sapmi, Karelia, Nenetsi, etc), centered around cold uniform techs and arctic warfare bonuses.
 * Added a military tree to Afghanistan.
-* Added 16 white Russian generals and 4 subsequent advisors.
+* Added 20 white Russian generals and 5 subsequent advisors.
+* New path on democratic Russia to dissolve the USSR peacefully.
 * Added three new political advisors to Norway.
 * Added the Monarchist Coalition as a leader for early game Monarchist Norway, with portrait and traits (one newly created.) They will help you fight, though they will also cripple your stability and political power gain if they hang around for too long, so caution and decisiveness will need to be weighed against each other here.
 * Added five new focuses for Norway, in the naval, democratic political and monarchist political branches. These also come with new decisions, events, ideas, one time skills gains, flavor texts, etc. where relevant. In any case there's more to see and do.
@@ -40,9 +43,11 @@
 * [WTT] Reawoken a unique focus for Sinkiang and Khotan Clique about developing infrastructure.
 * KMT now has a focus to sign a truce with PRC if civil war is going poorly and so to split China in two. Nice borders might not be included!
 * Break-off of Carpathian Ruthenia is now handled via the new mission and not the seemingly "random" event. Just accept the Munich conference and despair!
-* Added some commanders and leaders to Egypt.
+* Added several commanders, advisors and leaders to Egypt.
+* Added several commanders to Ukraine.
 
 **Balance & Adjustments**
+* [MtG] British 'State Visit to Germany' and 'Opposition to the National Government' is now only available for non-MtG owners.
 * Expansionist war goals for Algeria, Italy and fascist Netherlands are now dynamic.
 * Replaced "War with Greece" with "Ally Greece" to expand diplomatic options in the region. Italy wouldn't be happy though.
 * Made "Demand Memel" event chain dynamic and not Lithuania-dependent.
@@ -77,6 +82,9 @@
 * Austrian demands to Italy about former territories now include a bit more revisionism considering the Treaty of 1866.
 * Khotan Clique is now included into the Chinese event chains about annexing warlords.
 * Gunnar Sønsteby now available for the monarchist path too, although later than for democratic Norway, and with steeper requirements for unlocking.
+* South Sudan is now releasable as it's own country.
+* Novorossiya is now releasable as it's own country.
+ 
 
 **Fixes**
 * Removed a misleading tooltip for Alps Defense Pact in the Austrian alternative fascist path.
@@ -99,6 +107,8 @@
 * Fixed a bug where Tunganistan's decisions for "Army Reform" were not visible.
 * [DoD] Hungary can now only pick "Low Economic Mobilization" instead of "Partial" one after completing the focus "Secret Rearmament".
 * Generic "Infantry Equipment Manufacturer" is now available again for countries without a unique one.
+* Fought back against the el Generico invasion of Mexico.
+* Venezuela's 'Empower Creole Anarcho-Capitalists' now promotes the correct leader.
 
 **AI**
 * Better Norwegian AI for picking certain focuses and advisors.
@@ -107,6 +117,7 @@
 * Readjusted focus positions in the Austrian monarchist tree for better visibility.
 * Tweaked layout of multiple German, Soviet, Polish and Dutch focuses and focus icons in the vanilla tree.
 * [NSB] New icon for White Russian revolt focus.
+* Portraits for the 20 white Russian commanders and advisors.
 * New icon for German focus tree.
 * New non-aligned flag for Norway as well as an updated cosmetic tag flag for Norway.
 * New crisp, focus graphics by Arvidus integrated to Norwegian Navy-, Air Force- and Army focuses.
@@ -116,6 +127,8 @@
 * Improved building graphics placements (especially for radars and coastal stuff) in Norway and moved the main airbase to what became the historical location of the main airport in 1939.
 * Changed the color of the railway interface to make them more visible.
 * Added 5 new icons featuring different doctrine types.
+* Several new portraits, advisor icons and focus icons for Egypt. (All this could mean something for the future, you know.)
+* Added a portrait for Sudan.
 
 **Localization**
 * The Poland DLC requirement mentioned on start-up now only shows for players with the DLC disabled.
