@@ -9,8 +9,7 @@ Highlights for the NSB update only. Since the patch notes are incredibly large, 
 * Map updated to work with all the new state additions, railways, and supply hubs.
 * New menu screen for a new update!
 
-
-
+(more to be written...)
 
 
 
