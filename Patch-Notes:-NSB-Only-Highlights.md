@@ -1,4 +1,4 @@
-Patch notes for the full release. Potentially only highlights since the update is huge?
+Highlights for the NSB update only. Since the patch notes are incredibly large, so this will probably be needed?
 
 **Highlights**
 * Now compatible with 1.11.8 and the No Step Back expansion.
