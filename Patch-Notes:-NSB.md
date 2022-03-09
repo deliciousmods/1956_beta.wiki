@@ -47,6 +47,7 @@ There is also an Only Highlights version of these patch notes available to use!
 * Break-off of Carpathian Ruthenia is now handled via the new mission and not the seemingly "random" event. Just accept the Munich conference and despair!
 * Added several commanders, advisors and leaders to Egypt.
 * Added several commanders to Ukraine.
+* States required for a new formable are now highlighted in the decision tab for easier navigation.
 
 **Balance & Adjustments**
 * [MtG] British 'State Visit to Germany' and 'Opposition to the National Government' is now only available for non-MtG owners.
