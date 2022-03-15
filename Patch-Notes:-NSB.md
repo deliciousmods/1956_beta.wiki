@@ -1,7 +1,7 @@
-There is also an Only Highlights version of these patch notes available to use!
+There is also a 'Trimmed' version of these patch notes available which should be more optimal for Steam etc.
 
 **Highlights**
-* Now compatible with 1.11.8 and the No Step Back expansion.
+* Now compatible with 1.11.9 and the No Step Back expansion.
 * Focus tree for Denmark.
 * A hybrid focus tree for Poland.
 * Map updated to work with the newest state additions, railways, and supply hubs.
