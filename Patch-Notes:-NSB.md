@@ -1,13 +1,13 @@
 There is also a 'Trimmed' version of these patch notes available which should be more optimal for Steam etc.
 
 **Highlights**
-* Now compatible with 1.11.9 and the No Step Back expansion.
-* Focus tree for Denmark.
-* A hybrid focus tree for Poland.
-* Map updated to work with the newest state additions, railways, and supply hubs.
-* Focus tree for Venice.
-* Focus tree for Sudan.
-* Communist path for Germany's standard tree and overhaul for democratic path of Russia.
+* Now compatible with 1.11.9 "Barbarossa" and the No Step Back expansion.
+* New focus trees for Afghanistan (Military), Denmark, Sudan, Venice, and Wales (Army/Industrial).
+* Added focus tree toggles for Estonia, Latvia, and Lithuania.
+* Content updates for Germany (Standard), Soviets, Norway, and more!
+* New research tab "Mechanized Infantry" and some new techs as well!
+* Poland and the Soviets now have hybrid trees that use elements from both the DLC and 56.
+* Map updated to work with all the new state additions, railways, and supply hubs.
 * New menu screen for a new update!
 
 **Additions**
