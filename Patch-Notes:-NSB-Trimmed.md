@@ -22,6 +22,7 @@ The main intention is to be used for Steam etc.
 * New "Mechanized Infantry" research tab containing Motorized/Mechanized, Armored Cars (LaR), and Trains.
 * A couple of new techs for railways, tanks, and more!
 * Two new state additions, Sørlandet and the Virgin Islands.
+* Added 20 white Russian generals and 5 subsequent advisors.
 * New decisions for Finland featuring the Winter War and possible peace options when at war with Soviets.
 * New "War of Resistance" decisions that replace multiple Chinese events triggered during the Sino-Japanese war with decisions.
 * [MtG] New focus for Germany to improve its minelaying capabilities as well as one to strengthen colonial troops.
@@ -45,20 +46,37 @@ The main intention is to be used for Steam etc.
 * [NSB] Nerfed the shared industrial Baltic tree.
 
 **Fixes**
+* Removed a misleading tooltip for Alps Defense Pact in the Austrian alternative fascist path.
+* Fixed bug where cascading effects from Norwegian focuses could instantly remove Aftermath of the Great Depression, rather than in several steps as intended.
+* Fixed decisions to form countries, etc. that had outdated state targeting from earlier versions.
+* The "Norsk Hydro" company now gives the appropriate bonuses for a synthetic resource company in the current base game, was lagging from the versions before the research bonus rework.
+* More advisor tooltips in line with base game functionality.
+* "Fate of Yugoslavia" now correctly bypasses if Yugoslavia enters the Axis.
+* Added conditions in the new trees to avoid puppet faction switch among other problems.
+* "Endgame-Event" shall now trigger in 1956.
+* Chinese Warlords sending in ultimatums to other warlords via the Chinese "Internal Security" branch should now properly interact with each other.
+* Fixed vanilla bugs in access to the Turkish straits.
+* Fixed a bug where Tunganistan's decisions for "Army Reform" were not visible.
+* Generic "Infantry Equipment Manufacturer" is now available again for countries without a unique one.
+* Fought back against the el Generico invasion of Mexico.
+* Venezuela's 'Empower Creole Anarcho-Capitalists' now promotes the correct leader.
+* Other slight focus cleanups.
+* [DoD] One of the options in the "Fate of Banat" Yugoslavian event shall now give a respective core to Hungary and not Romania.
+* [DoD] Hungary can now only pick "Low Economic Mobilization" instead of "Partial" one after completing the focus "Secret Rearmament".
 
 **AI**
 * Brand new labels for AI paths to indicate focus tree compatibility and historical path.
 * Three new German AI paths.
 * More AI considerations for focuses.
-* Tons of other subtle AI tweaks across the whole mod.
 
 **GFX/UI**
+* Numerous focus tree positions adjusted for countries like Germany, Soviets, etc.
+* New icons, portraits, and much more to tons of different nations!
+* Several new portraits, advisor icons, and focus icons for Egypt. (All this could mean something for the future, you know.)
+* Changed the color of the railway interface to make them more visible.
 * New menu screen for a new update!
 
 **Localization**
 * Fixed and improved spelling, tag-targeters in the localization, word use, punctuation-/parenthesis use, and made more liberal use of the often superior to TAG.GetName, ROOT.GetName and FROM.GetName where sensible.
 * The Poland DLC requirement mentioned on start-up now only shows for players with the DLC disabled.
 * Updated the name of the main music theme to the correct song - and fixed the Allies Theme not having a proper name.
-* Way, way, way more improvements across all types of content.
-
-(more to be written...)
