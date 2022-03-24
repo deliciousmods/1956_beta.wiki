@@ -84,9 +84,10 @@ There is also a 'Trimmed' version of these patch notes available which should be
 * Austrian-sponsored civil war in Italy now assures that Northern states remain with the king and that the capital is replaced to a strategic loction.
 * Austrian demands to Italy about former territories now include a bit more revisionism considering the Treaty of 1866.
 * Khotan Clique is now included into the Chinese event chains about annexing warlords.
-* Gunnar Sønsteby now available for the monarchist path too, although later than for democratic Norway, and with steeper requirements for unlocking.
+* Gunnar Sønsteby now available for the monarchist Nowergian path too, although later than for democratic Norway, and with steeper requirements for unlocking.
 * South Sudan is now releasable as it's own country.
-* Novorossiya is now releasable as it's own country.
+* Replaced some of the French events with missions and decisions.
+* Readjusted various tooltips in French and Soviet focus trees.
  
 
 **Fixes**
