@@ -38,6 +38,7 @@ The main intention is to be used for Steam etc.
 * Limited the amount of potential Albanian war goals to the historical (potential) rivals.
 * Buffed Chinese industrial focuses featuring investments into regions.
 * Khotan Clique is now included in the Chinese event chains about annexing warlords.
+* Replaced some of the French events with missions and decisions.
 * [DoD] Yugoslavian focus "Enforce Neutrality" will now bypass if the country is at war or is in the faction. What sort of neutrality was it before?
 * [WtT] Monarchist Germany will generate less tension via their focuses.
 * [WtT] Nerfed "Rebuild the Nation" national spirit after a civil war.
