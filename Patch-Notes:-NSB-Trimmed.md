@@ -4,28 +4,30 @@ The main intention is to be used for Steam etc.
 **Highlights**
 * Now compatible with 1.11.9 "Barbarossa" and the No Step Back expansion.
 * New focus trees for Afghanistan (Military), Denmark, Sudan, Venice, and Wales (Army/Industrial).
-* Added focus tree toggles for Estonia, Latvia, and Lithuania.
+* Added focus tree toggles for Estonia, Latvia, Lithuania, and New Zealand.
 * Content updates for Germany (Standard), Soviets, Norway, and more!
 * New research tab "Mechanized Infantry" and some new techs as well!
 * Poland and the Soviets now have hybrid trees that use elements from both the DLC and 56.
+* Andorra is here! Available on the starting map with a mini focus tree.
 * Map updated to work with all the new state additions, railways, and supply hubs.
 * New menu screen for a new update!
 
 **Additions**
+* Andorra is here! Available on the starting map with a mini focus tree.
 * New focus trees for Afghanistan (Military), Denmark, Sudan, Venice, and Wales (Army/Industrial).
 * New custom military branch for Eurasian countries around the Arctic Circle.
 * New Celtic Unification branch for... the Celtic countries, duh!
 * New communist path for the 'Standard' Germany tree.
 * New democratic path for the Soviets to dissolve themselves peacefully.
 * Content update for Norway with new focuses, decisions, and tons of improvements!
-* Added focus tree toggles for Estonia, Latvia, and Lithuania.
+* Added focus tree toggles for Estonia, Latvia, Lithuania, and New Zealand.
 * New "Mechanized Infantry" research tab containing Motorized/Mechanized, Armored Cars (LaR), and Trains.
 * A couple of new techs for railways, tanks, and more!
 * Two new state additions, Sørlandet and the Virgin Islands.
 * Added 20 white Russian generals and 5 subsequent advisors.
-* New decisions for Finland featuring the Winter War and possible peace options when at war with Soviets.
+* New decisions for Finland featuring the Winter War and possible peace options when at war with the Soviets.
 * New "War of Resistance" decisions that replace multiple Chinese events triggered during the Sino-Japanese war with decisions.
-* [MtG] New focus for Germany to improve its minelaying capabilities as well as one to strengthen colonial troops.
+* [MtG] New focus for Germany to improve its minelaying capabilities as well as to strengthen colonial troops.
 
 **Balance and Adjustments**
 * Poland and the Soviets now have hybrid trees that use elements from both the DLC and 56.
@@ -50,7 +52,7 @@ The main intention is to be used for Steam etc.
 * Removed a misleading tooltip for Alps Defense Pact in the Austrian alternative fascist path.
 * Fixed bug where cascading effects from Norwegian focuses could instantly remove Aftermath of the Great Depression, rather than in several steps as intended.
 * Fixed decisions to form countries, etc. that had outdated state targeting from earlier versions.
-* The "Norsk Hydro" company now gives the appropriate bonuses for a synthetic resource company in the current base game, was lagging from the versions before the research bonus rework.
+* The "Norsk Hydro" company now gives the appropriate bonuses for a synthetic resource company in the current base game, which was lagging from the versions before the research bonus rework.
 * More advisor tooltips in line with base game functionality.
 * "Fate of Yugoslavia" now correctly bypasses if Yugoslavia enters the Axis.
 * Added conditions in the new trees to avoid puppet faction switch among other problems.
