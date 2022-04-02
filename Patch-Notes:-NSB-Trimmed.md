@@ -28,6 +28,7 @@ The main intention is to be used for Steam etc.
 * New decisions for Finland featuring the Winter War and possible peace options when at war with the Soviets.
 * New "War of Resistance" decisions that replace multiple Chinese events triggered during the Sino-Japanese war with decisions.
 * [MtG] New focus for Germany to improve its minelaying capabilities as well as to strengthen colonial troops.
+* New Indian focuses to expand the railway network
 
 **Balance and Adjustments**
 * Poland and the Soviets now have hybrid trees that use elements from both the DLC and 56.
