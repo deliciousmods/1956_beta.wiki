@@ -1,40 +1,30 @@
 There is also a 'Trimmed' version of these patch notes available which should be more optimal for Steam etc.
 
-**Highlights**
+**Barbarossa and No Step Back**
 * Now compatible with 1.11.9 "Barbarossa" and the No Step Back expansion.
-* New focus trees for Afghanistan (Military), Denmark, Sudan, Venice, and Wales (Army/Industrial).
-* Added focus tree toggles for Estonia, Latvia, and Lithuania.
-* Content updates for Germany (Standard), Soviets, Norway, and more!
-* New research tab "Mechanized Infantry" and some new techs as well!
 * Poland and the Soviets now have hybrid trees that use elements from both the DLC and 56.
+* Added focus tree toggles for Estonia, Latvia, and Lithuania.
+* New research tab "Mechanized Infantry" containing Mechanized, Armored Cars (LaR), and Trains. Some new techs also!
 * Map updated to work with all the new state additions, railways, and supply hubs.
 * New menu screen for a new update!
 
-**Additions**
-* [MtG] Added a new focus for Germany to improve its minelaying capabilities as well as one to strengthen colonial troops.
+**New and Updated Content**
+* Complete rework and overhaul of Denmark.
+* New mini focus trees for Andorra, Afghanistan, Sudan, Venice, and Wales.
+* New custom military branch for Eurasian countries (Sapmi, Karelia, etc.) around the Arctic Circle.
+* New Celtic Unification branch for... the Celtic countries, duh!
+* New communist path for the 'Standard' Germany tree.
+* New democratic path for the Soviets to dissolve themselves peacefully.
+* Content update for Norway with new focuses, decisions, and tons of improvements!
+* [MtG/WtT] Added two new focuses for Germany, one to improve its minelaying capabilities and another one to strengthen colonial troops.
+
+**Balance and Changes**
 * Added Trans-[formable country]-railways focus in post-unification trees
 * [LaR] German spies now have a regional nationality, impact on gameplay expected to be minimal.
-* Added customized military tree branch for Eurasian countries around the Arctic circle (Sapmi, Karelia, Nenetsi, etc), centered around cold uniform techs and arctic warfare bonuses.
-* Added a military tree to Afghanistan.
 * Added 20 white Russian generals and 5 subsequent advisors.
 * New path on democratic Russia to dissolve the USSR peacefully.
-* Added three new political advisors to Norway.
-* Added the Monarchist Coalition as a leader for early game Monarchist Norway, with portrait and traits (one newly created.) They will help you fight, though they will also cripple your stability and political power gain if they hang around for too long, so caution and decisiveness will need to be weighed against each other here.
-* Added five new focuses for Norway, in the naval, democratic political and monarchist political branches. These also come with new decisions, events, ideas, one time skills gains, flavor texts, etc. where relevant. In any case there's more to see and do.
 * New focus search filters also added.
-* Added two new potential late game ideas to Norway.
-* Historical railroads and civilian trains added to two railroad focuses for Norway, and a railroad integration relation improvement focus in the monarchist path now also integrate the railroads (further) when this happens.
-* New decision category "Railroad Development" (for Norway) with about 17 decisions which may be available depending on circumstances. These become available after the first railroad focus, and are integrated with both focuses. It counts your overall railroad development, and new projects and (state) benefits become available at higher levels. They cost a lot of industry, but you can build, improve, re-gauge, electrify and extend railroads, in decisions that can be historical, plausible and/or ahistorical. Some plausible ones arguably should have been historical.
-* Added two new dynamic modifiers for states that go with the "Railroad Development"-decisions.
-* Added new technology sharing group for the Norwegian monarchist path, enabled through decisions after some political focuses. These have their own events, effects, decisions for improving the facilities and decisions for inviting even more members after the initial creation.
-* Added a few cooperation decisions with Iceland for them in the same faction and/or a subject state of Norway. Also added a new news event related to one of these.
-* Added two new opinion modifiers used in some of the new decisions/events.
-* Two new state additions, Sørlandet and the Virgin Islands, though not used for much for now. Vestlandet has been nerfed one step down to a "sparse urban region" since a new state was created from it.
-* Added new city/VP (Haugesund) to Western Norway, and also added two older NaW-additions further north, that was not yet integrated to R56.
-* 14 additional historical agent names have been added to the list of Norwegian agent names, inspired by cover names for (Norwegian) agents working for XU, Milorg and/or SOE during the Second World War. With the La Résistance DLC and an agent you will see these in use from now on.
-* Added four new unit name lists for Norway, Cavalry Regiment (starting list, also in use at the start), Jäger Division (unlocked by focus), Monarchist Infantry Divisions and Monarchist Mobile Divisions (both unlocked by focus, and ideology-dependent.)
-* Ported super secret Easter Egg country/tag from NaW to R56, with flags, characters and basic functionality. Playing as Norway you may stumble upon this wild decision-formed tag _somewhere_. Now also comes with actually recruited starting characters and all that good stuff that one actually needs to remember to put into the code. Wow.
-* Many new events and event pictures for Norway, such as Nortraship historical and plausible alt-history events, additional Armed Neutrality events.
+* Two new state additions, Sørlandet and the Virgin Islands.
 * China can now obtain wargoals via two last focuses of their naval tree as well.
 * Soviet focus tree now features r56 railway delays. If trains are expected on time, maybe it is time to fix it via the industrial tree?
 * Transferred multiple old r56 focuses into new NSB Soviet tree, such as "Mass Immunizations", "Invest in Engineering", "Claim the Straits" etc...
@@ -54,14 +44,6 @@ There is also a 'Trimmed' version of these patch notes available which should be
 * Expansionist war goals for Algeria, Italy and fascist Netherlands are now dynamic.
 * Replaced "War with Greece" with "Ally Greece" to expand diplomatic options in the region. Italy wouldn't be happy though.
 * Made "Demand Memel" event chain dynamic and not Lithuania-dependent.
-* Reworked a country leader trait for Norway's starting leader, so it's more interesting for players to use. Now economy law change cost reduction rather than political drift defense, for instance.
-* Handed out more traits to Norway's starting commanders to make it more fair to them, and to avoid commanders with little to no flavor, both starting and later unlockable commanders.
-* Land reintegration decisions/events for Norway that give state cores now require a set amount of compliance before they can be taken, generally 20% compliance for most of these states, encouraging play with the resistance/compliance system. Cores now rarer in the Norwegian focus tree to further emphasize this.
-* Tweaked the Norwegian naval designers a bit to have some interesting bonuses (repair capabilities, design cost, and similar) on top of the basics, inspired by both historical focuses and mirroring recent DLCs. Tweaked surface visibility bonuses down in exchange for torpedo attack on one of them to represent domestic facilities at the time. Destroyer/torpedo boat focus is now a possible alternative to heavy cruiser groups and/or escort focused screens which was mainly encouraged earlier.
-* District Investments' bonus for dispersed industry technologies in the Norwegian focus tree can now also be used for excavation techs, so it's not completely wasted if deciding to go for concentrated industry.
-* Shortened some focuses to give the player and AI Norway some breathing room to get things done: Coastal Defense Specialization 105 days --> 70 days, Modern Escort Ships 70 days --> 35 days, Mountaineers 70 days --> 35 days and District Investments 70 days --> 35 days.
-* Rebalanced the "National Collectivism"- and "Socialist Collectivism"-ideas for Norway. Now gives increased resource gain, production efficiency retention and infrastructure construction speed instead of monthly population, general building speed and (permanent) political drift. Now timed generic political drift ideas instead give a temporary help in changing ideologies.
-* Specialized Naval Industry for Norway now still take away the consumer goods bonus for fishing, but no longer has an additional consumer goods cost on top of this. May be subject to changes in the future if a bit on the powerful side, but enjoy the buff for now.
 * The "Revitalize the Railways" focus for Chile now upgrades the rail network instead of giving infrastructure.
 * [DoD] Yugoslavian focus "Enforce Neutrality" will now bypass if the country is at war or is in the faction. What sort of neutrality was it before?
 * [WTT] Monarchist Germany will generate less tension via their focuses.
