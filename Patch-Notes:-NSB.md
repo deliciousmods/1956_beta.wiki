@@ -10,6 +10,7 @@ There is also a 'Trimmed' version of these patch notes available which should be
 
 **New and Updated Content**
 * Complete rework and overhaul of Denmark.
+* Andorra has been added as a new country available on the starting map.
 * New mini focus trees for Andorra, Afghanistan, Sudan, Venice, and Wales.
 * New custom military branch for Eurasian countries (Sapmi, Karelia, etc.) around the Arctic Circle.
 * New Celtic Unification branch for... the Celtic countries, duh!
