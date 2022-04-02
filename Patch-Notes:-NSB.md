@@ -18,6 +18,7 @@ There is also a 'Trimmed' version of these patch notes available which should be
 * New democratic path for the Soviets to dissolve themselves peacefully.
 * Content update for Norway with new focuses, decisions, and tons of improvements!
 * [MtG/WtT] Added two new focuses for Germany, one to improve its minelaying capabilities and another one to strengthen colonial troops.
+* New Indian focuses to expand the railway network
 
 **Balance and Changes**
 * Added Trans-[formable country]-railways focus in post-unification trees
@@ -69,6 +70,10 @@ There is also a 'Trimmed' version of these patch notes available which should be
 * South Sudan is now releasable as it's own country.
 * Replaced some of the French events with missions and decisions.
 * Readjusted various tooltips in French and Soviet focus trees.
+* Dynamic decisions to seek foreign investments as Pakistan
+* Adjusted focus times for Pakistan
+* Adjusted Liberation of Bangladesh decisions
+* Better bypasses for the Indian focus tree
  
 
 **Fixes**
