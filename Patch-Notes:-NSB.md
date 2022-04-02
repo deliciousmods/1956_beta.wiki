@@ -16,9 +16,9 @@ There is also a 'Trimmed' version of these patch notes available which should be
 * New Celtic Unification branch for... the Celtic countries, duh!
 * New communist path for the 'Standard' Germany tree.
 * New democratic path for the Soviets to dissolve themselves peacefully.
+* New Indian focuses to expand the railway network
 * Content update for Norway with new focuses, decisions, and tons of improvements!
 * [MtG/WtT] Added two new focuses for Germany, one to improve its minelaying capabilities and another one to strengthen colonial troops.
-* New Indian focuses to expand the railway network
 
 **Balance and Changes**
 * Added Trans-[formable country]-railways focus in post-unification trees
