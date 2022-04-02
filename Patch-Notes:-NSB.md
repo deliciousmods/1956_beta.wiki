@@ -38,8 +38,6 @@ There is also a 'Trimmed' version of these patch notes available which should be
 * Added several commanders, advisors and leaders to Egypt.
 * Added several commanders to Ukraine.
 * States required for a new formable are now highlighted in the decision tab for easier navigation.
-
-**Balance & Adjustments**
 * [MtG] British 'State Visit to Germany' and 'Opposition to the National Government' is now only available for non-MtG owners.
 * Expansionist war goals for Algeria, Italy and fascist Netherlands are now dynamic.
 * Replaced "War with Greece" with "Ally Greece" to expand diplomatic options in the region. Italy wouldn't be happy though.
