@@ -1,5 +1,3 @@
-There is also a 'Trimmed' version of these patch notes available which should be more optimal for Steam etc.
-
 **Barbarossa and No Step Back**
 * Now compatible with 1.11.9 "Barbarossa" and the No Step Back expansion.
 * Poland and the Soviets now have hybrid trees that use elements from both the DLC and 56.
