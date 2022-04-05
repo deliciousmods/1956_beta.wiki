@@ -91,22 +91,11 @@ There is also a 'Trimmed' version of these patch notes available which should be
 * More AI considerations for focuses.
 
 **GFX/UI**
-* Readjusted focus positions in the Austrian monarchist tree for better visibility.
-* Tweaked layout of multiple German, Soviet, Polish and Dutch focus and focus icons in the vanilla tree.
-* Portraits for the 20 white Russian commanders and advisors.
-* New icon for German focus tree.
-* New non-aligned flag for Norway as well as an updated cosmetic tag flag for Norway.
-* New crisp, focus graphics by Arvidus integrated to Norwegian Navy-, Air Force- and Army focuses.
-* Advisor portraits for Norway updated with the latest idea portraits that have been created.
-* Added new military advisor portrait/picture for Haakon VII.
-* Added a new military advisor portrait/picture for Otto Ruge.
-* Added a portrait for Sudan.
-* Added 5 new icons featuring different doctrine types.
-* Improved building graphics placements (especially for radars and coastal stuff) in Norway and moved the main airbase to what became the historical location of the main airport in 1939.
+* Numerous focus tree positions adjusted for countries like Germany, Soviets, etc.
+* New icons, portraits, and much more to tons of different nations, all in thanks to the amazing art team!
 * Several new portraits, advisor icons, and focus icons for Egypt. (All this could mean something for the future, you know.)
-* [NSB] New icon for White Russian revolt focus.
 
 **Localization**
-* The Poland DLC requirement mentioned on start-up now only shows for players with the DLC disabled.
 * Fixed and improved spelling, tag-targeters in the localization, word use, punctuation-/parenthesis use, and made more liberal use of the often superior to TAG.GetName, ROOT.GetName and FROM.GetName where sensible.
+* The Poland DLC requirement mentioned on start-up now only shows for players with the DLC disabled.
 * Updated the name of the main music theme to the correct song - and fixed the Allies Theme not having a proper name.
