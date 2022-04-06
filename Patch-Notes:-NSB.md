@@ -30,7 +30,7 @@
 * [MtG] British 'State Visit to Germany' and 'Opposition to the National Government' is now only available for non-MtG owners.
 
 **Additions, Adjustments, and Balance**
-* Added the Game Rules reminder, a new decision to use the darn Game Rules, people!
+* Added the Game Rules reminder, a new decision to help you remember to use the darn Game Rules.
 * Added a new decision category "War of Resistance" which replaces multiple Chinese events triggered during the Sino-Japanese war with decisions.
 * Added a decision for China to build a supply hub in the provisional capital of Chongqing.
 * Added new decisions for Finland featuring the Winter War and possible peace options when at war with the Soviets.
