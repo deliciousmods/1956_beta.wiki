@@ -87,7 +87,7 @@
 **AI**
 * Brand new labels for AI paths to indicate focus tree compatibility and historical path.
 * Three new German AI paths.
-* Complete rewrite of the German historical AI. Road to 56 focus tree.
+* Complete rewrite of the German historical AI for the Road to 56 focus tree.
 * More AI considerations for focuses.
 
 **GFX/UI**
