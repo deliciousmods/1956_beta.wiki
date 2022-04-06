@@ -20,7 +20,7 @@
 * New communist path for the 'Standard' Germany tree.
 * New democratic path for the Soviets to dissolve themselves peacefully.
 * New Indian focuses to expand the railway network.
-* Expanded the army tree of Japan.
+* Expanded the army branch of Japan.
 * Content update for Norway with new focuses, decisions, and tons of improvements!
 * Minor content update for Finland mainly focused around The Winter War.
 * Added Trans-[formable country]-railways focus to some post-unification trees.
