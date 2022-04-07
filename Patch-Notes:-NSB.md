@@ -1,5 +1,5 @@
 **Barbarossa and No Step Back**
-* Now compatible with 1.11.9 "Barbarossa" and the No Step Back expansion.
+* Now compatible with 1.11.10 "Barbarossa" and the No Step Back expansion.
 * Poland and the Soviets now have hybrid trees that use elements from both the DLC and 56.
 * Added focus tree toggles for Estonia, Latvia, and Lithuania.
 * New research tab "Mechanized Infantry" containing Mechanized, Armored Cars (LaR), and Trains. Some new techs also!
