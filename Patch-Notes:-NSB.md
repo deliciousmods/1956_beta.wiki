@@ -26,7 +26,7 @@
 * Added Trans-[formable country]-railways focus to some post-unification trees.
 * New China focuses like signing a truce with PRC if the civil war is going poorly and so to split China in two, and The Big Rear plan.
 * New focus search filters also added.
-* [DoD/NSB] Some Romanian DoD focuses are now available if you unify Poland and Romania.
+* [DoD/NSB] Some Romanian DoD focuses are now available if you unify Poland and Romania as Poland.
 * [MtG/WtT] Added two new focuses for Germany, one to improve its minelaying capabilities and another one to strengthen colonial troops.
 * [WtT] Reawoken a unique focus for Sinkiang and Khotan Clique about developing infrastructure.
 * [MtG] British 'State Visit to Germany' and 'Opposition to the National Government' is now only available for non-MtG owners.
