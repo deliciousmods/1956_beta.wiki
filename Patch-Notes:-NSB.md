@@ -89,6 +89,7 @@
 * Three new German AI paths.
 * Complete rewrite of the German historical AI for the Road to 56 focus tree.
 * More AI considerations for focuses.
+* At-large AI adjustments 
 
 **GFX/UI**
 * Numerous focus tree positions adjusted for countries like Germany, Soviets, etc.
