@@ -1,5 +1,6 @@
 **Additions**
 * [NSB] Added a news event if Wojtek becomes King of Poland
+* Added focuses and changes for standard German industry, air and army trees.
 
 **Fixes**
 * Fixed a CTD while trying to edit a certain template as Japan.
