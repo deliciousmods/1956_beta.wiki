@@ -6,6 +6,7 @@
 **Fixes**
 * Fixed a CTD while trying to edit a certain template as Japan.
 * Fixed post-1945 non-NSB tanks being visible in the research tree.
+* Fixed a Saudi pro-Axis focus that was locked if you were already in the Axis. 
 * Fixed the French worrying about the collapse of the Popular Front even after they were removed from power.
 * Fixed numerous inconsistencies and details with several characters.
 * Fixed Mussolini reviving himself. Probably. Who knows what that man is capable of?
