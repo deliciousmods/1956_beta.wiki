@@ -6,6 +6,7 @@
 **Fixes**
 * Fixed a CTD while trying to edit a certain template as Japan.
 * Fixed post-1945 non-NSB tanks being visible in the research tree.
+* Fixed the French worrying about the collapse of the Popular Front even after they were removed from power.
 * Fixed numerous inconsistencies and details with several characters.
 * Fixed Mussolini reviving himself. Probably. Who knows what that man is capable of?
 * Fixed missing cores when forming the Roman Empire.
@@ -14,7 +15,7 @@
 * Fixed the first Croat military focus not granting you troops. The troops will also spawn in your capital instead of exclusively in Zagreb.
 * Fixed abandoning Autarky as Germany not opening the economy a little bit.
 * Fixed the Netherlands being called Hitlerites by mistake because the NKVD under the rule of the false Mikhail Yezhov insisted on calling everyone a Nazi.
-* Told the Imperial Japanese Army and he Imperial Japanese Navy that instead of fighting each other they should try to understand the new doctrine system.
+* Told the Imperial Japanese Army and the Imperial Japanese Navy that instead of fighting each other they should try to understand the new doctrine system.
 * Arrested and shot with Walther P38 pistols the imposters who posed as Wilhelm II and Mikhail Yezhov.
 * Rescued missing Colombian generals after the secret base of the clones trying to kidnap world leaders has been discovered.
 * [NSB] Fixed Polish-Romanian Union focuses being inaccessible.
