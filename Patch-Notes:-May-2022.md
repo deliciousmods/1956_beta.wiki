@@ -6,6 +6,11 @@
 * Fascist ireland will be able to get claims on the celtic world.
 * Turns out that the body armors of shocktroops don't make them good paratroopers they also cost a tiny amount of support equipment.
 * Added Hans Luther as a collaborator for a French dominated Germany
+* Expanded the Brazilian Diplomatic Options
+* Added news events to show those new diplomatic options
+* Improved the construction of Brasilia
+* Prime minister Konoe is now the new starting leader of Japan
+
 
 **Fixes**
 * Continued fixing of inconsistencies and issues with characters for all nations.
