@@ -9,7 +9,7 @@
 * Expanded the Brazilian Diplomatic Options
 * Added news events to show those new diplomatic options
 * Improved the construction of Brasilia
-* Prime minister Konoe is now the new starting leader of Japan
+* Prime minister Konoe is now the new fascist leader of Japan (although he was in office in 37-39 and 40-41)
 
 
 **Fixes**
@@ -22,7 +22,7 @@
 * [LaR] Fixed Anarchist Spain ai being able to suicide itself by picking the "Portuguese anarchism" focus too early.
 * Fixed the portrait of a Colombian navy commander
 * [NSB] Fixed multiple effects referencing non dlc tank bonuses 
-* Fixed the portrait of a spy so shady, nobody knew what he looked like (the picture n°4 will shock you)
+* [NSB] Fixed the portrait of a spy so shady, nobody knew what he looked like (the picture n°4 will shock you)
 
 **AI**
 
@@ -31,3 +31,4 @@
 * Added Kaiserreich generic portraits 
 
 **Localization**
+* Fixed a few typos
