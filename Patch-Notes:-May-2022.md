@@ -20,6 +20,7 @@
 * Fixed the NSB text not appearing because the typists were busy sending invites to the coronation of Wojtek.
 * Fixed "WARLORD_anti_opposition_campaigns" missing text
 * [LaR] Fixed Anarchist Spain ai being able to suicide itself by picking the "Portuguese anarchism" focus too early.
+* [LaR] Fixed the Portuguese focus tree not granting the correct naval doctrine bonuses.
 * Fixed the portrait of a Colombian navy commander
 * [NSB] Fixed multiple effects referencing non dlc tank bonuses 
 * [NSB] Fixed the portrait of a spy so shady, nobody knew what he looked like (the picture n°4 will shock you)
