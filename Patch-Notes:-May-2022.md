@@ -24,6 +24,7 @@
 * Fixed the portrait of a Colombian navy commander
 * [NSB] Fixed multiple effects referencing non dlc tank bonuses 
 * [NSB] Fixed the portrait of a spy so shady, nobody knew what he looked like (the picture n°4 will shock you)
+* Fixed some portraits that were not properly implemented (for example in Latvia, Lithunia or with Falkenhausen who looked Chinese)
 
 **AI**
 
