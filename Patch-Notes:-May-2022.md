@@ -1,16 +1,16 @@
-**Additions, Adjustments and Balance**
-* Added news event for when Bonapartist France approaches Poland and Romania.
-* [DoD] Added a news event when Romania forms the Bucharest Pact with Hungary
+**Additions, Adjustments, and Balance**
+* Optimized and updated the layout for the German 'Road to 56' focus tree. As a reminder, this tree is still available via the Game Rules.
+* Prime Minister Konoe is now the new fascist leader of Japan (although he was in office in 37-39 and 40-41).
 * Hitler can now die of multiple causes, thanks to new randomly selected plot events. (Note: that doesn't mean that he will die more often)
 * Forming the Celtic union now includes the Orkney Islands (but doesn't demand them because your "allies" tend to annex those).
-* Fascist ireland will be able to get claims on the celtic world.
-* Turns out that the body armors of shocktroops don't make them good paratroopers they also cost a tiny amount of support equipment.
-* Added Hans Luther as a collaborator for a French dominated Germany
-* Expanded the Brazilian Diplomatic Options
-* Added news events to show those new diplomatic options
-* Improved the construction of Brasilia
-* Prime minister Konoe is now the new fascist leader of Japan (although he was in office in 37-39 and 40-41)
-
+* Fascist Ireland will be able to get claims on the Celtic world.
+* Turns out that the body armors of shock troops don't make them good paratroopers they also cost a tiny amount of support equipment.
+* Added Hans Luther as a collaborator for a French-dominated Germany.
+* Expanded the Brazilian Diplomatic Options.
+* Improved the construction of Brasilia.
+* Added news event for when Bonapartist France approaches Poland and Romania.
+* Added news events to show those new diplomatic options.
+* [DoD] Added a news event when Romania forms the Bucharest Pact with Hungary.
 
 **Fixes**
 * Continued fixing of inconsistencies and issues with characters for all nations.
@@ -18,19 +18,22 @@
 * Fixed the French worrying about the collapse of the Popular Front even after they were removed from power.
 * Demchungdondrub won't try to declare independence while declaring that his official policy was to stay in power under Japanese supervision.
 * Fixed the NSB text not appearing because the typists were busy sending invites to the coronation of Wojtek.
-* Fixed "WARLORD_anti_opposition_campaigns" missing text
+* Fixed "WARLORD_anti_opposition_campaigns" missing text.
+* Fixed the portrait of a Colombian navy commander.
+* Fixed some portraits that were not properly implemented (for example in Latvia, Lithuania, or with Falkenhausen who looked Chinese).
 * [LaR] Fixed Anarchist Spain ai being able to suicide itself by picking the "Portuguese anarchism" focus too early.
 * [LaR] Fixed the Portuguese focus tree not granting the correct naval doctrine bonuses.
-* Fixed the portrait of a Colombian navy commander
-* [NSB] Fixed multiple effects referencing non dlc tank bonuses 
-* [NSB] Fixed the portrait of a spy so shady, nobody knew what he looked like (the picture n°4 will shock you)
-* Fixed some portraits that were not properly implemented (for example in Latvia, Lithunia or with Falkenhausen who looked Chinese)
+* [NSB] Fixed multiple effects referencing non-DLC tank bonuses.
+* [NSB] Fixed the portrait of a spy so shady, that nobody knew what he looked like (the picture n°4 will shock you).
 
 **AI**
+* Further updates to German historical AI. The Standard tree should now be closer to historical dates, while the Road to 56 tree has received minor tweaks.
+* The German AI path 'Passive Buildup" has been changed to "Alternate Buildup" and is now very different from before.
+* Norway should no longer join the Allies a majority of the time before Weserubung in historical.
 
 **GFX/UI**
-* More dynamic event pictures
-* Added Kaiserreich generic portraits 
+* More dynamic event pictures.
+* Added Kaiserreich generic portraits.
 
 **Localization**
-* Fixed a few typos
+* Fixed a few typos.
