@@ -38,6 +38,7 @@
 * Further updates to German historical AI. The Standard tree should now be closer to historical dates, while the Road to 56 tree has received minor tweaks.
 * The German AI path 'Passive Buildup" has been changed to "Alternate Buildup" and is now very different from before.
 * Norway should no longer join the Allies a majority of the time before Weserubung in historical.
+* Egypt no longer has the random urge to attack France for Lebanon.
 
 **GFX/UI**
 * More dynamic event pictures.
