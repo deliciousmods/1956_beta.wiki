@@ -11,9 +11,10 @@
 * Added news event for when Bonapartist France approaches Poland and Romania.
 * Added news events to show those new diplomatic options.
 * [DoD] Added a news event when Romania forms the Bucharest Pact with Hungary.
-* Improved the Iraqi tree
+* Improved the Iraqi tree.
 * Added a decision for Arab countries to core Arabistan if they already have Baghdad as their core and own Khuzestan.
 * Added Abul Hamid Khan Bhasani as "non aligned" leader for Bangladesh. 
+* Added a highly requested feature: more Kalmyk characters.
 
 **Fixes**
 * Continued fixing of inconsistencies and issues with characters for all nations.
