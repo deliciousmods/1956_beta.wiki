@@ -31,6 +31,7 @@
 * Germany will keep Memel when releasing Lithuania.
 * Killed the evil twin of Ruzi Nazar. Although as the real one was arguably evil. I am not sure who was killed there....
 * [LaR] Found a (generic) picture of the commandante Troncoso, agent of the Spanish nationalist forces.
+* [BftB] Fixed Turkey being able to do the golden square coup even if they are a puppet/an ally of Irak/Irak was already fascist.
 
 **AI**
 * Further updates to German historical AI. The Standard tree should now be closer to historical dates, while the Road to 56 tree has received minor tweaks.
