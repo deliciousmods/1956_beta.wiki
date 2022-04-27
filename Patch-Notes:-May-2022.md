@@ -11,6 +11,8 @@
 * Added news event for when Bonapartist France approaches Poland and Romania.
 * Added news events to show those new diplomatic options.
 * [DoD] Added a news event when Romania forms the Bucharest Pact with Hungary.
+* Improved the Iraqi tree
+* Added a decision for Arab countries to core Arabistan if they already have Baghdad as their core and own Khuzestan.
 
 **Fixes**
 * Continued fixing of inconsistencies and issues with characters for all nations.
@@ -25,6 +27,9 @@
 * [LaR] Fixed the Portuguese focus tree not granting the correct naval doctrine bonuses.
 * [NSB] Fixed multiple effects referencing non-DLC tank bonuses.
 * [NSB] Fixed the portrait of a spy so shady, that nobody knew what he looked like (the picture n°4 will shock you).
+* Germany will keep Memel when releasing Lithuania.
+* Killed the evil twin of Ruzi Nazar. Although as the real one was arguably evil. I am not sure who was killed there....
+* [LaR] Found a (generic) picture of the commandante Troncoso, agent of the Spanish nationalist forces.
 
 **AI**
 * Further updates to German historical AI. The Standard tree should now be closer to historical dates, while the Road to 56 tree has received minor tweaks.
