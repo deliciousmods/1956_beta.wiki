@@ -15,7 +15,7 @@
 * Added a decision for Arab countries to core Arabistan if they already have Baghdad as their core and own Khuzestan.
 * Added Abul Hamid Khan Bhasani as "non aligned" leader for Bangladesh. 
 * Added a highly requested feature: more Kalmyk characters.
-* Added the Equestria at War effects reinforcing the effect of nuclear weapons. Thanks to them!
+* Added the Equestria at War effects making the nuclear weapons more deadly. Thanks to them!
 
 **Fixes**
 * Continued fixing of inconsistencies and issues with characters for all nations.
