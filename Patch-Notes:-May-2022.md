@@ -16,6 +16,7 @@
 * Added Abul Hamid Khan Bhasani as "non aligned" leader for Bangladesh. 
 * Added a highly requested feature: more Kalmyk characters.
 * Added the Equestria at War effects making the nuclear weapons more deadly. Thanks to them!
+* [LaR] Made improved worker conditions and promises of peace invisible for the anarchists  because ~~peace was never an option~~ they are stuck at 0% stability anyway.
 
 **Fixes**
 * Continued fixing of inconsistencies and issues with characters for all nations.
