@@ -35,6 +35,7 @@
 * [LaR] Found a (generic) picture of the commandante Troncoso, agent of the Spanish nationalist forces.
 * [BftB] Fixed Turkey being able to do the golden square coup even if they are a puppet/an ally of Irak/Irak was already fascist.
 * Fixed the tech research groups limited to doctrine and changed them to other categories as the change towards XP cost rendered that useless.
+* Fixed the soviet metal production propaganda ~~by releasing a banger sovietwave album~~ by correcting the bonuses that were connected to other resources instead of their respective resources (the bonus in aluminium depended on the number of provinces producing steel etc.)
 
 **AI**
 * Further updates to German historical AI. The Standard tree should now be closer to historical dates, while the Road to 56 tree has received minor tweaks.
