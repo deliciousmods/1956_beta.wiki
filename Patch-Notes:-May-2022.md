@@ -39,9 +39,6 @@
 * Fixed the soviet metal production propaganda ~~by releasing a banger sovietwave album~~ by correcting the bonuses that were connected to other resources instead of their respective resources (the bonus in aluminium depended on the number of provinces producing steel etc.)
 
 **AI**
-* Further updates to German historical AI. The Standard tree should now be closer to historical dates, while the Road to 56 tree has received minor tweaks.
-* The German AI path 'Passive Buildup" has been changed to "Alternate Buildup" and is now very different from before.
-* Norway should no longer join the Allies a majority of the time before Weserubung in historical.
 * Egypt no longer has the random urge to attack France for Lebanon.
 
 **GFX/UI**
