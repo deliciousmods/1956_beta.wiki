@@ -17,6 +17,7 @@
 * Added a highly requested feature: more Kalmyk characters.
 * Added the Equestria at War effects making the nuclear weapons more deadly. Thanks to them!
 * [LaR] Made improved worker conditions and promises of peace invisible for the anarchists  because ~~peace was never an option~~ they are stuck at 0% stability anyway.
+* Added an event for the capture of Madrid (after the Spanish civil war)
 
 **Fixes**
 * Continued fixing of inconsistencies and issues with characters for all nations.
@@ -37,6 +38,7 @@
 * [BftB] Fixed Turkey being able to do the golden square coup even if they are a puppet/an ally of Irak/Irak was already fascist.
 * Fixed the tech research groups limited to doctrine and changed them to other categories as the change towards XP cost rendered that useless.
 * Fixed the soviet metal production propaganda ~~by releasing a banger sovietwave album~~ by correcting the bonuses that were connected to other resources instead of their respective resources (the bonus in aluminium depended on the number of provinces producing steel etc.)
+* Fixed a bunch of badly attributed portraits
 
 **AI**
 * Egypt no longer has the random urge to attack France for Lebanon.
