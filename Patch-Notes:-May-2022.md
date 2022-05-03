@@ -40,12 +40,14 @@
 * Fixed the soviet metal production propaganda ~~by releasing a banger sovietwave album~~ by correcting the bonuses that were connected to other resources instead of their respective resources (the bonus in aluminium depended on the number of provinces producing steel etc.)
 * Fixed a bunch of badly attributed portraits
 
+
 **AI**
 * Egypt no longer has the random urge to attack France for Lebanon.
 
 **GFX/UI**
 * More dynamic event pictures.
 * Added Kaiserreich generic portraits. Thanks to their generous authorization.
+* Portrait for Adlai Stevenson
 
 **Localization**
 * Fixed a few typos.
