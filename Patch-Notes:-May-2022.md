@@ -18,6 +18,12 @@
 * Added the Equestria at War effects making the nuclear weapons more deadly. Thanks to them!
 * [LaR] Made improved worker conditions and promises of peace invisible for the anarchists  because ~~peace was never an option~~ they are stuck at 0% stability anyway.
 * Added an event for the capture of Madrid (after the Spanish civil war)
+* Nerfed various compliance gain traits for Soviet potential leaders according to vanilla
+* Readded the missing Bulgarian decisions for the r56 tree
+* Few of the European country leaders now have traits added and adjusted
+* Added decisions for Chinese nations to demand/request/conquer/coup treaty ports, those including Quindao and Dailan, so stay vigilant, colonialist!
+* Tweaked Japanese-Chinese alliance and countries invited into it
+* Soviet "Hot War" focus is now made more dynamic, allowing you to liberate ~~conquer~~ various democratic powerhouses around the world
 
 **Fixes**
 * Continued fixing of inconsistencies and issues with characters for all nations.
@@ -39,6 +45,15 @@
 * Fixed the tech research groups limited to doctrine and changed them to other categories as the change towards XP cost rendered that useless.
 * Fixed the soviet metal production propaganda ~~by releasing a banger sovietwave album~~ by correcting the bonuses that were connected to other resources instead of their respective resources (the bonus in aluminium depended on the number of provinces producing steel etc.)
 * Fixed a bunch of badly attributed portraits
+* [WTT] Fixed a bug with Manchuria not being able to get new autonomy level via the DLC tree
+* Removed duplicated generals for the PRC
+* Fixed Manchukuan focus tree selection
+* Fixed a bug when Greek modifiers applied to Greek r56 tree while having BftB DLC on.
+* Removed outdated Trotsky death event which randomly triggered his death.
+* Fixed a wrongly defined airzone in West Bank. One did have a good eye for it.
+* Wanda Wasilewska portrait appearance now fixed.
+* Fixed a wrong event triggering Molotov-Ribbentrop pact instead of First Vianne Award for Germany in r56 tree
+* [LaR] Fixed a bug of fascist civil war sponsored by Portugal in Brazil
 
 
 **AI**
@@ -51,3 +66,6 @@
 
 **Localization**
 * Fixed a few typos.
+* Fixed localization in a few (news) events.
+* Some technologies now have proper names.
+* Estonia shall now enjoy correct state names.
