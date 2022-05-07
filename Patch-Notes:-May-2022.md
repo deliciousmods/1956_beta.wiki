@@ -1,5 +1,5 @@
 **Additions, Adjustments, and Balance**
-* Optimized and updated the layout for the German 'Road to 56' focus tree. As a reminder, this tree is still available via the Game Rules.
+* Restructured, rebalanced and optimized the German 'Road to 56' focus tree, largely separating the foreign policy branches, it's also default again.
 * Prime Minister Konoe is now the new fascist leader of Japan (although he was in office in 37-39 and 40-41).
 * Hitler can now die of multiple causes, thanks to new randomly selected plot events. (Note: that doesn't mean that he will die more often)
 * Forming the Celtic union now includes the Orkney Islands (but doesn't demand them because your "allies" tend to annex those).
