@@ -12,6 +12,7 @@
 * Added news events to show those new diplomatic options.
 * [DoD] Added a news event when Romania forms the Bucharest Pact with Hungary.
 * Improved the Iraqi tree.
+* Improved the Albanian tree with a new path.
 * Added a decision for Arab countries to core Arabistan if they already have Baghdad as their core and own Khuzestan.
 * Added Abul Hamid Khan Bhasani as "non aligned" leader for Bangladesh. 
 * Added a highly requested feature: more Kalmyk characters.
@@ -58,6 +59,7 @@
 
 **AI**
 * Egypt no longer has the random urge to attack France for Lebanon.
+* Albanian AI is now more sensible regarding war gaols and diplomacy with Italy.
 
 **GFX/UI**
 * More dynamic event pictures.
