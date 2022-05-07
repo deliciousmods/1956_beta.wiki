@@ -24,7 +24,8 @@
 * Few of the European country leaders now have traits added and adjusted
 * Added decisions for Chinese nations to demand/request/conquer/coup treaty ports, those including Quindao and Dailan, so stay vigilant, colonialist!
 * Tweaked Japanese-Chinese alliance and countries invited into it
-* Soviet "Hot War" focus is now made more dynamic, allowing you to liberate ~~conquer~~ various democratic powerhouses around the world
+* Soviet "Hot War" focus is now made more dynamic, allowing you to ~~conquer~~ liberate various democratic powerhouses around the world
+* Adjusted some effects for Honduras
 
 **Fixes**
 * Continued fixing of inconsistencies and issues with characters for all nations.
