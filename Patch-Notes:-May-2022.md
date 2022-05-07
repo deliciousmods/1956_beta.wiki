@@ -32,7 +32,7 @@
 * Fixed a Saudi pro-Axis focus that was locked if you were already in the Axis.
 * Fixed the French worrying about the collapse of the Popular Front even after they were removed from power.
 * Demchungdondrub won't try to declare independence while declaring that his official policy was to stay in power under Japanese supervision.
-* Fixed the NSB text not appearing because the typists were busy sending invites to the coronation of Wojtek.
+* [NSB] Fixed the NSB text not appearing because the typists were busy sending invites to the coronation of Wojtek.
 * Fixed "WARLORD_anti_opposition_campaigns" missing text.
 * Fixed the portrait of a Colombian navy commander.
 * Fixed some portraits that were not properly implemented (for example in Latvia, Lithuania, or with Falkenhausen who looked Chinese).
