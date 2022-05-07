@@ -52,7 +52,7 @@
 * Removed outdated Trotsky death event which randomly triggered his death.
 * Fixed a wrongly defined airzone in West Bank. One did have a good eye for it.
 * Wanda Wasilewska portrait appearance now fixed.
-* Fixed a wrong event triggering Molotov-Ribbentrop pact instead of First Vianne Award for Germany in r56 tree
+* Fixed a wrong event triggering Molotov-Ribbentrop pact instead of First Vienna Award for Germany in r56 tree
 * [LaR] Fixed a bug of fascist civil war sponsored by Portugal in Brazil
 
 
