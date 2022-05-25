@@ -21,6 +21,7 @@
 **GFX/UI**
 * Added a couple focus icons 
 * Ensured that the late game infantry models will also be used by infantry level 6.
+* Improved the use of dynamic pictures
 
 **Localization**
 * Fixed a few typos.
