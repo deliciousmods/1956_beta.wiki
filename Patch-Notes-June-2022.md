@@ -1,14 +1,25 @@
-**Additions, Adjustments, and Balance**
+**Additions** 
 * New political paths for Italy.
 * Saudi AI behaviour game rules.
 * Added a non aligned leader for Kashubia, the Polish grand father of the Queen of the Belgians.
+* Added a non-aligned leader to Mongolia, the last queen-consort from the days of the monarchy in addition to the pro-KMT potential leader.
 * Expanded the DefenSul branch of the Brazilian focus tree.
 * Albanian decisions to core Kosovo and a bordering state.
+* Added various victory points to African nations to spice things up a little.
+* Added focuses to attack/ally Andorra in their surrounding nation's focus trees where relevant. Andorra will forever be in your mind.
+* Added an event for other countries to remove the "Dislike Germany" leader trait in case Germany changes government.
+* Added various Yugoslavian advisors, theorists and high command personnel, greatly expanding the amount of potential governmental figures.
+
+**Adjustments, and Balance**
 * Updated the list of countries considered "releasable". Those countries will gain a small bonus to compensate for their missing political power generation.
 * Improved the decision allowing Hispanoamerica to core the land ceded to the US in the 19th century.
-* Added various victory points to African nations to spice things up a little.
 * Italy's 'Conquest of Ethiopia' mission has been reduced to 365 days.
-* Added focuses to attack/ally Andorra in their surrounding nation's focus trees where relevant. Andorra will forever be in your mind.
+* Soviet national spirit "Military Advisors to Spain" will be removed upon SCW completion.
+* Brazilian political tree will no longer be locked if player manages to change ideology via decisions.
+* [WTT] If USSR has a civil war, German democratic and monarchist focuses and corresponding events will target both (or the) communist part of the war.
+* Few of the Polish army focuses are now shorter.
+* Stalin is a bit more paranoid and is more reluctant to invite random countries to the Comintern.
+* [LaR] Readded the content of invasion of Central Africa for Free France.
 
 **Fixes**
 * Fixed some broken dynamic pictures (African and Kurdish partisans).
@@ -20,11 +31,26 @@
 * Ethiopia's 'Second Italo-Ethiopian War' national spirit now gets removed when no longer at war.
 * Fixed some poor focus positioning on the Korean focus tree.
 * Fixed the Korean naval tree using the old doctrine research bonuses.
+* Fixed a constant event pop-up if Japan invites various countries to their faction.
+* [BftB] Turkish Prime Ministers are once again available within the DLC tree.
+* Fixed "German Air Innovations" national spirit, which used to give outdated bonuses.
+* Fixed a bug where La Cagoule would be fighting themselves.
+* "Improve National Spirit" for Germany now requires for either Germany or their subject to control London and Paris.
+* [BftB] Greek focuses to align with Central Powers shall now work correctly.
+* Fixed Dutch and Manchurian focus tree selection issues.
+* Fixed various checks and event names featuring some individuals called Joseph and Leon.
+* Fixed a portrait of the Oyster Conspiracy proper leader.
+* Fixed an event where Soviets would get a huge debuff to tank research if they deny Philippines new tanks models?!
+* Argentinian head of intelligence now correctly requires an agency.
+* Ataturk shall no longer only live and die twice.
+* Reintroduced a few of the Nigerian and Liberian characters who were not converted to NSB.
+* [LaR] Fixed the Porto-Brazilian monarchist civil war not firing correctly, once again.
 
 **AI**
 * Changed AI guidelines to try to improve it.
 * Changed some AI template guidelines.
 * AI with 'Neutral Foreign Policy' national spirit will now typically be more tactical by focusing on defending themselves and avoiding wars.
+* French AI shall now follow the selected priority plan.
 
 **GFX/UI**
 * Added a couple focus icons.
@@ -35,3 +61,4 @@
 
 **Localization**
 * Fixed a few typos.
+* [BftB] Expanded the tooltip on the "Election Day" focus so it is now even clearer on how to become Ottoman via the focus tree.
