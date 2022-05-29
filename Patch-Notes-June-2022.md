@@ -10,7 +10,7 @@
 * Added an event for other countries to remove the "Dislike Germany" leader trait in case Germany changes government.
 * Added various Yugoslavian advisors, theorists and high command personnel, greatly expanding the amount of potential governmental figures.
 
-**Adjustments, and Balance**
+**Adjustments and Balance**
 * Updated the list of countries considered "releasable". Those countries will gain a small bonus to compensate for their missing political power generation.
 * Improved the decision allowing Hispanoamerica to core the land ceded to the US in the 19th century.
 * Italy's 'Conquest of Ethiopia' mission has been reduced to 365 days.
