@@ -6,7 +6,7 @@
 * Albanian decisions to core Kosovo and a bordering state.
 * Updated the list of countries considered "releasable". Those countries will gain a small bonus to compensate for their missing political power generation.
 * Improved the decision allowing Hispanoamerica to core the land ceded to the US in the 19th century.
-* Added various victory points to African nations.
+* Added various victory points to African nations to spice things up a little.
 * Italy's 'Conquest of Ethiopia' mission has been reduced to 365 days.
 
 **Fixes**
