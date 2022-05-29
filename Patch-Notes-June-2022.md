@@ -1,6 +1,6 @@
 **Additions** 
 * New political paths for Italy.
-* More focuses for Germany and overhauled their historic focus plans.
+* More focuses for R56 Germany and overhauled their historic focus plans.
 * Saudi AI behaviour game rules.
 * Added a non aligned leader for Kashubia, the Polish grand father of the Queen of the Belgians.
 * Added a non-aligned leader to Mongolia, the last queen-consort from the days of the monarchy in addition to the pro-KMT potential leader.
