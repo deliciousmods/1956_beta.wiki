@@ -31,6 +31,7 @@
 * Ensured that the late game infantry models will also be used by infantry level 6.
 * Improved the use of dynamic pictures.
 * Updated the portrait for the Egyptian fascist leader.
+* Updated the portraits of two Soviet generals.
 
 **Localization**
 * Fixed a few typos.
