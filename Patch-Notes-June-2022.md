@@ -8,6 +8,7 @@
 * Improved the decision allowing Hispanoamerica to core the land ceded to the US in the 19th century.
 * Added various victory points to African nations to spice things up a little.
 * Italy's 'Conquest of Ethiopia' mission has been reduced to 365 days.
+* Added focuses to attack/ally Andorra in their surrounding nation's focus trees where relevant. Andorra will forever be in your mind.
 
 **Fixes**
 * Fixed some broken dynamic pictures (African and Kurdish partisans).
