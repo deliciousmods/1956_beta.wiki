@@ -6,8 +6,8 @@
 * Albanian decisions to core Kosovo and a bordering state.
 * Updated the list of countries considered "releasable". Those countries will gain a small bonus to compensate for their missing political power generation.
 * Improved the decision allowing Hispanoamerica to core the land ceded to the US in the 19th century.
-* Unfinished French path that you will still see because I didn't want to mess branches and risk causing bugs. It's unfinished, don't try to play it.
-* Added various victory points in African countries.
+* Added various victory points to African nations.
+* Italy's 'Conquest of Ethiopia' mission has been reduced to 365 days.
 
 **Fixes**
 * Fixed some broken dynamic pictures (African and Kurdish partisans).
@@ -17,6 +17,8 @@
 * Reduced the frequency and adjusted the condition to receive immigrants.
 * Removed the random event for puppets to declare independence, bad idea.
 * Ethiopia's 'Second Italo-Ethiopian War' national spirit now gets removed when no longer at war.
+* Fixed some poor focus positioning on the Korean focus tree.
+* Fixed the Korean naval tree using the old doctrine research bonuses.
 
 **AI**
 * Changed AI guidelines to try to improve it.
@@ -27,7 +29,7 @@
 * Added a couple focus icons.
 * Ensured that the late game infantry models will also be used by infantry level 6.
 * Improved the use of dynamic pictures.
-* Updated the portrait for Egyptian fascist leader.
+* Updated the portrait for the Egyptian fascist leader.
 
 **Localization**
 * Fixed a few typos.
