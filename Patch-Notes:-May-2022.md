@@ -1,5 +1,5 @@
 **Additions, Adjustments, and Balance**
-* Jet Fighters heavily buffed, enjoy your cold(hot) War Thunder™.
+* Jet Fighters heavily buffed in agility, enjoy your cold(hot) War Thunder™.
 * Fighter & Heavy Fighter-bomber's strike damage increased.
 * Fighter-bombers & Heavy Fighter-bombers will be able to reinforce its regular counterparts.
 * Mechanized I is researchable in 1939.
@@ -60,8 +60,8 @@
 * Wanda Wasilewska portrait appearance now fixed.
 * Fixed a wrong event triggering Molotov-Ribbentrop pact instead of First Vienna Award for Germany in r56 tree
 * [LaR] Fixed a bug of fascist civil war sponsored by Portugal in Brazil
-* Motorized adjusted to 1.11.5 value.
-
+* Fixed Motorized to 1.11.5 value.
+* Fixed Carrier Fighters / Jet Fighters unable to do strike mission.
 
 **AI**
 * Egypt no longer has the random urge to attack France for Lebanon.
