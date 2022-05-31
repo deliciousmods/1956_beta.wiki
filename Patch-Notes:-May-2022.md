@@ -1,7 +1,7 @@
 **Additions, Adjustments, and Balance**
 * Jet Fighters heavily buffed, enjoy your cold(hot) War Thunder™.
 * Fighter & Heavy Fighter-bomber's strike damage increased.
-* Fighter-bombers & Heavy Fighter-bombers will be able to reinforce it's regular counterparts.
+* Fighter-bombers & Heavy Fighter-bombers will be able to reinforce its regular counterparts.
 * Motorized adjusted to 1.11.5 value.
 * Restructured, rebalanced and optimized the German 'Road to 56' focus tree, largely separating the foreign policy branches, it's also default again.
 * Prime Minister Konoe is now the new fascist leader of Japan (although he was in office in 37-39 and 40-41).
