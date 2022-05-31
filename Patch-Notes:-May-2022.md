@@ -1,12 +1,12 @@
 **Additions, Adjustments, and Balance**
-* Jet Fighters heavily buffed in agility, enjoy your cold(hot) War Thunder™.
-* Fighter & Heavy Fighter-bomber's strike damage increased.
-* Fighter-bombers & Heavy Fighter-bombers will be able to reinforce its regular counterparts.
-* Mechanized I is researchable in 1939.
 * Restructured, rebalanced and optimized the German 'Road to 56' focus tree, largely separating the foreign policy branches, it's also default again.
 * Prime Minister Konoe is now the new fascist leader of Japan (although he was in office in 37-39 and 40-41).
 * Hitler can now die of multiple causes, thanks to new randomly selected plot events. (Note: that doesn't mean that he will die more often)
 * Forming the Celtic union now includes the Orkney Islands (but doesn't demand them because your "allies" tend to annex those).
+* Jet Fighters heavily buffed in agility, enjoy your cold(hot) War Thunder™.
+* Fighter & Heavy Fighter-bomber's strike damage increased.
+* Fighter-bombers & Heavy Fighter-bombers will be able to reinforce its regular counterparts.
+* Mechanized I is researchable in 1939.
 * Fascist Ireland will be able to get claims on the Celtic world.
 * Turns out that the body armors of shock troops don't make them good paratroopers they also cost a tiny amount of support equipment.
 * Added Hans Luther as a collaborator for a French-dominated Germany.
