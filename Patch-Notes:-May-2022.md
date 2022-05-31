@@ -5,7 +5,7 @@
 * Forming the Celtic union now includes the Orkney Islands (but doesn't demand them because your "allies" tend to annex those).
 * Jet Fighters heavily buffed in agility, enjoy your cold(hot) War Thunder™.
 * Fighter & Heavy Fighter-bomber's strike damage increased.
-* Fighter-bombers & Heavy Fighter-bombers will be able to reinforce its regular counterparts.
+* Fighter-bombers & Heavy Fighter-bombers will be able to reinforce their regular counterparts.
 * Mechanized I is researchable in 1939.
 * Fascist Ireland will be able to get claims on the Celtic world.
 * Turns out that the body armors of shock troops don't make them good paratroopers they also cost a tiny amount of support equipment.
