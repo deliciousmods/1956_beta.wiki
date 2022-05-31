@@ -2,6 +2,7 @@
 * Jet Fighters heavily buffed, enjoy your cold(hot) War Thunder™.
 * Fighter & Heavy Fighter-bomber's strike damage increased.
 * Fighter-bombers & Heavy Fighter-bombers will be able to reinforce its regular counterparts.
+* Mechanized I is researchable in 1939.
 * Restructured, rebalanced and optimized the German 'Road to 56' focus tree, largely separating the foreign policy branches, it's also default again.
 * Prime Minister Konoe is now the new fascist leader of Japan (although he was in office in 37-39 and 40-41).
 * Hitler can now die of multiple causes, thanks to new randomly selected plot events. (Note: that doesn't mean that he will die more often)
