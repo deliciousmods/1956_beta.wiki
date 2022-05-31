@@ -1,7 +1,7 @@
 **Additions** 
 * New political paths for Italy.
 * More focuses for R56 Germany and overhauled their historic focus plans.
-* Saudi AI behaviour game rules.
+* Austrian, Honduran, Norwegian, Saudi AI behaviour game rules.
 * Added a non aligned leader for Kashubia, the Polish grand father of the Queen of the Belgians.
 * Added a non-aligned leader to Mongolia, the last queen-consort from the days of the monarchy in addition to the pro-KMT potential leader.
 * Expanded the DefenSul branch of the Brazilian focus tree.
@@ -10,6 +10,7 @@
 * Added focuses to attack/ally Andorra in their surrounding nation's focus trees where relevant. Andorra will forever be in your mind.
 * Added an event for other countries to remove the "Dislike Germany" leader trait in case Germany changes government.
 * Added various Yugoslavian advisors, theorists and high command personnel, greatly expanding the amount of potential governmental figures.
+* Added some historical Finnish aces in their air focuses
 
 **Adjustments and Balance**
 * Updated the list of countries considered "releasable". Those countries will gain a small bonus to compensate for their missing political power generation.
