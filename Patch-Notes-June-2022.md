@@ -49,6 +49,7 @@
 * Fixed advisor issues for R56 Canada.
 * Fixed PRC focus "Mongolia Issue" using the wrong states and some bad English.
 * [LaR] Fixed the Porto-Brazilian monarchist civil war not firing correctly, once again.
+* Fixed various missing prime ministers, advisors, army chiefs and high command personnel for Turkey [BftB and r56].
 
 **AI**
 * Changed AI guidelines to try to improve it.
