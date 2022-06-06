@@ -1,6 +1,6 @@
 **Additions** 
 * New political paths for Italy.
-* More focuses for R56 Germany and overhauled their historic focus plans.
+* More content for R56 Germany and overhauled their historic focus plans.
 * Austrian, Honduran, Norwegian, Saudi AI behaviour game rules.
 * Added a non aligned leader for Kashubia, the Polish grand father of the Queen of the Belgians.
 * Added a non-aligned leader to Mongolia, the last queen-consort from the days of the monarchy in addition to the pro-KMT potential leader.
@@ -22,6 +22,7 @@
 * Few of the Polish army focuses are now shorter.
 * Stalin is a bit more paranoid and is more reluctant to invite random countries to the Comintern.
 * [LaR] Readded the content of invasion of Central Africa for Free France.
+* All German paths can re-militarize the Rhineland.
 
 **Fixes**
 * Fixed some broken dynamic pictures (African and Kurdish partisans).
@@ -50,6 +51,9 @@
 * Fixed PRC focus "Mongolia Issue" using the wrong states and some bad English.
 * [LaR] Fixed the Porto-Brazilian monarchist civil war not firing correctly, once again.
 * Fixed various missing prime ministers, advisors, army chiefs and high command personnel for Turkey [BftB and r56].
+* Rommel of the East now grants XP.
+* Germany will no longer prompt Austrian-formed AH in their faction for annexation.
+* Landing craft tech no longer looks weird.
 
 **AI**
 * Changed AI guidelines to try to improve it.
@@ -67,3 +71,4 @@
 **Localization**
 * Fixed a few typos.
 * [BftB] Expanded the tooltip on the "Election Day" focus so it is now even clearer on how to become Ottoman via the focus tree.
+* Ceding Ljubljana or Prekmurje events are now localized.
