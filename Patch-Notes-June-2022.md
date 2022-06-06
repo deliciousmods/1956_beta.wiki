@@ -23,6 +23,7 @@
 * Stalin is a bit more paranoid and is more reluctant to invite random countries to the Comintern.
 * [LaR] Readded the content of invasion of Central Africa for Free France.
 * All German paths can re-militarize the Rhineland.
+* China can now go after Manchuria in case they have a huge army or secured the Central Plain
 
 **Fixes**
 * Fixed some broken dynamic pictures (African and Kurdish partisans).
@@ -54,6 +55,9 @@
 * Rommel of the East now grants XP.
 * Germany will no longer prompt Austrian-formed AH in their faction for annexation.
 * Landing craft tech no longer looks weird.
+* Fixed application of state modifiers which cannot be removed if r56 Spanish tree was selected.
+* Kirill Vladimirovich ras finally reached Moscow and is ready to perform his duties as the Tsar of Russia in r56 tree.
+* Disabled event featuring the death of one particular Tsar Unifier even though he died once already.
 
 **AI**
 * Changed AI guidelines to try to improve it.
