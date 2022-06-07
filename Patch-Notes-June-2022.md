@@ -24,8 +24,10 @@
 * [LaR] Readded the content of invasion of Central Africa for Free France.
 * All German paths can re-militarize the Rhineland.
 * China can now go after Manchuria in case they have a huge army or secured the Central Plain
+* Made Mexico care more about its stability in order to avoid MTG Mexico from suiciding itself by not knowing that attacking would cause a civil war.
 
 **Fixes**
+* Fixed a Czech event that could result in having two chiefs of the army at the same time, crashing the game for NSB owners.
 * Fixed some broken dynamic pictures (African and Kurdish partisans).
 * Fixed Brazil founding the DefenSul and then trying to join other factions instead of inviting other countries to their faction.
 * The Danzig focus allowing you to change to the generic focus tree will tell you that.
@@ -43,7 +45,7 @@
 * [BftB] Greek focuses to align with Central Powers shall now work correctly.
 * Fixed Dutch and Manchurian focus tree selection issues.
 * Fixed various checks and event names featuring some individuals called Joseph and Leon.
-* Fixed a portrait of the Oyster Conspiracy proper leader.
+* Fixed a portrait of the Oyster Conspiracy proper leader (it's june, he is now trans like an oyster).
 * Fixed an event where Soviets would get a huge debuff to tank research if they deny Philippines new tanks models?!
 * Argentinian head of intelligence now correctly requires an agency.
 * Ataturk shall no longer only live and die twice.
@@ -58,6 +60,8 @@
 * Fixed application of state modifiers which cannot be removed if r56 Spanish tree was selected.
 * Kirill Vladimirovich ras finally reached Moscow and is ready to perform his duties as the Tsar of Russia in r56 tree.
 * Disabled event featuring the death of one particular Tsar Unifier even though he died once already.
+* Fixed various missing icons
+
 
 **AI**
 * Changed AI guidelines to try to improve it.
