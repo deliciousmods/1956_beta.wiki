@@ -6,7 +6,7 @@
 
 **Adjustments and Balance**
 
-
+* Allowed the dlc less event to kill Ataturk to fire after everything else if you own Battle for the Bosporus in order to ensure that Ataturk doesn't become immortal.
 
 **Fixes**
 
