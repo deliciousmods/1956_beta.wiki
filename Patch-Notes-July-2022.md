@@ -2,7 +2,7 @@
 
 * News event if Danzig joins Germany on its own
 * AI strategy plans and related game rules for Argentina, Brazil, Finland, Iran
-
+* Highly customized 3-way civil war in Germany's Road to 56 tree, more focuses too.
 
 **Adjustments and Balance**
 
