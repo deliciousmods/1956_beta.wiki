@@ -16,7 +16,8 @@
 * The British focus to conquer Ireland will bypass under a wider ranges of conditions, reducing the chances of softlock.
 * Fix a South African company that was visible but required a focus in the DLC focus tree.
 * Fix the bypass to the focus allowing Ireland to join the Axis
-* Fixed the unification of central america game rule which gave Central America a core in Germany.
+* Fix the unification of central america game rule which gave Central America a core in Germany.
+* Fix various bugs regaring the starting navies in various countries, including the entire Spanish navy. 
 
 **AI**
 
