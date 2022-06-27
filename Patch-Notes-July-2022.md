@@ -1,4 +1,4 @@
-** Highlights **
+**Highlights**
 
 * Focus tree for Mongolia.
 * New map mode for showcasing claims and cores.
