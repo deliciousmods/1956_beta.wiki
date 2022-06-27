@@ -48,7 +48,6 @@
 * Hungary now correctly demands Vojvodina instead of the Yugoslavia in an event text.
 * Fixed Romanian event text.
 
-GFX/UI
+**GFX/UI**
 
-
-Portrait for the second Tibetan regent: Ngawang Sungrab Thutob
+* Portrait for the second Tibetan regent: Ngawang Sungrab Thutob
