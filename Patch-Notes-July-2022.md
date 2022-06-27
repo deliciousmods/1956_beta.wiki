@@ -18,6 +18,10 @@
 **Adjustments and Balance**
 
 * Allowed the dlc less event to kill Ataturk to fire after everything else if you own Battle for the Bosporus in order to ensure that Ataturk doesn't become immortal.
+* Replaced a few events in Congolese and Belgian focus trees with clearer decisions.
+* Removed and reworked many outdated events which slowed down the game (r56 Mexico and Belgium included).
+* Italian focus "Ultimatum to Albania" now targets the Albanian rebels as well.
+* France will now guarantee Belgium upon the game start.
 
 **Fixes**
 
@@ -30,16 +34,19 @@
 * Requirements for "Join the Axis" national focus in Albanian tree are now made less-reliant on Germany.
 * CSA shall now correctly raise troops "across the nation" from the respective focus.
 * Mecklenburg has lost ist own Lübeck.
+* Fixed some of the Polish general staff not using command power upon hiring.
 
 **AI**
 
-* Added a couple of AI adjustments to the Iranian focus tree
+* Added a couple of AI adjustments to the Iranian focus tree.
+* On historical focuses Norway will ignore joining the faction until Germany threatens them or it is too late.
 
 **Localization**
 
 * Corrected various event texts to showcase the right localization.
 * Fixed various missing/misspelled idea names.
 * Hungary now correctly demands Vojvodina instead of the Yugoslavia in an event text.
+* Fixed Romanian event text.
 
 GFX/UI
 
