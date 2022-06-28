@@ -22,6 +22,11 @@
 * Removed and reworked many outdated events which slowed down the game (r56 Mexico and Belgium included).
 * Italian focus "Ultimatum to Albania" now targets the Albanian rebels as well.
 * France will now guarantee Belgium upon the game start.
+* Replaced one of the infantry specialists for Canada to prevent overstacking of specific bonuses.
+* [WTT] shortened duration and buffed some of the Manchurian focuses.
+* Tweaked a few focuses in the Polish tree on historical branches - now less danymic party names and less resigning of the generals.
+* Added missing required to Sweden and Belgium.
+* Severely nerfed (almost 33%) the recruitable popilation of Latvia - one of their states was having an extra million population more then in reality.  
 
 **Fixes**
 
@@ -35,6 +40,13 @@
 * CSA shall now correctly raise troops "across the nation" from the respective focus.
 * Mecklenburg has lost ist own Lübeck.
 * Fixed some of the Polish general staff not using command power upon hiring.
+* Fixed an absent starting leader for Greece if r56 tree is selected.
+* [WTT] Fixed a tooltip in Manhcurian focus tree not showcasing a relevant advisor in a pro-Japanese path.
+* Fixed a misspelled advisor in the Indian focus tree.
+* Fixed a missing GFX for some Polish and Venezuelan ideas.
+* Getting naval bases through the Hoduran focus tree was made less dynamic, but mor ereqarding. Same applies for "Halifax Shipyards" in Canadian tree.
+* [NSB] Fixed exiled characters not getting back if doing "Coup D'etat" or "Return Democracy to the Party".
+* Fixed a secret Easter Egg regarding the ********* Krai.
 
 **AI**
 
