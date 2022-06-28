@@ -25,7 +25,6 @@
 * Replaced one of the infantry specialists for Canada to prevent overstacking of specific bonuses.
 * [WTT] shortened duration and buffed some of the Manchurian focuses.
 * Tweaked a few focuses in the Polish tree on historical branches - now less danymic party names and less resigning of the generals.
-* Added missing required to Sweden and Belgium.
 * Severely nerfed (almost 33%) the recruitable popilation of Latvia - one of their states was having an extra million population more then in reality.  
 
 **Fixes**
@@ -47,6 +46,7 @@
 * Getting naval bases through the Hoduran focus tree was made less dynamic, but mor ereqarding. Same applies for "Halifax Shipyards" in Canadian tree.
 * [NSB] Fixed exiled characters not getting back if doing "Coup D'etat" or "Return Democracy to the Party".
 * Fixed a secret Easter Egg regarding the ********* Krai.
+* Added missing required to Sweden and Belgium.
 
 **AI**
 
