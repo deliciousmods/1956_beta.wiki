@@ -1,6 +1,6 @@
 **Highlights**
 
-* Focus tree for Mongolia.
+* Focus tree for Mongolia!
 * New map mode for showcasing claims and cores.
 * Renaming of various cities in disputed areas depending on the controlling country!
 
