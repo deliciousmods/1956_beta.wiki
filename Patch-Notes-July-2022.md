@@ -25,7 +25,8 @@
 * Replaced one of the infantry specialists for Canada to prevent overstacking of specific bonuses.
 * [WTT] shortened duration and buffed some of the Manchurian focuses.
 * Tweaked a few focuses in the Polish tree on historical branches - now less danymic party names and less resigning of the generals.
-* Severely nerfed (almost 33%) the recruitable popilation of Latvia - one of their states was having an extra million population more then in reality.  
+* Severely nerfed (almost 33%) the recruitable popilation of Latvia - one of their states was having an extra million population more then in reality.
+* Slightly reshuffled the Soviet "Comintern" branch.  
 
 **Fixes**
 
