@@ -2,6 +2,7 @@
 
 * Focus tree for Mongolia!
 * New map mode for showcasing claims and cores.
+* New states in Indonesia.
 * Renaming of various cities in disputed areas depending on the controlling country!
 
 **Additions**
@@ -14,6 +15,7 @@
 * Added decisions to rename Königsberg for communist Germany, Poland, Stalinist and non communist Russia, Lithuania.
 * Added a decision to shorten the name of Londonderry.
 * Communist Iraq will swim in the increased pool of political power from the focuses.
+* 5 new states in Indonesia. You know where it is going, don't you?
 
 **Adjustments and Balance**
 
@@ -27,6 +29,8 @@
 * Tweaked a few focuses in the Polish tree on historical branches - now less danymic party names and less resigning of the generals.
 * Severely nerfed (almost 33%) the recruitable popilation of Latvia - one of their states was having an extra million population more then in reality.
 * Slightly reshuffled the Soviet "Comintern" branch.  
+* Northern Ma Clique states have been reshaped following the historical borders.
+* Replaced the Front Morges leader to match the history.
 
 **Fixes**
 
