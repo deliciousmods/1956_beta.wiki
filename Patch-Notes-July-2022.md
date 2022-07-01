@@ -3,7 +3,7 @@
 * Focus tree for Mongolia!
 * New map mode for showcasing claims and cores.
 * New states in Indonesia.
-* Highly customized 3-way civil war in Germany's Road to 56 tree, more focuses too.
+* Highly customized 3-way civil war and other major changes in Germany's Road to 56 tree.
 * Renaming of various cities in disputed areas depending on the controlling country!
 * Monarchist Lithuania branch is finally there!
 
@@ -20,7 +20,7 @@
 
 **Adjustments and Balance**
 
-* Allowed the dlc less event to kill Ataturk to fire after everything else if you own Battle for the Bosporus in order to ensure that Ataturk doesn't become immortal.
+* Allowed the DLC-less event to kill Ataturk to fire after everything else if you own Battle for the Bosporus in order to ensure that Ataturk doesn't become immortal.
 * Replaced a few events in Congolese and Belgian focus trees with clearer decisions.
 * Removed and reworked many outdated events which slowed down the game (r56 Mexico and Belgium included).
 * Italian focus "Ultimatum to Albania" now targets the Albanian rebels as well.
@@ -28,10 +28,11 @@
 * Replaced one of the infantry specialists for Canada to prevent overstacking of specific bonuses.
 * [WTT] shortened duration and buffed some of the Manchurian focuses.
 * Tweaked a few focuses in the Polish tree on historical branches - now less danymic party names and less resigning of the generals.
-* Severely nerfed (almost 33%) the recruitable popilation of Latvia - one of their states was having an extra million population more then in reality.
+* Severely nerfed (almost 33%) the recruitable population of Latvia - one of their states was having an extra million population more then in reality.
 * Slightly reshuffled the Soviet "Comintern" branch.  
 * Northern Ma Clique states have been reshaped following the historical borders.
 * Replaced the Front Morges leader to match the history.
+* Old Guard and Morale army advisors were buffed, similar to pre-NSB.
 
 **Fixes**
 
