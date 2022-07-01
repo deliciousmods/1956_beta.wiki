@@ -4,7 +4,6 @@
 * New map mode for showcasing claims and cores.
 * New states in Indonesia.
 * Highly customized 3-way civil war and other major changes in Germany's Road to 56 tree.
-* Renaming of various cities in disputed areas depending on the controlling country!
 * Monarchist Lithuania branch is finally there!
 
 **Additions**
