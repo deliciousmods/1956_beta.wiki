@@ -54,7 +54,7 @@
 * Fixed a missing GFX for some Polish and Venezuelan ideas.
 * Getting naval bases through the Hoduran focus tree was made less dynamic, but mor ereqarding. Same applies for "Halifax Shipyards" in Canadian tree.
 * [NSB] Fixed exiled characters not getting back if doing "Coup D'etat" or "Return Democracy to the Party".
-* Fixed a secret Easter Egg regarding the ********* Krai.
+* Fixed a secret Easter Egg you weren't aware about!
 * Added missing required to Sweden and Belgium.
 * [BftB] Fixed a broken showacase of Macedonian Empire formable.
 * Fixed various advsisors for Baltic countries being (un)available because the respective focus does not exist/is not shown.
