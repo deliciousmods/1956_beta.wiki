@@ -5,6 +5,7 @@
 * New states in Indonesia.
 * Highly customized 3-way civil war in Germany's Road to 56 tree, more focuses too.
 * Renaming of various cities in disputed areas depending on the controlling country!
+* Monarchist Lithuania branch is finally there!
 
 **Additions**
 
