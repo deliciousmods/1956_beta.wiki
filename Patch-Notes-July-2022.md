@@ -19,7 +19,7 @@
 
 **Adjustments and Balance**
 
-* Allowed the DLC-less event to kill Ataturk to fire after everything else if you own Battle for the Bosporus in order to ensure that Ataturk doesn't become immortal.
+* [Bftb]Allowed the DLC-less event to kill Ataturk to fire after everything else if you own Battle for the Bosporus in order to ensure that Ataturk doesn't become immortal.
 * Replaced a few events in Congolese and Belgian focus trees with clearer decisions.
 * Removed and reworked many outdated events which slowed down the game (r56 Mexico, Czechoslovakia and Belgium included).
 * Italian focus "Ultimatum to Albania" now targets the Albanian rebels as well.
