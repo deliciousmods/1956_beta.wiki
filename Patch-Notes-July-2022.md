@@ -42,7 +42,7 @@
 * Fix a South African company that was visible but required a focus in the DLC focus tree.
 * Fix the bypass to the focus allowing Ireland to join the Axis
 * Fix the unification of central america game rule which gave Central America a core in Germany.
-* Fix various bugs regaring the starting navies in various countries, including the entire Spanish navy.
+* [MtG]Fix various bugs regaring the starting navies in various countries, including the entire Spanish navy.
 * Soviet national spirit "Military Advisors in Spain" will be correclty removed upon the Spanish Civil War completion. 
 * Requirements for "Join the Axis" national focus in Albanian tree are now made less-reliant on Germany.
 * CSA shall now correctly raise troops "across the nation" from the respective focus.
