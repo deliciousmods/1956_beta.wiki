@@ -3,6 +3,7 @@
 * Focus tree for Mongolia!
 * New map mode for showcasing claims and cores.
 * New states in Indonesia.
+* Highly customized 3-way civil war in Germany's Road to 56 tree, more focuses too.
 * Renaming of various cities in disputed areas depending on the controlling country!
 
 **Additions**
@@ -11,7 +12,6 @@
 * New map mode to show clearly what are your claims and cores (note: it only work on yourself and doesn't update by clicking on other countries).
 * News event if Danzig joins Germany on its own
 * AI strategy plans and related game rules for Argentina, Brazil, Finland, Iran
-* Highly customized 3-way civil war in Germany's Road to 56 tree, more focuses too.
 * Added decisions to rename Königsberg for communist Germany, Poland, Stalinist and non communist Russia, Lithuania.
 * Added a decision to shorten the name of Londonderry.
 * Communist Iraq will swim in the increased pool of political power from the focuses.
