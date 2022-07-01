@@ -46,23 +46,25 @@
 * Soviet national spirit "Military Advisors in Spain" will be correclty removed upon the Spanish Civil War completion. 
 * Requirements for "Join the Axis" national focus in Albanian tree are now made less-reliant on Germany.
 * CSA shall now correctly raise troops "across the nation" from the respective focus.
-* Mecklenburg has lost ist own Lübeck.
+* Mecklenburg has lost its own Lübeck.
 * Fixed some of the Polish general staff not using command power upon hiring.
 * Fixed an absent starting leader for Greece if r56 tree is selected.
-* [WTT] Fixed a tooltip in Manhcurian focus tree not showcasing a relevant advisor in a pro-Japanese path.
+* [WTT] Fixed a tooltip in Manchurian focus tree not showcasing a relevant advisor in a pro-Japanese path.
 * Fixed a misspelled advisor in the Indian focus tree.
 * Fixed a missing GFX for some Polish and Venezuelan ideas.
-* Getting naval bases through the Hoduran focus tree was made less dynamic, but mor ereqarding. Same applies for "Halifax Shipyards" in Canadian tree.
-* [NSB] Fixed exiled characters not getting back if doing "Coup D'etat" or "Return Democracy to the Party".
-* Fixed a secret Easter Egg you weren't aware about!
+* Getting naval bases through the Honduran focus tree was made less dynamic, but more rewarding. Same applies for "Halifax Shipyards" in Canadian tree.
+* [NSB] Fixed exiled characters not getting back to the USSR (You don't know how lucky you are, boy) if you are doing the "Coup d'Etat" or "Return Democracy to the Party" focuses.
 * Added missing required to Sweden and Belgium.
-* [BftB] Fixed a broken showacase of Macedonian Empire formable.
-* Fixed various advsisors for Baltic countries being (un)available because the respective focus does not exist/is not shown.
+* [BftB] Fixed a broken showcase regarding the formation of the Macedonian Empire.
+* Fixed various advisors for Baltic countries being (un)available because the respective focus does not exist/is not shown.
+* Fixed an Easter Egg nobody is supposed to know anything about. STOP 
+* M.A.D. will try to uncover its secret STOP 
+* These lines will self destruct STOP
 
 **AI**
 
 * Added a couple of AI adjustments to the Iranian focus tree.
-* On historical focuses Norway will ignore joining the faction until Germany threatens them or it is too late.
+* On historical focuses Norway will ignore joining a faction until Germany threatens them or invade.
 
 **Localization**
 
