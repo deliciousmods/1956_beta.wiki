@@ -22,7 +22,7 @@
 
 * Allowed the DLC-less event to kill Ataturk to fire after everything else if you own Battle for the Bosporus in order to ensure that Ataturk doesn't become immortal.
 * Replaced a few events in Congolese and Belgian focus trees with clearer decisions.
-* Removed and reworked many outdated events which slowed down the game (r56 Mexico and Belgium included).
+* Removed and reworked many outdated events which slowed down the game (r56 Mexico, Czechoslovakia and Belgium included).
 * Italian focus "Ultimatum to Albania" now targets the Albanian rebels as well.
 * France will now guarantee Belgium upon the game start.
 * Replaced one of the infantry specialists for Canada to prevent overstacking of specific bonuses.
@@ -33,6 +33,9 @@
 * Northern Ma Clique states have been reshaped following the historical borders.
 * Replaced the Front Morges leader to match the history.
 * Old Guard and Morale army advisors were buffed, similar to pre-NSB.
+* [WTT] Infiltration decision for PRC and anti-infiltration campaigns together with industrial evacuations for China were made more accessible and easier to navigate.
+* Tweaked a few advisor traits. Try to guess which ones!
+* Adding new batallion to your division will cost now 4 and not 5 army xp.
 
 **Fixes**
 
@@ -54,6 +57,8 @@
 * [NSB] Fixed exiled characters not getting back if doing "Coup D'etat" or "Return Democracy to the Party".
 * Fixed a secret Easter Egg regarding the ********* Krai.
 * Added missing required to Sweden and Belgium.
+* [BftB] Fixed a broken showacase of Macedonian Empire formable.
+* Fixed various advsisors for Baltic countries being (un)available because the respective focus does not exist/is not shown.
 
 **AI**
 
