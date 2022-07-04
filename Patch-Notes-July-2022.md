@@ -4,7 +4,6 @@
 * New map mode for showcasing claims and cores.
 * New states in Indonesia.
 * Highly customized 3-way civil war and other major changes in Germany's Road to 56 tree.
-* Monarchist Lithuania branch is finally there!
 
 **Additions**
 
@@ -16,6 +15,7 @@
 * Added a decision to shorten the name of Londonderry.
 * Communist Iraq will swim in the increased pool of political power from the focuses.
 * 5 new states in Indonesia. You know where it is going, don't you?
+* The monarchist Lithuania branch is there, it is however still a WIP.
 
 **Adjustments and Balance**
 
@@ -25,14 +25,14 @@
 * Italian focus "Ultimatum to Albania" now targets the Albanian rebels as well.
 * France will now guarantee Belgium upon the game start.
 * Replaced one of the infantry specialists for Canada to prevent overstacking of specific bonuses.
-* [WTT] shortened duration and buffed some of the Manchurian focuses.
-* Tweaked a few focuses in the Polish tree on historical branches - now less danymic party names and less resigning of the generals.
+* [WtT] shortened duration and buffed some of the Manchurian focuses.
+* Tweaked a few focuses in the Polish tree on historical branches - now less dynamic party names and less resigning of the generals.
 * Severely nerfed (almost 33%) the recruitable population of Latvia - one of their states was having an extra million population more then in reality.
 * Slightly reshuffled the Soviet "Comintern" branch.  
 * Northern Ma Clique states have been reshaped following the historical borders.
 * Replaced the Front Morges leader to match the history.
 * Old Guard and Morale army advisors were buffed, similar to pre-NSB.
-* [WTT] Infiltration decision for PRC and anti-infiltration campaigns together with industrial evacuations for China were made more accessible and easier to navigate.
+* [WtT] Infiltration decision for PRC and anti-infiltration campaigns together with industrial evacuations for China were made more accessible and easier to navigate.
 * Tweaked a few advisor traits. Try to guess which ones!
 * Adding new batallion to your division will cost now 4 and not 5 army xp.
 
@@ -49,7 +49,7 @@
 * Mecklenburg has lost its own Lübeck.
 * Fixed some of the Polish general staff not using command power upon hiring.
 * Fixed an absent starting leader for Greece if r56 tree is selected.
-* [WTT] Fixed a tooltip in Manchurian focus tree not showcasing a relevant advisor in a pro-Japanese path.
+* [WtT] Fixed a tooltip in Manchurian focus tree not showcasing a relevant advisor in a pro-Japanese path.
 * Fixed a misspelled advisor in the Indian focus tree.
 * Fixed a missing GFX for some Polish and Venezuelan ideas.
 * Getting naval bases through the Honduran focus tree was made less dynamic, but more rewarding. Same applies for "Halifax Shipyards" in Canadian tree.
