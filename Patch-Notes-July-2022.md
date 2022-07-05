@@ -57,6 +57,7 @@
 * Added missing required to Sweden and Belgium.
 * [BftB] Fixed a broken showcase regarding the formation of the Macedonian Empire.
 * Fixed various advisors for Baltic countries being (un)available because the respective focus does not exist/is not shown.
+* Fixed a Czech event that could result in having two chiefs of the army at the same time, crashing the game for NSB owners, this line was erroneously in last month patch notes.
 * Fixed an Easter Egg nobody is supposed to know anything about. STOP 
 * M.A.D. will try to uncover its secret STOP 
 * These lines will self destruct STOP
