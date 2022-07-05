@@ -76,4 +76,4 @@
 
 **GFX/UI**
 
-* Portrait for the second Tibetan regent: Ngawang Sungrab Thutob (thanks to u/Mstae67
+* Portrait for the second Tibetan regent: Ngawang Sungrab Thutob (thanks to u/Mstae67)
