@@ -55,7 +55,7 @@
 * Getting naval bases through the Honduran focus tree was made less dynamic, but more rewarding. Same applies for "Halifax Shipyards" in Canadian tree.
 * [NSB] Fixed exiled characters not getting back to the USSR (You don't know how lucky you are, boy) if you are doing the "Coup d'Etat" or "Return Democracy to the Party" focuses.
 * [NSB] Fixed multiple instance of pre NSB tanks still being loaded, added to stockpile (to be continued)
-* Added missing required to Sweden and Belgium.
+* Added missing technologies to Sweden and Belgium.
 * [BftB] Fixed a broken showcase regarding the formation of the Macedonian Empire.
 * Fixed various advisors for Baltic countries being (un)available because the respective focus does not exist/is not shown.
 * Fixed a Czech event that could result in having two chiefs of the army at the same time, crashing the game for NSB owners, this line was erroneously in last month patch notes.
