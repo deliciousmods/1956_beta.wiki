@@ -32,9 +32,13 @@
 * Northern Ma Clique states have been reshaped following the historical borders.
 * Replaced the Front Morges leader to match the history.
 * Old Guard and Morale army advisors were buffed, similar to pre-NSB.
-* [WtT] Infiltration decision for PRC and anti-infiltration campaigns together with industrial evacuations for China were made more accessible and easier to navigate.
+* [WtT] Infiltration decision for PRC together Power Struggle and anti-infiltration campaigns including industrial evacuations for China were made more accessible and easier to navigate.
 * Tweaked a few advisor traits. Try to guess which ones!
 * Adding new batallion to your division will cost now 4 and not 5 army xp.
+* Feneric focus "Isolated State" is now unavailable if the country is a subject or is at war. 
+* [LaR] Slightly buffed reward from the Spanish focus "Ensure Loyalty".
+* "Developed Rural Region" now has 3 initial building slots instead of 5 to match the state status properly.
+* Expanded protesting possibilities for the Interventionist USA if various countries do aggressive focuses.
 
 **Fixes**
 
@@ -59,6 +63,9 @@
 * [BftB] Fixed a broken showcase regarding the formation of the Macedonian Empire.
 * Fixed various advisors for Baltic countries being (un)available because the respective focus does not exist/is not shown.
 * Fixed a Czech event that could result in having two chiefs of the army at the same time, crashing the game for NSB owners, this line was erroneously in last month patch notes.
+* Fixed a bypass condition for one of the Colombian expansionist focuses.
+* Name of "Generalgouvernement" now appears only if fascist Germany puppets or releases fascist Poland.
+* Fixed big amount of states not being displayed on the decision map. Includes rubber plantations, countering some rebels, resource prospection and much more!
 * Fixed an Easter Egg nobody is supposed to know anything about. STOP 
 * M.A.D. will try to uncover its secret STOP 
 * These lines will self destruct STOP
@@ -67,6 +74,7 @@
 
 * Added a couple of AI adjustments to the Iranian focus tree.
 * On historical focuses Norway will ignore joining a faction until Germany threatens them or invade.
+* Fixed some AI not following the "random" ai path priorities.
 
 **Localization**
 
