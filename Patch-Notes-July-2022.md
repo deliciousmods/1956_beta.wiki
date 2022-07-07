@@ -16,6 +16,7 @@
 * Communist Iraq will swim in the increased pool of political power from the focuses.
 * 5 new states in Indonesia. You know where it is going, don't you?
 * The monarchist Lithuania branch is there, it is however still a WIP.
+* Added unique traits to warlords in China trying to match their backgrounds and deeds.
 
 **Adjustments and Balance**
 
@@ -39,6 +40,8 @@
 * [LaR] Slightly buffed reward from the Spanish focus "Ensure Loyalty".
 * "Developed Rural Region" now has 3 initial building slots instead of 5 to match the state status properly.
 * Expanded protesting possibilities for the Interventionist USA if various countries do aggressive focuses.
+* Slightly adjusted the positioning of various branches in Austrian focus tree.
+* Removed a bunch of older "flavour" events which slowed the game and didn't contribute much to gameplay.
 
 **Fixes**
 
@@ -66,6 +69,7 @@
 * Fixed a bypass condition for one of the Colombian expansionist focuses.
 * Name of "Generalgouvernement" now appears only if fascist Germany puppets or releases fascist Poland.
 * Fixed big amount of states not being displayed on the decision map. Includes rubber plantations, countering some rebels, resource prospection and much more!
+* Fixed French Indochina leaders not changing upon siding with Vichy France or Free France.
 * Fixed an Easter Egg nobody is supposed to know anything about. STOP 
 * M.A.D. will try to uncover its secret STOP 
 * These lines will self destruct STOP
@@ -86,3 +90,4 @@
 **GFX/UI**
 * Added Czechoslovakian interwar and heavy bombers textures
 * Portrait for the second Tibetan regent: Ngawang Sungrab Thutob (thanks to u/Mstae67)
+* Replaced a few event pictures for Czechoslovakia.
