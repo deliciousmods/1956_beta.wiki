@@ -76,5 +76,5 @@
 * Fixed Romanian event text.
 
 **GFX/UI**
-
+* Added Czechoslovakian interwar and heavy bombers textures
 * Portrait for the second Tibetan regent: Ngawang Sungrab Thutob (thanks to u/Mstae67)
