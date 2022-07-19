@@ -7,6 +7,7 @@
 
 **Fixes**
 * [DoD] Croatian insurrection no longer causes guaranteeing nations to join this war.
+* Fixed one wrong digit giving halve the world too high level railways.
 
 **AI**
 * Added AI-only idea so Iceland doesn't join Axis when attacked.
