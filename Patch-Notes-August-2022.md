@@ -26,7 +26,7 @@
 * Fixed a few invalid triggers, hopefully improving the border situation created by AI after the peace conferences. 
 * Fixed many instances where the English leader name was checked instead of the character string, making a job for r56 translators a bit easier. 
 * The general portrait of Gustavo Rojas Pinilla shall now be displayed correctly.
-* Popular Front mission for France shall be finally resolved.
+* Constant reappearance of Popular Front mission for France shall be finally resolved.
 * Fixed and renamed various decisions for Mongolia.
 * Fixed on-map area showcasing required states to reform the Byzantine Empire for non-BftB owners. And yes, it need ONLY THOSE states.
 * Fixed a few of the national spirits which were adding the incorrect value of weekly stability to the country (mostly Algeria and Mongolia).
