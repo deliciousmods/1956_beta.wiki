@@ -20,7 +20,7 @@
 **Fixes**
 * Fixed one wrong digit giving halve the world too high level railways.
 * German civil war sides get starting tank/ship/plane designs, communist recruiting focus implemented.
-* Fixed the incorrect trait "Fierce Partiot" being applied to various leaders.
+* Fixed the incorrect version of trait "Fierce Partiot" being applied to various leaders.
 * Fixed many of the wrongly displayed national ideas (Algeria, Belgium, Bulgaria, Czechoslovakia, France, Greece, PRC, USA, Venezuela etc).
 * "Fight Soldier Superstitions" decision tooltip now is correctly displayed. Did you knew one could fight them effectively?
 * Fixed a few invalid triggers, hopefully improving the border situation created by AI after the peace conferences. 
