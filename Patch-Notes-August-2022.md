@@ -2,22 +2,47 @@
 
 **Additions**
 * More wargoal focuses for Dem./Com. Road to 56 Germany, monarchist branch improved, historical AI extended, Ostwall/Atlantikwall focuses ported.
+* Malaysian personalities are now converted to the character system!
+* Added an additional starting menu option to buff the Comintern. Prepare to battle elite versions of Tannu Tuva and Mongolia too!
+* Two new advisors for Mongolia.
 
 **Adjustments and Balance**
 * "GER/SOV/ENG Aero/Tank Cooperation" focuses will be provide more country-specific bonuses and be less about overpowered Austrian Wunderwaffens.
-* USA national spirit "Pentagon" was tweaked to apply its buff correctly. Now more space marines can be placed per the square --kilometer-- mile!
+* USA national spirit "Pentagon" was tweaked to apply its buff correctly. Now more spacemarines can be placed per square ~~kilometer~~ mile!
+* Reaplaced over 60+ randomly triggering events with decisions, follow-up events, mission, on_actions and more! Will it improve the game performance? Only time will show.
+* Czechoslovakian industrial focuses now construct buildings in the owned and controlled states, preventing the player or AI from boosting Germany if Sudetenland was occupied pr Hungary if Slovakia was ceeded. 
+* Plaek Phibunsongkhram now loves artillery, but is a bit weaker on attack.
+* [BftB] Reworked/rebalanced various ideas which are applied to Turkey via the "Six Arrows" decision categories. Now with clear tooltips and consistent effects. Additional bonus: pursuing secularism makes Kemalist officers much more devoted to the Republic!
+* Few of the Chinese industrial and equipment concerns were tweaked and merged to prevent confusion.
+* Germany shall no longer be able to receive a seventh research slot. Well, at least not that easily.
+* Spawned Mongolian militia is now a locked template and cannot longer be used to obtain free manpower.
 
 **Fixes**
 * [DoD] Croatian insurrection no longer causes guaranteeing nations to join this war.
 * Fixed one wrong digit giving halve the world too high level railways.
 * German civil war sides get starting tank/ship/plane designs, communist recruiting focus implemented.
 * Fixed the incorrect trait "Fierce Partiot" being applied to various leaders.
-* Fixed many of the wrongly displayed national ideas (Algeria, Belgium, Bulgaria, Czechoslovakia, France, Greece, PRC, USA etc)
+* Fixed many of the wrongly displayed national ideas (Algeria, Belgium, Bulgaria, Czechoslovakia, France, Greece, PRC, USA, Venezuela etc).
+* "Fight Soldier Superstition" decision tooltip now is correctly displayed. Did you knew one could fight them effectively?
+* Fixed a few invalid triggers, hopefully improving the border situation created by AI after the peace conferences. 
+* Fixed many instances where the English leader name was checked instead of the character string, making a job for r56 translators a bit easier. 
+* The general portrait of Gustavo Rojas Pinilla shall now be displayed correctly.
+* Popular Front mission for France shall be finally resolved.
+* Fixed and renamed various decisions for Mongolia.
+* Fixed on-map area showcasing required states to reform the Byzantine Empire for non-BftB owners. And yes, it need ONLY THOSE states.
+* [BftB] Readded various checks aimed to remove generic decisions from usage by Bulgaria and Turkey.
+* Fixed a few of the national spirits which were adding the incorrect value of weekly stability to the country (mostly Algeria and Mongolia).
+* Fixed a few broken triggers in the Colombian focus tree.
+* Colonial development focuses for Italy shall now also apply their bonuses if Italy decides to establish puppet regimes in the region.
+* Lowered the Greek compliance in Dodecanese for Italy, trying to match the historical resistance there and aiming to prevent the easy creation of collaboration government in the area. 
 
 **AI**
 * Added AI-only idea so Iceland doesn't join Axis when attacked.
 * [WTT] Japan shall be more reluctant to leave the London Naval Treaty if pursuing any civil war path.
+* Siam shall be hardly inclined to join the GEACPS and not Axis on historical settings.
 
 **Localization**
+* Expanded text and flavous for a few commonly seen news events.
 
 **GFX/UI**
+* New event picture for USSR/Russia should the Third Year Plan be disrupted.
