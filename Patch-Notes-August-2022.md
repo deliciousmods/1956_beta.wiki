@@ -1,4 +1,6 @@
 **Highlights**
+* Reworked focus tree for Sweden!
+* New states in Iran.
 
 **Additions**
 * More wargoal focuses for Dem./Com. Road to 56 Germany, monarchist branch improved, historical AI extended, Ostwall/Atlantikwall focuses ported.
