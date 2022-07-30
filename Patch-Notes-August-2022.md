@@ -35,6 +35,7 @@
 * Lowered the Greek compliance in Dodecanese for Italy, trying to match the historical resistance there and aiming to prevent the easy creation of collaboration government in the area. 
 * [DoD] Croatian insurrection no longer causes guaranteeing nations to join this war.
 * [BftB] Readded various checks aimed to remove generic decisions from usage by Bulgaria and Turkey.
+* [WtT/MtG] EU Formable no longer requires east German and (post-war) Yugoslav states, matching preview.
 
 **AI**
 * Added AI-only idea so Iceland doesn't join Axis when attacked.
