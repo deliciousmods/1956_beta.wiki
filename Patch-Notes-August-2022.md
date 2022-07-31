@@ -11,7 +11,7 @@
 **Adjustments and Balance**
 * "GER/SOV/ENG Air/Tank Cooperation" focuses will provide more country-specific bonuses and be less about overpowered Austrian Wunderwaffe.
 * USA national spirit "Pentagon" was tweaked to apply its buff correctly. Now more spacemarines can be placed per square ~~kilometer~~ mile!
-* Reaplaced over 60+ randomly triggering events with decisions, follow-up events, missions, on_actions and more! Will it improve the game performance? Only time will show.
+* Replaced over 60+ randomly triggering events with decisions, follow-up events, missions, on_actions and more! Will it improve the game performance? Only time will show.
 * Czechoslovakian industrial focuses now construct buildings in the owned and controlled states, preventing the player or AI from boosting Germany if Sudetenland was occupied or Hungary if Slovakia was ceded. 
 * Plaek Phibunsongkhram now loves artillery, but is a bit weaker on attack.
 * Few of the Chinese industrial and equipment concerns were tweaked and merged to prevent confusion.
