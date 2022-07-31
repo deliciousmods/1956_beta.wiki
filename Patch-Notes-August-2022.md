@@ -7,6 +7,8 @@
 * Malaysian personalities are now converted to the character system!
 * Added an additional starting menu option to buff the Comintern. Prepare to battle elite versions of Tannu Tuva and Mongolia too!
 * Two new advisors for Mongolia.
+* Added a new industrial decision to China, PRC and warlords which now more coherently replaces the industrial debuffs.
+* [LaR] A little focus for POUM Spain to get extra stability needed to survive in the long run.
 
 **Adjustments and Balance**
 * "GER/SOV/ENG Air/Tank Cooperation" focuses will provide more country-specific bonuses and be less about overpowered Austrian Wunderwaffe.
@@ -17,6 +19,7 @@
 * Few of the Chinese industrial and equipment concerns were tweaked and merged to prevent confusion.
 * Germany shall no longer be able to receive a seventh research slot. Well, at least not that easily.
 * Spawned Mongolian militia is now a locked template and cannot longer be used to obtain free manpower.
+* Limited amount of maximum achievable research slots by Manchuria to 6.
 * [BftB] Reworked/rebalanced various ideas which are applied to Turkey via the "Six Arrows" decision categories. Now with clear tooltips and consistent effects. Additional bonus: pursuing secularism makes Kemalist officers much more devoted to the Republic!
 
 **Fixes**
@@ -35,9 +38,16 @@
 * Fixed a few broken triggers in the Colombian focus tree.
 * Colonial development focuses for Italy shall now also apply their bonuses if Italy decides to establish puppet regimes in the region.
 * Lowered the Greek compliance in Dodecanese for Italy, trying to match the historical resistance there and aiming to prevent the easy creation of collaboration government in the area. 
+* Fixed a broken Icelandic doctrine boost dfrom a focus.
+* Follow-up events from Mongolian focus "Delegation to Tuva" shall now work properly.
+* Fixed a bug where India can create a faction while being a subject.
+* Soviet "Purged officers" debuffs can now be removed in the Left/Right Opposition focus trees too.
+* Julián Gorkin has decided to abandon anarchism and join the narxist camp.
+* Mr. Demertzis tried to surpass Ataturk in a number of resurections shall no longer cause issues for players using the r56 focus tree.
 * [DoD] Croatian insurrection no longer causes guaranteeing nations to join this war.
 * [BftB] Readded various checks aimed to remove generic decisions from usage by Bulgaria and Turkey.
 * [WtT/MtG] EU Formable no longer requires east German and (post-war) Yugoslav states, matching preview.
+* [WtT] Chinese warlords who cooperated with PRC and capitulate during the Sino-Japanese war as a part of the United Front will now be annexed by PRC. Better make sure they work for you!
 
 **AI**
 * Added AI-only idea so Iceland doesn't join Axis when attacked.
@@ -46,6 +56,7 @@
 
 **Localization**
 * Expanded text and flavous for a few commonly seen news events.
+* If Netherlands unite the Lowlands via the decision, they will not reference themselves as Belgians anymore.
 
 **GFX/UI**
 * New event picture for USSR/Russia should the Third Year Plan be disrupted.
