@@ -7,6 +7,7 @@
 * Malaysian personalities are now converted to the character system!
 * Added an additional starting menu option to buff the Comintern. Prepare to battle elite versions of Tannu Tuva and Mongolia too!
 * Two new advisors for Mongolia.
+* Added two decisions to Ukraine to allow them to rename their cities to their Ukrainian versions.  
 * Added a new industrial decision to China, PRC and warlords which now more coherently replaces the industrial debuffs.
 * [LaR] A little focus for POUM Spain to get extra stability needed to survive in the long run.
 
