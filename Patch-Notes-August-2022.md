@@ -10,7 +10,6 @@
 * Added two decisions to Ukraine to allow them to rename their cities to their Ukrainian versions.  
 * Added a new industrial decision to China, PRC and warlords which now more coherently replaces the industrial debuffs.
 * [LaR] A little focus for POUM Spain to get extra stability needed to survive in the long run.
-* Added a new state to Cuba.
 
 **Adjustments and Balance**
 * "GER/SOV/ENG Air/Tank Cooperation" focuses will provide more country-specific bonuses and be less about overpowered Austrian Wunderwaffe.
