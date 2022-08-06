@@ -51,6 +51,7 @@
 * [WtT] Chinese warlords who cooperated with PRC and capitulate during the Sino-Japanese war as a part of the United Front will now be annexed by PRC. Better make sure they work for you!
 
 **AI**
+* AI game rules for Venezuela, at last.
 * Added AI-only idea so Iceland doesn't join Axis when attacked.
 * Siam shall be hardly inclined to join the GEACPS and not Axis on historical settings.
 * [WTT] Japan shall be more reluctant to leave the London Naval Treaty if pursuing any civil war path.
