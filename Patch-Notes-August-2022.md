@@ -10,6 +10,7 @@
 * Added two decisions to Ukraine to allow them to rename their cities to their Ukrainian versions.  
 * Added a new industrial decision to China, PRC and warlords which now more coherently replaces the industrial debuffs.
 * [LaR] A little focus for POUM Spain to get extra stability needed to survive in the long run.
+* Added a new state to Cuba.
 
 **Adjustments and Balance**
 * "GER/SOV/ENG Air/Tank Cooperation" focuses will provide more country-specific bonuses and be less about overpowered Austrian Wunderwaffe.
@@ -51,7 +52,7 @@
 * [WtT] Chinese warlords who cooperated with PRC and capitulate during the Sino-Japanese war as a part of the United Front will now be annexed by PRC. Better make sure they work for you!
 
 **AI**
-* AI game rules for Venezuela, at last.
+* AI game rule options for Venezuela.
 * Added AI-only idea so Iceland doesn't join Axis when attacked.
 * Siam shall be hardly inclined to join the GEACPS and not Axis on historical settings.
 * [WTT] Japan shall be more reluctant to leave the London Naval Treaty if pursuing any civil war path.
