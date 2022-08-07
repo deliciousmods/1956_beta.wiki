@@ -3,6 +3,7 @@
 * New states in Iran.
 
 **Additions**
+* The most neutral country after the Switzerland has received more love and is made more dynamic and interesting!
 * More wargoal focuses for Dem./Com. Road to 56 Germany, monarchist branch improved, historical AI extended, Ostwall/Atlantikwall focuses ported.
 * Malaysian personalities are now converted to the character system!
 * Added an additional starting menu option to buff the Comintern. Prepare to battle elite versions of Tannu Tuva and Mongolia too!
