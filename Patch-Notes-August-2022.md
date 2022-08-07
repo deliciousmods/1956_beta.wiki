@@ -21,6 +21,7 @@
 * Germany shall no longer be able to receive a seventh research slot. Well, at least not that easily.
 * Spawned Mongolian militia is now a locked template and cannot longer be used to obtain free manpower.
 * Limited amount of maximum achievable research slots by Manchuria to 6.
+* Nerfed some of the Lithuanian generals.
 * [BftB] Reworked/rebalanced various ideas which are applied to Turkey via the "Six Arrows" decision categories. Now with clear tooltips and consistent effects. Additional bonus: pursuing secularism makes Kemalist officers much more devoted to the Republic!
 
 **Fixes**
@@ -45,6 +46,8 @@
 * Soviet "Purged officers" debuffs can now be removed in the Left/Right Opposition focus trees too.
 * Julián Gorkin has decided to abandon anarchism and join the narxist camp.
 * Mr. Demertzis tried to surpass Ataturk in a number of resurections shall no longer cause issues for players using the r56 focus tree.
+* Readded some of the missing cores for the Baltic formable for Lithuania in r56 tree.
+* Roman Dmowski shall now use the correct portrait - even for those who don't own the DLC.
 * [DoD] Croatian insurrection no longer causes guaranteeing nations to join this war.
 * [BftB] Readded various checks aimed to remove generic decisions from usage by Bulgaria and Turkey.
 * [WtT/MtG] EU Formable no longer requires east German and (post-war) Yugoslav states, matching preview.
