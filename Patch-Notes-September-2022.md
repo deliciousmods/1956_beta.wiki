@@ -14,13 +14,16 @@
 **Fixes**
 * Fix bad stat balance for a Venezuelan commander
 * Fix some static anti-air focuses which would do nothing without researching anti-air guns level 1
+* Fix one of the city renaming decisions
+* Fix some bugs in the small tree for Mali
 
 **AI**
 * Adjusted the chance for Sweden to pick an alternative historical path when playing nonhistorical
 
 **Localization**
 * Fixed some localization problems.
+* Improved the localization when killing Hitler
 
 **GFX/UI**
-* Saudi and Ukrainian plane skins
+* Cuban, Saudi and Ukrainian plane skins
 * [Bftb] Fixed Belgian Camelry unit. What do you mean you have never created Belgian camelry units?
