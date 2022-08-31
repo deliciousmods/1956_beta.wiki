@@ -13,6 +13,14 @@
 * Updated some rubber production to be a bit more consistent with 1936 data.
 * China's relocation focus was hidden for people who lack the necessary DLC.
 * Protecting Poland as the Soviets gives less tension than demanding the east.
+* Being the illegitimate government, Manchuria will lose all their cores should they be annexed in a peace deal.
+* Recruiting Flemish generals shall no longer accidentaly give you a Walloon one.
+* Mongolian border raids have now increased timer and AI is "taught" to not target democracies or neutral countries too often. Doesn't apply to pro-Japanese imperialists though!
+* Lowered the cost for some rather-unimpressive political advisors of the Left Opposition in the Soviet focus tree.
+* Most famous dictators and some specific nationalists will be more reluctant to invite random countries into their factions.
+* Lowered the duration for some of the Left Opposition focuses depending on their corresponding rewards.
+* [MtG] "The British Communist Alternative" no longer removes the faction, but only renames it, saving a bit of the headache for UK players.
+* [MtG] UK focus "Decolonization" now removes most of the former dominions free without a weird "white peace" option.
 
 **Fixes**
 * Fix bad stat balance for a Venezuelan commander.
@@ -27,19 +35,27 @@
 * Fixed an incorrect variable on two French advisors, putting them under the wrong discount categories.
 * [BftB] Metaxism cancel conditions fixed.
 * Disabled pre-NSB event that spawns Ukraine.
+* Some of the renaming decisions will become visible only if the state is controlled.
+* Japanese decisions to lower the "Marco-Polo" debuff will be hidden if debuff is no longer present.
+* Fixed a bug in the Polish communist tree being unable to select a number of decisions.
+* China will no longer be able to form the United Front in the offensive war against Japan.
+* Fixed a firing trigger for the Fourth Five Year Plan failure event for USSR.
 * [Non-NSB] Fixed some overlapping focuses in the Soviet tree.
 
 **AI**
 * Adjusted the chance for Sweden to pick an alternative historical path when playing nonhistorical
 * [LaR] Communist Portugal only does its anti-(fascist major) focus if they are a major or in a faction
 * On Historical Denmark will no longer cave to the Germans or Soviets or empower the Conservatives
+* China shall no longer utterly dislike Japan if puppeted by the latter.
 
 **Localization**
 * Fixed some localization problems.
-* Improved the localization when killing Hitler
+* Improved the localization when killing Hitler.
+* Readded the missing Bulgarian rearmament tooltip.
 
 **GFX/UI**
 * Cuban, Saudi and Ukrainian plane skins
 * Triple Entente focuses and Central Powers got new icons. (The latter also got a tooltip on who is canditate for invitation)
 * [Bftb] Fixed Belgian Camelry unit. What do you mean you have never created Belgian camelry units?
-* Some missing icons fixed.
+* Some missing focus and ideas icons fixed.
+* Fixed a PRC flag not being adjusted if the focus "Found our Nation" was taken.
