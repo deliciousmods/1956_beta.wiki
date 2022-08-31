@@ -9,16 +9,23 @@
 **Adjustments and Balance**
 * Added Miklós Kállay as a leader of Hungary if you puppet the country
 * Updated some rubber production to be a bit more consistent with 1936 data.
-* Fused two Chinese characters who were actually one single person.
+* China's relocation focus was hidden for people who lack the necessary DLC.
 
 **Fixes**
-* Fix bad stat balance for a Venezuelan commander
-* Fix some static anti-air focuses which would do nothing without researching anti-air guns level 1
-* Fix one of the city renaming decisions
-* Fix some bugs in the small tree for Mali
+* Fix bad stat balance for a Venezuelan commander.
+* Fix some static anti-air focuses which would do nothing without researching anti-air guns level 1.
+* Fix one of the city renaming decisions.
+* Fix some bugs in the small tree for Mali.
+* Ported a vanilla fix making "Superior War Machines" work without NSB.
+* Fused two Chinese characters who were actually one single person.
+* Romania's Join Axis focus only checks Europe for valid factions.
+* R56 Germany's Westwall focus keeps the DMZ in mind and got a tooltip.
+* R56 Germany's anti-Soviet focuses keep their civil wars in mind.
+* Fixed an incorrect variable on two French advisors, putting them under the wrong discount categories.
 
 **AI**
 * Adjusted the chance for Sweden to pick an alternative historical path when playing nonhistorical
+* [LaR] Communist Portugal only does its anti-(fascist major) focus if they are a major or in a faction
 
 **Localization**
 * Fixed some localization problems.
@@ -26,4 +33,5 @@
 
 **GFX/UI**
 * Cuban, Saudi and Ukrainian plane skins
+* Triple Entente focuses and Central Powers got new icons. (The latter also got a tooltip on who is canditate for invitation)
 * [Bftb] Fixed Belgian Camelry unit. What do you mean you have never created Belgian camelry units?
