@@ -31,6 +31,7 @@
 **AI**
 * Adjusted the chance for Sweden to pick an alternative historical path when playing nonhistorical
 * [LaR] Communist Portugal only does its anti-(fascist major) focus if they are a major or in a faction
+* On Historical Denmark will no longer cave to the Germans or Soviets or empower the Conservatives
 
 **Localization**
 * Fixed some localization problems.
