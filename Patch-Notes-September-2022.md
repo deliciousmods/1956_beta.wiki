@@ -24,7 +24,7 @@
 * R56 Germany's Westwall focus keeps the DMZ in mind and got a tooltip.
 * R56 Germany's anti-Soviet focuses keep their civil wars in mind.
 * Fixed an incorrect variable on two French advisors, putting them under the wrong discount categories.
-* Metaxism cancel conditions fixed.
+* [BftB] Metaxism cancel conditions fixed.
 * Disabled pre-NSB event that spawns Ukraine.
 * [Non-NSB] Fixed some overlapping focuses in the Soviet tree.
 
