@@ -23,17 +23,17 @@
 * [MtG] UK focus "Decolonization" now removes most of the former dominions free without a weird "white peace" option.
 
 **Fixes**
-* Fix bad stat balance for a Venezuelan commander.
-* Fix some static anti-air focuses which would do nothing without researching anti-air guns level 1.
-* Fix one of the city renaming decisions.
-* Fix some bugs in the small tree for Mali.
+* Fixed bad stat balance for a Venezuelan commander.
+* Fixed some static anti-air focuses which would do nothing without researching anti-air guns level 1.
+* Fixed one of the city renaming decisions.
+* Fixed some bugs in the small tree for Mali.
 * Ported a vanilla fix making "Superior War Machines" work without NSB.
 * Fused two Chinese characters who were actually one single person.
 * Romania's Join Axis focus only checks Europe for valid factions.
 * R56 Germany's Westwall focus keeps the DMZ in mind and got a tooltip.
 * R56 Germany's anti-Soviet focuses keep their civil wars in mind.
 * Fixed an incorrect variable on two French advisors, putting them under the wrong discount categories.
-* [BftB] Metaxism cancel conditions fixed.
+* [BftB] Fixed Metaxism cancellation conditions.
 * Disabled pre-NSB event that spawns Ukraine.
 * Some of the renaming decisions will become visible only if the state is controlled.
 * Japanese decisions to lower the "Marco-Polo" debuff will be hidden if debuff is no longer present.
@@ -41,6 +41,7 @@
 * China will no longer be able to form the United Front in the offensive war against Japan.
 * Fixed a firing trigger for the Fourth Five Year Plan failure event for USSR.
 * [Non-NSB] Fixed some overlapping focuses in the Soviet tree.
+* Fixed missing information in a Saudi focus
 
 **AI**
 * Adjusted the chance for Sweden to pick an alternative historical path when playing nonhistorical
@@ -55,8 +56,8 @@
 * Added some loading quotes
 
 **GFX/UI**
-* Cuban, Saudi and Ukrainian plane skins
-* Triple Entente focuses and Central Powers got new icons. (The latter also got a tooltip on who is canditate for invitation)
+* Cuban, Saudi, and Ukrainian plane skins
+* Triple Entente focuses and Central Powers got new icons. (The latter also got a tooltip on who is a candidate for invitation)
 * [Bftb] Fixed Belgian Camelry unit. What do you mean you have never created Belgian camelry units?
 * Some missing focus and ideas icons fixed.
 * Fixed a PRC flag not being adjusted if the focus "Found our Nation" was taken.
