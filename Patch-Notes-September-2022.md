@@ -52,6 +52,7 @@
 * Fixed some localization problems.
 * Improved the localization when killing Hitler.
 * Readded the missing Bulgarian rearmament tooltip.
+* Added some loading quotes
 
 **GFX/UI**
 * Cuban, Saudi and Ukrainian plane skins
