@@ -42,6 +42,7 @@
 * Fixed a firing trigger for the Fourth Five Year Plan failure event for USSR.
 * [Non-NSB] Fixed some overlapping focuses in the Soviet tree.
 * Fixed missing information in a Saudi focus
+* Travelled back in time to sabotage Leonid Brezhnev's very own time machine, depriving him of an 8th order of the red banner in addition to the honor to have a ship bearing his name during the Great Patriotic war.
 
 **AI**
 * Adjusted the chance for Sweden to pick an alternative historical path when playing nonhistorical
