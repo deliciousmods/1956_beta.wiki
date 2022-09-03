@@ -7,6 +7,7 @@
 * Game rule to remove some less relevant releasable tags in non-colonial regions
 * Triple entente focus for non-NSB players of the Soviet Union
 * Scripted GUI for China displaying loyalty of the warlords
+* Added Leaders in Sierra Leone
 
 **Adjustments and Balance**
 * Added Miklós Kállay as a leader of Hungary if you puppet the country
