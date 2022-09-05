@@ -8,6 +8,7 @@
 * Triple entente focus for non-NSB players of the Soviet Union
 * Scripted GUI for China displaying loyalty of the warlords
 * Added Leaders for Mali, Sierra Leone
+* Democratic Germany focus to get colonies
 
 **Adjustments and Balance**
 * Added Miklós Kállay as a leader of Hungary if you puppet the country
@@ -22,6 +23,7 @@
 * Lowered the duration for some of the Left Opposition focuses depending on their corresponding rewards.
 * [MtG] "The British Communist Alternative" no longer removes the faction, but only renames it, saving a bit of the headache for UK players.
 * [MtG] UK focus "Decolonization" now removes most of the former dominions free without a weird "white peace" option.
+* [WtT] Road to 56 Germany can get Victoria (and restore the HRE, might later get a mini-branch)
 
 **Fixes**
 * Fixed bad stat balance for a Venezuelan commander.
