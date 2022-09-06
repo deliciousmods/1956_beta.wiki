@@ -35,7 +35,7 @@
 * Fixed some bugs in the small tree for Mali.
 * Ported a vanilla fix making "Superior War Machines" work without NSB.
 * Fused two Chinese characters who were actually one single person.
-* Romania's Join Axis focus only checks Europe for valid factions.
+* [DoD] Romania's Join Axis focus only checks Europe for valid factions.
 * R56 Germany's Westwall focus keeps the DMZ in mind and got a tooltip.
 * R56 Germany's anti-Soviet focuses keep their civil wars in mind.
 * Fixed an incorrect variable on two French advisors, putting them under the wrong discount categories.
