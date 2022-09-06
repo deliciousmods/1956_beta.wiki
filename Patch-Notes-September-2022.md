@@ -25,7 +25,8 @@
 * [MtG] "The British Communist Alternative" no longer removes the faction, but only renames it, saving a bit of the headache for UK players.
 * [MtG] UK focus "Decolonization" now removes most of the former dominions free without a weird "white peace" option.
 * [WtT] Road to 56 Germany can get Victoria (and restore the HRE, might later get a mini-branch)
-* After many light complaints, German civil war sides will reset their color after winning
+* After many light complaints, R56 German civil war sides will reset their color after winning.
+* R56 Monarchist Germany can send volunteers after stabilizing now.
 * After the Soviet civil war ends, some tension will be removed.
 
 **Fixes**
