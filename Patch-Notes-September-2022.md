@@ -11,11 +11,8 @@
 * Democratic Germany focus to get colonies
 * Etatism economy law for Turkey
 * Added the Virgin Islands to the Caribbean formable.
-* Cuban state additions & adjustments - Added a new state, La Habana.
-       *Updated the original state to it's correct historical name of Oriente.
-       *Updated Oriente's state resources - Cuba now has more accurate historical resources in Oriente.
-       *Added 2 new Victory Points to Cuba: Santa Clara and Santiago de Cuba.
-       *Updated state population totals to more accurate numbers per their latest census at the time.
+* Cuban state addition - Added a new state, La Habana.
+* Added 2 new Victory Points to Cuba: Santa Clara and Santiago de Cuba.
 
 **Adjustments and Balance**
 * Added Miklós Kállay as a leader of Hungary if you puppet the country
@@ -34,6 +31,8 @@
 * After many light complaints, R56 German civil war sides will reset their color after winning.
 * R56 Monarchist Germany can send volunteers after stabilizing now.
 * After the Soviet civil war ends, some tension will be removed.
+* Updated Oriente's state resources - Cuba now has more accurate historical resources in Oriente.
+* Updated state population totals in Cuba to more accurate numbers per their latest census at the time.
 
 **Fixes**
 * Fixed bad stat balance for a Venezuelan commander.
@@ -73,6 +72,7 @@
 * Cleaned up Tibet's localization.
 * Cleaned up the PRC's localization.
 * Added missing localization for Cuba's fascist branch for the interim.
+* Updated the original "Cuba" state name to it's correct historical name of Oriente.
 
 **GFX/UI**
 * Cuban, Saudi, and Ukrainian plane skins
