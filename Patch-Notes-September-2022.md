@@ -9,6 +9,7 @@
 * Scripted GUI for China displaying loyalty of the warlords
 * Added Leaders for Mali, Sierra Leone
 * Democratic Germany focus to get colonies
+* Etatism economy law for Turkey
 
 **Adjustments and Balance**
 * Added Miklós Kállay as a leader of Hungary if you puppet the country
@@ -25,6 +26,7 @@
 * [MtG] UK focus "Decolonization" now removes most of the former dominions free without a weird "white peace" option.
 * [WtT] Road to 56 Germany can get Victoria (and restore the HRE, might later get a mini-branch)
 * After many light complaints, German civil war sides will reset their color after winning
+* After the Soviet civil war ends, some tension will be removed.
 
 **Fixes**
 * Fixed bad stat balance for a Venezuelan commander.
@@ -47,6 +49,8 @@
 * [Non-NSB] Fixed some overlapping focuses in the Soviet tree.
 * Fixed missing information in a Saudi focus
 * Travelled back in time to sabotage Leonid Brezhnev's very own time machine, depriving him of an 8th order of the red banner in addition to the honor to have a ship bearing his name during the Great Patriotic war.
+* China needs far more political power to end corruption as previously.
+* The Greek leader Demertzis dying event should no longer have issues. 
 
 **AI**
 * Adjusted the chance for Sweden to pick an alternative historical path when playing nonhistorical
