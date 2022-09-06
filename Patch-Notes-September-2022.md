@@ -2,7 +2,6 @@
 * 
 
 **Additions**
-* Improvements to the NSB “Beaten, but not Defeated” tree: sped up some focuses, many enhanced focus rewards, and generally improved the branch’s layout
 * The Sikules can now become Hungary if they control the country
 * Added Cuban, Georgian and Colombian historical characters and leaders
 * Game rule to remove some less relevant releasable tags in non-colonial regions
@@ -16,6 +15,7 @@
 * Added 2 new Victory Points to Cuba: Santa Clara and Santiago de Cuba.
 
 **Adjustments and Balance**
+* Improvements to the NSB “Beaten, but not Defeated” tree: sped up some focuses, many enhanced focus rewards, and generally improved the branch’s layout
 * Added Miklós Kállay as a leader of Hungary if you puppet the country
 * Updated some rubber production to be a bit more consistent with 1936 data.
 * China's relocation focus was hidden for people who lack the necessary DLC.
