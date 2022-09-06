@@ -10,6 +10,12 @@
 * Added Leaders for Mali, Sierra Leone
 * Democratic Germany focus to get colonies
 * Etatism economy law for Turkey
+* Added the Virgin Islands to the Caribbean formable.
+* Cuban state additions & adjustments - Added a new state, La Habana.
+       *Updated the original state to it's correct historical name of Oriente.
+       *Updated Oriente's state resources - Cuba now has more accurate historical resources in Oriente.
+       *Added 2 new Victory Points to Cuba: Santa Clara and Santiago de Cuba.
+       *Updated state population totals to more accurate numbers per their latest census at the time.
 
 **Adjustments and Balance**
 * Added Miklós Kállay as a leader of Hungary if you puppet the country
@@ -51,7 +57,7 @@
 * Fixed missing information in a Saudi focus
 * Travelled back in time to sabotage Leonid Brezhnev's very own time machine, depriving him of an 8th order of the red banner in addition to the honor to have a ship bearing his name during the Great Patriotic war.
 * China needs far more political power to end corruption as previously.
-* The Greek leader Demertzis dying event should no longer have issues. 
+* The Greek leader Demertzis dying event should no longer have issues.
 
 **AI**
 * Adjusted the chance for Sweden to pick an alternative historical path when playing nonhistorical
@@ -64,6 +70,9 @@
 * Improved the localization when killing Hitler.
 * Readded the missing Bulgarian rearmament tooltip.
 * Added some loading quotes
+* Cleaned up Tibet's localization.
+* Cleaned up the PRC's localization.
+* Added missing localization for Cuba's fascist branch for the interim.
 
 **GFX/UI**
 * Cuban, Saudi, and Ukrainian plane skins
