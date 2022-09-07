@@ -19,19 +19,19 @@
 * [NSB] Lowered the cost for some rather-unimpressive political advisors of the Left Opposition in the Soviet focus tree.
 * Added Miklós Kállay as a leader of Hungary if you puppet the country
 * Updated some rubber production to be a bit more consistent with 1936 data.
-* [WTT] China's relocation focus was hidden for people who lack the necessary DLC.
+* [WTT] China's relocation focus was hidden from people who lack the necessary DLC.
 * Protecting Poland as the Soviets gives less tension than demanding the East.
-* Being the illegitimate government, Manchuria will lose all their cores should they be annexed in a peace deal.
-* Recruiting Flemish generals shall no longer accidentaly give you a Walloon one.
+* Being the illegitimate government, Manchuria will lose all its cores should it be annexed in a peace deal.
+* Recruiting Flemish generals shall no longer accidentally give you a Walloon one.
 * Mongolian border raids have now increased timer and AI is "taught" to not target democracies or neutral countries too often. Doesn't apply to pro-Japanese imperialists though!
 * Most famous dictators and some specific nationalists will be more reluctant to invite random countries into their factions.
 * Lowered the duration for some of the Left Opposition focuses depending on their corresponding rewards.
 * [MtG] "The British Communist Alternative" no longer removes the faction, but only renames it, saving a bit of the headache for UK players.
-* [MtG] UK focus "Decolonization" now removes most of the former dominions free without a weird "white peace" option.
+* [MtG] the UK focus "Decolonization" now removes most of the former dominions free without a weird "white peace" option.
 * [WtT] Road to 56 Germany can get Victoria (and restore the HRE, might later get a mini-branch)
 * After many light complaints, R56 German civil war sides will reset their color after winning.
 * R56 Monarchist Germany can send volunteers after stabilizing now.
-* World will be less on fire qfter the Soviet civil war ends.
+* World will be less on fire after the Soviet civil war ends.
 * Cuba now has more accurate historical resources in Oriente.
 * Updated state population totals in Cuba to more accurate numbers per their latest census at the time.
 
@@ -49,15 +49,16 @@
 * [BftB] Fixed Metaxism cancellation conditions.
 * Disabled pre-NSB event that spawns Ukraine.
 * Some of the renaming decisions will become visible only if the said state is controlled.
-* Japanese decisions to lower the "Marco-Polo" debuff will be hidden if debuff is no longer present.
-* Fixed a bug in the Polish communist tree where player was unable to select a number of decisions.
+* Japanese decisions to lower the "Marco-Polo" debuff will be hidden if the debuff is no longer present.
+* Fixed a bug in the Polish communist tree where the player was unable to select a number of decisions.
 * China will no longer be able to form the United Front in the offensive war against Japan.
 * Fixed a firing trigger for the Fourth Five Year Plan failure event for USSR.
 * [Non-NSB] Fixed some overlapping focuses in the Soviet tree.
 * Fixed missing information in a Saudi focus
 * Travelled back in time to sabotage Leonid Brezhnev's very own time machine, depriving him of an 8th order of the red banner in addition to the honor to have a ship bearing his name during the Great Patriotic war.
-* China needs far more political power to end corruption as previously.
+* China needs far more political power than previously to end its economic corruption.
 * The Greek leader Demertzis dying event should no longer have issues.
+* Fixed some bugs in the Polish strategic plans
 
 **AI**
 * Adjusted the chance for Sweden to pick an alternative historical path when playing nonhistorical
