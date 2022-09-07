@@ -16,6 +16,7 @@
 
 **Adjustments and Balance**
 * [NSB] Improvements to the Russian “Beaten, but not Defeated” tree: sped up some focuses, many enhanced focus rewards, and generally improved the branch’s layout
+* [NSB] Lowered the cost for some rather-unimpressive political advisors of the Left Opposition in the Soviet focus tree.
 * Added Miklós Kállay as a leader of Hungary if you puppet the country
 * Updated some rubber production to be a bit more consistent with 1936 data.
 * [WTT] China's relocation focus was hidden for people who lack the necessary DLC.
@@ -23,7 +24,6 @@
 * Being the illegitimate government, Manchuria will lose all their cores should they be annexed in a peace deal.
 * Recruiting Flemish generals shall no longer accidentaly give you a Walloon one.
 * Mongolian border raids have now increased timer and AI is "taught" to not target democracies or neutral countries too often. Doesn't apply to pro-Japanese imperialists though!
-* Lowered the cost for some rather-unimpressive political advisors of the Left Opposition in the Soviet focus tree.
 * Most famous dictators and some specific nationalists will be more reluctant to invite random countries into their factions.
 * Lowered the duration for some of the Left Opposition focuses depending on their corresponding rewards.
 * [MtG] "The British Communist Alternative" no longer removes the faction, but only renames it, saving a bit of the headache for UK players.
