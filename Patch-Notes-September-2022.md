@@ -16,6 +16,7 @@
 
 **Adjustments and Balance**
 * [NSB] Improvements to the Russian “Beaten, but not Defeated” tree: sped up some focuses, many enhanced focus rewards, and generally improved the branch’s layout
+* Lowered the duration for some of the Left Opposition focuses depending on their corresponding rewards.
 * [NSB] Lowered the cost for some rather-unimpressive political advisors of the Left Opposition in the Soviet focus tree.
 * Added Miklós Kállay as a leader of Hungary if you puppet the country
 * Updated some rubber production to be a bit more consistent with 1936 data.
@@ -25,7 +26,6 @@
 * Recruiting Flemish generals shall no longer accidentally give you a Walloon one.
 * Mongolian border raids have now increased timer and AI is "taught" to not target democracies or neutral countries too often. Doesn't apply to pro-Japanese imperialists though!
 * Most famous dictators and some specific nationalists will be more reluctant to invite random countries into their factions.
-* Lowered the duration for some of the Left Opposition focuses depending on their corresponding rewards.
 * [MtG] "The British Communist Alternative" no longer removes the faction, but only renames it, saving a bit of the headache for UK players.
 * [MtG] the UK focus "Decolonization" now removes most of the former dominions free without a weird "white peace" option.
 * [WtT] Road to 56 Germany can get Victoria (and restore the HRE, might later get a mini-branch)
