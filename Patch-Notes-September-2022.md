@@ -70,7 +70,7 @@
 * Improved the localization when killing Hitler.
 * Readded the missing Bulgarian rearmament tooltip.
 * Added some loading quotes
-* Cleaned up qnd expanded some of the Tibet's content localization.
+* Cleaned up and expanded some of Tibet's content localization.
 * Cleaned up the PRC's localization.
 * Added missing localization for Cuba's fascist branch for the interim.
 * Updated the original "Cuba" state name to it's correct historical name of Oriente.
