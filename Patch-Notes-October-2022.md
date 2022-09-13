@@ -1,6 +1,7 @@
 **Highlights**
 
 **Additions**
+* A unique conscription, trade and economy law for capitulated coutnries! There is no shame in defeat so long as the spirit is unconquered! 
 
 **Adjustments and Balance**
 
