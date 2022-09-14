@@ -1,15 +1,16 @@
 **Highlights**
 
 **Additions**
-* A unique conscription, trade and economy law for capitulated coutnries! There is no shame in defeat so long as the spirit is unconquered! 
+* A unique conscription, trade and economy law for capitulated countries! There is no shame in defeat so long as the spirit is unconquered!
 
 **Adjustments and Balance**
-* [BftB] Slightly lowered the cost of Turkish financing decisions. Business will be booming in Asia Minor. 
+* [BftB] Slightly lowered the cost of Turkish financing decisions. Business will be booming in Asia Minor.
+* Setting the language to a different option than English from the by default available options changes the starting event to a warning that Road to 56 doesn't support anything but English by default.
 
 **Fixes**
 * HRE formable keeps Road to 56 states in mind.
 * Himmler can't be advisor and leader if you manage to play as Germany with him in charge.
-* Beria will no longer require Khrushev to be theproper  head of the NKVD. Their temporary friendship is over.
+* Beria will no longer require Khrushev to be the proper head of the NKVD. Their temporary friendship is over.
 * Molotov Line will no longer stretch into the German occupied Poland, no matter how much the foreign minister might have liked that idea.
 * KMT economy is properly corrupted and players shall no longer be able exploit it.
 * Communist Poland now can enjoy a very original faction name.
@@ -23,7 +24,7 @@
 
 **AI**
 * Fixed Mongolian AI strategy plan not working correctly. Moderate Amar will remain in power a bit more often now. 
-* [BftB] Major countries were addtionally encouraged to invest into Turkey if latter is behaving well.
+* [BftB] Major countries were additionally encouraged to invest into Turkey if latter is behaving well.
 
 **Localization**
 * Fixed incorrect tooltip where Russia accepted themselves into the CSTO. Only one Russia at a time!
