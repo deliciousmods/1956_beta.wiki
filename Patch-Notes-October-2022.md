@@ -4,6 +4,7 @@
 * A unique conscription, trade and economy law for capitulated coutnries! There is no shame in defeat so long as the spirit is unconquered! 
 
 **Adjustments and Balance**
+* [BftB] Slightly lowered the cost of Turkish financing decisions. Business will be booming in Asia Minor. 
 
 **Fixes**
 * HRE formable keeps Road to 56 states in mind.
@@ -14,14 +15,19 @@
 * Communist Poland now can enjoy a very original faction name.
 * Greece can demand Dodecanese from anyone who controls them.
 * Soviets can now properly select a focus to demand Aegean islands if Turkish lands are in their grip.
+* Czechoslovakia will be less troubled by Sudeten Germans should they lose control over those specific territories.
 * [WtT] Fixed a bug where Inner Mongolia enjoyed some freedom after the democratic Japanese civil war event fired.
 * [NSB] Rebuilding one speficic Sobor encourages slight construction effort of the country after the civil war instead of the massive rebuilding programme.
 * [NSB] Returning Democracy to the VKP(B) shall free the promised advisors.
 * [NSB] Fixed a Soviet focus tree branch featuring POUM-Rightist USSR cooperation. 
+
 **AI**
+* Fixed Mongolian AI strategy plan not working correctly. Moderate Amar will remain in power a bit more often now. 
+* [BftB] Major countries were addtionally encouraged to invest into Turkey if latter is behaving well.
 
 **Localization**
 * Fixed incorrect tooltip where Russia accepted themselves into the CSTO. Only one Russia at a time!
 * Readded missing tooltips to some Fenhtiang drilling decisions.
+* British-Japanese (non-aligned) alliance name added.
 
 **GFX/UI**
