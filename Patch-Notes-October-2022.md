@@ -3,6 +3,7 @@
 **Additions**
 * A unique conscription, trade and economy law for capitulated countries! There is no shame in defeat so long as the spirit is unconquered!
 * Added a decision to Poland should they become closely aligned with Germany. A token of cooperation, so to say.
+* [NSB] Strategy plan for democratic USSR -> Russia. Now with complete dissolution of the USSR.
 
 **Adjustments and Balance**
 * Setting the language to a different option than English from the by default available options changes the starting event to a warning that Road to 56 doesn't support anything but English by default.
