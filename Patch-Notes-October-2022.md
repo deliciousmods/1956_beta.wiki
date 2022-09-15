@@ -37,3 +37,4 @@
 * British-Japanese (non-aligned) alliance name added.
 
 **GFX/UI**
+* A small number of cosmetic tags now apply properly. This includes Banana Empire, Russian Federation, Peru-Bolivian Confederation and some other formables.
