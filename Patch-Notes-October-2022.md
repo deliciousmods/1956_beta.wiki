@@ -30,6 +30,7 @@
 **AI**
 * Fixed Mongolian AI strategy plan not working correctly. Moderate Amar will remain in power a bit more often now. 
 * [BftB] Major countries were additionally encouraged to invest into Turkey if latter is behaving well.
+* [NSB] Fixed AI plans for non-Stalinist Russia. No postponed revolts when it is too late.
 
 **Localization**
 * Fixed incorrect tooltip where Russia accepted themselves into the CSTO. Only one Russia at a time!
