@@ -2,10 +2,12 @@
 
 **Additions**
 * A unique conscription, trade and economy law for capitulated countries! There is no shame in defeat so long as the spirit is unconquered!
+* Added a decision to Poland should they become closely aligned with Germany. A token of cooperation, so to say.
 
 **Adjustments and Balance**
-* [BftB] Slightly lowered the cost of Turkish financing decisions. Business will be booming in Asia Minor.
 * Setting the language to a different option than English from the by default available options changes the starting event to a warning that Road to 56 doesn't support anything but English by default.
+* [BftB] Slightly lowered the cost of Turkish financing decisions. Business will be booming in Asia Minor.
+* [NSB] Polish fascist paths are effectively gone with few DLC focuses transferred on top of to the r56 tree for NSB-DLC-players. Polish nationalists shall no longer eagerly cooperate with Germany.
 
 **Fixes**
 * HRE formable keeps Road to 56 states in mind.
