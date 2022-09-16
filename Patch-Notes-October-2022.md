@@ -11,7 +11,7 @@
 * Assymetrical Warfare Doctrine no longer provides 10% recruitable population. No human wave tactics from now on!
 * Germany shall no longer be able to ally UK and France and get "Triumphant Will" national spirit that easily in r56 tree.
 * [BftB] Slightly lowered the cost of Turkish financing decisions. Business will be booming in Asia Minor.
-* [NSB] Reaschuffled positions of some of the Soviet tsarist pre-civil war focuses to be more usable. Now also more alternative parties support for the same price!
+* [NSB] Reshuffled positions of some of the Soviet tsarist pre-civil war focuses to be more usable. Now also more alternative parties support for the same price!
 * [NSB] Polish fascist paths are effectively gone with few DLC focuses transferred on top of to the r56 tree for NSB-DLC-players. Polish nationalists shall no longer eagerly cooperate with Germany.
 
 **Fixes**
