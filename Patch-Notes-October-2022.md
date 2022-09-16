@@ -1,6 +1,7 @@
 **Highlights**
 
 **Additions**
+* A new game rule in the UI section allowing player to apply the overlord colour to the subject states/only low-level subject states. Nicer borders, is it all you wished for, right?
 * A unique conscription, trade and economy law for capitulated countries! There is no shame in defeat so long as the spirit is unconquered!
 * Added a decision to Poland should they become closely aligned with Germany. A token of cooperation, so to say.
 * [NSB] AI Strategy plan for democratic USSR -> Russia. Now with complete dissolution of the USSR.
@@ -31,7 +32,7 @@
 **AI**
 * Fixed Mongolian AI strategy plan not working correctly. Moderate Amar will remain in power a bit more often now. 
 * [BftB] Major countries were additionally encouraged to invest into Turkey if latter is behaving well.
-* [NSB] Fixed AI plans for non-Stalinist Russia. No postponed revolts when it is too late.
+* [NSB] Fixed AI plans for non-Stalinist Russia. No postponed revolts when it is too late anyway and the world is on fire.
 
 **Localization**
 * Fixed incorrect tooltip where Russia accepted themselves into the CSTO. Only one Russia at a time!
