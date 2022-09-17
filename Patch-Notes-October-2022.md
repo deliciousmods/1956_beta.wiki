@@ -25,6 +25,7 @@
 * Greece can demand Dodecanese from anyone who controls them.
 * Soviets can now properly select a focus to demand Aegean islands if Turkish lands are in their grip.
 * Czechoslovakia will be less troubled by Sudeten Germans should they lose control over those specific territories.
+* Polish Peasant Union shall no longer receive the wrong branch of the focus tree after the civil war completion.
 * [WtT] Fixed a bug where Inner Mongolia enjoyed some freedom after the democratic Japanese civil war event fired.
 * [NSB] Rebuilding one speficic Sobor encourages slight construction effort of the country after the civil war instead of the massive rebuilding programme.
 * [NSB] Returning Democracy to the VKP(B) shall free the promised advisors.
