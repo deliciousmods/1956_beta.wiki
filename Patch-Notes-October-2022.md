@@ -31,6 +31,7 @@
 
 **AI**
 * Fixed Mongolian AI strategy plan not working correctly. Moderate Amar will remain in power a bit more often now. 
+* Swedish AI will not correctly follow the communist or fascist plans. Gösta Bagge will slow down on politics and examine econoical issues now too.
 * [BftB] Major countries were additionally encouraged to invest into Turkey if latter is behaving well.
 * [NSB] Fixed AI plans for non-Stalinist Russia. No postponed revolts when it is too late anyway and the world is on fire.
 
