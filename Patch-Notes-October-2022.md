@@ -27,7 +27,7 @@
 * Polish Peasant Union shall no longer receive the wrong branch of the focus tree after the civil war completion.
 * Germany's "Defeat Western Communism" correctly provides wargoals.
 * [WtT] Fixed a bug where Inner Mongolia enjoyed some freedom after the democratic Japanese civil war event fired.
-* [WtT] HRE formable keeps Road to 56 states in mind.
+* [WtT] HRE and Roman Empire formables keep Road to 56 states in mind.
 * [NSB] Rebuilding one speficic Sobor encourages slight construction effort of the country after the civil war instead of the massive rebuilding programme.
 * [NSB] Returning Democracy to the VKP(B) shall free the promised advisors.
 * [NSB] Fixed a Soviet focus tree branch featuring POUM-Rightist USSR cooperation. 
