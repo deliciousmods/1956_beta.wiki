@@ -11,6 +11,7 @@
 * Assymetrical Warfare Doctrine no longer provides 10% recruitable population. No human wave tactics from now on!
 * Germany shall no longer be able to ally UK and France and get "Triumphant Will" national spirit that easily in r56 tree.
 * Fifth research slot made more accesssible for the USSR. Will it become a new scientist heaven? Only time and Gensek will see...
+* [BftB] Eleftherios Venizelos can now finally return from exile and lead Greece towards democracy.
 * [BftB] Some of the Greek commanders are now adjusted to their character roles.
 * [BftB] Slightly lowered the cost of Turkish financing decisions. Business will be booming in Asia Minor.
 * [NSB] Reshuffled positions of some of the Soviet tsarist pre-civil war focuses to be more usable. Now also more alternative parties support for the same price!
