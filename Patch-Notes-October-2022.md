@@ -42,7 +42,7 @@
 
 **Localization**
 * Fixed incorrect tooltip where Russia accepted themselves into the CSTO. Only one Russia at a time!
-* Readded missing tooltips to some Fenhtiang drilling decisions.
+* Readded missing tooltips to some Fengtiang drilling decisions.
 * British-Japanese (non-aligned) alliance name added.
 
 **GFX/UI**
