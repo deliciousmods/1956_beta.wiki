@@ -16,7 +16,6 @@
 * [NSB] Polish fascist paths are effectively gone with few DLC focuses transferred on top of to the r56 tree for NSB-DLC-players. Polish nationalists shall no longer eagerly cooperate with Germany.
 
 **Fixes**
-* HRE formable keeps Road to 56 states in mind.
 * Himmler can't be advisor and leader if you manage to play as Germany with him in charge.
 * Beria will no longer require Khrushev to be the proper head of the NKVD. Their temporary friendship is over.
 * Molotov Line will no longer stretch into the German occupied Poland, no matter how much the foreign minister might have liked that idea.
@@ -26,7 +25,9 @@
 * Soviets can now properly select a focus to demand Aegean islands if Turkish lands are in their grip.
 * Czechoslovakia will be less troubled by Sudeten Germans should they lose control over those specific territories.
 * Polish Peasant Union shall no longer receive the wrong branch of the focus tree after the civil war completion.
+* Germany's "Defeat Western Communism" correctly provides wargoals.
 * [WtT] Fixed a bug where Inner Mongolia enjoyed some freedom after the democratic Japanese civil war event fired.
+* [WtT] HRE formable keeps Road to 56 states in mind.
 * [NSB] Rebuilding one speficic Sobor encourages slight construction effort of the country after the civil war instead of the massive rebuilding programme.
 * [NSB] Returning Democracy to the VKP(B) shall free the promised advisors.
 * [NSB] Fixed a Soviet focus tree branch featuring POUM-Rightist USSR cooperation. 
