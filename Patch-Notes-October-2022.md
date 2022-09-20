@@ -33,6 +33,7 @@
 * Germany's "Defeat Western Communism" correctly provides war goals.
 * [WtT] Fixed a bug where Inner Mongolia enjoyed some freedom after the democratic Japanese civil war event was fired.
 * [WtT] HRE and Roman Empire formables keep Road to 56 and new states in mind.
+* [WtT] Japan should be far less likely to peace out China when they shouldn't, like being a puppet or having no land to offer.
 * [NSB] Rebuilding one specific Sobor encourages a slight construction effort of the country after the civil war instead of the massive rebuilding program.
 * [NSB] Returning Democracy to the VKP(B) shall free the promised advisors.
 * [NSB] Fixed a Soviet focus tree branch featuring POUM-Rightist USSR cooperation. 
