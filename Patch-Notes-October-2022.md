@@ -31,6 +31,7 @@
 * Czechoslovakia will be less troubled by Sudeten Germans should they lose control over those specific territories.
 * Polish Peasant Union shall no longer receive the wrong branch of the focus tree after the civil war completion.
 * Germany's "Defeat Western Communism" correctly provides war goals.
+* The Balkan diplomacy decisions are no longer unavailable if you do Invite Romania.
 * [WtT] Fixed a bug where Inner Mongolia enjoyed some freedom after the democratic Japanese civil war event was fired.
 * [WtT] HRE and Roman Empire formables keep Road to 56 and new states in mind.
 * [WtT] Japan should be far less likely to peace out China when they shouldn't, like being a puppet or having no land to offer.
