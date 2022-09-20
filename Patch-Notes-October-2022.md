@@ -5,6 +5,9 @@
 * A unique conscription, trade and economy law for capitulated countries! There is no shame in defeat so long as the spirit is unconquered!
 * Added a decision to Poland should they become closely aligned with Germany. A token of cooperation, so to say.
 * [NSB] AI Strategy plan for democratic USSR -> Russia. Now with complete dissolution of the USSR.
+* Game rules to add cossack and regional German cores, for those who really like map fragmentations
+* Historical leaders/commanders for Sri Lanka
+* Militaro-industrial focus branch for Ukraine
 
 **Adjustments and Balance**
 * Setting the language to a different option than English from the by default available options changes the starting event to a warning that Road to 56 doesn't support anything but English by default.
@@ -19,31 +22,32 @@
 
 **Fixes**
 * Himmler can't be advisor and leader if you manage to play as Germany with him in charge.
-* Beria will no longer require Khrushev to be the proper head of the NKVD. Their temporary friendship is over.
-* Molotov Line will no longer stretch into the German occupied Poland, no matter how much the foreign minister might have liked that idea.
-* KMT economy is properly corrupted and players shall no longer be able exploit it.
+* Beria will no longer require Khrushchev to be the proper head of the NKVD. Their temporary friendship is over.
+* Molotov Line will no longer stretch into the German-occupied Poland, no matter how much the foreign minister might have liked that idea.
+* KMT economy is properly corrupted and players shall no longer be able to exploit it.
 * Communist Poland now can enjoy a very original faction name.
-* Greece can demand Dodecanese from anyone who controls them.
+* Greece can demand the Dodecanese from anyone who controls them.
 * Soviets can now properly select a focus to demand Aegean islands if Turkish lands are in their grip.
 * Czechoslovakia will be less troubled by Sudeten Germans should they lose control over those specific territories.
 * Polish Peasant Union shall no longer receive the wrong branch of the focus tree after the civil war completion.
-* Germany's "Defeat Western Communism" correctly provides wargoals.
-* [WtT] Fixed a bug where Inner Mongolia enjoyed some freedom after the democratic Japanese civil war event fired.
+* Germany's "Defeat Western Communism" correctly provides war goals.
+* [WtT] Fixed a bug where Inner Mongolia enjoyed some freedom after the democratic Japanese civil war event was fired.
 * [WtT] HRE and Roman Empire formables keep Road to 56 and new states in mind.
-* [NSB] Rebuilding one speficic Sobor encourages slight construction effort of the country after the civil war instead of the massive rebuilding programme.
+* [NSB] Rebuilding one specific Sobor encourages a slight construction effort of the country after the civil war instead of the massive rebuilding program.
 * [NSB] Returning Democracy to the VKP(B) shall free the promised advisors.
 * [NSB] Fixed a Soviet focus tree branch featuring POUM-Rightist USSR cooperation. 
 
 **AI**
 * Fixed Mongolian AI strategy plan not working correctly. Moderate Amar will remain in power a bit more often now. 
-* Swedish AI will not correctly follow the communist or fascist plans. Gösta Bagge will slow down on politics and examine econoical issues now too.
-* [BftB] Major countries were additionally encouraged to invest into Turkey if latter is behaving well.
+* Swedish AI will not correctly follow the communist or fascist plans. Gösta Bagge will slow down on politics and examine economical issues now too.
+* [BftB] Major countries were additionally encouraged to invest in Turkey if the latter is behaving well.
 * [NSB] Fixed AI plans for non-Stalinist Russia. No postponed revolts when it is too late anyway and the world is on fire.
 
 **Localization**
-* Fixed incorrect tooltip where Russia accepted themselves into the CSTO. Only one Russia at a time!
+* Fixed incorrect tooltip where Russia accepted itself into the CSTO. Only one Russia at a time!
 * Readded missing tooltips to some Fengtiang drilling decisions.
 * British-Japanese (non-aligned) alliance name added.
 
 **GFX/UI**
-* A small number of cosmetic tags now apply properly. This includes Banana Empire, Russian Federation, Peru-Bolivian Confederation and some other formables.
+* A small number of cosmetic tags now apply properly. This includes Banana Empire, Russian Federation, Peru-Bolivian Confederation, and some other formables.
+* Two Indian ace portrait will also be used by middle eastern countries
