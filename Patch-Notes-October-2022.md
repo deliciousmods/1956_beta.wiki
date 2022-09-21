@@ -33,7 +33,7 @@
 * Germany's "Defeat Western Communism" correctly provides war goals.
 * The Balkan diplomacy decisions are no longer unavailable if you do Invite Romania.
 * Monarchist Norway can now also ally r56 Germany. Is it really what you desired so much?
-* British diplomats have realized the mistakes of the past and were hevily sped up during the Imperial Conference negotiations. By a factor 24, if you are so curious. 
+* British diplomats have realized the mistakes of the past and were heavily sped up during the Imperial Conference negotiations. By a factor 24, if you are so curious. 
 * [WtT] Fixed a bug where Inner Mongolia enjoyed some freedom after the democratic Japanese civil war event was fired.
 * [WtT] HRE and Roman Empire formables keep Road to 56 and new states in mind.
 * [WtT] Japan should be far less likely to peace out China when they shouldn't, like being a puppet or having no land to offer.
