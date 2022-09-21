@@ -1,4 +1,6 @@
 **Highlights**
+* Coloured subjects game rule!
+* Unique laws for capitulated/in exile countries.
 
 **Additions**
 * A new game rule in the UI section allowing player to apply the overlord colour to the subject states/only low-level subject states. Nicer borders, is it all you wished for, right?
