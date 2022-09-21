@@ -4,13 +4,13 @@
 * A new game rule in the UI section allowing player to apply the overlord colour to the subject states/only low-level subject states. Nicer borders, is it all you wished for, right?
 * A unique conscription, trade and economy law for capitulated countries! There is no shame in defeat so long as the spirit is unconquered!
 * Added a decision to Poland should they become closely aligned with Germany. A token of cooperation, so to say.
-* [NSB] AI Strategy plan for democratic USSR -> Russia. Now with complete dissolution of the USSR.
-* Game rules to add cossack and regional German cores, for those who really like map fragmentations
+* Game rules to add cossack and regional German cores, for those who really like map fragmentations.
 * Historical leaders/commanders for Sri Lanka
-* Militaro-industrial focus branch for Ukraine
+* Militaro-industrial focus branch for Ukraine.
+* [NSB] AI Strategy plan for democratic USSR -> Russia. Now with complete dissolution of the USSR.
 
 **Adjustments and Balance**
-* Setting the language to a different option than English from the by default available options changes the starting event to a warning that Road to 56 doesn't support anything but English by default.
+* "Set the game to English" starting warning has become multilingual.
 * Assymetrical Warfare Doctrine no longer provides 10% recruitable population. No human wave tactics from now on!
 * Germany shall no longer be able to ally UK and France and get "Triumphant Will" national spirit that easily in r56 tree.
 * Fifth research slot made more accesssible for the USSR. Will it become a new scientist heaven? Only time and Gensek will see...
@@ -32,6 +32,8 @@
 * Polish Peasant Union shall no longer receive the wrong branch of the focus tree after the civil war completion.
 * Germany's "Defeat Western Communism" correctly provides war goals.
 * The Balkan diplomacy decisions are no longer unavailable if you do Invite Romania.
+* Monarchist Norway can now also ally r56 Germany. Is it really what you desired so much?
+* British diplomats have realized the mistakes of the past and were hevily sped up during the Imperial Conference negotiations. By a factor 24, if you are so curious. 
 * [WtT] Fixed a bug where Inner Mongolia enjoyed some freedom after the democratic Japanese civil war event was fired.
 * [WtT] HRE and Roman Empire formables keep Road to 56 and new states in mind.
 * [WtT] Japan should be far less likely to peace out China when they shouldn't, like being a puppet or having no land to offer.
@@ -52,4 +54,4 @@
 
 **GFX/UI**
 * A small number of cosmetic tags now apply properly. This includes Banana Empire, Russian Federation, Peru-Bolivian Confederation, and some other formables.
-* Two Indian ace portrait will also be used by middle eastern countries
+* Two Indian ace portrait will also be used by Middle Eastern countries.
