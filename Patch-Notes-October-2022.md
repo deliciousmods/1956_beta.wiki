@@ -12,8 +12,9 @@
 * [NSB] AI Strategy plan for democratic USSR -> Russia. Now with complete dissolution of the USSR.
 
 **Adjustments and Balance**
-* "Set the game language to English" starting warning was made multilingual.
+* Selecting any language but English now changes the starting event into a warning that you should change language selection.
 * Assymetrical Warfare Doctrine no longer provides 10% recruitable population. No human wave tactics from now on!
+* Decisions for communist Germany to make its civil war easier.
 * Germany shall no longer be able to ally UK and France and get "Triumphant Will" national spirit that easily in r56 tree.
 * Fifth research slot made more accesssible for the USSR. Will it become a new scientist heaven? Only time and Gensek will see...
 * [BftB] Eleftherios Venizelos can now finally return from exile and lead Greece towards democracy.
