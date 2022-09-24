@@ -2,6 +2,7 @@
 * Coloured subjects game rule!
 * Unique laws for capitulated/in exile countries.
 * Military-industrial focus branch for Ukraine.
+* Desert focused military branch for Arab countries with a generic tree
 
 **Additions**
 * A new game rule in the UI section allowing players to apply the overlord colour to the subject states/only low-level subject states. Nicer borders, is it all you wished for, right?
@@ -12,6 +13,7 @@
 * Added an historical Guanxi aviation instructor.
 * Some pre-NSB advisors were finally restored for Germany, they were of low priority.
 * [NSB] AI Strategy plan for democratic USSR -> Russia. Now with the complete dissolution of the USSR.
+* [Bftb] Camelry-related focuses for Arab countries using their new branch as well was Saudi Arabia.
 
 **Adjustments and Balance**
 * Selecting any language but English now changes the starting event into a warning that you should change language selection.
