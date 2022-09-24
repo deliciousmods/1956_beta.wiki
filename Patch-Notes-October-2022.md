@@ -1,15 +1,15 @@
 **Highlights**
 * Coloured subjects game rule!
 * Unique laws for capitulated/in exile countries.
+* Military-industrial focus branch for Ukraine.
 
 **Additions**
-* A new game rule in the UI section allowing player to apply the overlord colour to the subject states/only low-level subject states. Nicer borders, is it all you wished for, right?
-* A unique conscription, trade and economy law for capitulated countries! There is no shame in defeat so long as the spirit is unconquered!
+* A new game rule in the UI section allowing players to apply the overlord colour to the subject states/only low-level subject states. Nicer borders, is it all you wished for, right?
+* A unique conscription, trade, and economy law for capitulated countries! There is no shame in defeat so long as the spirit is unconquered!
 * Added a decision to Poland should they become closely aligned with Germany. A token of cooperation, so to say.
 * Game rules to add cossack and regional German cores, for those who really like map fragmentations.
 * Historical leaders/commanders for Sri Lanka
-* Militaro-industrial focus branch for Ukraine.
-* [NSB] AI Strategy plan for democratic USSR -> Russia. Now with complete dissolution of the USSR.
+* [NSB] AI Strategy plan for democratic USSR -> Russia. Now with the complete dissolution of the USSR.
 
 **Adjustments and Balance**
 * Selecting any language but English now changes the starting event into a warning that you should change language selection.
@@ -58,4 +58,5 @@
 
 **GFX/UI**
 * A small number of cosmetic tags now apply properly. This includes Banana Empire, Russian Federation, Peru-Bolivian Confederation, and some other formables.
-* Two Indian ace portrait will also be used by Middle Eastern countries.
+* Two Indian ace portraits will also be used by Middle Eastern countries.
+* Added a Saudi medium plane which was not ready for the last patch.
