@@ -37,13 +37,15 @@
 * The Balkan diplomacy decisions are no longer unavailable if you do Invite Romania.
 * Monarchist Norway can now also ally r56 Germany. Is it really what you desired so much?
 * British diplomats have realized the mistakes of the past and were heavily sped up during the Imperial Conference negotiations. By a factor 24, if you are so curious. 
-* Fixed a couple of bugs with the scripted occupation of Iran (most from vanilla but PDX ignores most my bug reports hmph).
+* Fixed a couple of bugs with the scripted occupation of Iran (most from vanilla but PDX ignores most of my bug reports hmph).
+* The queen of Madagascar announced in a surprising move that she wasn't transgender anymore and had adopted female pronouns.
 * [WtT] Fixed a bug where Inner Mongolia enjoyed some freedom after the democratic Japanese civil war event was fired.
 * [WtT] HRE and Roman Empire formables keep Road to 56 and new states in mind.
 * [WtT] Japan should be far less likely to peace out China when they shouldn't, like being a puppet or having no land to offer.
 * [NSB] Rebuilding one specific Sobor encourages a slight construction effort of the country after the civil war instead of the massive rebuilding program.
 * [NSB] Returning Democracy to the VKP(B) shall free the promised advisors.
 * [NSB] Fixed a Soviet focus tree branch featuring POUM-Rightist USSR cooperation. 
+
 
 **AI**
 * Fixed Mongolian AI strategy plan not working correctly. Moderate Amar will remain in power a bit more often now. 
