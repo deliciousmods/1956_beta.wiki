@@ -8,8 +8,9 @@
 * A unique conscription, trade, and economy law for capitulated countries! There is no shame in defeat so long as the spirit is unconquered!
 * Added a decision to Poland should they become closely aligned with Germany. A token of cooperation, so to say.
 * Game rules to add cossack and regional German cores, for those who really like map fragmentations.
-* Historical leaders/commanders for Sri Lanka
-* Added an historical Guanxi aviation instructor
+* Historical leaders/commanders for Sri Lanka.
+* Added an historical Guanxi aviation instructor.
+* Some pre-NSB advisors were finally restored for Germany, they were of low priority.
 * [NSB] AI Strategy plan for democratic USSR -> Russia. Now with the complete dissolution of the USSR.
 
 **Adjustments and Balance**
