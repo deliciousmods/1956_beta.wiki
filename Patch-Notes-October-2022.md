@@ -10,10 +10,13 @@
 * Added a decision to Poland should they become closely aligned with Germany. A token of cooperation, so to say.
 * Game rules to add cossack and regional German cores, for those who really like map fragmentations.
 * Historical leaders/commanders for Sri Lanka.
-* Added an historical Guanxi aviation instructor.
+* Added a historical Guanxi aviation instructor.
+* Replaced a few generic Scottish characters for historical ones. 
 * Some pre-NSB advisors were finally restored for Germany, they were of low priority.
+
 * [NSB] AI Strategy plan for democratic USSR -> Russia. Now with the complete dissolution of the USSR.
 * [Bftb] Camelry-related focuses for Arab countries using their new branch as well was Saudi Arabia.
+
 
 **Adjustments and Balance**
 * Selecting any language but English now changes the starting event into a warning that you should change language selection.
