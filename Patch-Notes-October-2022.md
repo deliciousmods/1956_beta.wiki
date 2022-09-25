@@ -2,7 +2,7 @@
 * Coloured subjects game rule!
 * Unique laws for capitulated/in exile countries.
 * Military-industrial focus branch for Ukraine.
-* Desert focused military branch for Arab countries with a generic tree
+* Desert-focused military branch for Arab countries with a generic tree
 
 **Additions**
 * A new game rule in the UI section allowing players to apply the overlord colour to the subject states/only low-level subject states. Nicer borders, is it all you wished for, right?
