@@ -9,6 +9,9 @@
 * Our player-lead peace option restored, AI gets disabled **and** the cost of every action is reduced to 0/1 now.
 * China shall no longer receive an overpowered buff if Manchukou declares the return of the Qing.
 * Barbarossa mission now has some negative effects if not fulfilled. Be fast, soldier!
+* [non-LaR] Added leader traits for Spanish rulers.
+* [non-LaR] Portugal starts with 3 research slots, added an extra focus to gain a maximum of 6 total. Also slightly reduced the starting war support.
+* [MtG] Britain will no longer leave the Commonwealth Research Group should a single dominion break away.
 
 **Fixes**
 * Fixed monarchist Germany getting stuck if a focus was completed at exactly 40 or 60 percent support.
