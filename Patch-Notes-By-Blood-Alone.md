@@ -19,7 +19,7 @@
 
 
 **AI**
-* 
+* Added alternate AI behaviours for Albania.
 
 **Localization**
 * PRC's "Guerilla Warfare" now has correct spelling.
