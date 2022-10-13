@@ -20,6 +20,7 @@
 
 **AI**
 * Added alternate AI behaviours for Albania and Czechoslovakia.
+* Random AI behaviour selections shall work correctly for Netherlands, Siam, Siuth Africa and New Zealand.
 
 **Localization**
 * PRC's "Guerilla Warfare" now has correct spelling.
