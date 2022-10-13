@@ -26,4 +26,4 @@
 
 **GFX/UI**
 * A specific Tibetian ruler now looks much better than he was before.
-* 
+* Improved Portrait for Juan Bosch. Were you aware that he is in the game?!
