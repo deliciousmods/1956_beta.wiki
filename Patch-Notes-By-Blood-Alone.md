@@ -16,6 +16,7 @@
 **Fixes**
 * Fixed monarchist Germany getting stuck if a focus was completed at exactly 40 or 60 percent support.
 * Some German politicians were mistaken for their friends in the government and Baldur has left for his own Universe.
+* Dismantling Maginot as France shall now correctly remove any possible protective modifiers.
 
 
 **AI**
