@@ -2,7 +2,8 @@
 * Updated the mod to By Blood Alone
 
 **Additions**
-* Added a few historical African leaders
+* Added a few historical African leaders.
+* Carpathian Ruthenia now "enjoys" a proper division should First Vienna Award for Hungary happen. 
 
 **Adjustments and Balance**
 * Merged many old Italian focuses (38 total) on top of already existing vanilla Italian Tree. More interactions, more expansions, more colonial developement!
@@ -24,7 +25,7 @@
 
 **AI**
 * Added alternate AI behaviours for Albania and Czechoslovakia.
-* Random AI behaviour selections shall work correctly for Netherlands, Siam, Siuth Africa and New Zealand.
+* Random AI behaviour selections shall work correctly for Netherlands, Siam, South Africa and New Zealand.
 
 **Localization**
 * PRC's "Guerilla Warfare" now has correct spelling.
