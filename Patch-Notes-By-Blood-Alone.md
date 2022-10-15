@@ -28,6 +28,7 @@
 
 **Localization**
 * PRC's "Guerilla Warfare" now has correct spelling.
+* Renamed many of the Italian focuses to strengthen the immersion of the tree.
 
 **GFX/UI**
 * A specific Tibetian ruler now looks much better than he was before.
