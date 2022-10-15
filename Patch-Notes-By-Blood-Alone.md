@@ -24,6 +24,9 @@
 * Added small rewards to Albanian integration and Bhutanese army decisions.
 * Fixed wrong state targets being used in Armenian decisions revolving interactions in Asia Minor.
 * Quebec Conscription Crisis shall be working properly in reducing the effective Canadian manpower.
+* Confiscating civilian trains can no longer give you armored ones.
+* Spirit of Saint Bernard doesn't raise the dead.
+* Italo-Spanish alliance correctly works for non-aligned Spain too.
 
 **AI**
 * Added alternate AI behaviours for Albania and Czechoslovakia.
