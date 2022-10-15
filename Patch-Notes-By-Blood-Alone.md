@@ -15,6 +15,7 @@
 * [non-LaR] Added leader traits for Spanish rulers.
 * [non-LaR] Portugal starts with 3 research slots, added an extra focus to gain a maximum of 6 total. Also slightly reduced the starting war support.
 * [non-BBA] Added a small monarchist/democratic branch for Italy should player decide to oppose the reign of il duce.
+* [MtG] Clearer conditions and requirements for Dutch political tree.
 * [MtG] Britain will no longer leave the Commonwealth Research Group should a single dominion break away.
 
 **Fixes**
