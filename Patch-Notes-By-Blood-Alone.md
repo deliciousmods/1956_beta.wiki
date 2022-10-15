@@ -11,6 +11,7 @@
 * Our player-lead peace option restored, AI gets disabled **and** the cost of every action is reduced to 0/1 now.
 * China shall no longer receive an overpowered buff if Manchukou declares the return of the Qing.
 * Barbarossa mission now has some negative effects if not fulfilled. Be fast, soldier!
+* Added a missing nation which can be secured by democratic Canada if latter is allied to USA.
 * [non-LaR] Added leader traits for Spanish rulers.
 * [non-LaR] Portugal starts with 3 research slots, added an extra focus to gain a maximum of 6 total. Also slightly reduced the starting war support.
 * [non-BBA] Added a small monarchist/democratic branch for Italy should player decide to oppose the reign of il duce.
@@ -22,6 +23,7 @@
 * Dismantling Maginot as France shall now correctly remove any possible protective modifiers.
 * Added small rewards to Albanian integration and Bhutanese army decisions.
 * Fixed wrong state targets being used in Armenian decisions revolving interactions in Asia Minor.
+* Quebec Conscription Crisis shall be working properly in reducing the effective Canadian manpower.
 
 **AI**
 * Added alternate AI behaviours for Albania and Czechoslovakia.
