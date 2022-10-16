@@ -2,19 +2,21 @@
 * Updated the mod to By Blood Alone
 
 **Additions**
-* Added a few historical African leaders.
-* New state in Carpathian Ruthenia. 
+* Added historical African leaders.
+* New state in Carpathian Ruthenia.
+* Added new white Russians
+* Added tungsten deposits in Rwanda-Urundi and British Columbia
 
 **Adjustments and Balance**
-* Merged many old Italian focuses (38 total) on top of already existing vanilla Italian Tree. More interactions, more expansions, more colonial developement!
+* Merged many old Italian focuses (38 total) on top of already existing vanilla Italian Tree. More interactions, more expansions, more colonial development!
 * Lend lease impact on war score halved.
-* Our player-lead peace option restored, AI gets disabled **and** the cost of every action is reduced to 0/1 now.
+* Our player-lead peace option restored, AI gets disabled, **and** the cost of every action is reduced to 0/1 now.
 * China shall no longer receive an overpowered buff if Manchukou declares the return of the Qing.
-* Barbarossa mission now has some negative effects if not fulfilled. Be fast, soldier!
-* Added a missing nation which can be secured by democratic Canada if latter is allied to USA.
+* Barbarossa's mission now has some negative effects if not fulfilled. Be fast, soldier!
+* Added a missing nation that can be secured by democratic Canada if the latter is allied to USA.
 * [non-LaR] Added leader traits for Spanish rulers.
-* [non-LaR] Portugal starts with 3 research slots, added an extra focus to gain a maximum of 6 total. Also slightly reduced the starting war support.
-* [non-BBA] Added a small monarchist/democratic branch for Italy should player decide to oppose the reign of il duce.
+* [non-LaR] Portugal starts with 3 research slots and added an extra focus to gain a maximum of 6 total. Also slightly reduced the starting war support.
+* [non-BBA] Added a small monarchist/democratic branch for Italy should the player decide to oppose the reign of il duce.
 * [MtG] Clearer conditions and requirements for Dutch political tree.
 * [MtG] Britain will no longer leave the Commonwealth Research Group should a single dominion break away.
 
@@ -31,13 +33,13 @@
 
 **AI**
 * Added alternate AI behaviours for Albania and Czechoslovakia.
-* Random AI behaviour selections shall work correctly for Netherlands, Siam, South Africa and New Zealand.
+* Random AI behaviour selections shall work correctly for the Netherlands, Siam, South Africa, and New Zealand.
 
 **Localization**
-* PRC's "Guerilla Warfare" now has correct spelling.
+* PRC's "Guerilla Warfare" now has the correct spelling.
 * Renamed many of the Italian focuses to strengthen the immersion of the tree.
 
 **GFX/UI**
-* A specific Tibetian ruler now looks much better than he was before.
+* A specific Tibetan ruler now looks much better than he was before.
 * Improved Portrait for Juan Bosch. Were you aware that he is in the game?!
-* Reaplaced many GFX in new focus trees with their r56 counterparts.
+* Replaced many GFX in new focus trees with their r56 counterparts.
