@@ -30,7 +30,7 @@
 * Confiscating civilian trains can no longer give you armored ones.
 * Spirit of Saint Bernard doesn't raise the dead.
 * Italo-Spanish alliance correctly works for non-aligned Spain too.
-* [NSB] Fixed several condition/availability/effect oversights in the Polish tree.
+* [NSB] Fixed several availability/effect oversights in the Polish tree.
 
 **AI**
 * Added alternate AI behaviours for Albania and Czechoslovakia.
