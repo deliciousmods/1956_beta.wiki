@@ -30,6 +30,7 @@
 * Confiscating civilian trains can no longer give you armored ones.
 * Spirit of Saint Bernard doesn't raise the dead.
 * Italo-Spanish alliance correctly works for non-aligned Spain too.
+* Fixed Tuvan focus names and resolved issue with focuses not being available for selection.
 * [NSB] Fixed several availability/effect oversights in the Polish tree.
 
 **AI**
