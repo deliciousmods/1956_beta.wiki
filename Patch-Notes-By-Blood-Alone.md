@@ -3,6 +3,8 @@
 
 **Additions**
 * Added historical African leaders.
+* Added Yemeni Characters
+* Added shared Arab focuses relative to irregular warfare.
 * New state in Carpathian Ruthenia.
 * Added new white Russians.
 * Added tungsten deposits in Rwanda-Urundi and British Columbia.
