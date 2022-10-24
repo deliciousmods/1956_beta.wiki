@@ -18,6 +18,7 @@
 * Barbarossa's mission now has some negative effects if not fulfilled. Be fast, soldier!
 * Added a missing nation that can be secured by democratic Canada if the latter is allied to USA.
 * Several (60) City-fall events are moved in on_actions file, leading to improved performance (less events for game to constantly check).
+* Cost of Guderian theorist doubled so others are also viable options.
 * [non-LaR] Added leader traits for Spanish rulers.
 * [non-LaR] Portugal starts with 3 research slots and added an extra focus to gain a maximum of 6 total. Also slightly reduced the starting war support.
 * [non-BBA] Added a small monarchist/democratic branch for Italy should the player decide to oppose the reign of il duce.
