@@ -9,6 +9,8 @@
 * Added new white Russians.
 * Added tungsten deposits in Rwanda-Urundi and British Columbia.
 * Game rule option to choose between BBA and r56 focus trees.
+* Strait of Bab el Mandeb. Perhaps it is time for Yemen to shine?
+* High mountains even the bravest of mountaineers would not be climbing up are now made into impassable zones.
 
 **Adjustments and Balance**
 * Merged many old Italian focuses (38 total) on top of already existing vanilla Italian Tree. More interactions, more expansions, more colonial development!
