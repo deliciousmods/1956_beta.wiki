@@ -10,7 +10,7 @@
 * Added tungsten deposits in Rwanda-Urundi and British Columbia.
 * Game rule option to choose between BBA and r56 focus trees.
 * Strait of Bab el Mandeb. Perhaps it is time for Yemen to shine?
-* High mountains even the bravest of mountaineers would not be climbing up are now made into impassable zones.
+* Impassable zones now represent the high mountains even the bravest of mountaineers would not be climbing up.
 
 **Adjustments and Balance**
 * Merged many old Italian focuses (38 total) on top of already existing vanilla Italian Tree. More interactions, more expansions, more colonial development!
@@ -38,6 +38,12 @@
 * Spirit of Saint Bernard no longer raises the dead.
 * Italo-Spanish alliance correctly works for non-aligned Spain too.
 * Fixed Tuvan focus names and resolved issue with focuses not being available for selection.
+* Fixed Genden not being displayed as purged in Choibalsan tree branch.
+* Tweaked some broken general creation for Poland if Sanation government is in charge.
+* The focus "Indian Merchant Navy" now correctly constructs naval bases in the area of interest.
+* Danzig shall now more consistently be able to join Germany if both sides end up in a war against each other.
+* Camille Chautemps shall no longer meet his weaker twin.
+* [WtT] Expanding Manchurian railways shall now correctly construct railways. 
 * [NSB] Fixed several availability/effect oversights in the Polish tree.
 
 **AI**
