@@ -45,6 +45,7 @@
 * Camille Chautemps shall no longer meet his weaker twin.
 * [WtT] Expanding Manchurian railways shall now correctly construct railways. 
 * [NSB] Fixed several availability/effect oversights in the Polish tree.
+* Some Spanish republican generals will no longer have to fight their dopplegangers.
 
 **AI**
 * Added alternate AI behaviours for Albania and Czechoslovakia.
