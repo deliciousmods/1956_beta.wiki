@@ -21,6 +21,8 @@
 * Added a missing nation that can be secured by democratic Canada if the latter is allied to USA.
 * Several (60) City-fall events are moved in on_actions file, leading to improved performance (less events for game to constantly check).
 * Cost of overly cheap Guderian theorist doubled.
+* Made a specific country leader available again for Greenland.
+* Lowered the cost of hiring for one Dutch advisor.
 * [non-LaR] Added leader traits for Spanish rulers.
 * [non-LaR] Portugal starts with 3 research slots and added an extra focus to gain a maximum of 6 total. Also slightly reduced the starting war support.
 * [non-BBA] Added a small monarchist/democratic branch for Italy should the player decide to oppose the reign of il duce.
@@ -43,6 +45,9 @@
 * The focus "Indian Merchant Navy" now correctly constructs naval bases in the area of interest.
 * Danzig shall now more consistently be able to join Germany if both sides end up in a war against each other.
 * Camille Chautemps shall no longer meet his weaker twin.
+* Fixed a wrongly applied check for Mannerheim should he become a leader.
+* Various generals and admirals from Canada, Chile, Colombia, Czechoslovakia, UK, Eritrea, Israel, Mongolia, Puerto Rico, Shanxi, Siam, Sri Lanka, Tuva, and Tunganistan.
+* Some country leaders from Hungary, Kurdistan and Namibia now shall receive proper leader traits.
 * [WtT] Expanding Manchurian railways shall now correctly construct railways. 
 * [NSB] Fixed several availability/effect oversights in the Polish tree.
 * Some Spanish republican generals will no longer have to fight their dopplegangers.
@@ -54,6 +59,7 @@
 **Localization**
 * PRC's "Guerilla Warfare" now has the correct spelling.
 * Renamed many of the Italian focuses to strengthen the immersion of the tree.
+* Localized some country advisors to match history for Albania, Eritrea, Germany, Guanxi, Israel, Mexico, Quebec, Sweden, Tunganistan, Ukraine, Vietnam, Yugoslavia and Yunnan.
 
 **GFX/UI**
 * A specific Tibetan ruler now looks much better than he was before.
