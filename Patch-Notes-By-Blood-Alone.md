@@ -2,6 +2,8 @@
 * Updated the mod to By Blood Alone
 
 **Additions**
+* Added Egypt on the starting map, with a focus tree.
+* Added colonial focuses for Italian East Africa
 * Added historical African leaders.
 * Added Yemeni Characters
 * Added shared Arab focuses relative to irregular warfare.
