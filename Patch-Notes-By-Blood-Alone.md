@@ -1,22 +1,21 @@
 **Highlights**
 * Updated the mod to By Blood Alone.
-* Added Egypt on the starting map, with a focus tree.
+* Added Egypt on the starting map with a brand new shiny focus tree!
 
 **Additions**
-* Added colonial focuses for Italian East Africa
+* Added colonial focuses for Italian East Africa.
 * Added historical African leaders.
-* Added Yemeni Characters
+* Added Yemeni Characters.
+* Strait of Bab el Mandeb. Perhaps it is time for Yemen to shine?
 * Added shared Arab focuses relative to irregular warfare.
-* New state in Carpathian Ruthenia.
+* New state in Carpathian Ruthenia. Lichtenstein is also now a state
 * Added new white Russians.
 * Added tungsten deposits in Rwanda-Urundi and British Columbia.
-* Game rule option to choose between BBA and r56 focus trees.
-* Strait of Bab el Mandeb. Perhaps it is time for Yemen to shine?
+* Game rule option to choose between BBA and r56 focus trees for Switzerland.
 * Impassable zones now represent the high mountains even the bravest of mountaineers would not be climbing up.
 
 **Adjustments and Balance**
 * Merged many old Italian focuses (38 total) on top of already existing vanilla Italian Tree. More interactions, more expansions, more colonial development!
-* Lend lease impact on war score halved.
 * Our player-lead peace option restored, AI gets disabled, **and** the cost of every action is reduced to 0/1 now.
 * China shall no longer receive an overpowered buff if Manchukou declares the return of the Qing.
 * Barbarossa's mission now has some negative effects if not fulfilled. Be fast, soldier!
@@ -25,11 +24,17 @@
 * Cost of overly cheap Guderian theorist doubled.
 * Made a specific country leader available again for Greenland.
 * Lowered the cost of hiring for one Dutch advisor.
+* Increased the manpower requirements for fascist Germany expansionist focuses.
+* We found the cure for aging, but with Stalin's constant paranoia it was impossible to give him one. Malenkow will surely take care of the matter.
+* Readjusted some of the triggers in events in an aim to improve the game's performance. 
+* Hiring Katyusha for singing will only be possible if the corresponding focus is comrpleted.
 * [non-LaR] Added leader traits for Spanish rulers.
 * [non-LaR] Portugal starts with 3 research slots and added an extra focus to gain a maximum of 6 total. Also slightly reduced the starting war support.
 * [non-BBA] Added a small monarchist/democratic branch for Italy should the player decide to oppose the reign of il duce.
 * [MtG] Clearer conditions and requirements for Dutch political tree.
 * [MtG] Britain will no longer leave the Commonwealth Research Group should a single dominion break away.
+* [LaR] Increased a cost of a very strong Portugal air chief.
+* [LaR] Fixed the UK Cryptologic Bomb idea not applying properly.
 
 **Fixes**
 * Fixed monarchist Germany getting stuck if a focus was completed at exactly 40 or 60 percent support.
@@ -50,6 +55,7 @@
 * Fixed a wrongly applied check for Mannerheim should he become a leader.
 * Various generals and admirals from Canada, Chile, Colombia, Czechoslovakia, UK, Eritrea, Israel, Mongolia, Puerto Rico, Shanxi, Siam, Sri Lanka, Tuva, and Tunganistan.
 * Some country leaders from Hungary, Kurdistan and Namibia now shall receive proper leader traits.
+* Fixed Timor-Leste popup while they are not present on the map.
 * [WtT] Expanding Manchurian railways shall now correctly construct railways. 
 * [NSB] Fixed several availability/effect oversights in the Polish tree.
 * Some Spanish republican generals will no longer have to fight their dopplegangers.
@@ -62,8 +68,10 @@
 * PRC's "Guerilla Warfare" now has the correct spelling.
 * Renamed many of the Italian focuses to strengthen the immersion of the tree.
 * Localized some country advisors to match history for Albania, Eritrea, Germany, Guanxi, Israel, Mexico, Quebec, Sweden, Tunganistan, Ukraine, Vietnam, Yugoslavia and Yunnan.
+* Added some localization to a few Russian non-communist focuses.
 
 **GFX/UI**
 * A specific Tibetan ruler now looks much better than he was before.
 * Improved Portrait for Juan Bosch. Were you aware that he is in the game?!
 * Replaced many GFX in new focus trees with their r56 counterparts.
+* [DoD] New GFX for some Hungarian focuses!
