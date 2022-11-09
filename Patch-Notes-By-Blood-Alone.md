@@ -5,6 +5,8 @@
 **Additions**
 * Added colonial focuses for Italian East Africa.
 * Added historical African leaders.
+* Added Argentine Characters and somes focuses.
+* Added some Australian focuses.
 * Added Yemeni Characters.
 * Strait of Bab el Mandeb. Perhaps it is time for Yemen to shine?
 * Added shared Arab focuses relative to irregular warfare.
