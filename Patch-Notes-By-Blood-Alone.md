@@ -27,7 +27,7 @@
 * Increased the manpower requirements for fascist Germany expansionist focuses.
 * We found the cure for aging, but with Stalin's constant paranoia it was impossible to give him one. Malenkow will surely take care of the matter.
 * Readjusted some of the triggers in events in an aim to improve the game's performance. 
-* Hiring Katyusha for singing will only be possible if the corresponding focus is comrpleted.
+* Hiring Katyusha for singing will only be possible if the corresponding focus is completed.
 * [non-LaR] Added leader traits for Spanish rulers.
 * [non-LaR] Portugal starts with 3 research slots and added an extra focus to gain a maximum of 6 total. Also slightly reduced the starting war support.
 * [non-BBA] Added a small monarchist/democratic branch for Italy should the player decide to oppose the reign of il duce.
