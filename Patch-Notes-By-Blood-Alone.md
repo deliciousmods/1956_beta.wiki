@@ -30,6 +30,7 @@
 * We found the cure for aging, but with Stalin's constant paranoia it was impossible to give him one. Malenkow will surely take care of the matter.
 * Readjusted some of the triggers in events in an aim to improve the game's performance. 
 * Hiring Katyusha for singing will only be possible if the corresponding focus is completed.
+* More victory points in Sudan, Kenya and Mozambique.
 * [non-LaR] Added leader traits for Spanish rulers.
 * [non-LaR] Portugal starts with 3 research slots and added an extra focus to gain a maximum of 6 total. Also slightly reduced the starting war support.
 * [non-BBA] Added a small monarchist/democratic branch for Italy should the player decide to oppose the reign of il duce.
@@ -71,6 +72,7 @@
 * Renamed many of the Italian focuses to strengthen the immersion of the tree.
 * Localized some country advisors to match history for Albania, Eritrea, Germany, Guanxi, Israel, Mexico, Quebec, Sweden, Tunganistan, Ukraine, Vietnam, Yugoslavia and Yunnan.
 * Added some localization to a few Russian non-communist focuses.
+* Made Ukraine's localization more dynamic.
 
 **GFX/UI**
 * A specific Tibetan ruler now looks much better than he was before.
