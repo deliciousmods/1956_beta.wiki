@@ -16,6 +16,7 @@
 * Added tungsten deposits in Rwanda-Urundi and British Columbia.
 * Game rule option to choose between BBA and r56 focus trees for Switzerland.
 * Impassable zones now represent the high mountains even the bravest of mountaineers would not be climbing up.
+* A decision to launch military exercises across the country with generic/shared focus trees, aiming to provide additional army experience.
 
 **Adjustments and Balance**
 * Merged many old Italian focuses (38 total) on top of already existing vanilla Italian Tree. More interactions, more expansions, more colonial development!
