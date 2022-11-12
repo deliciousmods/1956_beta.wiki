@@ -1,6 +1,7 @@
 **Highlights**
 * Updated the mod to By Blood Alone.
 * Added Egypt on the starting map with a brand new shiny focus tree!
+* The old Mexican r56 tree got reworked and heavily readjusted, aiming to match the currrent standarts.
 
 **Additions**
 * Added colonial focuses for Italian East Africa.
@@ -59,6 +60,7 @@
 * Various generals and admirals from Canada, Chile, Colombia, Czechoslovakia, UK, Eritrea, Israel, Mongolia, Puerto Rico, Shanxi, Siam, Sri Lanka, Tuva, and Tunganistan.
 * Some country leaders from Hungary, Kurdistan and Namibia now shall receive proper leader traits.
 * Fixed Timor-Leste popup while they are not present on the map.
+* Mexican r56 tree readjusted and improved.
 * [WtT] Expanding Manchurian railways shall now correctly construct railways. 
 * [NSB] Fixed several availability/effect oversights in the Polish tree.
 * Some Spanish republican generals will no longer have to fight their dopplegangers.
