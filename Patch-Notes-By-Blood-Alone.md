@@ -40,6 +40,8 @@
 * [MtG] Britain will no longer leave the Commonwealth Research Group should a single dominion break away.
 * [LaR] Increased a cost of a very strong Portugal air chief.
 * [LaR] Fixed the UK Cryptologic Bomb idea not applying properly.
+* [BfTB] Uncovered a few of the hidden effects in the Greek focus tree for a better game clarity.
+* [BfTB] Slightly buffed Metaxas as the leader.
 
 **Fixes**
 * Fixed monarchist Germany getting stuck if a focus was completed at exactly 40 or 60 percent support.
@@ -62,6 +64,7 @@
 * Some country leaders from Hungary, Kurdistan and Namibia now shall receive proper leader traits.
 * Fixed Timor-Leste popup while they are not present on the map.
 * Mexican r56 tree readjusted and improved.
+* Ioannis Metaxas shall no longer use his outdated portrait.
 * [WtT] Expanding Manchurian railways shall now correctly construct railways. 
 * [NSB] Fixed several availability/effect oversights in the Polish tree.
 * Some Spanish republican generals will no longer have to fight their dopplegangers.
