@@ -1,14 +1,14 @@
 **Highlights**
 * Updated the mod to By Blood Alone.
 * Added Egypt on the starting map with a brand new shiny focus tree!
-* The old Mexican r56 tree got reworked and heavily readjusted, aiming to match the currrent standarts.
+* The old Mexican r56 tree got reworked and heavily readjusted, aiming to match the current standards.
 
 **Additions**
 * Added Liechtenstein onto the map, though unreleased and with no focus tree yet.
 * Added Southern Schleswig as a state to better represent Denmark claiming it.
 * Added colonial focuses for Italian East Africa.
 * Added historical African leaders.
-* Added Argentine Characters and somes focuses.
+* Added Argentine Characters and some focuses.
 * Added some Australian focuses.
 * Added Yemeni Characters.
 * Strait of Bab el Mandeb. Perhaps it is time for Yemen to shine?
@@ -23,12 +23,13 @@
 **Adjustments and Balance**
 * Merged many old Italian focuses (38 total) on top of already existing vanilla Italian Tree. More interactions, more expansions, more colonial development!
 * Our player-lead peace option restored, AI gets disabled, **and** the cost of every action is reduced to 0/1 now.
-* China shall no longer receive an overpowered buff if Manchukou declares the return of the Qing.
+* Slightly adjusted the positioning of the Kiel canal.
+* China shall no longer receive an overpowered buff if Manchukuo declares the return of the Qing.
 * Barbarossa's mission now has some negative effects if not fulfilled. Be fast, soldier!
 * Syria's authoritarian name and leader changed.
 * Israel's 'Zionist Consensus' national spirit has been buffed slightly to better prepare for a potentially hostile Egypt.
 * Added a missing nation that can be secured by democratic Canada if the latter is allied to USA.
-* Several (60) City-fall events are moved in on_actions file, leading to improved performance (less events for game to constantly check).
+* Several (60) City-fall events are moved in on actions file, leading to improved performance (less events for game to constantly check).
 * Cost of overly cheap Guderian theorist doubled.
 * Made a specific country leader available again for Greenland.
 * Lowered the cost of hiring for one Dutch advisor.
@@ -36,11 +37,11 @@
 * We found the cure for aging, but with Stalin's constant paranoia it was impossible to give him one. Malenkow will surely take care of the matter.
 * Readjusted some of the triggers in events in an aim to improve the game's performance. 
 * Hiring Katyusha for singing will only be possible if the corresponding focus is completed.
-* Mored victory points in Sudan, Kenya and Mozambique.
+* Additional victory points in Sudan, Kenya and Mozambique.
 * Mexican r56 tree readjusted and improved.
-* [non-LaR] Added leader traits for Spanish rulers.
-* [non-LaR] Portugal starts with 3 research slots and added an extra focus to gain a maximum of 6 total. Also slightly reduced the starting war support.
-* [non-BBA] Added a small monarchist/democratic branch for Italy should the player decide to oppose the reign of il duce.
+* [Non-LaR] Added leader traits for Spanish rulers.
+* [Non-LaR] Portugal starts with 3 research slots and added an extra focus to gain a maximum of 6 total. Also slightly reduced the starting war support.
+* [Non-BBA] Added a small monarchist/democratic branch for Italy should the player decide to oppose the reign of Il Duce.
 * [MtG] Clearer conditions and requirements for Dutch political tree.
 * [MtG] Britain will no longer leave the Commonwealth Research Group should a single dominion break away.
 * [LaR] Increased a cost of a very strong Portugal air chief.
@@ -55,7 +56,7 @@
 * Added small rewards to Albanian integration and Bhutanese army decisions.
 * Fixed wrong state targets being used in Armenian decisions revolving interactions in Asia Minor.
 * Quebec Conscription Crisis shall be working properly in reducing the effective Canadian manpower.
-* Confiscating civilian trains can no longer give you armored ones.
+* Confiscating civilian trains can no longer give you armoured ones.
 * Spirit of Saint Bernard no longer raises the dead.
 * Italo-Spanish alliance correctly works for non-aligned Spain too.
 * Fixed Tuvan focus names and resolved issue with focuses not being available for selection.
@@ -71,14 +72,14 @@
 * Ioannis Metaxas shall no longer use his outdated portrait.
 * [WtT] Expanding Manchurian railways shall now correctly construct railways. 
 * [NSB] Fixed several availability/effect oversights in the Polish tree.
-* Some Spanish republican generals will no longer have to fight their dopplegangers.
+* Some Spanish republican generals will no longer have to fight their doppelgangers.
 
 **AI**
 * Added alternate AI behaviours for Albania and Czechoslovakia.
 * Random AI behaviour selections shall work correctly for the Netherlands, Siam, South Africa, and New Zealand.
 
 **Localization**
-* PRC's "Guerilla Warfare" now has the correct spelling.
+* PRC's "Guerrilla Warfare" now has the correct spelling.
 * Renamed many of the Italian focuses to strengthen the immersion of the tree.
 * Localized some country advisors to match history for Albania, Eritrea, Germany, Guanxi, Israel, Mexico, Quebec, Sweden, Tunganistan, Ukraine, Vietnam, Yugoslavia and Yunnan.
 * Added some localization to a few Russian non-communist focuses.
