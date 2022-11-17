@@ -25,6 +25,8 @@
 * Our player-lead peace option restored, AI gets disabled, **and** the cost of every action is reduced to 0/1 now.
 * China shall no longer receive an overpowered buff if Manchukou declares the return of the Qing.
 * Barbarossa's mission now has some negative effects if not fulfilled. Be fast, soldier!
+* Syria's authoritarian name and leader changed.
+* Israel's 'Zionist Consensus' national spirit has been buffed slightly to better prepare for a potentially hostile Egypt.
 * Added a missing nation that can be secured by democratic Canada if the latter is allied to USA.
 * Several (60) City-fall events are moved in on_actions file, leading to improved performance (less events for game to constantly check).
 * Cost of overly cheap Guderian theorist doubled.
