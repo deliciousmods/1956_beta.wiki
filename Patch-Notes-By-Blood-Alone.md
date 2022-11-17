@@ -4,6 +4,8 @@
 * The old Mexican r56 tree got reworked and heavily readjusted, aiming to match the currrent standarts.
 
 **Additions**
+* Added Liechtenstein onto the map, though unreleased and with no focus tree yet.
+* Added Southern Schleswig as a state to better represent Denmark claiming it.
 * Added colonial focuses for Italian East Africa.
 * Added historical African leaders.
 * Added Argentine Characters and somes focuses.
@@ -84,4 +86,5 @@
 * A specific Tibetan ruler now looks much better than he was before.
 * Improved Portrait for Juan Bosch. Were you aware that he is in the game?!
 * Replaced many GFX in new focus trees with their r56 counterparts.
+* Shiny portraits for Liechtenstein.
 * [DoD] New GFX for some Hungarian focuses!
