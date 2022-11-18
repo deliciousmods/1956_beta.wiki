@@ -19,6 +19,7 @@
 * Game rule option to choose between BBA and r56 focus trees for Switzerland.
 * Impassable zones now represent the high mountains even the bravest of mountaineers would not be climbing up.
 * A decision to launch military exercises across the country with generic/shared focus trees, aiming to provide additional army experience.
+* [DoD and NSB] Romania can unlock some army spirits for free by increasing the size of their reserve divisions or creating an armored division.
 
 **Adjustments and Balance**
 * Merged many old Italian focuses (38 total) on top of already existing vanilla Italian Tree. More interactions, more expansions, more colonial development!
@@ -28,17 +29,18 @@
 * Barbarossa's mission now has some negative effects if not fulfilled. Be fast, soldier!
 * Syria's authoritarian name and leader changed.
 * Israel's 'Zionist Consensus' national spirit has been buffed slightly to better prepare for a potentially hostile Egypt.
-* Added a missing nation that can be secured by democratic Canada if the latter is allied to USA.
-* Several (60) City-fall events are moved in on actions file, leading to improved performance (less events for game to constantly check).
+* Added a missing nation that can be secured by democratic Canada if the latter is allied to the USA.
+* Several (60) City-fall events are moved in "on action" files, leading to improved performance (there are fewer events for the game to constantly check).
 * Cost of overly cheap Guderian theorist doubled.
 * Made a specific country leader available again for Greenland.
-* Lowered the cost of hiring for one Dutch advisor.
+* Lowered the cost of hiring one Dutch advisor.
 * Increased the manpower requirements for fascist Germany expansionist focuses.
-* We found the cure for aging, but with Stalin's constant paranoia it was impossible to give him one. Malenkow will surely take care of the matter.
-* Readjusted some of the triggers in events in an aim to improve the game's performance. 
+* We found the cure for aging, but with Stalin's constant paranoia it was impossible to give him one. Malenkov will surely take care of the matter.
+* Readjusted some of the triggers in events with the aim to improve the game's performance. 
 * Hiring Katyusha for singing will only be possible if the corresponding focus is completed.
-* Additional victory points in Sudan, Kenya and Mozambique.
+* Additional victory points in Sudan, Kenya, and Mozambique.
 * Mexican r56 tree readjusted and improved.
+* Mao Zedong and other committed communists like Zhu De won't be available if you decide to "destroy the communists"
 * [Non-LaR] Added leader traits for Spanish rulers.
 * [Non-LaR] Portugal starts with 3 research slots and added an extra focus to gain a maximum of 6 total. Also slightly reduced the starting war support.
 * [Non-BBA] Added a small monarchist/democratic branch for Italy should the player decide to oppose the reign of Il Duce.
@@ -54,13 +56,13 @@
 * Some German politicians were mistaken for their friends in the government and Baldur has left for his own Universe.
 * Dismantling Maginot as France shall now correctly remove any possible protective modifiers.
 * Added small rewards to Albanian integration and Bhutanese army decisions.
-* Fixed wrong state targets being used in Armenian decisions revolving interactions in Asia Minor.
+* Fixed wrong state targets being used in Armenian decisions revolving around interactions in Asia Minor.
 * Quebec Conscription Crisis shall be working properly in reducing the effective Canadian manpower.
 * Confiscating civilian trains can no longer give you armoured ones.
 * Spirit of Saint Bernard no longer raises the dead.
 * Italo-Spanish alliance correctly works for non-aligned Spain too.
-* Fixed Tuvan focus names and resolved issue with focuses not being available for selection.
-* Fixed Genden not being displayed as purged in Choibalsan tree branch.
+* Fixed Tuvan focus names and resolved issues with focuses not being available for selection.
+* Fixed Genden not being displayed as purged in the Choibalsan tree branch.
 * Tweaked some broken general creation for Poland if Sanation government is in charge.
 * The focus "Indian Merchant Navy" now correctly constructs naval bases in the area of interest.
 * Danzig shall now more consistently be able to join Germany if both sides end up in a war against each other.
