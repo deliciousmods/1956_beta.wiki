@@ -20,6 +20,7 @@
 * Impassable zones now represent the high mountains even the bravest of mountaineers would not be climbing up.
 * A decision to launch military exercises across the country with generic/shared focus trees, aiming to provide additional army experience.
 * [DoD and NSB] Romania can unlock some army spirits for free by increasing the size of their reserve divisions or creating an armored division.
+* Added some Iraqi characters (to be continued)
 
 **Adjustments and Balance**
 * Merged many old Italian focuses (38 total) on top of already existing vanilla Italian Tree. More interactions, more expansions, more colonial development!
