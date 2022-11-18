@@ -19,6 +19,7 @@
 * Game rule option to choose between BBA and r56 focus trees for Switzerland.
 * Impassable zones now represent the high mountains even the bravest of mountaineers would not be climbing up.
 * A decision to launch military exercises across the country with generic/shared focus trees, aiming to provide additional army experience.
+* New air chief for Mexico.
 * [DoD and NSB] Romania can unlock some army spirits for free by increasing the size of their reserve divisions or creating an armored division.
 * [Not BBA]Some focuses will grant divisions medals if you don't have the By blood alone dlc. 
 * Added some Iraqi characters (to be continued)
@@ -44,15 +45,19 @@
 * Additional victory points in Sudan, Kenya, and Mozambique.
 * Mexican r56 tree readjusted and improved.
 * Mao Zedong and other committed communists like Zhu De won't be available if you decide to "destroy the communists"
+* Removed poorly balanced designers from Mexican r56 tree.
+* Polish scientists now require strong industrial support to provide the country with 5th and 6th research slots.  
 * [Non-LaR] Added leader traits for Spanish rulers.
 * [Non-LaR] Portugal starts with 3 research slots and added an extra focus to gain a maximum of 6 total. Also slightly reduced the starting war support.
 * [Non-BBA] Added a small monarchist/democratic branch for Italy should the player decide to oppose the reign of Il Duce.
 * [MtG] Clearer conditions and requirements for Dutch political tree.
 * [MtG] Britain will no longer leave the Commonwealth Research Group should a single dominion break away.
+* [LaR] Player shall now have easier time fighting the "garrison influence" mechanics before the SCW - timer delay for them was heavily increased for the opposing AI.
 * [LaR] Increased a cost of a very strong Portugal air chief.
 * [LaR] Fixed the UK Cryptologic Bomb idea not applying properly.
 * [BfTB] Uncovered a few of the hidden effects in the Greek focus tree for a better game clarity.
 * [BfTB] Slightly buffed Metaxas as the leader.
+* [NSB] Monarchist path for Poland can now select a chief of army. 
 
 **Fixes**
 * Fixed monarchist Germany getting stuck if a focus was completed at exactly 40 or 60 percent support.
@@ -75,14 +80,21 @@
 * Some country leaders from Hungary, Kurdistan and Namibia now shall receive proper leader traits.
 * Fixed Timor-Leste popup while they are not present on the map.
 * Ioannis Metaxas shall no longer use his outdated portrait.
+* Fixed integrated puppet being unaffected by the "Coloured Subjects" game rule.
+* Some Spanish republican generals will no longer have to fight their doppelgangers.
+* Luxembourg can no longer become free by joining Allies while being a puppet.
+* Fixed an event where France will not be added into UK faction upon invitation.
+* Resolved an issue where wrong Italy could be added after the completion of focus "Pact of Steel". Diplomacy at it's best...
 * [WtT] Expanding Manchurian railways shall now correctly construct railways. 
 * [NSB] Fixed several availability/effect oversights in the Polish tree.
 * [LaR] Rebels in Portugal shouldn't lack a focus tree anymore
-* Some Spanish republican generals will no longer have to fight their doppelgangers.
+* [BftB] Fixed Turkish investment decisions. Now you get a decision, and you, and you!
 
 **AI**
 * Added alternate AI behaviours for Albania and Czechoslovakia.
 * Random AI behaviour selections shall work correctly for the Netherlands, Siam, South Africa, and New Zealand.
+* Germany will like Italy a little bit less now from the Pact of Steel and vice versa. They are just friends.
+* Germany supported by "Random" AI behaviour will be more likely to do alt-history scenarios.
 
 **Localization**
 * PRC's "Guerrilla Warfare" now has the correct spelling.
