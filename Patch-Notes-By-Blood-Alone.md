@@ -6,6 +6,7 @@
 **Additions**
 * Added Liechtenstein onto the map, though unreleased and with no focus tree yet.
 * Added Southern Schleswig as a state to better represent Denmark claiming it.
+* New state in Carpathian Ruthenia.
 * Added colonial focuses for Italian East Africa.
 * Added historical African leaders.
 * Added Argentine Characters and some focuses.
@@ -13,7 +14,6 @@
 * Added Yemeni Characters.
 * Strait of Bab el Mandeb. Perhaps it is time for Yemen to shine?
 * Added shared Arab focuses relative to irregular warfare.
-* New state in Carpathian Ruthenia. Lichtenstein is also now a state
 * Added new white Russians.
 * Added tungsten deposits in Rwanda-Urundi and British Columbia.
 * Game rule option to choose between BBA and r56 focus trees for Switzerland.
@@ -46,7 +46,8 @@
 * Mexican r56 tree readjusted and improved.
 * Mao Zedong and other committed communists like Zhu De won't be available if you decide to "destroy the communists"
 * Removed poorly balanced designers from Mexican r56 tree.
-* Polish scientists now require strong industrial support to provide the country with 5th and 6th research slots.  
+* Polish scientists now require strong industrial support to provide the country with 5th and 6th research slots. 
+* Added Crimean mountains. It is not much, but you can now enjoy an even nicer view on Yalta Conference! 
 * [Non-LaR] Added leader traits for Spanish rulers.
 * [Non-LaR] Portugal starts with 3 research slots and added an extra focus to gain a maximum of 6 total. Also slightly reduced the starting war support.
 * [Non-BBA] Added a small monarchist/democratic branch for Italy should the player decide to oppose the reign of Il Duce.
@@ -85,6 +86,7 @@
 * Luxembourg can no longer become free by joining Allies while being a puppet.
 * Fixed an event where France will not be added into UK faction upon invitation.
 * Resolved an issue where wrong Italy could be added after the completion of focus "Pact of Steel". Diplomacy at it's best...
+* Kirkenes, Memel and some Ukrainian VPs now have correct map positions.
 * [WtT] Expanding Manchurian railways shall now correctly construct railways. 
 * [NSB] Fixed several availability/effect oversights in the Polish tree.
 * [LaR] Rebels in Portugal shouldn't lack a focus tree anymore
