@@ -23,6 +23,7 @@
 * [DoD and NSB] Romania can unlock some army spirits for free by increasing the size of their reserve divisions or creating an armored division.
 * [Not BBA]Some focuses will grant divisions medals if you don't have the By blood alone dlc. 
 * Added some Iraqi characters (to be continued)
+* Added focuses and other improvements to the r56 Ethiopian tree
 * Added decisions to grant medals to some special forces.
 
 **Adjustments and Balance**
