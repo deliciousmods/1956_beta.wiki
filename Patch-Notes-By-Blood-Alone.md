@@ -112,3 +112,4 @@
 * Replaced many GFX in new focus trees with their r56 counterparts.
 * Shiny portraits for Liechtenstein.
 * [DoD] New GFX for some Hungarian focuses!
+* [NSB] Make use of most of the r56 tank 2d art in the tank designer (and split it by model/variant)
