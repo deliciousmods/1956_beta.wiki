@@ -9,9 +9,9 @@
 * New state in Carpathian Ruthenia.
 * Added colonial focuses for Italian East Africa.
 * Added historical African leaders.
-* Added Argentine Characters and some focuses.
+* Added Argentine characters and some focuses.
 * Added some Australian focuses.
-* Added Yemeni Characters.
+* Added Yemeni characters.
 * Strait of Bab el Mandeb. Perhaps it is time for Yemen to shine?
 * Added shared Arab focuses relative to irregular warfare.
 * Added new white Russians.
@@ -21,9 +21,9 @@
 * A decision to launch military exercises across the country with generic/shared focus trees, aiming to provide additional army experience.
 * New air chief for Mexico.
 * [DoD and NSB] Romania can unlock some army spirits for free by increasing the size of their reserve divisions or creating an armored division.
-* [Not BBA]Some focuses will grant divisions medals if you don't have the By blood alone dlc. 
+* [Non-BBA] Some focuses will grant divisions medals if you don't have the By blood alone dlc. 
 * Added some Iraqi characters (to be continued)
-* Added focuses and other improvements to the r56 Ethiopian tree
+* [Non-BBA] Added focuses and other improvements to the r56 Ethiopian tree
 * Added decisions to grant medals to some special forces.
 
 **Adjustments and Balance**
