@@ -20,11 +20,11 @@
 * Impassable zones now represent the high mountains even the bravest of mountaineers would not be climbing up.
 * A decision to launch military exercises across the country with generic/shared focus trees, aiming to provide additional army experience.
 * New air chief for Mexico.
-* [DoD and NSB] Romania can unlock some army spirits for free by increasing the size of their reserve divisions or creating an armored division.
-* [Non-BBA] Some focuses will grant divisions medals if you don't have the By blood alone dlc. 
-* Added some Iraqi characters (to be continued)
-* [Non-BBA] Added focuses and other improvements to the r56 Ethiopian tree
+* Added some Iraqi characters (to be continued).
 * Added decisions to grant medals to some special forces.
+* [Non-BBA] Added focuses and other improvements to the r56 Ethiopian tree.
+* [Non-BBA] Some focuses will grant divisions medals if you don't have the By blood alone dlc. 
+* [DoD and NSB] Romania can unlock some army spirits for free by increasing the size of their reserve divisions or creating an armored division.
 
 **Adjustments and Balance**
 * Merged many old Italian focuses (38 total) on top of already existing vanilla Italian Tree. More interactions, more expansions, more colonial development!
@@ -89,9 +89,9 @@
 * Resolved an issue where wrong Italy could be added after the completion of focus "Pact of Steel". Diplomacy at it's best...
 * Kirkenes, Memel and some Ukrainian VPs now have correct map positions.
 * [WtT] Expanding Manchurian railways shall now correctly construct railways. 
-* [NSB] Fixed several availability/effect oversights in the Polish tree.
 * [LaR] Rebels in Portugal shouldn't lack a focus tree anymore
 * [BftB] Fixed Turkish investment decisions. Now you get a decision, and you, and you!
+* [NSB] Fixed several availability/effect oversights in the Polish tree.
 
 **AI**
 * Added alternate AI behaviours for Albania and Czechoslovakia.
