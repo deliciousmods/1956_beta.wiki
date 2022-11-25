@@ -8,6 +8,7 @@
 * Added Southern Schleswig as a state to better represent Denmark claiming it.
 * New state in Carpathian Ruthenia.
 * Added colonial focuses for Italian East Africa.
+* Added a focus for France, Britain and China to purchase American weaponary.
 * Added historical African leaders.
 * Added Argentine characters and some focuses.
 * Added some Australian focuses.
