@@ -111,5 +111,6 @@
 * Improved Portrait for Juan Bosch. Were you aware that he is in the game?!
 * Replaced many GFX in new focus trees with their r56 counterparts.
 * Shiny portraits for Liechtenstein.
+* Three nice portraits for Mongolian leaders.
 * [DoD] New GFX for some Hungarian focuses!
 * [NSB] Make use of most of the r56 tank 2d art in the tank designer (and split it by model/variant)
