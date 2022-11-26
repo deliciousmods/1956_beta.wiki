@@ -82,7 +82,7 @@
 * Danzig shall now more consistently be able to join Germany if both sides end up in a war against each other.
 * Camille Chautemps shall no longer meet his weaker twin.
 * Fixed a wrongly applied check for Mannerheim should he become a leader.
-* Various generals and admirals from Canada, Chile, Colombia, Czechoslovakia, UK, Eritrea, Israel, Mongolia, Puerto Rico, Shanxi, Siam, Sri Lanka, Tuva, and Tunganistan.
+* Various generals and admirals from Canada, Chile, Colombia, Czechoslovakia, UK, Eritrea, Israel, Mongolia, Puerto Rico, Shanxi, Siam, Sri Lanka, Tuva, and Tunganistan will have correct traits.
 * Some country leaders from Hungary, Kurdistan and Namibia now shall receive proper leader traits.
 * Fixed Timor-Leste popup while they are not present on the map.
 * Ioannis Metaxas shall no longer use his outdated portrait.
