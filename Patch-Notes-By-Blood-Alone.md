@@ -25,6 +25,7 @@
 * New air chief for Mexico.
 * Added some Iraqi characters (to be continued).
 * Added decisions to grant medals to some special forces.
+* Decision for Argentina to core the British islands in the area if they own them.
 * [Non-BBA] Added focuses and other improvements to the r56 Ethiopian tree.
 * [Non-BBA] Some focuses will grant divisions medals if you don't have the By blood alone dlc. 
 * [DoD and NSB] Romania can unlock some army spirits for free by increasing the size of their reserve divisions or creating an armored division.
