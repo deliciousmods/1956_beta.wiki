@@ -3,7 +3,7 @@
 * Added Egypt on the starting map with a brand new shiny focus tree!
 * The old Mexican r56 tree got reworked and heavily readjusted, aiming to match the current standards.
 * The mod now has achievements of its own, they are under the playthrough overview menu.
-* The mod now supports Spanish translation. This is experimental. 
+* Support of the Spanish translation. Experimental feature! 
 
 **Additions**
 * Added Liechtenstein onto the map, though unreleased and with no focus tree yet.
