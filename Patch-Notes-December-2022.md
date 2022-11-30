@@ -18,4 +18,4 @@
 * 
 
 **GFX/UI**
-* 
+* Fixed a messed up main menu for DLC subscription users.
