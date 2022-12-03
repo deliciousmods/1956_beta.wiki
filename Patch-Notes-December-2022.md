@@ -1,5 +1,6 @@
 **Highlights**
 * Experimental state renaming based on controller.
+* Hunted down and eliminated some broken decisions that caused considerable lag.
 
 **Additions**
 * 
