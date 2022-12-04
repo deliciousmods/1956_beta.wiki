@@ -1,22 +1,45 @@
 **Highlights**
-* Experimental state renaming based on controller.
-* Hunted down and eliminated some broken decisions that caused considerable lag.
+* Experimental state renaming based on controller's tag. Implemented for only for some states though.
+* Hunted down and eliminated some broken decisions that caused considerable game delays for everybody.
 
 **Additions**
-* 
+* Game rule for dynamic state renaming for a number of states if the respective controller of the state is changed. 
+* Operation "Hunt the Bear" allows you to faster getting rid of Stalin for USSR on Centre branch. Who needs a ruthless dictator anyway, right?
+* Added two focuses featuring some potential power struggle after Stalin was taken care of.
 
 **Adjustments and Balance**
+* Some of the economic laws had their tooltips showcase the USA focuses, now no more. Globalists around the world now tremble in fear.
+* Decreased the amount of tension which is being removed after the ending of the Soviet Civil War. The world will still remain tense strained, somewhat.
+* PRC can now justify their existence earlier if they were warmongering in the early game.
+* Improved effects from Chilean "Preemptive Intervention" focus.
+* Tweaked a few conditions and names about Soviets demanding Karelia. 
+* Sweden shall no longer benefit from easy-to-hire air chief genius.
+* Removed North Korean cores. Only one Korea at a time, please.
+* [non-MtG] Calles loyalists civil war size will properly scale with country's stability and would no longer punish the player for following suggestions.
 * [NSB] Iceland is now a personal union of Denmark, previously this hadn't been possible due to bugs with this independence level.
 
 **Fixes**
 * Fixed starting plane techs for most countries.
-* Fixed Finland surrender offers to the Soviets firing too often.
+* There can be only one Finland surrender offers to the Soviets!
+* Lubumbashi/Elisabethville now is properly located within its respective state.
+* Battling the illiteration as PRC will no longer cause the doctrine cost to suddenly go higher.
+* After a long discussion with Chinese officials, it was decided that the capital shall be moved back to Nanjing considering the cities strategic importance.
+* Swedish influence in Mozambique was heavily reduced, leading to locals abandoning the Swedish state names.
+* Egypt shall no longer benefit from ending the conference both in British and their favour.
+* Fixed a tooltip for a shared Nordic unification branch regarding the armor manufacturers.
+* Fixed Litvinov getting wrongly purged.
+* [non-MtG] Mexican military staff is now also available for Calles fascist branch.
+* [non-BftB] Ottomans shall no longer have ambitions in both Egypt and Indonesia. This is not a Victoria game, you know?
 
 **AI**
 * 
 
 **Localization**
-* 
+* Canadian focus to suppress the separatists now has a correct localization.
+* Few of the Argentinian focuses have their localization improved slightly.
+* Unification of Platine Territories shall now has correct grammar.
+* Added a missing tooltip for Chilean focus about battling the nacistas uprising.
+* [non-MtG] Clearer tooltip for anti-Calles civil war size.
 
 **GFX/UI**
 * Fixed a messed up main menu for DLC subscription users.
