@@ -14,7 +14,8 @@
 * Improved effects from Chilean "Preemptive Intervention" focus.
 * Tweaked a few conditions and names about Soviets demanding Karelia. 
 * Sweden shall no longer benefit from easy-to-hire air chief genius.
-* Removed North Korean cores. Only one Korea at a time, please.
+* Removed North Korean cores. There can be only one!?
+* "The Between the Seas Concept" focus branch was replacedwith decision category allowing to influence other countries for potential Miedzymorze alliance.
 * [non-MtG] Calles loyalists civil war size will properly scale with country's stability and would no longer punish the player for following suggestions.
 * [NSB] Iceland is now a personal union of Denmark, previously this hadn't been possible due to bugs with this independence level.
 
@@ -28,6 +29,9 @@
 * Egypt shall no longer benefit from ending the conference both in British and their favour.
 * Fixed a tooltip for a shared Nordic unification branch regarding the armor manufacturers.
 * Fixed Litvinov getting wrongly purged.
+* Danzig will no longer be demolitarized upon the Polish civil war completion.
+* Reduced the duration of some Polish focuses regarding the expansion of non-Gdansk seaports.
+* Lowered rewards from anti-Danziger Polish focuses.
 * [non-MtG] Mexican military staff is now also available for Calles fascist branch.
 * [non-BftB] Ottomans shall no longer have ambitions in both Egypt and Indonesia. This is not a Victoria game, you know?
 
