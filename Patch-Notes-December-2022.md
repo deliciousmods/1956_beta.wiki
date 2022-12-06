@@ -6,6 +6,7 @@
 * Game rule for dynamic state renaming for a number of states if the respective controller of the state is changed. 
 * Operation "Hunt the Bear" allows you to faster getting rid of Stalin for USSR on Centre branch. Who needs a ruthless dictator anyway, right?
 * Added two focuses featuring some potential power struggle after Stalin was taken care of.
+* Multiple small improvements relative to Albania
 
 **Adjustments and Balance**
 * Some of the economic laws had their tooltips showcase the USA focuses, now no more. Globalists around the world now tremble in fear.
@@ -18,6 +19,7 @@
 * "The Between the Seas Concept" focus branch was replacedwith decision category allowing to influence other countries for potential Miedzymorze alliance.
 * [non-MtG] Calles loyalists civil war size will properly scale with country's stability and would no longer punish the player for following suggestions.
 * [NSB] Iceland is now a personal union of Denmark, previously this hadn't been possible due to bugs with this independence level.
+* Adjusted the traits and roles of Czechslovak leaders to make more sense.
 
 **Fixes**
 * Fixed starting plane techs for most countries.
@@ -34,6 +36,17 @@
 * Lowered rewards from anti-Danziger Polish focuses.
 * [non-MtG] Mexican military staff is now also available for Calles fascist branch.
 * [non-BftB] Ottomans shall no longer have ambitions in both Egypt and Indonesia. This is not a Victoria game, you know?
+* [LaR] Fixed rebels in Portugal forgetting what a focus tree should even be.
+* [MtG] As non aligned can get exiled governments too, removed a decision to purge anti democrats if you are not democratic
+* [MtG] Fixed a "bug" where the US should become fascist but didn't
+* [non-BBA] Fixed Ethiopia lacking companies
+* Probably fixed a missing African division commander portrait
+* Fixed missing 2d tank art.
+* Fixed Norway betraying you to form its own faction
+* Granted Marine tech to Poland as they start with marines
+* Fixed high command members with traits of chiefs of the army
+* Fixed Czechoslovakia producing useless tank hulls at the start of the game, and filling some units with junk
+ 
 
 **AI**
 * 
