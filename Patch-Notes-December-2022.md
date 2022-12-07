@@ -49,7 +49,7 @@
  
 
 **AI**
-* 
+* Slightly decrease AI TNG and SIK’s willingness to want to join a faction during their war
 
 **Localization**
 * Canadian focus to suppress the separatists now has a correct localization.
