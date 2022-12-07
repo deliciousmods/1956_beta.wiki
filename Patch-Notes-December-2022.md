@@ -7,6 +7,7 @@
 * Operation "Hunt the Bear" allows you to faster getting rid of Stalin for USSR on Centre branch. Who needs a ruthless dictator anyway, right?
 * Added two focuses featuring some potential power struggle after Stalin was taken care of.
 * Multiple small improvements relative to Albania and communist Austria
+* A couple of new characters for Iran, including an admiral, a general, and a communist leader.
 
 **Adjustments and Balance**
 * Some of the economic laws had their tooltips showcase the USA focuses, now no more. Globalists around the world now tremble in fear.
@@ -20,6 +21,7 @@
 * Adjusted the traits and roles of Czechoslovak leaders to make more sense.
 * [non-MtG] Calles loyalists civil war size will properly scale with country's stability and would no longer punish the player for following suggestions.
 * [NSB] Iceland is now a personal union of Denmark, previously this hadn't been possible due to bugs with this independence level.
+* Adjustments to Iran's 1936 political party names and popularity levels.
 
 **Fixes**
 * Fixed starting plane techs for most countries.
@@ -61,3 +63,4 @@
 **GFX/UI**
 * Fixed a messed up main menu for DLC subscription users.
 * Improved the use of 2D-3D tank assets (mostly for NSB players)
+* Some new portraits for existing Iranian advisors.
