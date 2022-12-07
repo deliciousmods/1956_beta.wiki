@@ -1,6 +1,6 @@
 **Highlights**
 * Experimental state renaming based on controller's tag. Implemented for only for some states though.
-* Hunted down and eliminated some broken decisions that caused considerable game delays for everybody.
+* Hunted down and eliminated some broken decisions that caused considerable lag between each game day.
 
 **Additions**
 * Game rule for dynamic state renaming for a number of states if the respective controller of the state is changed. 
@@ -16,10 +16,10 @@
 * Tweaked a few conditions and names about Soviets demanding Karelia. 
 * Sweden shall no longer benefit from easy-to-hire air chief genius.
 * Removed North Korean cores. There can be only one!?
-* "The Between the Seas Concept" focus branch was replacedwith decision category allowing to influence other countries for potential Miedzymorze alliance.
+* "The Between the Seas Concept" focus branch was replaced with decision category allowing to influence other countries for potential Miedzymorze alliance.
+* Adjusted the traits and roles of Czechoslovak leaders to make more sense.
 * [non-MtG] Calles loyalists civil war size will properly scale with country's stability and would no longer punish the player for following suggestions.
 * [NSB] Iceland is now a personal union of Denmark, previously this hadn't been possible due to bugs with this independence level.
-* Adjusted the traits and roles of Czechoslovak leaders to make more sense.
 
 **Fixes**
 * Fixed starting plane techs for most countries.
@@ -34,19 +34,19 @@
 * Danzig will no longer be demolitarized upon the Polish civil war completion.
 * Reduced the duration of some Polish focuses regarding the expansion of non-Gdansk seaports.
 * Lowered rewards from anti-Danziger Polish focuses.
-* [non-MtG] Mexican military staff is now also available for Calles fascist branch.
-* [non-BftB] Ottomans shall no longer have ambitions in both Egypt and Indonesia. This is not a Victoria game, you know?
-* [LaR] Fixed rebels in Portugal forgetting what a focus tree should even be.
-* [MtG] As non aligned can get exiled governments too, removed a decision to purge anti democrats if you are not democratic
-* [MtG] Fixed a "bug" where the US should become fascist but didn't
-* [non-BBA] Fixed Ethiopia lacking companies
 * Probably fixed a missing African division commander portrait
 * Fixed missing 2d tank art.
 * Fixed Norway betraying you to form its own faction
 * Granted Marine tech to Poland as they start with marines
 * Fixed high command members with traits of chiefs of the army
 * Fixed Czechoslovakia producing useless tank hulls at the start of the game, and filling some units with junk
- 
+* Fixed USSR ceding one Manchurian state too few to Communist China, now also cedes Menjiang if owned.
+* [non-MtG] Mexican military staff is now also available for Calles fascist branch.
+* [non-BftB] Ottomans shall no longer have ambitions in both Egypt and Indonesia. This is not a Victoria game, you know?
+* [LaR] Fixed rebels in Portugal forgetting what a focus tree should even be.
+* [MtG] As non aligned can get exiled governments too, removed a decision to purge anti democrats if you are not democratic
+* [MtG] Fixed a "bug" where the US should become fascist but didn't
+* [non-BBA] Fixed Ethiopia lacking companies 
 
 **AI**
 * Slightly decrease AI TNG and SIK’s willingness to want to join a faction during their war
