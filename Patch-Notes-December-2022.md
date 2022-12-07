@@ -60,3 +60,4 @@
 
 **GFX/UI**
 * Fixed a messed up main menu for DLC subscription users.
+* Improved the use of 2D-3D tank assets (mostly for NSB players)
