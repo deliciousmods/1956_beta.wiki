@@ -14,7 +14,7 @@
 * Some of the economic laws had their tooltips showcase the USA focuses, now no more. Globalists around the world now tremble in fear.
 * Decreased the amount of tension which is being removed after the ending of the Soviet Civil War. The world will still remain tense strained, somewhat.
 * PRC can now justify their existence earlier if they were warmongering in the early game.
-* Improved effects from Chilean "Preemptive Intervention" focus.
+* Improved effects from Chilean "Pre-emptive Intervention" focus.
 * Tweaked a few conditions and names about Soviets demanding Karelia. 
 * Sweden shall no longer benefit from easy-to-hire air chief genius.
 * Removed North Korean cores. There can be only one!?
@@ -32,13 +32,14 @@
 * After a long discussion with Chinese officials, it was decided that the capital shall be moved back to Nanjing considering the cities strategic importance.
 * Swedish influence in Mozambique was heavily reduced, leading to locals abandoning the Swedish state names.
 * Egypt shall no longer benefit from ending the conference both in British and their favour.
-* Fixed a tooltip for a shared Nordic unification branch regarding the armor manufacturers.
+* Fixed a tooltip for a shared Nordic unification branch regarding the armour manufacturers.
 * Fixed Litvinov getting wrongly purged.
-* Danzig will no longer be demolitarized upon the Polish civil war completion.
+* Danzig will no longer be demilitarized upon the Polish civil war completion.
 * Reduced the duration of some Polish focuses regarding the expansion of non-Gdansk seaports.
 * Lowered rewards from anti-Danziger Polish focuses.
 * Probably fixed a missing African division commander portrait
 * Fixed missing 2d tank art.
+* Fixed Egyptian Sudanese separatism appearing and disappearing after the monarchist influence decisions were completed.
 * Fixed Norway betraying you to form its own faction
 * Granted Marine tech to Poland as they start with marines
 * Fixed high command members with traits of chiefs of the army
@@ -58,7 +59,8 @@
 * Canadian focus to suppress the separatists now has a correct localization.
 * Few of the Argentinian focuses have their localization improved slightly.
 * Unification of Platine Territories shall now has correct grammar.
-* Added a missing tooltip for Chilean focus about battling the nacistas uprising.
+* Added a missing tooltip for Chilean focus about battling the narcists uprising.
+* Handful of Brazilian localisation improved. 
 * [non-MtG] Clearer tooltip for anti-Calles civil war size.
 
 **GFX/UI**
