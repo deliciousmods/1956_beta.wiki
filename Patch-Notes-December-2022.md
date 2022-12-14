@@ -4,6 +4,7 @@
 
 **Additions**
 * Game rule for dynamic state renaming for a number of states if the respective controller of the state is changed. 
+* New states for Brazil, with two demilitarized that can be removed in a replacement of an old focus.
 * Operation "Hunt the Bear" allows you to faster getting rid of Stalin for USSR on Centre branch. Who needs a ruthless dictator anyway, right?
 * Added two focuses featuring some potential power struggle after Stalin was taken care of.
 * Multiple small improvements relative to Albania and communist Austria
@@ -64,3 +65,4 @@
 * Fixed a messed up main menu for DLC subscription users.
 * Improved the use of 2D-3D tank assets (mostly for NSB players)
 * Some new portraits for existing Iranian advisors.
+* Some new GFX for Brazil.
