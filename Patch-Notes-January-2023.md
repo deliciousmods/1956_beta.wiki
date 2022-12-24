@@ -4,12 +4,15 @@
 * Added a focus to prevent communist Siam from causing a rebellion in its French ally.
 
 **Adjustments and Balance**
+* [LaR] The AI Portuguese fascists should have a better chance of winning their civil war... which they previously lost every time making their path useless.
+* Brazil will form the Defensul slightly later as the faction appeared a bit too early.
 
 **Fixes**
 * Missiles should now work again.
 * Countries puppeted in peacedeals no longer leave the faction of their master after their ideology changed.
 * Puppeted Sweden can no longer form a faction by focus.
 * [BftB] It is no longer impossible to get Yugoslavia into the Balkan Pact.
+* [BBA] Fixed some effects granting you pre BBA planes
 
 **AI**
 
@@ -18,5 +21,6 @@
 
 
 **GFX/UI**
+* [not BBA] Fixed a strange bug where variants of the Bf 109 (fighter 1) appeared graphically as interwar fighter variants by forcing the use of the Bf 109 fighter. It may be a bug related with BBA icon selection, who knows. (**note to Leif, can be simplified for final release**)
 * [LaR] unlocked Ethiopian and Swiss agency icons added by the base game with the last dlc
 * [NSB] Continued the integration of 2d (from the mod) and 3d (from cosmetic dlcs) elements into the tank designer
