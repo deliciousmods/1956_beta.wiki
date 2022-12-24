@@ -1,11 +1,13 @@
 **Highlights**
+* Manchuria rework
+* British Raj rework
 
 **Additions**
 * Added a focus to prevent communist Siam from causing a rebellion in its French ally.
 
 **Adjustments and Balance**
-* [LaR] The AI Portuguese fascists should have a better chance of winning their civil war... which they previously lost every time making their path useless.
 * Brazil will form the Defensul slightly later as the faction appeared a bit too early.
+* [LaR] The AI Portuguese fascists should have a better chance of winning their civil war... which they previously lost every time making their path useless.
 
 **Fixes**
 * Missiles should now work again.
