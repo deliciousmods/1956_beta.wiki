@@ -6,6 +6,7 @@
 * Added a focus to prevent communist Siam from causing a rebellion in its French ally.
 
 **Adjustments and Balance**
+* Transport planes were drastically reduced in cost and capacity to match BBAs changes, fixing it being overly costly to use paratroopers, reducing air supply's effectiveness and increasing its relative CP cost.
 * Brazil will form the Defensul slightly later as the faction appeared a bit too early.
 * [LaR] The AI Portuguese fascists should have a better chance of winning their civil war... which they previously lost every time making their path useless.
 
