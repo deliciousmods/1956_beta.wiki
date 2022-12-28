@@ -12,6 +12,7 @@
 * Some small adjustments to Iraqi victory points.
 * Small infrastructure nerf to all core Iraqi states. All three have 1 less.
 * [LaR] The AI Portuguese fascists should have a better chance of winning their civil war... which they previously lost every time making their path useless.
+* [BBA] fixed effects granting free planes (like the focuses for Finland)
 
 **Fixes**
 * Missiles should now work again.
