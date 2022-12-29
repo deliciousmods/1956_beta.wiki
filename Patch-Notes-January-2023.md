@@ -1,37 +1,55 @@
 **Highlights**
-* Manchuria rework
 * British Raj rework
+* [WtT] Manchuria industrial branches and obedience path rework.
 
 **Additions**
 * Added a focus to prevent communist Siam from causing a rebellion in its French ally.
 * Implemented some new historical Iraqi events. Iraq can now see the rise and fall of the Golden Square and subsequent invasion by the British, as well as occupation.
+* New Soviet generals for Left Opposition (4 total) + less ahistorical character purged from some Centre branch focuses.
 
 **Adjustments and Balance**
 * Transport planes were drastically reduced in cost and capacity to match BBAs changes, fixing it being overly costly to use paratroopers, reducing air supply's effectiveness and increasing its relative CP cost.
 * Brazil will form the Defensul slightly later as the faction appeared a bit too early.
 * Some small adjustments to Iraqi victory points.
 * Small infrastructure nerf to all core Iraqi states. All three have 1 less.
+* Lithuanian and some North Korea monarchist generals nerfed.
+* Removed three filler events for Saudi Arabia.
+* Danziger core removal event moved to on_action, the effect now includes possible claims too.
+* Converted an Eastern egg country characters.
 * [LaR] The AI Portuguese fascists should have a better chance of winning their civil war... which they previously lost every time making their path useless.
 * [BBA] fixed effects granting free planes (like the focuses for Finland)
 
 **Fixes**
 * Missiles should now work again.
 * Countries puppeted in peacedeals no longer leave the faction of their master after their ideology changed.
-* Puppeted Sweden can no longer form a faction by focus.
+* Puppeted Sweden can no longer form a faction by a focus.
 * Italian mission "Conquer Southern Ethiopia" now targets the right provinces.
+* Some anti-Stalin missions will remain hidden if Stalin is dead.
+* Fixed a wrong trait being required tp select the "Hunt Down the Bear" focus.
+* Fixed some defined errors in AI templates for Germany in USSR.
+* Some of the commander traits for Canada, Italy, Mexico now apply correctly.
+* Ship names list updated with various errors in there being fixed.
+* Less generic pictures forfor some event pictures for Saudi Arabia, fixed a tooltip for Venezuelan advisor.
+* Very specific anti-communist PRC national spirit shall now apply properly.
+* Soviet spies now have a correct chance to receive Udmurtian nationality. A land of possibilities it truly is.
+* Uruguay is a proper member of League of Nations. Beware now, South American aggressor!
+* Fixed a mistaken decision effects in some Egyptian focuses featuring the fascist civil war.
 * [BftB] It is no longer impossible to get Yugoslavia into the Balkan Pact.
 * [BBA] Fixed some effects granting you pre BBA planes.
 
 **AI**
-
+* Fixed some incorrect coding in AI strategy regarding the creation of the army. A dozen is fixed, a million more on the way.
 
 **Localization**
-
 * Consistency fixes for the localisation of Iran's victory points.
 * Small fix for Ethiopian victory points in the state of Sidamo.
+* Improve localization of one Quebec focus.
 
 **GFX/UI**
 * New portraits for Iranian leaders Mohammad Mosaddegh and Mohammad Ali Foroughi.
 * [not BBA] Fixed a strange bug where variants of the Bf 109 (fighter 1) appeared graphically as interwar fighter variants by forcing the use of the Bf 109 fighter. It may be a bug related with BBA icon selection, who knows. (**note to Leif, can be simplified for final release**)
 * [LaR] unlocked Ethiopian and Swiss agency icons added by the base game with the last dlc
 * [NSB] Continued the integration of 2d (from the mod) and 3d (from cosmetic dlcs) elements into the tank designer
+
+**Miscallenous**
+*All non-vanilla character traits are merged into a single file.
