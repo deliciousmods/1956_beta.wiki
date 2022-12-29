@@ -16,6 +16,7 @@
 * Removed three filler events for Saudi Arabia.
 * Danziger core removal event moved to on_action, the effect now includes possible claims too.
 * Converted an Eastern egg country characters.
+* Replaced some old .oob's with division spawn commands for Scotland and Croato-Italian legion.
 * [LaR] The AI Portuguese fascists should have a better chance of winning their civil war... which they previously lost every time making their path useless.
 * [BBA] fixed effects granting free planes (like the focuses for Finland)
 
