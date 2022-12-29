@@ -6,6 +6,7 @@
 * Added a focus to prevent communist Siam from causing a rebellion in its French ally.
 * Implemented some new historical Iraqi events. Iraq can now see the rise and fall of the Golden Square and subsequent invasion by the British, as well as occupation.
 * New Soviet generals for Left Opposition (4 total) + less ahistorical character purged from some Centre branch focuses. In-game Stalin's paranoia now correlates more with it's historical version.
+* Various Middle Eastern monarchies now have a trait with their respective titles, providing a small buff to cater to their personality/rule.
 
 **Adjustments and Balance**
 * Transport planes were drastically reduced in cost and capacity to match BBAs changes, fixing it being overly costly to use paratroopers, reducing air supply's effectiveness and increasing its relative CP cost.
@@ -17,6 +18,7 @@
 * Danziger core removal event moved to on_action, the effect now includes possible claims too.
 * Converted an Eastern egg country characters.
 * Replaced some old .oob's with division spawn commands for Scotland and Croato-Italian legion.
+* Afghanistan no longer starts with a space marine division.
 * [LaR] The AI Portuguese fascists should have a better chance of winning their civil war... which they previously lost every time making their path useless.
 * [BBA] fixed effects granting free planes (like the focuses for Finland)
 
@@ -40,6 +42,7 @@
 
 **AI**
 * Fixed some incorrect coding in AI strategy regarding the creation of the army. A dozen is fixed, a million more on the way.
+* The aforementioned monarchy traits come with AI strategies, so Middle Eastern countries should act more like they did historically.   
 
 **Localization**
 * Consistency fixes for the localisation of Iran's victory points.
