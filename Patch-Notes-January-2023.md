@@ -42,7 +42,7 @@
 
 **AI**
 * Fixed some incorrect coding in AI strategy regarding the creation of the army. A dozen is fixed, a million more on the way.
-* The aforementioned monarchy traits come with AI strategies, so Middle Eastern countries should act more like they did historically.   
+* The aforementioned monarchy traits come with AI strategies, so Middle Eastern countries should act more like they did with those respective leaders.
 
 **Localization**
 * Consistency fixes for the localisation of Iran's victory points.
