@@ -3,6 +3,7 @@
 * [WtT] Manchuria industrial branches and obedience path rework.
 
 **Additions**
+* Added industrial and army trees for India, as well as a liberal branch for the democratic path.
 * Added a focus to prevent communist Siam from causing a rebellion in its French ally.
 * Implemented some new historical Iraqi events. Iraq can now see the rise and fall of the Golden Square and subsequent invasion by the British, as well as occupation.
 * New Soviet generals for Left Opposition (4 total) + less ahistorical character purged from some Centre branch focuses. In-game Stalin's paranoia now correlates more with it's historical version.
@@ -19,6 +20,7 @@
 * Converted an Eastern egg country characters.
 * Replaced some old .oob's with division spawn commands for Scotland and Croato-Italian legion.
 * Afghanistan no longer starts with a space marine division.
+* Integration of Princely States as India requires far less equipment.
 * [LaR] The AI Portuguese fascists should have a better chance of winning their civil war... which they previously lost every time making their path useless.
 * [BBA] fixed effects granting free planes (like the focuses for Finland)
 
@@ -37,12 +39,15 @@
 * Soviet spies now have a correct chance to receive Udmurtian nationality. A land of possibilities it truly is.
 * Uruguay is a proper member of League of Nations. Beware now, South American aggressor!
 * Fixed a mistaken decision effects in some Egyptian focuses featuring the fascist civil war.
+* British Viceroys staying after Indian independence fixed in a lot of cases.
 * [BftB] It is no longer impossible to get Yugoslavia into the Balkan Pact.
 * [BBA] Fixed some effects granting you pre BBA planes.
 
 **AI**
 * Fixed some incorrect coding in AI strategy regarding the creation of the army. A dozen is fixed, a million more on the way.
 * The aforementioned monarchy traits come with AI strategies, so Middle Eastern countries should act more like they did with those respective leaders.
+* The AI of the British Raj now checks for sufficient support before voting on a bill.
+* Focus weights of the Indian focus tree reworked.
 
 **Localization**
 * Consistency fixes for the localisation of Iran's victory points.
