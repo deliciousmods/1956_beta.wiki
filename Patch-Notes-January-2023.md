@@ -10,6 +10,7 @@
 * New Soviet generals for Left Opposition (4 total) + less ahistorical character purged from some Centre branch focuses. In-game Stalin's paranoia now correlates more with it's historical version.
 * Various Middle Eastern monarchies now have a trait with their respective titles, providing a small buff to cater to their personality/rule.
 * New historical characters and parties for African and Middle Eastern countries. This area doesn't get enough love.
+* New USA focuses and corresponding Decisions “War Plan Blue.” Centered around homeland defense. 
 
 **Adjustments and Balance**
 * Transport planes were drastically reduced in cost and capacity to match BBAs changes, fixing it being overly costly to use paratroopers, reducing air supply's effectiveness and increasing its relative CP cost.
@@ -25,6 +26,7 @@
 * Integration of Princely States as India requires far less equipment.
 * [LaR] The AI Portuguese fascists should have a better chance of winning their civil war... which they previously lost every time making their path useless.
 * [BBA] fixed effects granting free planes (like the focuses for Finland)
+* Various balance adjustments to USA (Overall buff) 
 
 **Fixes**
 * Missiles should now work again.
@@ -44,17 +46,22 @@
 * British Viceroys staying after Indian independence fixed in a lot of cases.
 * [BftB] It is no longer impossible to get Yugoslavia into the Balkan Pact.
 * [BBA] Fixed some effects granting you pre BBA planes.
+* Fixed bugs with Rt56’s Spain content 
 
 **AI**
 * Fixed some incorrect coding in AI strategy regarding the creation of the army. A dozen is fixed, a million more on the way.
 * The aforementioned monarchy traits come with AI strategies, so Middle Eastern countries should act more like they did with those respective leaders.
 * The AI of the British Raj now checks for sufficient support before voting on a bill.
 * Focus weights of the Indian focus tree reworked.
+* Fixes to make historical AI more historical 
+* England will now be more willing to defend Egypt during WW2 
 
 **Localization**
 * Consistency fixes for the localisation of Iran's victory points.
 * Small fix for Ethiopian victory points in the state of Sidamo.
 * Improve localization of one Quebec focus.
+* Fixed Siams localization color ‘leak’ 
+* Other minor localization improvements across the mod 
 
 **GFX/UI**
 * New portraits for Iranian leaders Mohammad Mosaddegh and Mohammad Ali Foroughi.
