@@ -20,13 +20,13 @@
 * Lithuanian and some North Korea monarchist generals nerfed.
 * Removed three filler events for Saudi Arabia.
 * Danziger core removal event moved to on_action, the effect now includes possible claims too.
-* Converted an Eastern egg country characters.
+* Converted an easter egg country's characters.
 * Replaced some old .oob's with division spawn commands for Scotland and Croato-Italian legion.
 * Afghanistan no longer starts with a space marine division.
 * Integration of Princely States as India requires far less equipment.
-* [LaR] The AI Portuguese fascists should have a better chance of winning their civil war... which they previously lost every time making their path useless.
-* [BBA] fixed effects granting free planes (like the focuses for Finland)
 * Various balance adjustments to USA (Overall buff) 
+* [LaR] The AI Portuguese fascists should have a better chance of winning their civil war... which they previously lost every time making their path useless.
+* [BBA] Fixed effects granting free planes (like the focuses for Finland)
 
 **Fixes**
 * Missiles should now work again.
@@ -44,9 +44,9 @@
 * Uruguay is a proper member of League of Nations. Beware now, South American aggressor!
 * Fixed a mistaken decision effects in some Egyptian focuses featuring the fascist civil war.
 * British Viceroys staying after Indian independence fixed in a lot of cases.
+* Fixed bugs with Rt56’s Spain content.
 * [BftB] It is no longer impossible to get Yugoslavia into the Balkan Pact.
 * [BBA] Fixed some effects granting you pre BBA planes.
-* Fixed bugs with Rt56’s Spain content 
 
 **AI**
 * Fixed some incorrect coding in AI strategy regarding the creation of the army. A dozen is fixed, a million more on the way.
@@ -60,7 +60,7 @@
 * Consistency fixes for the localisation of Iran's victory points.
 * Small fix for Ethiopian victory points in the state of Sidamo.
 * Improve localization of one Quebec focus.
-* Fixed Siams localization color ‘leak’ 
+* Fixed Siam's localization color ‘leak’ 
 * Other minor localization improvements across the mod 
 
 **GFX/UI**
@@ -69,5 +69,5 @@
 * [LaR] unlocked Ethiopian and Swiss agency icons added by the base game with the last dlc
 * [NSB] Continued the integration of 2d (from the mod) and 3d (from cosmetic dlcs) elements into the tank designer
 
-**Miscallenous**
+**Miscellaneous**
 *All non-vanilla character traits are merged into a single file.
