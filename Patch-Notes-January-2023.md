@@ -70,4 +70,4 @@
 * [NSB] Continued the integration of 2d (from the mod) and 3d (from cosmetic dlcs) elements into the tank designer
 
 **Miscellaneous**
-*All non-vanilla character traits are merged into a single file.
+* All non-vanilla character traits are merged into a single file.
