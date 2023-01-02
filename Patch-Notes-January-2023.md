@@ -1,10 +1,9 @@
 **Highlights**
 * Fancy new Peruvian focus tree for all your Llama needs.
-* British Raj rework
+* Added industrial and army trees for India, as well as a liberal branch for the democratic path.
 * [WtT] Manchuria industrial branches and obedience path rework.
 
 **Additions**
-* Added industrial and army trees for India, as well as a liberal branch for the democratic path.
 * State rework for Brazil, with two demilitarized that can be removed in a respective focus.
 * Added a focus to prevent communist Siam from causing a rebellion in its French ally.
 * Implemented some new historical Iraqi events. Iraq can now see the rise and fall of the Golden Square and subsequent invasion by the British, as well as occupation.
