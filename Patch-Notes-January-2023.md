@@ -14,6 +14,7 @@
 
 **Adjustments and Balance**
 * Transport planes were drastically reduced in cost and capacity to match BBAs changes, fixing it being overly costly to use paratroopers, reducing air supply's effectiveness and increasing its relative CP cost.
+* Aircraft carrier can now have a recon plane catapult
 * Brazil will form the Defensul slightly later as the faction appeared a bit too early.
 * Some small adjustments to Iraqi victory points.
 * Small infrastructure nerf to all core Iraqi states. All three have 1 less.
@@ -25,11 +26,13 @@
 * Afghanistan no longer starts with a space marine division.
 * Integration of Princely States as India requires far less equipment.
 * Various balance adjustments to USA (Overall buff) 
+* Mannerheim will no longer serve a communist Finland due to his bourgeois reactionary mindset.
 * [LaR] The AI Portuguese fascists should have a better chance of winning their civil war... which they previously lost every time making their path useless.
 * [BBA] Fixed effects granting free planes (like the focuses for Finland)
 
 **Fixes**
 * Missiles should now work again.
+* [non-BBA] British and French aircraft carriers now start with planes 
 * Countries puppeted in peacedeals no longer leave the faction of their master because of any ideology change.
 * Puppeted Sweden can no longer form a faction by a focus.
 * Italian mission "Conquer Southern Ethiopia" now targets the right provinces.
