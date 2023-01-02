@@ -30,15 +30,15 @@
 
 **Fixes**
 * Missiles should now work again.
-* Countries puppeted in peacedeals no longer leave the faction of their master after their ideology changed.
+* Countries puppeted in peacedeals no longer leave the faction of their master because of any ideology change.
 * Puppeted Sweden can no longer form a faction by a focus.
 * Italian mission "Conquer Southern Ethiopia" now targets the right provinces.
 * Some anti-Stalin missions will remain hidden if Stalin is dead.
-* Fixed a wrong trait being required tp select the "Hunt Down the Bear" focus.
+* Fixed a wrong trait being required to select the "Hunt Down the Bear" focus.
 * Fixed some defined errors in AI templates for Germany in USSR.
 * Some of the commander traits for Canada, Italy, Mexico now apply correctly.
 * Ship names list updated with various errors in there being fixed.
-* Less generic pictures forfor some event pictures for Saudi Arabia, fixed a tooltip for Venezuelan advisor.
+* Less generic pictures for some event pictures for Saudi Arabia, fixed a tooltip for Venezuelan advisor.
 * Very specific anti-communist PRC national spirit shall now apply properly.
 * Soviet spies now have a correct chance to receive Udmurtian nationality. A land of possibilities it truly is.
 * Uruguay is a proper member of League of Nations. Beware now, South American aggressor!
@@ -46,7 +46,7 @@
 * British Viceroys staying after Indian independence fixed in a lot of cases.
 * Fixed bugs with Rt56’s Spain content.
 * [BftB] It is no longer impossible to get Yugoslavia into the Balkan Pact.
-* [BBA] Fixed some effects granting you pre BBA planes.
+* [BBA] Fixed some effects granting you pre-BBA planes.
 
 **AI**
 * Fixed some incorrect coding in AI strategy regarding the creation of the army. A dozen is fixed, a million more on the way.
