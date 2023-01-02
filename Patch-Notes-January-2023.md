@@ -1,4 +1,5 @@
 **Highlights**
+* Fancy new Peruvian focus tree for all your Llama needs.
 * British Raj rework
 * [WtT] Manchuria industrial branches and obedience path rework.
 
