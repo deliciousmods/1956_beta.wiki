@@ -1,5 +1,4 @@
 **Highlights**
-* Fancy new Peruvian focus tree for all your Llama needs.
 * Experimental state renaming based on controller's tag. Implemented for only for some states though.
 * Hunted down and eliminated some broken decisions that caused considerable lag between each game day.
 
