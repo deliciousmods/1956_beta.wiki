@@ -5,6 +5,7 @@
 
 **Additions**
 * State rework for Brazil, with two demilitarized that can be removed in a respective focus.
+* Balance of Power system for India.
 * Added a focus to prevent communist Siam from causing a rebellion in its French ally.
 * Implemented some new historical Iraqi events. Iraq can now see the rise and fall of the Golden Square and subsequent invasion by the British, as well as occupation.
 * New Soviet generals for Left Opposition (4 total) + less ahistorical character purged from some Centre branch focuses. In-game Stalin's paranoia now correlates more with it's historical version.
