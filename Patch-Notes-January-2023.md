@@ -9,9 +9,12 @@
 * Added a focus to prevent communist Siam from causing a rebellion in its French ally.
 * Implemented some new historical Iraqi events. Iraq can now see the rise and fall of the Golden Square and subsequent invasion by the British, as well as occupation.
 * New Soviet generals for Left Opposition (4 total) + less ahistorical character purged from some Centre branch focuses. In-game Stalin's paranoia now correlates more with it's historical version.
+* Bahrain now has it's own state and country rather than entirely being a part of Qatar.
+* Seychelles is now on the map. The island is there, now the nation.
 * Various Middle Eastern monarchies now have a trait with their respective titles, providing a small buff to cater to their personality/rule.
 * New historical characters and parties for African and Middle Eastern countries. This area doesn't get enough love.
-* New USA focuses and corresponding Decisions “War Plan Blue.” Centered around homeland defense. 
+* New USA focuses and corresponding Decisions “War Plan Blue.” Centred around homeland defence.
+* Many additional victory points throughout the Middle East and Africa for all your nice map needs.
 
 **Adjustments and Balance**
 * Transport planes were drastically reduced in cost and capacity to match BBAs changes, fixing it being overly costly to use paratroopers, reducing air supply's effectiveness and increasing its relative CP cost.
@@ -21,8 +24,8 @@
 * Small infrastructure nerf to all core Iraqi states. All three have 1 less.
 * Lithuanian and some North Korea monarchist generals nerfed.
 * Removed three filler events for Saudi Arabia.
-* Danziger core removal event moved to on_action, the effect now includes possible claims too.
-* Converted an easter egg country's characters.
+* Danziger core removal event moved to on action, the effect now includes possible claims too.
+* Converted an Easter egg country's characters.
 * Replaced some old .oob's with division spawn commands for Scotland and Croato-Italian legion.
 * Afghanistan no longer starts with a space marine division.
 * Integration of Princely States as India requires far less equipment.
@@ -34,7 +37,7 @@
 **Fixes**
 * Missiles should now work again.
 * [non-BBA] British and French aircraft carriers now start with planes 
-* Countries puppeted in peacedeals no longer leave the faction of their master because of any ideology change.
+* Countries puppeted in peace deals no longer leave the faction of their master because of any ideology change.
 * Puppeted Sweden can no longer form a faction by a focus.
 * Italian mission "Conquer Southern Ethiopia" now targets the right provinces.
 * Some anti-Stalin missions will remain hidden if Stalin is dead.
@@ -64,14 +67,14 @@
 * Consistency fixes for the localisation of Iran's victory points.
 * Small fix for Ethiopian victory points in the state of Sidamo.
 * Improve localization of one Quebec focus.
-* Fixed Siam's localization color ‘leak’ 
+* Fixed Siam's localization colour ‘leak’ 
 * Other minor localization improvements across the mod 
 
 **GFX/UI**
 * New portraits for Iranian leaders Mohammad Mosaddegh and Mohammad Ali Foroughi.
 * [not BBA] Fixed a strange bug where variants of the Bf 109 (fighter 1) appeared graphically as interwar fighter variants by forcing the use of the Bf 109 fighter. It may be a bug related with BBA icon selection, who knows. (**note to Leif, can be simplified for final release**)
-* [LaR] unlocked Ethiopian and Swiss agency icons added by the base game with the last dlc
-* [NSB] Continued the integration of 2d (from the mod) and 3d (from cosmetic dlcs) elements into the tank designer
+* [LaR] unlocked Ethiopian and Swiss agency icons added by the base game with the last DLC
+* [NSB] Continued the integration of 2d (from the mod) and 3d (from cosmetic DLC's) elements into the tank designer
 
 **Miscellaneous**
 * All non-vanilla character traits are merged into a single file.
