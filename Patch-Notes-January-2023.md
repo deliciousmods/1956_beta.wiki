@@ -14,7 +14,7 @@
 * Various Middle Eastern monarchies now have a trait with their respective titles, providing a small buff to cater to their personality/rule.
 * New historical characters and parties for African and Middle Eastern countries. This area doesn't get enough love.
 * New USA focuses and corresponding Decisions “War Plan Blue.” Centred around homeland defence.
-* Many additional victory points throughout the Middle East and Africa for all your nice map needs.
+* Many additional victory points throughout the Middle East, Africa and China for all your nice-looking map needs.
 
 **Adjustments and Balance**
 * Transport planes were drastically reduced in cost and capacity to match BBAs changes, fixing it being overly costly to use paratroopers, reducing air supply's effectiveness and increasing its relative CP cost.
