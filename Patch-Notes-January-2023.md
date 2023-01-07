@@ -15,8 +15,11 @@
 * New historical characters and parties for African and Middle Eastern countries. This area doesn't get enough love.
 * New USA focuses and corresponding Decisions “War Plan Blue.” Centred around homeland defence.
 * Many additional victory points throughout the Middle East, Africa and China for all your nice-looking map needs.
+* Canals now link Leningrad and the White sea, they are too shallow for military ships though.
+
 
 **Adjustments and Balance**
+
 * Transport planes were drastically reduced in cost and capacity to match BBAs changes, fixing it being overly costly to use paratroopers, reducing air supply's effectiveness and increasing its relative CP cost.
 * Aircraft carrier can now have a recon plane catapult
 * Brazil will form the Defensul slightly later as the faction appeared a bit too early.
@@ -33,6 +36,8 @@
 * Mannerheim will no longer serve a communist Finland due to his bourgeois reactionary mindset.
 * [LaR] The AI Portuguese fascists should have a better chance of winning their civil war... which they previously lost every time making their path useless.
 * [BBA] Fixed effects granting free planes (like the focuses for Finland)
+* [NSB] Static Warfare spirit won't be available if you research mobile warfare
+
 
 **Fixes**
 * Missiles should now work again.
@@ -71,6 +76,7 @@
 * Other minor localization improvements across the mod 
 
 **GFX/UI**
+* Crimean Tatars now use central asian portraits
 * New portraits for Iranian leaders Mohammad Mosaddegh and Mohammad Ali Foroughi.
 * [not BBA] Fixed a strange bug where variants of the Bf 109 (fighter 1) appeared graphically as interwar fighter variants by forcing the use of the Bf 109 fighter. It may be a bug related with BBA icon selection, who knows. (**note to Leif, can be simplified for final release**)
 * [LaR] unlocked Ethiopian and Swiss agency icons added by the base game with the last DLC
