@@ -57,6 +57,7 @@
 * Fixed a mistaken decision effects in some Egyptian focuses featuring the fascist civil war.
 * British Viceroys staying after Indian independence fixed in a lot of cases.
 * Fixed bugs with Rt56’s Spain content.
+* When using a game rule to fragment the USSR, Soviet generals won't join other countries (Zhukov always went to Ukraine for some reasons).
 * [BftB] It is no longer impossible to get Yugoslavia into the Balkan Pact.
 * [BBA] Fixed some effects granting you pre-BBA planes.
 
