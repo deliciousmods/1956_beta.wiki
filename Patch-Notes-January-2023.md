@@ -2,6 +2,7 @@
 * Fancy new Peruvian focus tree for all your Llama needs.
 * Added industrial and army trees for India, as well as a liberal branch for the democratic path.
 * [WtT] Manchuria industrial branches and obedience path rework.
+* [Non-NSB] Restored late-game tank expansion discarded long ago in the No Step Back conversion process.
 
 **Additions**
 * State rework for Brazil, with two demilitarized that can be removed in a respective focus.
@@ -16,10 +17,9 @@
 * New USA focuses and corresponding Decisions “War Plan Blue.” Centred around homeland defence.
 * Many additional victory points throughout the Middle East, Africa and China for all your nice-looking map needs.
 * Canals now link Leningrad and the White sea, they are too shallow for military ships though.
-* A script will convert AI armored cars into trucks every month because the current AI can't tell the difference between the two and need trucks
+* A script will convert AI armored cars into trucks every month because the current AI can't tell the difference between the two and needs trucks.
 
 **Adjustments and Balance**
-
 * Transport planes were drastically reduced in cost and capacity to match BBAs changes, fixing it being overly costly to use paratroopers, reducing air supply's effectiveness and increasing its relative CP cost.
 * Aircraft carrier can now have a recon plane catapult
 * Brazil will form the Defensul slightly later as the faction appeared a bit too early.
@@ -41,7 +41,7 @@
 
 **Fixes**
 * Missiles should now work again.
-* [non-BBA] British and French aircraft carriers now start with planes 
+* [Non-BBA] British and French aircraft carriers now start with planes 
 * Countries puppeted in peace deals no longer leave the faction of their master because of any ideology change.
 * Puppeted Sweden can no longer form a faction by a focus.
 * Italian mission "Conquer Southern Ethiopia" now targets the right provinces.
@@ -79,7 +79,7 @@
 **GFX/UI**
 * Crimean Tatars now use central asian portraits
 * New portraits for Iranian leaders Mohammad Mosaddegh and Mohammad Ali Foroughi.
-* [not BBA] Fixed a strange bug where variants of the Bf 109 (fighter 1) appeared graphically as interwar fighter variants by forcing the use of the Bf 109 fighter. It may be a bug related with BBA icon selection, who knows. (**note to Leif, can be simplified for final release**)
+* [Non-BBA] Fixed a strange bug where variants of the Bf 109 (fighter 1) appeared graphically as interwar fighter variants by forcing the use of the Bf 109 fighter. It may be a bug related with BBA icon selection, who knows. (**note to Leif, can be simplified for final release**)
 * [LaR] unlocked Ethiopian and Swiss agency icons added by the base game with the last DLC
 * [NSB] Continued the integration of 2d (from the mod) and 3d (from cosmetic DLC's) elements into the tank designer
 
