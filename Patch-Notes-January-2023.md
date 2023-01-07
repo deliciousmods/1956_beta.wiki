@@ -16,7 +16,7 @@
 * New USA focuses and corresponding Decisions “War Plan Blue.” Centred around homeland defence.
 * Many additional victory points throughout the Middle East, Africa and China for all your nice-looking map needs.
 * Canals now link Leningrad and the White sea, they are too shallow for military ships though.
-
+* A script will convert AI armored cars into trucks every month because the current AI can't tell the difference between the two and need trucks
 
 **Adjustments and Balance**
 
