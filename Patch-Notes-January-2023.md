@@ -58,6 +58,7 @@
 * British Viceroys staying after Indian independence fixed in a lot of cases.
 * Fixed bugs with Rt56’s Spain content.
 * When using a game rule to fragment the USSR, Soviet generals won't join other countries (Zhukov always went to Ukraine for some reasons).
+* Fixed two bugs regarding obsolete cruisers in Mexico and Poland. Nobody noticed because nobody uses them, probably for good reasons.
 * [BftB] It is no longer impossible to get Yugoslavia into the Balkan Pact.
 * [BBA] Fixed some effects granting you pre-BBA planes.
 
