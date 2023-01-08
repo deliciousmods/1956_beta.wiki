@@ -59,6 +59,7 @@
 * Fixed bugs with Rt56’s Spain content.
 * When using a game rule to fragment the USSR, Soviet generals won't join other countries (Zhukov always went to Ukraine for some reasons).
 * Fixed two bugs regarding obsolete cruisers in Mexico and Poland. Nobody noticed because nobody uses them, probably for good reasons.
+* Fixed some badly defined leader portraits
 * [BftB] It is no longer impossible to get Yugoslavia into the Balkan Pact.
 * [BBA] Fixed some effects granting you pre-BBA planes.
 
@@ -78,7 +79,7 @@
 * Other minor localization improvements across the mod 
 
 **GFX/UI**
-* Crimean Tatars now use central asian portraits
+* Crimean Tatars now use central asian portraits. It could or could not be a bit more accurate, I may create a mix with other portraits at a later date.
 * New portraits for Iranian leaders Mohammad Mosaddegh and Mohammad Ali Foroughi.
 * [Non-BBA] Fixed a strange bug where variants of the Bf 109 (fighter 1) appeared graphically as interwar fighter variants by forcing the use of the Bf 109 fighter. It may be a bug related with BBA icon selection, who knows. (**note to Leif, can be simplified for final release**)
 * [LaR] unlocked Ethiopian and Swiss agency icons added by the base game with the last DLC
