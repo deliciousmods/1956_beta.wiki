@@ -7,7 +7,7 @@
 * Additional focuses for Egypt-Albania on Egypt's side.
 
 **Adjustments and Balance**
-*Afghanistan's tribal militias have been swapped to irregulars. 
+* Afghanistan's tribal militias have been swapped to irregulars. 
 
 **Fixes**
 * Fixed the United Kingdom's decolonisation focuses bypassing because they did not control Egypt.
