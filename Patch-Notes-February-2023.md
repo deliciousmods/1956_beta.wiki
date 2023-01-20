@@ -16,6 +16,7 @@
 
 **AI**
 * New focus icons for Albania and Iran.
+
 **Localization**
 
 **GFX/UI**
