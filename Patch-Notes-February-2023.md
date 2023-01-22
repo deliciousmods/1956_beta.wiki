@@ -8,7 +8,7 @@
 
 **Adjustments and Balance**
 * Afghanistan's tribal militias have been swapped to irregulars. 
-* Iran has had a full pass on terrain and victory points. Zoom in and explore!
+* Iran has had a full revision of terrain, cities, and victory points. Zoom in and explore!
 
 **Fixes**
 * Fixed the United Kingdom's decolonisation focuses bypassing because they did not control Egypt.
