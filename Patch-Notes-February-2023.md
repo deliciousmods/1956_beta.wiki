@@ -8,6 +8,7 @@
 
 **Adjustments and Balance**
 * Afghanistan's tribal militias have been swapped to irregulars. 
+* Iran has had a full pass on terrain and victory points. Zoom in and explore!
 
 **Fixes**
 * Fixed the United Kingdom's decolonisation focuses bypassing because they did not control Egypt.
@@ -15,8 +16,8 @@
 * Fixed Britain not owning Sudan's starting resources therefore not having the option to return them in the Anglo-Egyptian conference.
 
 **AI**
-* New focus icons for Albania and Iran.
 
 **Localization**
 
 **GFX/UI**
+* New focus icons for Albania.
