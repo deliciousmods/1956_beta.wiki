@@ -1,8 +1,9 @@
 **Highlights**
 * Revamped focus tree for Sudan.
-* Several key map changes such as useable Caspian sea, terrain changes in various countries and additional victory points.
+* Several key map changes such as useable Caspian sea, states, terrain changes in various countries and additional victory points.
 
 **Additions**
+* Added a balance of power mechanic for Afghanistan, between tribal mercenaries and professional forces.
 * The Soviet Union and Iran now start with their respective Caspian sea navies.
 * Additional focuses for Egypt-Albania on Egypt's side.
 
@@ -13,6 +14,7 @@
 **Fixes**
 * Fixed the United Kingdom's decolonisation focuses bypassing because they did not control Egypt.
 * Fixed a bug where Ghazi I wouldn't die.
+* Fixed a bug where the Anglo-Egyptian conference could end in favour in both sides, therefore blocking some paths.
 * Fixed Britain not owning Sudan's starting resources therefore not having the option to return them in the Anglo-Egyptian conference.
 
 **AI**
