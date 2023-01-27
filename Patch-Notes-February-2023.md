@@ -10,6 +10,7 @@
 **Adjustments and Balance**
 * Afghanistan's tribal militias have been swapped to irregulars. 
 * Iran has had a full revision of terrain, cities, and victory points. Zoom in and explore!
+* Selective areas of the map have had their terrain changed to better represent real life.
 
 **Fixes**
 * Fixed the United Kingdom's decolonisation focuses bypassing because they did not control Egypt.
@@ -20,6 +21,7 @@
 **AI**
 
 **Localization**
+* Additional ship names for Iran.
 
 **GFX/UI**
 * New focus icons for Albania.
