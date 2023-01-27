@@ -4,6 +4,7 @@
 
 **Additions**
 * Added a balance of power mechanic for Afghanistan, between tribal mercenaries and professional forces.
+* Additional states for Afghanistan.
 * The Soviet Union and Iran now start with their respective Caspian sea navies.
 * Additional focuses for Egypt-Albania on Egypt's side.
 
