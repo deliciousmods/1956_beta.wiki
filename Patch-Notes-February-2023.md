@@ -23,3 +23,4 @@
 
 **GFX/UI**
 * New focus icons for Albania.
+* New portrait for Afghanistan's starting leader.
