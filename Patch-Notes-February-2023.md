@@ -1,11 +1,11 @@
 **Highlights**
 * Revamped focus tree for Sudan.
-* Several key map changes such as useable Caspian sea, states, terrain changes in various countries and additional victory points.
+* Several key map changes such as useable Caspian Sea, states, terrain changes in various countries and additional victory points.
 
 **Additions**
 * Added a balance of power mechanic for Afghanistan, between tribal mercenaries and professional forces.
 * Additional states for Afghanistan.
-* The Soviet Union and Iran now start with their respective Caspian sea navies.
+* The Soviet Union now starts with a Caspian Sea navy.
 * Additional focuses for Egypt-Albania on Egypt's side.
 
 **Adjustments and Balance**
@@ -22,8 +22,10 @@
 **AI**
 
 **Localization**
-* Additional ship names for Iran.
+* All-new ship name lists for Iran. The name lists include: Provinces, Cities, Mountains, Animals and more.
+* Changes/additions to Iran's division names.
 
 **GFX/UI**
 * New focus icons for Albania.
 * New portrait for Afghanistan's starting leader.
+* Yet more Iranian generals have received more youthful portraits. (Amanullah Jahanbani, Ahmad Amir-Ahmadi, Mahmoud Afshartous)
