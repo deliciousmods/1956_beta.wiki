@@ -29,4 +29,4 @@
 * New focus icons for Albania.
 * New portrait for Afghanistan's Mohammad Zahir Shah.
 * New portrait for Chiang Kai-Shek.
-* Yet more Iranian generals have received more youthful portraits. (Amanullah Jahanbani, Ahmad Amir-Ahmadi, Mahmoud Afshartous)
+* New portraits for more Iranian Generals: Amanullah Jahanbani, Ahmad Amir-Ahmadi, Mahmoud Afshartous.
