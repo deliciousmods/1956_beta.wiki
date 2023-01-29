@@ -11,10 +11,10 @@
 **Adjustments and Balance**
 * Afghanistan's tribal militias have been swapped to irregulars. 
 * Iran has had a full revision of terrain, cities, and victory points. Zoom in and explore!
-* Selective areas of the map have had their terrain changed to better represent real life.
+* Other select areas of the map have had their terrain changed to better represent real life.
 
 **Fixes**
-* Fixed the United Kingdom's decolonisation focuses bypassing because they did not control Egypt.
+* Fixed the United Kingdom's decolonization focuses bypassing because they did not control Egypt.
 * Fixed a bug where Ghazi I wouldn't die.
 * Fixed a bug where the Anglo-Egyptian conference could end in favour in both sides, therefore blocking some paths.
 * Fixed Britain not owning Sudan's starting resources therefore not having the option to return them in the Anglo-Egyptian conference.
@@ -27,5 +27,6 @@
 
 **GFX/UI**
 * New focus icons for Albania.
-* New portrait for Afghanistan's starting leader.
+* New portrait for Afghanistan's Mohammad Zahir Shah.
+* New portrait for Chiang Kai-Shek.
 * Yet more Iranian generals have received more youthful portraits. (Amanullah Jahanbani, Ahmad Amir-Ahmadi, Mahmoud Afshartous)
