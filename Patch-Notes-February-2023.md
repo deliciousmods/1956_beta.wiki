@@ -32,6 +32,7 @@
 * Germany cannot turn monarchist via the outdated decision peacefully.
 * Fixed Italian involvement in Anschluss if Austria got protected by them.
 * Readded missing core to Austria if Germany does vanilla Anschluss.
+* Some of the broken .oobs were fixed
 * [LaR] No double OGMA designer in Portuguese focus tree.
 
 **AI**
