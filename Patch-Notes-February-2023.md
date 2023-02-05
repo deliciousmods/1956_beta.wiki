@@ -10,6 +10,7 @@
 * Additional states for Afghanistan.
 * The Soviet Union now starts with a Caspian Sea navy.
 * Additional focuses for Egypt-Albania on Egypt's side.
+* One extra air focus for Japan
 * [WtT] Tunganistan can form Turkestan. Sheng Shikai is unhappy.
 * [BftB] Few extra focuses for the Turkish Ottoman path.
 
@@ -20,6 +21,8 @@
 * Iona Yakir will now be purged as he was historically. An unfortunate fate for someone who showcased such loyalty to the cause. 
 * Slightly nerfed the "Soldier King" leader trait for Italy.
 * Regno d'Albania and Regno del Montenegro now require 10% and 15% compliance to be released as puppet governments preventing some cheesy exploits.
+* Small boosts and adjustments for Armenia, they needed it.
+* [DoD] More air experience for a Hungarian focus
 * [BftB] Turkish national spirit "Disorganized Armed Forces" was reorganized and now provides coherent bonuses throughout the tree.
 * [NSB] Democratic Russia can now join factions and send volunteers after the provisional government is solidified.
 * [BBA] Reenabled the historical Ethiopian path.
@@ -53,10 +56,13 @@
 * All-new ship name lists for Iran. The name lists include Provinces, Cities, Mountains, Animals, and more.
 * Changes/additions to Iran's division names.
 * Added descriptions for some German focuses.
+* More company names for New-Zealand
+* New Japanese names for generic characters
 
 **GFX/UI**
 * New focus icons for Albania.
 * New portrait of Afghanistan's Mohammad Zahir Shah.
 * New portrait for Chiang Kai-Shek.
+* New portrait for Charles Edward, the Germano-British nazi prince.
 * New portraits for more Iranian Generals: Amanullah Jahanbani, Ahmad Amir-Ahmadi, Mahmoud Afshartous.
 * [NSB] Better use of 2d icons for the tank designer (in progress)
