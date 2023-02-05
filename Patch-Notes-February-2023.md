@@ -46,6 +46,7 @@
 * Hungary and Austria are now correctly invited into the Italian-guided Rome Protocols if they are independent and are not in faction. Prince Paul and mister H. tremble in anger.
 * There can't be two Victor Emmanuelle III and the true one shall receive correct leader traits from some expansionist focuses.
 * French Lebanon shall correctly lose its French allegiance if released by another country.
+* Fixed the starting German plane production which was duplicated/buggy depending on the DLC owned.
 * [LaR] No double OGMA designer in the Portuguese focus tree.
 
 **AI**
