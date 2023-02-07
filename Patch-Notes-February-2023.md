@@ -29,6 +29,7 @@
 * [BBA] Swiss DLC tree reshuffled and heavily adjusted.
 
 **Fixes**
+* Shock troops are now benefiting from infantry bonuses, as they should be. Motorized shock troops are only boosted by bonuses affecting motorized infantry.
 * Fixed multiple crashes related to spawning units lacking templates.
 * Fixed the United Kingdom's decolonization focuses bypassing because they did not control Egypt.
 * Fixed a bug where Ghazi I wouldn't die.
@@ -36,7 +37,7 @@
 * Fixed Britain not owning Sudan's starting resources therefore not having the option to return them in the Anglo-Egyptian conference.
 * Belarussian revisionists shall no longer prosper: the country will no longer core/claim Polish lands around Białystok after Molotov-Ribbentrop comes into effect.
 * Readded the missing aluminum mill in Czechoslovakia which was earlier replaced by a synthetic refinery.
-* Tibet shall no longer receive a wargoal against itself if the ultimatum from China was declined.
+* Tibet shall no longer receive a wargoal against itself if the ultimatum from China is declined.
 * USSR can now correctly cede Western Poland to Germany if the Hitler-Stalin pact is in effect.
 * Iraq shall not change into the King government, again after the Golden Square coup.
 * Germany cannot turn monarchist via the outdated decision peacefully.
@@ -64,6 +65,7 @@
 * New focus icons for Albania.
 * New portrait of Afghanistan's Mohammad Zahir Shah.
 * New portrait for Chiang Kai-Shek.
+* New portrait for German Busch, the non-German Bolivian...
 * New portrait for Charles Edward, the Germano-British nazi prince.
 * New portraits for more Iranian Generals: Amanullah Jahanbani, Ahmad Amir-Ahmadi, Mahmoud Afshartous.
 * [NSB] Better use of 2d icons for the tank designer (in progress)
