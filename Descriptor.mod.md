@@ -2,20 +2,20 @@
 
 ***
 
-`name="The Road to 56"`
-`tags={`
-	`"Alternative History"`
-	`"Balance"`
-	`"Events"`
-	`"Gameplay"`
-	`"Graphics"`
-	`"Historical"`
-	`"Ideologies"`
-	`"National Focuses"`
-	`"Technologies"`
-`}`
-`supported_version="1.12.9"`
-`version="1.12.9"`
-`remote_file_id="820260968"`
-`replace_path="history/states"`
-`replace_path="map/strategicregions"`
+`version="1.12.9"
+tags={
+	"Alternative History"
+	"Balance"
+	"Events"
+	"Gameplay"
+	"Graphics"
+	"Historical"
+	"Ideologies"
+	"National Focuses"
+	"Technologies"
+}
+name="The Road to 56"
+replace_path="history/states"
+replace_path="map/strategicregions"
+supported_version="1.12.9"
+remote_file_id="820260968"`
