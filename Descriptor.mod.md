@@ -1,4 +1,4 @@
-# This is the current version of the descriptor.mod file. **Please let flag Gxp for ANY changes made to this file**.
+This is the current version of the descriptor.mod file. **Please flag Gxp for ANY changes made to this file**.
 
 ***
 
