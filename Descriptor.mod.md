@@ -2,7 +2,8 @@
 
 ***
 
-`version="1.12.9"
+```
+name="The Road to 56"
 tags={
 	"Alternative History"
 	"Balance"
@@ -14,8 +15,10 @@ tags={
 	"National Focuses"
 	"Technologies"
 }
-name="The Road to 56"
+version="1.12.9"
+supported_version="1.12.9"
 replace_path="history/states"
 replace_path="map/strategicregions"
-supported_version="1.12.9"
-remote_file_id="820260968"`
+remote_file_id="820260968"
+
+```
