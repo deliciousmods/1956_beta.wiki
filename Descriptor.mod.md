@@ -1,4 +1,4 @@
-These are the current versions of the descriptor.mod file for the main 56 mod and beta. **Please flag Gxp for ANY changes made to these files**.
+These are the current versions of the descriptor.mod file for the main 56 mod and beta. **Please flag Gxp and leads for ANY changes made to these files**.
 
 ***
 
