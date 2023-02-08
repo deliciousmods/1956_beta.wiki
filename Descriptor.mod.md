@@ -1,4 +1,4 @@
-This is the current version of the descriptor.mod file. **Please flag Gxp for ANY changes made to this file**.
+These are the current versions of the descriptor.mod file for the main 56 mod and beta. **Please flag Gxp for ANY changes made to these files**.
 
 ***
 
@@ -15,10 +15,24 @@ tags={
 	"National Focuses"
 	"Technologies"
 }
-version="1.12.9"
+version="1.12.*"
 supported_version="1.12.9"
 replace_path="history/states"
 replace_path="map/strategicregions"
 remote_file_id="820260968"
 
+```
+
+***
+
+```
+name="The Road to 56 [Beta]"
+tags={
+	"Beta"
+}
+version="1.12.*"
+supported_version="1.12.9"
+replace_path="history/states"
+replace_path="map/strategicregions"
+remote_file_id="1088963694"
 ```
