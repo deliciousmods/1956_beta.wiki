@@ -9,6 +9,7 @@
 
 **Fixes**
 
+* Fixed Egyptian focus 'Rashad Mission' requiring a democratic faction leader instead of fascist.
 
 **AI**
 
@@ -17,4 +18,4 @@
 
 **GFX/UI**
 
-*Portrait for Hinrich Lohse of Reichskommissariat Ostland.
+* Portrait for Hinrich Lohse of Reichskommissariat Ostland.
