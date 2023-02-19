@@ -10,8 +10,10 @@
 
 **Fixes**
 * Fixed Egyptian focus 'Rashad Mission' requiring a democratic faction leader instead of fascist.
-* Tank upgrade technology 1&2 (engine/armor) now have matching GUI position and year of availability.
 * Fixed a potential CTD when doing German economic focuses late.
+* Fixed broken bypass conditions for UK democratic Iraq/Iran invasion focuses.
+* [NSB] Tank upgrade technology 1&2 (engine/armor) now have matching GUI position and year of availability.
+* [NSB] Fixed duplicate unlock of the Improved Howitzer gun.
 
 **AI**
 
