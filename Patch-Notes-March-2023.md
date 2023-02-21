@@ -15,7 +15,7 @@
 * Fixed a CTD when Belgium was left with only Flanders.
 * Fixed Indonesia breaking free if granted partial autonomy by any other overlord than the Netherlands.
 * Fixed broken bypass conditions for UK democratic Iraq/Iran invasion focuses.
-* [NSB] Tank upgrade technology 1&2 (engine/armor) now have matching GUI position and year of availability.
+* Advanced Centimetric Radar and NSB Tank upgrade technology 1&2 (engine/armor) now have matching GUI position and year of availability.
 * [NSB] Fixed duplicate unlock of the Improved Howitzer gun.
 
 **AI**
