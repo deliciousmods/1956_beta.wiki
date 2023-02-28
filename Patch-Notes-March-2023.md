@@ -18,7 +18,6 @@
 * Fixed broken bypass conditions for UK democratic Iraq/Iran invasion focuses.
 * Advanced Centimetric Radar and NSB Tank upgrade technology 1&2 (engine/armor) now have to match GUI position and year of availability.
 * Fixed a Venezuelan focus granting the invader trait to only land commanders instead of any commanders (including spies)
-* Restored Argentinian localization which had been partially removed by mistake, and improved a part of it in the process.
 * [NSB] Fixed duplicate unlock of the Improved Howitzer gun.
 * Fixed Honduras able to core only half of Cuba, replaced the free core with decisions for increased difficulty and immersion.
 * Ukraine will no longer Send Chile to the Allies, fixed other details in their tree.
@@ -28,6 +27,7 @@
 
 **Localisation**
 * Fixed Mediterranean being called an ocean.
+* Restored Argentinian localization which had been partially removed by mistake, and improved a part of it in the process.
 
 **GFX/UI**
 * Portrait for Hinrich Lohse of Reichskommissariat Ostland.
