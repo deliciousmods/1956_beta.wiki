@@ -1,12 +1,13 @@
 **Highlights**
-
+* Focus trees for Liechtenstein and Monaco.
 
 **Additions**
-
+* Granted vanilla voice lines to many countries that you'd think that would have them. 
 
 **Adjustments and Balance**
 * R56 German communist branch has slightly less mutual exclusivity, with some focuses shortened and extra effects (e.g. rebalanced tension).
 * Transferred vanilla changes which should make Italy's balance of powerless volatile.
+* Slightly increased the amount of artillery that the 'Purchase American Weaponry' decision gives. 
 * [LaR] As in the old Soviet tree, there is now a DLC version for the Trotsky path Triumphant Revolutionary trait which has a spy agency buff instead of for "Subversive Activities" which impacts non-DLC ideology boosting (and stuff like justifying, undoing his debuff).
 * [LaR] Slightly boosted the Anarchists in order to core territories more easily.
 
@@ -20,7 +21,8 @@
 * Fixed a Venezuelan focus granting the invader trait to only land commanders instead of any commanders (including spies)
 * [NSB] Fixed duplicate unlock of the Improved Howitzer gun.
 * Fixed Honduras able to core only half of Cuba, replaced the free core with decisions for increased difficulty and immersion.
-* Ukraine will no longer Send Chile to the Allies, fixed other details in their tree.
+* Ukraine will no longer send Chile to the Allies, fixed other details in their tree.
+* Fixed the 'Purchase American Weaponry' decisions not actually giving you American weaponry. 
 
 **AI**
 
