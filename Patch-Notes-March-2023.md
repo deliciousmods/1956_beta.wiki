@@ -3,6 +3,7 @@
 
 **Additions**
 * Granted vanilla voice lines to many countries that you'd think that would have them. 
+* Optional game rule to annex Liechtenstein and Monaco if you cannot accept their glorious existence. 
 
 **Adjustments and Balance**
 * R56 German communist branch has slightly less mutual exclusivity, with some focuses shortened and extra effects (e.g. rebalanced tension).
