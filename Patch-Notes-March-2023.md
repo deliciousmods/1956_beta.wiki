@@ -1,9 +1,9 @@
 **Highlights**
 * Focus trees for Liechtenstein and Monaco.
-* New R56 Germany focus content and at-large tree improvements 
+* Additional R56 Germany focus tree focuses and general tree improvements 
 
 **Additions**
-* Granted vanilla voice lines to many countries that you'd think that would have them. 
+* [TfV] Granted vanilla voice lines to many countries that you'd think that would have them. 
 * Optional game rule to annex Liechtenstein, Andorra and Monaco if you cannot accept their glorious existence.
 * New focuses for Switzerland related to their relationship with Liechtenstein.
 * Additional army focuses for the RT56 German tree.
@@ -11,7 +11,7 @@
 * Additional focus for China to improve their weapon capture ratio.
 
 **Adjustments and Balance**
-* R56 German Army tree rebalanced to account for new content ‘power creep’ 
+* R56 German Army tree rebalanced to account for new content 
 * R56 German communist branch has slightly less mutual exclusivity, with some focuses shortened and extra effects (e.g. rebalanced tension).
 * Transferred vanilla changes which should make Italy's balance of powerless volatile.
 * Slightly increased the amount of artillery that the 'Purchase American Weaponry' decision gives.
@@ -34,6 +34,8 @@
 
 **AI**
 * More improvements to historical AI to make them more sensible. 
+* Another round of Axis AI improvements 
+* [NSB/BBA] England and Germanys AI Equipment designs have been changed to account for the AI’s poor ability to recognize resource shortages 
 
 **Localisation**
 * Fixed Mediterranean being called an ocean.
