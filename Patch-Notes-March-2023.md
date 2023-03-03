@@ -1,6 +1,6 @@
 **Highlights**
 * Focus trees for Liechtenstein and Monaco.
-* Added late game army focuses for R56 Germany plus other content and at-large tree polish 
+* New R56 Germany focus content and at-large tree improvements 
 
 **Additions**
 * Granted vanilla voice lines to many countries that you'd think that would have them. 
