@@ -1,5 +1,6 @@
 **Highlights**
 * Focus trees for Liechtenstein and Monaco.
+* Added late game army focuses for R56 Germany plus other content and at-large tree polish 
 
 **Additions**
 * Granted vanilla voice lines to many countries that you'd think that would have them. 
@@ -10,6 +11,7 @@
 * Additional focus for China to improve their weapon capture ratio.
 
 **Adjustments and Balance**
+* R56 German Army tree rebalanced to account for new content ‘power creep’ 
 * R56 German communist branch has slightly less mutual exclusivity, with some focuses shortened and extra effects (e.g. rebalanced tension).
 * Transferred vanilla changes which should make Italy's balance of powerless volatile.
 * Slightly increased the amount of artillery that the 'Purchase American Weaponry' decision gives.
