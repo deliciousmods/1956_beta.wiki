@@ -3,12 +3,17 @@
 
 **Additions**
 * Granted vanilla voice lines to many countries that you'd think that would have them. 
-* Optional game rule to annex Liechtenstein and Monaco if you cannot accept their glorious existence. 
+* Optional game rule to annex Liechtenstein, Andorra and Monaco if you cannot accept their glorious existence.
+* New focuses for Switzerland related to their relationship with Liechtenstein.
+* Additional army focuses for the RT56 German tree.
+* New focuses for democratic Germany to renegotiate Versailles in exchange for some powerful modifiers.
+* Additional focus for China to improve their weapon capture ratio.
 
 **Adjustments and Balance**
 * R56 German communist branch has slightly less mutual exclusivity, with some focuses shortened and extra effects (e.g. rebalanced tension).
 * Transferred vanilla changes which should make Italy's balance of powerless volatile.
-* Slightly increased the amount of artillery that the 'Purchase American Weaponry' decision gives. 
+* Slightly increased the amount of artillery that the 'Purchase American Weaponry' decision gives.
+* Austria's 'Liechtenstein Treaty' now actually includes Liechtenstein aswell.
 * [LaR] As in the old Soviet tree, there is now a DLC version for the Trotsky path Triumphant Revolutionary trait which has a spy agency buff instead of for "Subversive Activities" which impacts non-DLC ideology boosting (and stuff like justifying, undoing his debuff).
 * [LaR] Slightly boosted the Anarchists in order to core territories more easily.
 
