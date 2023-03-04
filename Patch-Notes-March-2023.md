@@ -14,10 +14,12 @@
 * R56 German Army tree rebalanced to account for new content 
 * R56 German communist branch has slightly less mutual exclusivity, with some focuses shortened and extra effects (e.g. rebalanced tension).
 * Transferred vanilla changes which should make Italy's balance of powerless volatile.
-* Slightly increased the amount of artillery that the 'Purchase American Weaponry' decision gives.
+* Slightly increased the amount of artillery the 'Purchase American Weaponry' decision gives.
 * Austria's 'Liechtenstein Treaty' now actually includes Liechtenstein as well.
 * [LaR] As in the old Soviet tree, there is now a DLC version for the Trotsky path Triumphant Revolutionary trait which has a spy agency buff instead of for "Subversive Activities" which impacts non-DLC ideology boosting (and stuff like justifying, undoing his debuff).
 * [LaR] Slightly boosted the Anarchists in order to core territories more easily.
+* [LaR] Improved fascist Portugal's path, they should have reduced chances of exploding in a civil war. 
+* Jacques Doriot now hates communism even more, not a lot of people have punched the leader of a communist party on the Red Square.
 
 **Fixes**
 * Fixed Egyptian focus 'Rashad Mission' requiring a democratic faction leader instead of a fascist.
@@ -31,6 +33,7 @@
 * Fixed Honduras able to core only half of Cuba, replaced the free core with decisions for increased difficulty and immersion.
 * Ukraine will no longer send Chile to the Allies, fixed other details in their tree.
 * Fixed the 'Purchase American Weaponry' decisions not actually giving you American weaponry. 
+* Fixed some dynamic revolt pictures
 
 **AI**
 * More improvements to historical AI to make them more sensible. 
