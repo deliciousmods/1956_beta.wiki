@@ -25,6 +25,7 @@
 * Fixed Egyptian focus 'Rashad Mission' requiring a democratic faction leader instead of a fascist.
 * Fixed a CTD when doing German economic focuses after losing certain advisors by civil war.
 * Fixed a CTD when Belgium was left with only Flanders.
+* Fixed a CTD when involving a bad Leader ID reference when a nonoriginal Malaysia tag tried to remove them after the capitulation 
 * Fixed Indonesia breaking free if granted partial autonomy by any other overlord than the Netherlands.
 * Fixed broken bypass conditions for UK democratic Iraq/Iran invasion focuses.
 * Advanced Centimetric Radar and NSB Tank upgrade technology 1&2 (engine/armor) now have to match GUI position and year of availability.
@@ -32,7 +33,7 @@
 * [NSB] Fixed duplicate unlock of the Improved Howitzer gun.
 * Fixed Honduras able to core only half of Cuba, replaced the free core with decisions for increased difficulty and immersion.
 * Ukraine will no longer send Chile to the Allies, fixed other details in their tree.
-* Fixed the 'Purchase American Weaponry' decisions not actually giving you American weaponry. 
+* Fixed the 'Purchase American Weaponry' decisions, not giving you American weaponry. 
 * Fixed some dynamic revolt pictures
 
 **AI**
