@@ -25,7 +25,7 @@
 * Fixed Egyptian focus 'Rashad Mission' requiring a democratic faction leader instead of a fascist.
 * Fixed a CTD when doing German economic focuses after losing certain advisors by civil war.
 * Fixed a CTD when Belgium was left with only Flanders.
-* Fixed a CTD when involving a bad Leader ID reference when a nonoriginal Malaysia tag tried to remove them after the capitulation 
+* Fixed a CTD when involving a bad Leader ID reference when a non-original Malaysia tag tried to reference them after the capitulation 
 * Fixed Indonesia breaking free if granted partial autonomy by any other overlord than the Netherlands.
 * Fixed broken bypass conditions for UK democratic Iraq/Iran invasion focuses.
 * Advanced Centimetric Radar and NSB Tank upgrade technology 1&2 (engine/armor) now have to match GUI position and year of availability.
