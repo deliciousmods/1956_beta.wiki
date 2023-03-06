@@ -20,6 +20,7 @@
 * [LaR] Slightly boosted the Anarchists in order to core territories more easily.
 * [LaR] Improved fascist Portugal's path, they should have reduced chances of exploding in a civil war. 
 * Jacques Doriot now hates communism even more, not a lot of people have punched the leader of a communist party on the Red Square.
+* How Reichskommissariat function recoded. (Functionality is still buggy but less so now) 
 
 **Fixes**
 * Fixed Egyptian focus 'Rashad Mission' requiring a democratic faction leader instead of a fascist.
