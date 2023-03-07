@@ -5,7 +5,7 @@
 **Adjustments and Balance**
 
 **Fixes**
-* Fixed it being impossible for communist Germany to recruit democratic advisors after most civil wars.
+* Fixed it becoming impossible for communist Germany to recruit democratic advisors after a civil war happened in another country.
 
 **AI**
 
