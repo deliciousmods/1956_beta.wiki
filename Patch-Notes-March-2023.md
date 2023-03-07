@@ -59,3 +59,4 @@
 **GFX/UI**
 * Portrait for Hinrich Lohse of Reichskommissariat Ostland.
 * [BBA] Slightly better use of 2d plane icons (in progress)
+* Some Icon GFXs throughout the mod have been swapped and/or replaced
