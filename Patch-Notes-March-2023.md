@@ -34,12 +34,15 @@
 * Advanced Centimetric Radar and NSB Tank upgrade technology 1&2 (engine/armor) now have to match GUI position and year of availability.
 * Fixed a Venezuelan focus granting the invader trait to only land commanders instead of any commanders (including spies).
 * [NSB] Fixed duplicate unlock of the Improved Howitzer gun.
-* Fixed Honduras able to core only half of Cuba, replaced the free core with decisions for increased difficulty and immersion.\
+* Fixed Honduras able to core only half of Cuba, replaced the free core with decisions for increased difficulty and immersion.
 * Fixed "Case Anton" not being available to complete for Germany in the R56 Germany tree.
 * Ukraine will no longer send Chile to the Allies, fixed other details in their tree.
 * Fixed the 'Purchase American Weaponry' decisions, not giving you American weaponry. 
 * Fixed some dynamic revolt pictures
 * Fixed some unused generic portraits
+* Fixed a few oversights with new state additions throughout the mod
+* Fixed a few oversights with NSB and R56 content interacting with R56's alt-history Russian tree. 
+* Other various small fixes 
 
 **AI**
 * More improvements to historical AI to make them more sensible. 
