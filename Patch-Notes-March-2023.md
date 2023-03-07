@@ -9,6 +9,7 @@
 * Additional army focuses for the RT56 German tree.
 * New focuses for democratic RT56 Germany to renegotiate Versailles in exchange for some powerful modifiers.
 * Additional focus for China to improve their weapon capture ratio.
+* Additional decision for the 'Purchase American Weaponry' category to purchase support equipment.
 
 **Adjustments and Balance**
 * R56 German Army tree rebalanced to account for new content 
@@ -16,11 +17,12 @@
 * Transferred vanilla changes which should make Italy's balance of powerless volatile.
 * Slightly increased the amount of artillery the 'Purchase American Weaponry' decision gives.
 * Austria's 'Liechtenstein Treaty' now actually includes Liechtenstein as well.
+* Jacques Doriot now hates communism even more, not a lot of people have punched the leader of a communist party on the Red Square.
+* How Reichskommissariat function recoded. (Functionality is still buggy but less so now).
+* Rearranged the Soviet Union's defensive branch to make it a bit more sensible. 
 * [LaR] As in the old Soviet tree, there is now a DLC version for the Trotsky path Triumphant Revolutionary trait which has a spy agency buff instead of for "Subversive Activities" which impacts non-DLC ideology boosting (and stuff like justifying, undoing his debuff).
 * [LaR] Slightly boosted the Anarchists in order to core territories more easily.
 * [LaR] Improved fascist Portugal's path, they should have reduced chances of exploding in a civil war. 
-* Jacques Doriot now hates communism even more, not a lot of people have punched the leader of a communist party on the Red Square.
-* How Reichskommissariat function recoded. (Functionality is still buggy but less so now) 
 
 **Fixes**
 * Fixed Egyptian focus 'Rashad Mission' requiring a democratic faction leader instead of a fascist.
