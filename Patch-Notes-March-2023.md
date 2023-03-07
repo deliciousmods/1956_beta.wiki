@@ -38,6 +38,7 @@
 * Ukraine will no longer send Chile to the Allies, fixed other details in their tree.
 * Fixed the 'Purchase American Weaponry' decisions, not giving you American weaponry. 
 * Fixed some dynamic revolt pictures
+* Fixed some unused generic portraits
 
 **AI**
 * More improvements to historical AI to make them more sensible. 
