@@ -22,7 +22,7 @@
 * Rearranged the Soviet Union's defensive branch to make it a bit more sensible. 
 * [LaR] As in the old Soviet tree, there is now a DLC version for the Trotsky path Triumphant Revolutionary trait which has a spy agency buff instead of for "Subversive Activities" which impacts non-DLC ideology boosting (and stuff like justifying, undoing his debuff).
 * [LaR] Slightly boosted the Anarchists in order to core territories more easily.
-* [LaR] Improved fascist Portugal's path, they should have reduced chances of exploding in a civil war. 
+* [LaR] Improved Portugal's fascist path, they should have reduced chances of exploding in a civil war and be slightly more interesting to play. 
 
 **Fixes**
 * Fixed Egyptian focus 'Rashad Mission' requiring a democratic faction leader instead of a fascist.
