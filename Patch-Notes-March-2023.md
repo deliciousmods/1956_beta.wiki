@@ -51,3 +51,4 @@
 
 **GFX/UI**
 * Portrait for Hinrich Lohse of Reichskommissariat Ostland.
+* [BBA] Slightly better use of 2d plane icons (in progress)
