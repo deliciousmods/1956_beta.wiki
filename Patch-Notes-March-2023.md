@@ -18,7 +18,7 @@
 * Slightly increased the amount of artillery the 'Purchase American Weaponry' decision gives.
 * Austria's 'Liechtenstein Treaty' now actually includes Liechtenstein as well.
 * Jacques Doriot now hates communism even more, not a lot of people have punched the leader of a communist party on the Red Square.
-* How Reichskommissariat function recoded. (Functionality is still buggy but less so now).
+* How Reichskommissariat function recoded. (Functionality is still buggy but way less now).
 * Rearranged the Soviet Union's defensive branch to make it a bit more sensible. 
 * [LaR] As in the old Soviet tree, there is now a DLC version for the Trotsky path Triumphant Revolutionary trait which has a spy agency buff instead of for "Subversive Activities" which impacts non-DLC ideology boosting (and stuff like justifying, undoing his debuff).
 * [LaR] Slightly boosted the Anarchists in order to core territories more easily.
@@ -34,7 +34,8 @@
 * Advanced Centimetric Radar and NSB Tank upgrade technology 1&2 (engine/armor) now have to match GUI position and year of availability.
 * Fixed a Venezuelan focus granting the invader trait to only land commanders instead of any commanders (including spies).
 * [NSB] Fixed duplicate unlock of the Improved Howitzer gun.
-* Fixed Honduras able to core only half of Cuba, replaced the free core with decisions for increased difficulty and immersion.
+* Fixed Honduras able to core only half of Cuba, replaced the free core with decisions for increased difficulty and immersion.\
+* Fixed "Case Anton" not being available to complete for Germany in the R56 Germany tree.
 * Ukraine will no longer send Chile to the Allies, fixed other details in their tree.
 * Fixed the 'Purchase American Weaponry' decisions, not giving you American weaponry. 
 * Fixed some dynamic revolt pictures
@@ -48,7 +49,9 @@
 **Localisation**
 * Fixed Mediterranean being called an ocean.
 * Restored Argentinian localization which had been partially removed by mistake, and improved a part of it in the process.
-* Filled some localisation gaps within the Egyptian tree.
+* Filled some localization gaps within the Egyptian tree.
+* Replaced "Wip" in the French Indochina tree with blanks
+* Other small localization improvements throughout the mod
 
 **GFX/UI**
 * Portrait for Hinrich Lohse of Reichskommissariat Ostland.
