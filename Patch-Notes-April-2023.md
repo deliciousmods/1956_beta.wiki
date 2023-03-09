@@ -1,6 +1,7 @@
 **Highlights**
 
 **Additions**
+* Hiding of locked out branches for the USA, Japan and the vanilla Germany tree.
 
 **Adjustments and Balance**
 * Reworked the Japanese focus "Strike the Philippines" into "Formosa Forward Operating Base", doing the focus "Strike the Strike the Southern Resource Area" will now give you a Wargoal on the Philippines if you've done "Formosa Forward Operating Base" focus beforehand.
