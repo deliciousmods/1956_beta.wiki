@@ -12,6 +12,7 @@
 **Fixes**
 * Fixed it becoming impossible for communist Germany to recruit democratic advisors after a civil war happened in another country.
 * Added Road to 56 states to Rome decisions, and re-enabled and updated the required states preview.
+* Historical and Rome Protocol Italy AI plans now properly cancel when their desired alliance partners become "unavailable".
 * Fixed an undesired result when Napoleon split Belgium with Hitler
 
 **AI**
