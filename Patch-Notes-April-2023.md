@@ -33,4 +33,4 @@
 
 **GFX/UI**
 * New portrait for Louis II, Prince of Monaco.
- [BBA] plane icons and models (in progress)
+* [BBA] plane icons and models (in progress)
