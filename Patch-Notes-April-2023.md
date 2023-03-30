@@ -16,6 +16,7 @@
 * Readded a missing branch for British monarchy in exile for New Zealand.
 * No lion timer trait for famous dictator if the lion won the war. 
 * Generic industrial tree is made slightly more dynamic.
+* Poland shall receive less overpowered generals in the interbellum period.
 * [MtG] Nationalizing the oil will please communist Britain and the communist USA rather than make them furious.
 * [LaR] Small countries will not be able to seize all Spanish gold in SCW.
 
