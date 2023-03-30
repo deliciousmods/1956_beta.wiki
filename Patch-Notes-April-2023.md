@@ -7,6 +7,10 @@
 * New focus for historical Britain to establish their wartime cabinet committee, granting minor buffs.
 * Added Wilhelm von Habsburg (aka Vasyl Vyshyvanyi), ex-colonel of the Ukrainian Sich as a claimant to the Ukrainian crown.
 * [BBA] Added late-game plane modules.
+* Added new focus sub-branch for Northern Lights Sweden
+* Added decisions for Imperialist Sweden to integrate old territories into empire
+* Added decisions for Fascist Sweden to form Greater Sweden
+
 
 **Adjustments and Balance**
 * Reworked the Japanese focus "Strike the Philippines". Now it improves Taiwan infrastructure and will give additional wargoal on Philippines once the follow-up focus is complete.
@@ -21,6 +25,8 @@
 * Poland will receive less overpowered generals in the interbellum period.
 * [MtG] Nationalizing the oil will please communist Britain and the communist USA rather than make them furious.
 * [LaR] Countries with very limited volunteer forces will not be able to seize the Spanish gold during the civil war.
+* Disabled form the Kalmar Union for Sweden
+* Disabled form the Nordic Council for Sweden
 
 **Fixes**
 * Fixed an issue where communist Germany was unable to recruit democratic advisors after a civil war happened in another country. Geopolitics, what should one say?
