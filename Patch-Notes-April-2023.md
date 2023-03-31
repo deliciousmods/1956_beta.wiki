@@ -39,6 +39,7 @@
 * Fixed a Bolivian character portrait.
 * Fixed an exiled ideas removal under specific conditions after the war has ended.
 * Austrian monarchist Alps Defense Pact is no longer broken and reliant on Italian AI rushing foreign policy.
+* Improved condition checks for Golden Square surrender offer to the UK.
 * [MtG] A few bugs around Dutch focuses of political alignment were resolved.
 * [BBA] Centralizaion BoP attack value for Ethiopia now has a correct value of 5% instead of 50%. Fight till the last person, warrior!
 
