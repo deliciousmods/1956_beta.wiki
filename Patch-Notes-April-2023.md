@@ -1,5 +1,5 @@
 **Highlights**
-* Various improvements to historical game settings including reworked focuses, decisions and events as well as balance changes!
+* Various improvements to historical game settings including reworked focuses, decisions, and events as well as balance changes!
 
 **Additions**
 * Hiding of locked-out branches for the USA, Japan, and the vanilla Germany tree.
@@ -23,7 +23,7 @@
 * "Swedish Hunter-Killers" focus now gives a set of Submarines for the country's production queue.
 * Revised support equipment and mechanized technologies that excluded certain unit types (i.e. shocktroops with their motorized/mechanized versions, camelry, and motorized rocket artillery) so that these units also benefit from these upgrades.
 * Minor rebalancing for some of Britain's army and industrial tree, to make them slightly more accurate. 
-* Soviet ultimatums to Baltics are now issued as a single event to better represent historical Soviet desire in temperate water ports. 
+* Soviet ultimatums to Baltics are now issued as a single event to better represent the historical Soviet desire for temperate water ports. 
 * Readded a missing branch for the British monarchy in exile for New Zealand.
 * No lion timer trait for a famous dictator if the lion won the war. 
 * Generic industrial tree is made slightly more dynamic.
@@ -31,6 +31,7 @@
 * [MtG] Nationalizing the oil will please communist Britain and the communist USA rather than make them furious.
 * [LaR] Countries with very limited volunteer forces will not be able to seize the Spanish gold during the civil war.
 * [LaR] The decisions to restore cores in Spain are now cheaper.
+* [MtG & NSB] The secession events will allow you to change sides to the CSA and the secessionist states of the Russian civil war.
 * Disabled form the Kalmar Union for Sweden
 * Disabled form the Nordic Council for Sweden
 
