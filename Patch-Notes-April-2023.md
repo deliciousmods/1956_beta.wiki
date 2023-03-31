@@ -6,10 +6,11 @@
 * Added a decision for monarchist Britain to restore their old royal house name if they try to/do ally with Germany.
 * New focus for historical Britain to establish their wartime cabinet committee, granting minor buffs.
 * Added Wilhelm von Habsburg (aka Vasyl Vyshyvanyi), ex-colonel of the Ukrainian Sich as a claimant to the Ukrainian crown.
+* Added new focus sub-branch for Northern Lights Sweden.
+* Added decisions for Imperialist Sweden to integrate old territories into empire.
+* Added decisions for Fascist Sweden to form Greater Sweden.
+* Sending volunteers now grants a slight buff to supported nation while boosting your ideology popularity in there.
 * [BBA] Added late-game plane modules.
-* Added new focus sub-branch for Northern Lights Sweden
-* Added decisions for Imperialist Sweden to integrate old territories into empire
-* Added decisions for Fascist Sweden to form Greater Sweden
 
 
 **Adjustments and Balance**
