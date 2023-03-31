@@ -7,25 +7,30 @@
 * New focus for historical Britain to establish their wartime cabinet committee, granting minor buffs.
 * Added Wilhelm von Habsburg (aka Vasyl Vyshyvanyi), ex-colonel of the Ukrainian Sich as a claimant to the Ukrainian crown.
 * Added new focus sub-branch for Northern Lights Sweden.
-* Added decisions for Imperialist Sweden to integrate old territories into empire.
+* Added decisions for Imperialist Sweden to integrate old territories into an empire.
 * Added decisions for Fascist Sweden to form Greater Sweden.
-* Sending volunteers now grants a slight buff to supported nation while boosting your ideology popularity in there.
+* Sending volunteers now grants a slight buff to the supported nation while boosting your ideology popularity in there.
 * [BBA] Added late-game plane modules.
+* [LaR] The Franco-Spanish kingdom can now core the rest of Spain.
+
+
+
 
 
 **Adjustments and Balance**
-* Reworked the Japanese focus "Strike the Philippines". Now it improves Taiwan infrastructure and will give additional wargoal on Philippines once the follow-up focus is complete.
+* Reworked the Japanese focus "Strike the Philippines". Now it improves Taiwan's infrastructure and will give an additional wargoal on the Philippines once the follow-up focus is complete.
 * Sweden's starting Navy has been adjusted along with the opening production queue.
 * "Swedish Hunter-Killers" focus now gives a set of Submarines for the country's production queue.
-* Revised support equipment and mechanized technologies that excluded certain unit types (i.e. shocktroops with their motorized/mechanized versions, camelry and motorized rocket artillery) so that these units also benefit from these upgrades.
+* Revised support equipment and mechanized technologies that excluded certain unit types (i.e. shocktroops with their motorized/mechanized versions, camelry, and motorized rocket artillery) so that these units also benefit from these upgrades.
 * Minor rebalancing for some of Britain's army and industrial tree, to make them slightly more accurate. 
 * Soviet ultimatums to Baltics are now issued as a single event to better represent historical Soviet desire in temperate water ports. 
-* Readded a missing branch for British monarchy in exile for New Zealand.
-* No lion timer trait for famous dictator if the lion won the war. 
+* Readded a missing branch for the British monarchy in exile for New Zealand.
+* No lion timer trait for a famous dictator if the lion won the war. 
 * Generic industrial tree is made slightly more dynamic.
 * Poland will receive less overpowered generals in the interbellum period.
 * [MtG] Nationalizing the oil will please communist Britain and the communist USA rather than make them furious.
 * [LaR] Countries with very limited volunteer forces will not be able to seize the Spanish gold during the civil war.
+* [LaR] The decisions to restore cores in Spain are now cheaper.
 * Disabled form the Kalmar Union for Sweden
 * Disabled form the Nordic Council for Sweden
 
@@ -40,17 +45,18 @@
 * Fixed a Bolivian character portrait.
 * Fixed an exiled ideas removal under specific conditions after the war has ended.
 * Austrian monarchist Alps Defense Pact is no longer broken and reliant on Italian AI rushing foreign policy.
-* Improved condition checks for Golden Square surrender offer to the UK.
+* Improved condition checks for Golden Square's surrender offer to the UK.
 * Fixed an issue where pro-republican volunteers will not get supply in Spain.
-* [MtG] A few bugs around Dutch focuses of political alignment were resolved.
-* [BBA] Centralizaion BoP attack value for Ethiopia now has a correct value of 5% instead of 50%. Fight till the last person, warrior!
+* Peter of Yugoslavia will no longer serve as a shadow character supporting himself.
+* [MtG] A few bugs around Dutch focuses on political alignment were resolved.
+* [BBA] Centralization BoP attack value for Ethiopia now has a correct value of 5% instead of 50%. Fight till the last person, warrior!
 
 **AI**
 * Historical and Rome Protocol Italy AI plans now properly cancel when their desired alliance partners become "unavailable".
 * Historical Yugoslavia should no longer just do random stuff.
 * Japanese AI will not be very keen to attack China after losing a war.
 * Explained a bit better to the Ai that fighting Stalin's paranoia was important if their plot had to have any chances of success.
-* Germany loves Hungary a bit less, Horthy is less hitlerite.
+* Germany loves Hungary a bit less, Horthy is less Hitlerite.
 * [BftB] Bulgaria should prioritize the fight against Fatherland Front.
 * [BftB] Communist Bulgaria will no longer try and rebel against itself. 
 
