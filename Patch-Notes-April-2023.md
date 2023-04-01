@@ -47,7 +47,7 @@
 * Fixed an issue where pro-republican volunteers will not get supply in Spain.
 * Peter of Yugoslavia will no longer serve as a shadow character supporting himself.
 * Japan should no longer declare war on a released (by event) Korea if this happens post-war.
-* Germany's renegotiate Versailles should no longer overlap with other focuses, it's not under join Allies to allow for more options.
+* Germany's renegotiate Versailles should no longer overlap with other focuses, it's now under join Allies to allow for more options.
 * [MtG] A few bugs around Dutch focuses on political alignment were resolved.
 * [BBA] Centralization BoP attack value for Ethiopia now has a correct value of 5% instead of 50%. Fight till the last person, warrior!
 
