@@ -25,12 +25,12 @@
 * No lion timer trait for a famous dictator if the lion won the war. 
 * Generic industrial tree is made slightly more dynamic.
 * Poland will receive less overpowered generals in the interbellum period.
+* Disabled form the Kalmar Union for Sweden
+* Disabled form the Nordic Council for Sweden
 * [MtG] Nationalizing the oil will please communist Britain and the communist USA rather than make them furious.
 * [LaR] Countries with very limited volunteer forces will not be able to seize the Spanish gold during the civil war.
 * [LaR] The decisions to restore cores in Spain are now cheaper.
 * [MtG & NSB] The secession events will allow you to change sides to the CSA and the secessionist states of the Russian civil war.
-* Disabled form the Kalmar Union for Sweden
-* Disabled form the Nordic Council for Sweden
 
 **Fixes**
 * Fixed an issue where communist Germany was unable to recruit democratic advisors after a civil war happened in another country. Geopolitics, what should one say?
