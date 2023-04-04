@@ -57,6 +57,7 @@
 * Japanese AI will not be very keen to attack China after losing a war.
 * Explained a bit better to the Ai that fighting Stalin's paranoia was important if their plot had to have any chances of success.
 * Germany loves Hungary a bit less, Horthy is less Hitlerite.
+* Italian AI is now slightly less reluctant to deny the Alps Defence Pact on historical settings.
 * [BftB] Bulgaria should prioritize the fight against Fatherland Front.
 * [BftB] Communist Bulgaria will no longer try and rebel against itself. 
 
