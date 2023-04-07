@@ -52,6 +52,7 @@
 * Germany's renegotiating Versailles should no longer overlap with other focuses, it's now under join Allies to allow for more options.
 * [MtG] A few bugs around Dutch focuses on political alignment were resolved.
 * [BBA] Centralization BoP attack value for Ethiopia now has a correct value of 5% instead of 50%. Fight till the last person, warrior!
+* Fixed Shock troops being available to everyone without doing the tech
 
 **AI**
 * AI is less aggressive with claims by 10%
