@@ -35,6 +35,9 @@
 * Balance adjustments to Asymmetrical Warfare (Overall Nerf) 
 * Garrisons cost 5 more infantry equipment per battalion 
 * Milita has 5 less max org but also cost 5 less infantry equipment per battalion 
+* "Favor Quality" focus for Germany now only grants super heavy tank research bonuses as opposed to general tank one. 
+* Other small balance adjustments to other Germany Ideas and focuses 
+* Buffs to RK's ability to deal with Resistance 
 
 **Fixes**
 * Fixed an issue where communist Germany was unable to recruit democratic advisors after a civil war happened in another country. Geopolitics, what should one say?
@@ -55,6 +58,7 @@
 * [MtG] A few bugs around Dutch focuses on political alignment were resolved.
 * [BBA] Centralization BoP attack value for Ethiopia now has a correct value of 5% instead of 50%. Fight till the last person, warrior!
 * Fixed Shock troops being available to everyone without doing the tech
+
 
 **AI**
 * AI is less aggressive with claims by 10%
