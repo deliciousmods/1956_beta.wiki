@@ -33,6 +33,8 @@
 * [MtG & NSB] The secession events will allow you to change sides to the CSA and the secessionist states of the Russian civil war.
 * Balance adjustments to the USA focus tree targeted at meta-gaming strategies 
 * Balance adjustments to Asymmetrical Warfare (Overall Nerf) 
+* Garrisons cost 5 more infantry equipment per battalion 
+* Milita has 5 less max org but also cost 5 less infantry equipment per battalion 
 
 **Fixes**
 * Fixed an issue where communist Germany was unable to recruit democratic advisors after a civil war happened in another country. Geopolitics, what should one say?
