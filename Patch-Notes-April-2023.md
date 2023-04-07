@@ -46,14 +46,15 @@
 * Improved condition checks for Golden Square's surrender offer to the UK.
 * Fixed an issue where pro-republican volunteers will not get supply in Spain.
 * Peter of Yugoslavia will no longer serve as a shadow character supporting himself.
-* Japan should no longer declare war on a released (by event) Korea if this happens post-war.
-* Germany's renegotiate Versailles should no longer overlap with other focuses, it's now under join Allies to allow for more options.
+* Japan should no longer declare war on a released (by-event) Korea if this happens post-war.
+* Germany's renegotiating Versailles should no longer overlap with other focuses, it's now under join Allies to allow for more options.
 * [MtG] A few bugs around Dutch focuses on political alignment were resolved.
 * [BBA] Centralization BoP attack value for Ethiopia now has a correct value of 5% instead of 50%. Fight till the last person, warrior!
 
 **AI**
+* AI is less aggressive with claims overall
 * Historical and Rome Protocol Italy AI plans now properly cancel when their desired alliance partners become "unavailable".
-* Historical Yugoslavia should no longer just do random stuff.
+* Historical Yugoslavia should no longer do random stuff.
 * Japanese AI will not be very keen to attack China after losing a war.
 * Explained a bit better to the Ai that fighting Stalin's paranoia was important if their plot had to have any chances of success.
 * Germany loves Hungary a bit less, Horthy is less Hitlerite.
