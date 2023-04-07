@@ -15,7 +15,7 @@
 
 
 **Adjustments and Balance**
-* Reworked the Japanese focus "Strike the Philippines". Now it improves Taiwan's infrastructure and will give an additional wargoal on the Philippines once the follow-up focus is complete.
+* Reworked the Japanese focus "Strike the Philippines". Now it improves Taiwan's infrastructure and will give an additional war goal on the Philippines once the follow-up focus is complete.
 * Sweden's starting Navy has been adjusted along with the opening production queue.
 * "Swedish Hunter-Killers" focus now gives a set of Submarines for the country's production queue.
 * Revised support equipment and mechanized technologies that excluded certain unit types (i.e. shocktroops with their motorized/mechanized versions, camelry, and motorized rocket artillery) so that these units also benefit from these upgrades.
@@ -31,6 +31,8 @@
 * [LaR] Countries with very limited volunteer forces will not be able to seize the Spanish gold during the civil war.
 * [LaR] The decisions to restore cores in Spain are now cheaper.
 * [MtG & NSB] The secession events will allow you to change sides to the CSA and the secessionist states of the Russian civil war.
+* Balance adjustments to the USA focus tree targeted at meta-gaming strategies 
+* Balance adjustments to Asymmetrical Warfare (Overall Nerf) 
 
 **Fixes**
 * Fixed an issue where communist Germany was unable to recruit democratic advisors after a civil war happened in another country. Geopolitics, what should one say?
@@ -52,7 +54,7 @@
 * [BBA] Centralization BoP attack value for Ethiopia now has a correct value of 5% instead of 50%. Fight till the last person, warrior!
 
 **AI**
-* AI is less aggressive with claims overall
+* AI is less aggressive with claims by 10%
 * Historical and Rome Protocol Italy AI plans now properly cancel when their desired alliance partners become "unavailable".
 * Historical Yugoslavia should no longer do random stuff.
 * Japanese AI will not be very keen to attack China after losing a war.
