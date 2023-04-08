@@ -8,6 +8,7 @@
 
 **Fixes**
 * Fixed missing states for the Turkestan formable.
+* Fixed the blackshirt marches.
 
 **AI**
 
