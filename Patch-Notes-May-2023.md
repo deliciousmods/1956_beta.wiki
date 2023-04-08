@@ -1,7 +1,9 @@
 **Highlights**
 
 **Additions**
-* Partial focus tree for Kazachstan.
+* Partial focus tree for Kazakhstan.
+* Additional focuses for Japan to develop Mengjiang and research nuclear power.
+* Added advisors to Manchuria that they were previously missing. 
 
 **Adjustments and Balance**
 
@@ -9,10 +11,12 @@
 **Fixes**
 * Fixed missing states for the Turkestan formable.
 * After 4 years, the R56 Swiss tree militia system works again.
+* Fixed it so Puyi actually takes power under a monarchy when going down the 'Assertiveness' branch.
+* Fixed the portrait of a Japanese political advisor. 
 
 **AI**
 
 **Localisation**
-
+* Bahrain is now a Sultanate, not a Kingdom. 
 
 **GFX/UI**
