@@ -9,10 +9,12 @@
 
 
 **Fixes**
+
 * Fixed missing states for the Turkestan formable.
 * After 4 years, the R56 Swiss tree militia system works again.
 * Fixed it so Puyi actually takes power under a monarchy when going down the 'Assertiveness' branch.
 * Fixed the portrait of a Japanese political advisor. 
+* [BBA]Fixed the field citations not displaying properly for promoted commanders
 
 **AI**
 
@@ -20,3 +22,6 @@
 * Bahrain is now a Sultanate, not a Kingdom. 
 
 **GFX/UI**
+* [BBA] Readded RT56 plane reskins and added some generic versions of BBA planes.
+* The cloning Hideki Tojo has now been forbidden by the League of Nations
+
