@@ -3,7 +3,9 @@
 **Additions**
 * Partial focus tree for Kazakhstan.
 * Additional focuses for Japan to develop Mengjiang and research nuclear power.
-* Added advisors to Manchuria that they were previously missing. 
+* Added advisors to Manchuria that they were previously missing.
+* Added the nations of Sikkim, Brunei and São Tomé and Príncipe onto the map as releasables.
+* Added additional victory points for Spain, France, Italy, Tibet, Indonesia, Manchuria, Japan, New Zealand, Australia, Papua New Guinea and Malaysia.    
 
 **Adjustments and Balance**
 
