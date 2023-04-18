@@ -2,6 +2,7 @@
 
 **Additions**
 * Partial focus tree for Kazakhstan.
+* Added partial branch hiding to Austria and Hungary.
 * Additional focuses for Japan to develop Mengjiang and research nuclear power.
 * Added advisors to Manchuria that they were previously missing.
 * Added the nations of Sikkim, Brunei and São Tomé and Príncipe onto the map as releasables.
@@ -15,7 +16,9 @@
 * Fixed missing states for the Turkestan formable.
 * After 4 years, the R56 Swiss tree militia system works again.
 * Fixed it so Puyi actually takes power under a monarchy when going down the 'Assertiveness' branch.
-* Fixed the portrait of a Japanese political advisor. 
+* Fixed the portrait of a Japanese political advisor.
+* Fixed glitched branch hiding for the USA.
+* Fascist Germany no longer makes factions during the 3-sided civil war, others couldn't help them in it, but they'd join other wars.
 * [BBA]Fixed the field citations not displaying properly for promoted commanders
 
 **AI**
