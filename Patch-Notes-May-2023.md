@@ -5,8 +5,10 @@
 * Added partial branch hiding to Austria and Hungary.
 * Additional focuses for Japan to develop Mengjiang and research nuclear power.
 * Added advisors to Manchuria that they were previously missing.
-* Added the nations of Sikkim, Brunei and São Tomé and Príncipe onto the map as releasables.
-* Added additional victory points for Spain, France, Italy, Tibet, Indonesia, Manchuria, Japan, New Zealand, Australia, Papua New Guinea and Malaysia.    
+* Added a new focus to fascist USA to collaborate with the Mafia. 
+* Added the micronation of San Marino as a starting nation.
+* Added the nations of Sikkim, Brunei, Cape Verde, Comoros and São Tomé and Príncipe onto the map as releasables.
+* Added additional victory points for Spain, France, Italy, Tibet, Indonesia, Manchuria, Japan, India, New Zealand, Australia, Papua New Guinea, Malaysia, Namibia and South Africa.   
 
 **Adjustments and Balance**
 
