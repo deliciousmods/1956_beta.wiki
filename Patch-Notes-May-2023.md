@@ -12,6 +12,7 @@
 
 **Adjustments and Balance**
 * Added the shared African Union tree to Sudan and South Sudan.
+* [BBA] Switzerland can't demand Austrian annexation while at war with them, or having been refused Vorarlberg but not being at war.
 
 **Fixes**
 
@@ -21,6 +22,7 @@
 * Fixed the portrait of a Japanese political advisor.
 * Fixed glitched branch hiding for the USA.
 * Fascist Germany can no longer makes factions during the 3-sided civil war to avoid interference/escalation.
+* [non-NSB] Improved alt-hist AI focus prioritization and hid unusable AI gamerule options.
 * [BBA]Fixed the field citations not displaying properly for promoted commanders.
 * [BBA]Less stuff should be broken if you decide to switch to the R56 Swiss tree.
 
