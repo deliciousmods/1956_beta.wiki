@@ -8,7 +8,7 @@
 * Added a new focus to fascist USA to collaborate with the Mafia. 
 * Added the micronation of San Marino as a starting nation.
 * Added the nations of Sikkim, Brunei, Somaliland, Cape Verde, Comoros and São Tomé and Príncipe onto the map as releasables.
-* Added additional victory points for Spain, France, Italy, Tibet, Indonesia, Manchuria, Japan, India, New Zealand, Australia, Papua New Guinea, Malaysia, Yemen, Libya, Namibia and South Africa. 
+* Added additional victory points for Spain, France, Italy, Tibet, Indonesia, Manchuria, Japan, India, New Zealand, Australia, Papua New Guinea, Malaysia, Yemen, Libya, Somalia, Namibia and South Africa. 
 
 **Adjustments and Balance**
 * Added the shared African Union tree to Sudan and South Sudan.
