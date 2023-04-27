@@ -22,7 +22,7 @@
 * Fixed the portrait of a Japanese political advisor.
 * Fixed glitched branch hiding for the USA.
 * Fascist Germany can no longer makes factions during the 3-sided civil war to avoid interference/escalation.
-* [non-NSB] Improved alt-hist AI focus prioritization and hid unusable AI gamerule options.
+* [non-NSB] Improved alt-hist Soviet AI and hid unusable AI gamerule options.
 * [BBA]Fixed the field citations not displaying properly for promoted commanders.
 * [BBA]Less stuff should be broken if you decide to switch to the R56 Swiss tree.
 
