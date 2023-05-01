@@ -3,6 +3,7 @@
 **Additions**
 * Partial focus tree for Kazakhstan.
 * Added partial branch hiding to Austria and Hungary.
+* Added two additional focuses to Belgium. 
 * Additional focuses for Japan to develop Mengjiang and research nuclear power.
 * Added advisors to Manchuria that they were previously missing.
 * Added a new focus to fascist USA to collaborate with the Mafia. 
@@ -12,6 +13,7 @@
 
 **Adjustments and Balance**
 * Added the shared African Union tree to Sudan and South Sudan.
+* Shorted some Belgian focuses and removed similar effect ones.
 * [BBA] Switzerland can't demand Austrian annexation while at war with them, or having been refused Vorarlberg but not being at war.
 
 **Fixes**
@@ -30,9 +32,11 @@
 **AI**
 
 **Localisation**
-* Bahrain is now a Sultanate, not a Kingdom. 
+* Bahrain is now a Sultanate, not a Kingdom.
+* Updated the focus names of some Belgian and Congo focuses to make them less generic. 
 
 **GFX/UI**
+* The cloning Hideki Tojo has now been forbidden by the League of Nations.
+* Updated the focus icons for some Belgian and Congo focuses. 
 * [BBA] Readded RT56 plane reskins and added some generic versions of BBA planes.
-* The cloning Hideki Tojo has now been forbidden by the League of Nations
 
