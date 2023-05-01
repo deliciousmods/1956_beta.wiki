@@ -10,12 +10,15 @@
 * Added the micronation of San Marino as a starting nation.
 * Added the nations of Sikkim, Brunei, Somaliland, Cape Verde, Comoros, and São Tomé and Príncipe onto the map as releasables.
 * Added additional victory points for Spain, France, Italy, Tibet, Indonesia, Manchuria, Japan, India, New Zealand, Australia, Papua New Guinea, Malaysia, Yemen, Libya, Somalia, Namibia, and South Africa. 
+* Added a couple of Ethiopian regional characters
+* Added a couple of boosts/bonuses for the Italian East Africa
 
 **Adjustments and Balance**
 * Added the shared African Union tree to Sudan and South Sudan.
 * Shorted some Belgian focuses and removed some with similar effects.
 * [BBA] Switzerland can't demand Austrian annexation while at war with them, or having been refused Vorarlberg but not being at war.
 * [DoD] The devolution path of Yugoslavia will now be easier to play.
+* [DoD] Improved communist Hungary
 
 **Fixes**
 
@@ -26,18 +29,23 @@
 * Fixed glitched branch hiding for the USA.
 * Fascist Germany can no longer make factions during the 3-sided civil war to avoid interference/escalation.
 * R56 Greece communist civil war now spawns in the north instead of the south, which makes more historical sense, and you can no longer go down non-communist paths when playing it, also fixed several broken advisor icons when this tree is selected.
+* Fixed some effects not targeting the new Namibian states
 * [non-NSB] Improved alt-hist Soviet AI and hid unusable AI gamerule options.
 * [BBA]Fixed the field citations not displaying correctly for promoted commanders.
 * [BBA]Less stuff should be broken if you decide to switch to the R56 Swiss tree.
 
 **AI**
+* Fixed multiple problems related to Ai focus paths in Canada and Hungary
 
 **Localisation**
 * Bahrain is now a Sultanate, not a Kingdom.
 * Updated the focus names of some Belgian and Congo focuses to make them less generic. 
+* Added some Belgian names
 
 **GFX/UI**
 * The League of Nations has now forbidden the cloning Hideki Tojo.
 * Updated the focus icons for some Belgian and Congo focuses. 
 * [BBA] Readded RT56 plane reskins and added some generic versions of BBA planes, made some BBA planes usable by the AI.
-
+* Colombian Meteor Jet.
+* Added some African generic portraits
+* Added a couple of event picture
