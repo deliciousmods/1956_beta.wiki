@@ -8,13 +8,14 @@
 * Added advisors to Manchuria that they were previously missing.
 * Added a new focus to fascist USA to collaborate with the Mafia. 
 * Added the micronation of San Marino as a starting nation.
-* Added the nations of Sikkim, Brunei, Somaliland, Cape Verde, Comoros and São Tomé and Príncipe onto the map as releasables.
-* Added additional victory points for Spain, France, Italy, Tibet, Indonesia, Manchuria, Japan, India, New Zealand, Australia, Papua New Guinea, Malaysia, Yemen, Libya, Somalia, Namibia and South Africa. 
+* Added the nations of Sikkim, Brunei, Somaliland, Cape Verde, Comoros, and São Tomé and Príncipe onto the map as releasables.
+* Added additional victory points for Spain, France, Italy, Tibet, Indonesia, Manchuria, Japan, India, New Zealand, Australia, Papua New Guinea, Malaysia, Yemen, Libya, Somalia, Namibia, and South Africa. 
 
 **Adjustments and Balance**
 * Added the shared African Union tree to Sudan and South Sudan.
-* Shorted some Belgian focuses and removed similar effect ones.
+* Shorted some Belgian focuses and removed some with similar effects.
 * [BBA] Switzerland can't demand Austrian annexation while at war with them, or having been refused Vorarlberg but not being at war.
+* [DoD] The devolution path of Yugoslavia will now be easier to play.
 
 **Fixes**
 
@@ -23,10 +24,10 @@
 * Fixed it so Puyi actually takes power under a monarchy when going down the 'Assertiveness' branch.
 * Fixed the portrait of a Japanese political advisor.
 * Fixed glitched branch hiding for the USA.
-* Fascist Germany can no longer makes factions during the 3-sided civil war to avoid interference/escalation.
+* Fascist Germany can no longer make factions during the 3-sided civil war to avoid interference/escalation.
 * R56 Greece communist civil war now spawns in the north instead of the south, which makes more historical sense, and you can no longer go down non-communist paths when playing it, also fixed several broken advisor icons when this tree is selected.
 * [non-NSB] Improved alt-hist Soviet AI and hid unusable AI gamerule options.
-* [BBA]Fixed the field citations not displaying properly for promoted commanders.
+* [BBA]Fixed the field citations not displaying correctly for promoted commanders.
 * [BBA]Less stuff should be broken if you decide to switch to the R56 Swiss tree.
 
 **AI**
@@ -36,7 +37,7 @@
 * Updated the focus names of some Belgian and Congo focuses to make them less generic. 
 
 **GFX/UI**
-* The cloning Hideki Tojo has now been forbidden by the League of Nations.
+* The League of Nations has now forbidden the cloning Hideki Tojo.
 * Updated the focus icons for some Belgian and Congo focuses. 
-* [BBA] Readded RT56 plane reskins and added some generic versions of BBA planes.
+* [BBA] Readded RT56 plane reskins and added some generic versions of BBA planes, made some BBA planes usable by the AI.
 
