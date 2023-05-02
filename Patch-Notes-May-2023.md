@@ -1,4 +1,5 @@
 **Highlights**
+* Added Mandatory Palestine to the map, with multiple focus trees for the starting situation and possible dissolution.
 
 **Additions**
 * Partial focus tree for Kazakhstan.
