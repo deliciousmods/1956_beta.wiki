@@ -7,6 +7,7 @@
 * Additional focuses for Japan to develop Mengjiang and research nuclear power.
 * Added advisors to Manchuria that they were previously missing.
 * Added a new focus to fascist USA to collaborate with the Mafia. 
+* Added a new focus to fascist Guatemala. 
 * Added the micronation of San Marino as a starting nation.
 * Added the nations of Sikkim, Brunei, Somaliland, Cape Verde, Comoros, and São Tomé and Príncipe onto the map as releasables.
 * Added additional victory points for Spain, France, Italy, Tibet, Indonesia, Manchuria, Japan, India, New Zealand, Australia, Papua New Guinea, Malaysia, Yemen, Libya, Somalia, Namibia, and South Africa. 
@@ -14,15 +15,18 @@
 * Added a couple of boosts/bonuses for the Italian East Africa
 * Added British Indian Generals
 * Made the trait paratrooper gainable by promoted BBA generals (to be tested, make a paratrooper division and make them fight)
-
+* Added a decision for the human player to pay 105 PP to give 100 PP to a puppet government of his.
 
 **Adjustments and Balance**
 * Added the shared African Union tree to Sudan and South Sudan.
 * Shorted some Belgian focuses and removed some with similar effects.
+* The Tsar Vladimir is now an anticommunist
+* Made an Italian medal more valuable (it's not DLC exclusives as you can give medals to units under some conditions)
 * [BBA] Switzerland can't demand Austrian annexation while at war with them, or having been refused Vorarlberg but not being at war.
 * [BBA] The selection of traits gainable by new leaders has been slightly improved.
 * [DoD] The devolution path of Yugoslavia will now be easier to play.
 * [DoD] Improved communist Hungary
+
 
 **Fixes**
 
@@ -34,12 +38,18 @@
 * Fascist Germany can no longer make factions during the 3-sided civil war to avoid interference/escalation.
 * R56 Greece communist civil war now spawns in the north instead of the south, which makes more historical sense, and you can no longer go down non-communist paths when playing it, also fixed several broken advisor icons when this tree is selected.
 * Fixed some effects not targeting the new Namibian states
+* Fascist Poland won't be able to invite communist Hungary
+* Fixed a couple of advisors who didn't have the correct traits
+* Norway won't be able to magically attract in their faction, conditions for invitations similarly adjusted 
 * [non-NSB] Improved alt-hist Soviet AI and hid unusable AI gamerule options.
 * [BBA]Fixed the field citations not displaying correctly for promoted commanders.
 * [BBA]Less stuff should be broken if you decide to switch to the R56 Swiss tree.
+* [BBA]Fixed a problematic starting plane in Argentina
+* [MtG]If you puppet Mexico it should lose opposite ideological influence, making the regime more stable
+
 
 **AI**
-* Fixed multiple problems related to Ai focus paths in Canada and Hungary
+* Fixed multiple problems related to Ai focus paths in Canada, DoD Hungary and BftB Turkey
 
 **Localisation**
 * Bahrain is now a Sultanate, not a Kingdom.
