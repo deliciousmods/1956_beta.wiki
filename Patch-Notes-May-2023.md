@@ -12,11 +12,15 @@
 * Added additional victory points for Spain, France, Italy, Tibet, Indonesia, Manchuria, Japan, India, New Zealand, Australia, Papua New Guinea, Malaysia, Yemen, Libya, Somalia, Namibia, and South Africa. 
 * Added a couple of Ethiopian regional characters
 * Added a couple of boosts/bonuses for the Italian East Africa
+* Added British Indian Generals
+* Made the trait paratrooper gainable by promoted BBA generals (to be tested, make a paratrooper division and make them fight)
+
 
 **Adjustments and Balance**
 * Added the shared African Union tree to Sudan and South Sudan.
 * Shorted some Belgian focuses and removed some with similar effects.
 * [BBA] Switzerland can't demand Austrian annexation while at war with them, or having been refused Vorarlberg but not being at war.
+* [BBA] The selection of traits gainable by new leaders has been slightly improved.
 * [DoD] The devolution path of Yugoslavia will now be easier to play.
 * [DoD] Improved communist Hungary
 
@@ -49,3 +53,4 @@
 * Colombian Meteor Jet.
 * Added some African generic portraits
 * Added a couple of event picture
+* [BBA] added a missing icon if for promoted commanders with medals
