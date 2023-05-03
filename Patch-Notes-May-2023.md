@@ -71,8 +71,9 @@
 **GFX/UI**
 * The League of Nations has now forbidden the cloning Hideki Tojo.
 * Updated the focus icons for some Belgian and Congo focuses. 
-* [BBA] Readded RT56 plane reskins and added some generic versions of BBA planes, made some BBA planes usable by the AI.
 * Colombian Meteor Jet.
 * Added some African generic portraits
 * Added a couple of event picture
+* [BBA] Readded RT56 plane reskins and added some generic versions of BBA planes, made some BBA planes usable by the AI
 * [BBA] added a missing icon if for promoted commanders with medals
+* [BBA] Added unique icons for tier 2 and tier 3 jet engines
