@@ -23,6 +23,11 @@
 * Shorted some Belgian focuses and removed some with similar effects.
 * The Tsar Vladimir is now an anticommunist
 * Made an Italian medal more valuable (it's not DLC exclusives as you can give medals to units under some conditions)
+* Improved event triggers regarding the Polish falangist autarks and Polish-Lithuanian Wilno issues.
+* Removed some outdated opinion modifiers.
+* National ideas provide reduction of opposed ideology instead of boost to preferred one.
+* Colombia will no longer recruit fairy tale personalities for their jungle warfare facilities.
+* Removed some overpowered unique Colombian technologies.
 * [BBA] Switzerland can't demand Austrian annexation while at war with them, or having been refused Vorarlberg but not being at war.
 * [BBA] The selection of traits gainable by new leaders has been slightly improved.
 * [DoD] The devolution path of Yugoslavia will now be easier to play.
@@ -41,12 +46,18 @@
 * Fixed some effects not targeting the new Namibian states
 * Fascist Poland won't be able to invite communist Hungary
 * Fixed a couple of advisors who didn't have the correct traits
-* Norway won't be able to magically attract in their faction, conditions for invitations similarly adjusted 
+* Norway won't be able to magically attract in their faction, conditions for invitations similarly adjusted.
+* Malenkow will no longer duplicate himself under very specific circumstances if Stalin is on the deathbed.
+* Dmowski will now die on time for Poland.
+* Countries which are released mid-game should correctly follow the "join factions only through event" game rule.
+* Spawning of same-ideology civil war will not lead to instantaneous annexation of one of the sides.
 * [non-NSB] Improved alt-hist Soviet AI and hid unusable AI gamerule options.
+* [MtG]If you puppet Mexico it should lose opposite ideological influence, making the regime more stable.
+* [BftB] Some of the outdated Turkish decisions were removed.
+* [NSB] Puppeted Russia will no loger receive old Soviet focus tree and turn communist.
 * [BBA]Fixed the field citations not displaying correctly for promoted commanders.
 * [BBA]Less stuff should be broken if you decide to switch to the R56 Swiss tree.
 * [BBA]Fixed a problematic starting plane in Argentina
-* [MtG]If you puppet Mexico it should lose opposite ideological influence, making the regime more stable
 
 
 **AI**
