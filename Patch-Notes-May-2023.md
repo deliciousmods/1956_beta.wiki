@@ -7,7 +7,7 @@
 
 * Partial focus tree for Kazakhstan.
 * Added and restored some BBA air OOB's for countries that were missing them.
-* Added a starting submarine to Finland and three light cruisers to Portugal that they were previously missing. 
+* Added a starting submarine to Finland, three light cruisers to Portugal and two destroyers to Belgium that they were previously missing. 
 * Added partial branch hiding to Austria and Hungary.
 * Added two additional focuses to Belgium. 
 * Additional focuses for Japan to develop Mengjiang and research nuclear power.
@@ -84,6 +84,7 @@
 * Colombian Meteor Jet.
 * Added some African generic portraits.
 * Added a couple of event picture.
+* Unique focus icon for Britain's Special Operations Executive. 
 * [BBA] Readded RT56 plane reskins and added some generic versions of BBA planes, made some BBA planes usable by the AI.
 * [BBA] added a missing icon if for promoted commanders with medals.
 * [BBA] Added unique icons for tier 2 and tier 3 jet engines.
