@@ -8,6 +8,8 @@
 * Partial focus tree for Kazakhstan.
 * Added and restored some BBA air OOB's for countries that were missing them.
 * Added a starting submarine to Finland, 6 six destroyers to Bulgaria, two destroyers to the Dominican Republic, three light cruisers to Portugal and two destroyers to Belgium that they were previously missing. 
+* Added the nations of Sikkim, Brunei, Somaliland, Cape Verde, Comoros, and São Tomé and Príncipe onto the map as releasables.
+* Added additional victory points for Haiti, the Bahamas, Spain, France, Italy, Tibet, Indonesia, Manchuria, Japan, India, New Zealand, Australia, Papua New Guinea, Malaysia, Yemen, Libya, Somalia, Namibia, and South Africa. 
 * Added partial branch hiding to Austria and Hungary.
 * Added two additional focuses to Belgium. 
 * Additional focuses for Japan to develop Mengjiang and research nuclear power.
@@ -15,8 +17,6 @@
 * Added a new focus to fascist USA to collaborate with the Mafia. 
 * Added a new focus to fascist Guatemala. 
 * Added the micronation of San Marino as a starting nation.
-* Added the nations of Sikkim, Brunei, Somaliland, Cape Verde, Comoros, and São Tomé and Príncipe onto the map as releasables.
-* Added additional victory points for Haiti, the Bahamas, Spain, France, Italy, Tibet, Indonesia, Manchuria, Japan, India, New Zealand, Australia, Papua New Guinea, Malaysia, Yemen, Libya, Somalia, Namibia, and South Africa. 
 * Added a couple of Ethiopian regional characters.
 * Added a couple of boosts/bonuses for the Italian East Africa.
 * Added British Indian Generals.
