@@ -1,7 +1,7 @@
 **Highlights**
 
 * Added Mandatory Palestine to the map, with multiple focus trees for the starting situation and possible dissolution.
-* Many new nations and victory points added to the map, for all your accurate map needs.
+* Many new nations and victory points added, for all your accurate map needs.
 
 **Additions**
 
@@ -16,7 +16,7 @@
 * Added a new focus to fascist Guatemala. 
 * Added the micronation of San Marino as a starting nation.
 * Added the nations of Sikkim, Brunei, Somaliland, Cape Verde, Comoros, and São Tomé and Príncipe onto the map as releasables.
-* Added additional victory points for Spain, France, Italy, Tibet, Indonesia, Manchuria, Japan, India, New Zealand, Australia, Papua New Guinea, Malaysia, Yemen, Libya, Somalia, Namibia, and South Africa. 
+* Added additional victory points for Haiti, the Bahamas, Spain, France, Italy, Tibet, Indonesia, Manchuria, Japan, India, New Zealand, Australia, Papua New Guinea, Malaysia, Yemen, Libya, Somalia, Namibia, and South Africa. 
 * Added a couple of Ethiopian regional characters.
 * Added a couple of boosts/bonuses for the Italian East Africa.
 * Added British Indian Generals.
