@@ -35,7 +35,14 @@
 * National ideas provide reduction of opposed ideology instead of boost to preferred one.
 * Colombia will no longer recruit fairy tale personalities for their jungle warfare facilities.
 * Removed some overpowered unique Colombian technologies.
+* Danish-sponsored communist sabotages should target only Germany during the war.
+* Fixed an issue where independence decision will not appear for Egypt during the 1936 conference.
+* Fixed a broken check for renunciation of "Destroyers for Bases" agreement.
+* Fixed an effect with Georgian tree which might cause crashes under very specific circumstances.
+* [BftB] Fixed a misspelled etatism check for "socialism" deicsion
 * [BftB] Made it so the correct Turkish ideas display on the start screen instead of the non-BftB ones. 
+* [BftB] Bulgarian AI should now correctly prioritize the destruction of Zveno if latter become a threat.
+* [BftB] Added missing variables to timely delays of Zveno's coup in suppression decision branch.
 * [BBA] Switzerland can't demand Austrian annexation while at war with them, or having been refused Vorarlberg but not being at war.
 * [BBA] The selection of traits gainable by new leaders has been slightly improved.
 * [DoD] The devolution path of Yugoslavia will now be easier to play.
