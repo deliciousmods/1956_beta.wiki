@@ -7,7 +7,7 @@
 
 * Partial focus tree for Kazakhstan.
 * Added and restored some BBA air OOB's for countries that were missing them.
-* Added a starting submarine to Finland, three light cruisers to Portugal and two destroyers to Belgium that they were previously missing. 
+* Added a starting submarine to Finland, 6 six destroyers to Bulgaria, two destroyers to the Dominican Republic, three light cruisers to Portugal and two destroyers to Belgium that they were previously missing. 
 * Added partial branch hiding to Austria and Hungary.
 * Added two additional focuses to Belgium. 
 * Additional focuses for Japan to develop Mengjiang and research nuclear power.
@@ -22,6 +22,7 @@
 * Added British Indian Generals.
 * Made the trait paratrooper gainable by promoted BBA generals (to be tested, make a paratrooper division and make them fight).
 * Added a decision for the human player to pay 105 PP to give 100 PP to a puppet government of his.
+* Gave the 'Compassionate Nationalist' trait to Sténio Vincent of Haiti.
 
 **Adjustments and Balance**
 
