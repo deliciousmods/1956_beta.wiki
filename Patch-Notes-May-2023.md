@@ -15,12 +15,11 @@
 * Additional focuses for Japan to develop Mengjiang and research nuclear power.
 * Added advisors to Manchuria that they were previously missing.
 * Added a new focus to fascist USA to collaborate with the Mafia. 
-* Added a new focus to fascist Guatemala. 
+* Added new focuses for fascist Guatemala. 
 * Added the micronation of San Marino as a starting nation.
 * Added a couple of Ethiopian regional characters.
 * Added a couple of boosts/bonuses for the Italian East Africa.
 * Added British Indian Generals.
-* Made the trait paratrooper gainable by promoted BBA generals (to be tested, make a paratrooper division and make them fight).
 * Added a decision for the human player to pay 105 PP to give 100 PP to a puppet government of his.
 * Gave the 'Compassionate Nationalist' trait to Sténio Vincent of Haiti.
 
