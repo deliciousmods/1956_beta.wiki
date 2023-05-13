@@ -11,8 +11,8 @@
 * 
 
 **Fixes**
-
-* 
+* Fixed the Vichy France tree.
+* Disabled a political advisor for France who required a disabled focus.
 
 **AI**
 
