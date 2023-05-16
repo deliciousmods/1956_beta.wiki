@@ -25,5 +25,5 @@
 
 **GFX/UI**
 
-* Fixed the order of the recommended tank icons in the tank designers
+* [NSB] Fixed the order of the recommended tank icons in the tank designers
 * Made R56 compatible with the "eastern front planes" cosmetic pack
