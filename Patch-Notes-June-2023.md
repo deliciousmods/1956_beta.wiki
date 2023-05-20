@@ -18,6 +18,8 @@
 * Disabled a political advisor for France who required a disabled focus.
 * Fixed some design problems in the Kazakh focus tree, added a pro khanate advisor (it's a guess, considering how many died under Stalin)
 * Fixed some wrongly attributed dynamic event images (the American fall of Berlin, the independence of Canada)
+* The Polish army can no longer blow up infrastructure in lands that Poland cedes.
+* [DoD] Yugoslavia can no longer do Join Comintern if no communist faction is available.
 
 **AI**
 
