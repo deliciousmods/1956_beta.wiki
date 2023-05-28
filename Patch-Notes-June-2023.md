@@ -14,17 +14,18 @@
 
 **Adjustments and Balance**
 
+* The Philippines now starts as a protectorate rather than a puppet.
 * Improved some rt56 Canadian focuses by shortening them or adapting the effect to recent DLCs (NSB and BBA).
 * Changed the trait of some Canadian characters to make them more interesting choices.
 
 **Fixes**
 * Fixed the Vichy France tree.
-* The Philippines now starts as a protectorate rather than a puppet.
+* Fixed a Belgian focus taking over a year to complete.
 * Disabled a political advisor for France that required a disabled focus.
 * Fixed some design problems in the Kazakh focus tree, added a pro khanate advisor (it's a guess, considering how many died under Stalin).
 * Fixed some wrongly attributed dynamic event images (the American fall of Berlin, the independence of Canada).
 * The Polish army can no longer blow up infrastructure in lands that Poland cedes.
-* [DoD] Yugoslavia can no longer do Join Comintern if no communist faction is available.
+* [DoD] Yugoslavia can no longer do the join Comintern if there is no communist faction available.
 
 **AI**
 
