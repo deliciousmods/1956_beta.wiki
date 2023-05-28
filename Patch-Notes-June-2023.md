@@ -4,20 +4,25 @@
 
 **Additions**
 
-* [NSB] Added small post unification trees for Idel-Ural, Transcaucasia and the Mountain Republic
-* Added some historical leaders to Italian releasable states
-* [BBA] Made some effects better suited to the new structure of the air research tree
+* Additional states in Burma, Israel and Jordan.
+* Army tree for Burma.
+* Added several unique advisors for Burma and Liechtenstein so they are no longer generics.
+* Additional focuses and reshuffling for Liechtenstein, along with new flavour events.
+* Added some historical leaders to Italian releasable states.
+* [NSB] Added small post unification trees for Idel-Ural, Transcaucasia and the Mountain Republic.
+* [BBA] Made some effects better suited to the new structure of the air research tree.
 
 **Adjustments and Balance**
 
-* Improved some r56_canadian focuses by shortening them or adating the effect to recent DLCs (NSB and BBA)
-* Changed the trait of some canadian characters to make them more interesting choices.
+* Improved some rt56 Canadian focuses by shortening them or adapting the effect to recent DLCs (NSB and BBA).
+* Changed the trait of some Canadian characters to make them more interesting choices.
 
 **Fixes**
 * Fixed the Vichy France tree.
-* Disabled a political advisor for France who required a disabled focus.
-* Fixed some design problems in the Kazakh focus tree, added a pro khanate advisor (it's a guess, considering how many died under Stalin)
-* Fixed some wrongly attributed dynamic event images (the American fall of Berlin, the independence of Canada)
+* The Philippines now starts as a protectorate rather than a puppet.
+* Disabled a political advisor for France that required a disabled focus.
+* Fixed some design problems in the Kazakh focus tree, added a pro khanate advisor (it's a guess, considering how many died under Stalin).
+* Fixed some wrongly attributed dynamic event images (the American fall of Berlin, the independence of Canada).
 * The Polish army can no longer blow up infrastructure in lands that Poland cedes.
 * [DoD] Yugoslavia can no longer do Join Comintern if no communist faction is available.
 
@@ -27,9 +32,13 @@
 
 **Localisation**
 
-* 
+* Fixed the starting names of the Philippines, Australia and New Zealand.
+* Updated the names of many Liechtenstein focuses to make them less generic.
 
 **GFX/UI**
 
-* [NSB] Fixed the order of the recommended tank icons in the tank designers
-* Made R56 compatible with the "eastern front planes" cosmetic pack
+* Made R56 compatible with the "eastern front planes" cosmetic pack.
+* Focus icon rework for Iran.
+* Several new portraits for Burma.
+* New portrait for Josef Hoop, democratic leader of Liechtenstein. 
+* [NSB] Fixed the order of the recommended tank icons in the tank designers.
