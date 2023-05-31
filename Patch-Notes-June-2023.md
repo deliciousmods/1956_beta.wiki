@@ -9,6 +9,7 @@
 * Added several unique advisors for Burma and Liechtenstein so they are no longer generics.
 * Additional focuses and reshuffling for Liechtenstein, along with new flavour events.
 * Added some historical leaders to Italian releasable states.
+* New national spirit for Germany featuring the struggle against Soviet state on the Eastern Front.
 * [NSB] Added small post unification trees for Idel-Ural, Transcaucasia and the Mountain Republic.
 * [BBA] Made some effects better suited to the new structure of the air research tree.
 
@@ -17,6 +18,8 @@
 * The Philippines now starts as a protectorate rather than a puppet.
 * Improved some rt56 Canadian focuses by shortening them or adapting the effect to recent DLCs (NSB and BBA).
 * Changed the trait of some Canadian characters to make them more interesting choices.
+* Memel/Klaipeda is now demanded with better historical timings.
+* Slightly changed Anschluss requirements to match both (Road to 56 and Vanilla) focus trees.
 
 **Fixes**
 * Fixed the Vichy France tree.
@@ -25,16 +28,21 @@
 * Fixed some design problems in the Kazakh focus tree, added a pro khanate advisor (it's a guess, considering how many died under Stalin).
 * Fixed some wrongly attributed dynamic event images (the American fall of Berlin, the independence of Canada).
 * The Polish army can no longer blow up infrastructure in lands that Poland cedes.
+* Czech focus "Petition League of Nations" should have correct effects on the outcome of Munich Conference.
+* USSR will not suddenly re-emerge after the peace deal where multiple Russias were established.
 * [DoD] Yugoslavia can no longer do the join Comintern if there is no communist faction available.
+* [NSB] "Form Scandinavia" should now correctly display for Estonia.
 
 **AI**
-
-* 
+* Finnish AI will be less likely to accept demands for Karelia if USSR has little army (on the border to them).
+* Severely decreased chance to obtain Sudetenland by peace as Germany. No warmongers are welcomed here.
+* German AI will be more inclined to ignore their Eupen-Malmedy claim.
 
 **Localisation**
 
 * Fixed the starting names of the Philippines, Australia and New Zealand.
 * Updated the names of many Liechtenstein focuses to make them less generic.
+* Iraqi tooltip about them not being able to join the war has now the correct localization.
 
 **GFX/UI**
 
