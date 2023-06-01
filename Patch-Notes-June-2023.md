@@ -34,9 +34,11 @@
 * The Polish army can no longer blow up infrastructure in lands that Poland cedes.
 * Czech focus "Petition League of Nations" should have correct effects on the outcome of Munich Conference.
 * USSR will not suddenly re-emerge after the peace deal where multiple Russias were established.
+* Venice is no longer given Suez if released by gamerules.
 * [DoD] Yugoslavia can no longer do the join Comintern if there is no communist faction available.
 * [NSB] "Form Scandinavia" should now correctly display for Estonia.
 * [BftB] Greece shouldn't continue to drift towards communism if its government is overthrown
+
 **AI**
 * Finnish AI will be less likely to accept demands for Karelia if USSR has little army (on the border to them).
 * Severely decreased chance to obtain Sudetenland by peace as Germany. No warmongers are welcomed here.
@@ -53,13 +55,12 @@
 
 **GFX/UI**
 
-* Made R56 compatible with the "eastern front planes" cosmetic pack.
 * Focus icon rework for Iran.
 * Several new portraits for Burma.
 * New portrait for Josef Hoop, democratic leader of Liechtenstein. 
 * Changed some overused national spirit icons in Australia, New Zealand.
-* [NSB] Fixed the order of the recommended tank icons in the tank designers.
-* [BBA] Improved the 2D/3D use of the plane designer
-* Made the mod compatible with the Eastern Front Plane pack cosmetic dlc
+* Made the mod compatible with the Eastern Front Plane pack cosmetic DLC
 * Added a Bulgarian Me 262
 * Custom picture of Japan allies Britain.
+* [NSB] Fixed the order of the recommended tank icons in the tank designers.
+* [BBA] Improved the 2D/3D use of the plane designer
