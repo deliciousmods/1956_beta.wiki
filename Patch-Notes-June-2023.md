@@ -5,6 +5,7 @@
 **Additions**
 
 * Additional states in Burma, Israel and Jordan.
+* Minor content improvements and focus reshuffles for Israel 
 * Army tree for Burma.
 * Added several unique advisors for Burma and Liechtenstein so they are no longer generics.
 * Additional focuses and reshuffling for Liechtenstein, along with new flavour events.
