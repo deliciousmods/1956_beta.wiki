@@ -10,8 +10,11 @@
 * Additional focuses and reshuffling for Liechtenstein, along with new flavour events.
 * Added some historical leaders to Italian releasable states.
 * New national spirit for Germany featuring the struggle against Soviet state on the Eastern Front.
+* Political tree for Nigeria (it's mostly a copy of Mali with minor changes)
 * [NSB] Added small post unification trees for Idel-Ural, Transcaucasia and the Mountain Republic.
 * [BBA] Made some effects better suited to the new structure of the air research tree.
+* [LaR] Replaced generic end of mission warning with unique one for (almost) each spy mission.
+
 
 **Adjustments and Balance**
 
@@ -32,11 +35,14 @@
 * USSR will not suddenly re-emerge after the peace deal where multiple Russias were established.
 * [DoD] Yugoslavia can no longer do the join Comintern if there is no communist faction available.
 * [NSB] "Form Scandinavia" should now correctly display for Estonia.
-
+* [BftB] Greece shouldn't continue to drift towards communism if its government is overthrown
 **AI**
 * Finnish AI will be less likely to accept demands for Karelia if USSR has little army (on the border to them).
 * Severely decreased chance to obtain Sudetenland by peace as Germany. No warmongers are welcomed here.
 * German AI will be more inclined to ignore their Eupen-Malmedy claim.
+* The AI should dig for resources more if it has lots of military factories, this should help the US which tends to suffer from large resource deficits in the late game.
+* Made some underresearched techs more likely to be picked by the AI with actual tips on when to choose them.
+* AI will be more willing to pick national characters.
 
 **Localisation**
 
@@ -50,4 +56,9 @@
 * Focus icon rework for Iran.
 * Several new portraits for Burma.
 * New portrait for Josef Hoop, democratic leader of Liechtenstein. 
+* Changed some overused national spirit icons in Australia, New Zealand.
 * [NSB] Fixed the order of the recommended tank icons in the tank designers.
+* [BBA] Improved the 2D/3D use of the plane designer
+* Made the mod compatible with the Eastern Front Plane pack cosmetic dlc
+* Added a Bulgarian Me 262
+* Custom picture of Japan allies Britain.
