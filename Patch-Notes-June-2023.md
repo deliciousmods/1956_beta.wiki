@@ -29,6 +29,7 @@
 **Fixes**
 * Fixed the Vichy France tree.
 * Fixed a Belgian focus taking over a year to complete.
+* Fixed Israel not capitulating due to them holding a lake
 * Disabled a political advisor for France that required a disabled focus.
 * Fixed some design problems in the Kazakh focus tree, added a pro khanate advisor (it's a guess, considering how many died under Stalin).
 * Fixed some wrongly attributed dynamic event images (the American fall of Berlin, the independence of Canada).
