@@ -38,6 +38,10 @@
 * Czech focus "Petition League of Nations" should have correct effects on the outcome of Munich Conference.
 * USSR will not suddenly re-emerge after the peace deal where multiple Russias were established.
 * Venice is no longer given Suez if released by gamerules.
+* Fixed the formation of the Baltic alliance in the R56 Lithuanian focus tree
+* Fixed some Iranian military advisors in Iran
+* Fixed some Manchu military advisors in R56 focus tree
+ 
 * [DoD] Yugoslavia can no longer do the join Comintern if there is no communist faction available.
 * [NSB] "Form Scandinavia" should now correctly display for Estonia.
 * [BftB] Greece shouldn't continue to drift towards communism if its government is overthrown
