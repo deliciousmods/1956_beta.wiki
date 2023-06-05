@@ -6,6 +6,7 @@
 
 * Additional states in Burma, Israel and Jordan.
 * Minor content improvements and focus reshuffles for Israel
+* Slightly adjusted pre-independence tree and added peaceful dissolution path for Mandate of Palestine
 * Added AI preferences game rules for Mandate of Palestine and it's splinters. 
 * Army tree for Burma.
 * Added several unique advisors for Burma and Liechtenstein so they are no longer generics.
