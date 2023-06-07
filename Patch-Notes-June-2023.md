@@ -26,6 +26,7 @@
 * Changed the trait of some Canadian characters to make them more interesting choices.
 * Memel/Klaipeda is now demanded with better historical timings.
 * Slightly changed Anschluss requirements to match both (Road to 56 and Vanilla) focus trees.
+* Italo Balbo's friendly fire death now only happens if Libya has recently been target of strategic bombing instead of in any war with a major.
 * [LaR] Some minor improvements to Anarchist Spain
 
 **Fixes**
