@@ -10,7 +10,7 @@
 
 
 **Fixes**
-
+* Puppeted France/Britain can no longer leave your faction to create NATO.
 
 **AI**
 
