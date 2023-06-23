@@ -6,7 +6,9 @@
 * New focus for Czechoslovakia and Poland for Liechtenstein-owned properties. 
 * Added a new way to kill Hitler
 * Added Kazakh characters
-* Added communist focuses and some other improvements for the Norwegian focus tree.
+* Added communist focuses and some other improvements for the Norwegian focus tree
+* Added Gyorgy Lukacs for communist Hungary
+* [LaR] Added anarchist commanders
 * [MtG] Added a news event if Trotsky takes control of Mexico (featuring Frida Kahlo)
 
 **Adjustments and Balance**
@@ -15,9 +17,11 @@
 * [DoD] Romania getting German licenses will also come with a free military factory.
 * The technologies increasing the range and building speed of supply hubs can now be identified under the name: "Supply Node Technologies" in some focus trees.
 
+
 **Fixes**
 * Puppeted France/Britain can no longer leave your faction to create NATO.
 * Fix incorrect traits for advisors in Cuba.
+* Fix a problem about the number of research slots in Armenia 
 * [BFTB] Said-i Nursi will no longer fire himself, making him unselectable.
 * [BFTB] Added a bunch of bypasses in the Turkish focus tree.
 
