@@ -7,7 +7,7 @@
 * Added a new way to kill Hitler
 * Added Kazakh characters
 * Added communist focuses and some other improvements for the Norwegian focus tree.
-
+* [MtG] Added a news event if Trotsky takes control of Mexico (featuring Frida Kahlo)
 
 **Adjustments and Balance**
 * Made it so Hungary's 'Liechtenstein Treaty' actually include Liechtenstein.
@@ -24,6 +24,8 @@
 
 **AI**
 * [WTT] If the Netherlands is a puppet of Germany, they will not refuse to release the Kaiser.
+* Told the AI to use the added R56 technologies they were ignoring since the release of NSB.
+
 
 **Localisation**
 
