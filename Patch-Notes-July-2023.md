@@ -2,6 +2,8 @@
 * For historical flavor, the Soviets will now attack Poland as in real life, with associated content for Poland, their faction leader and Germany.
 
 **Additions**
+* New Union Stabilization mechanic to improve Levantine Union gameplay.
+* Revamped Israeli war tree.
 * Additional focuses and decisions for Liechtenstein, including their own gold trade!
 * New focus for Czechoslovakia and Poland for Liechtenstein-owned properties. 
 * Added a new way to kill Hitler
