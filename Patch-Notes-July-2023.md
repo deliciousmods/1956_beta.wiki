@@ -6,6 +6,7 @@
 * New focus for Czechoslovakia and Poland for Liechtenstein-owned properties. 
 * Added a new way to kill Hitler
 * Added Kazakh characters
+* Added communist focuses and some other improvements for the Norwegian focus tree.
 
 
 **Adjustments and Balance**
@@ -18,10 +19,10 @@
 * Fix incorrect traits for advisors in Cuba.
 * [BFTB] Said-i Nursi will no longer fire himself, making him unselectable.
 * [BFTB] Added a bunch of bypasses in the Turkish focus tree.
-* [WTT] If the Netherlands is a puppet of Germany, they will not refuse to release the Kaiser.
+
 
 **AI**
-
+* [WTT] If the Netherlands is a puppet of Germany, they will not refuse to release the Kaiser.
 
 **Localisation**
 
