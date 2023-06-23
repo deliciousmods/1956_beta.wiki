@@ -4,15 +4,21 @@
 **Additions**
 * Additional focuses and decisions for Liechtenstein, including their own gold trade!
 * New focus for Czechoslovakia and Poland for Liechtenstein-owned properties. 
-
+* Added a new way to kill Hitler
+* Added Kazakh characters
 
 
 **Adjustments and Balance**
 * Made it so Hungary's 'Liechtenstein Treaty' actually include Liechtenstein.
 * Changed Poland's monarchy from despotism to absolute monarchy.
+* [DoD] Romania getting German licenses will also come with a free military factory.
 
 **Fixes**
 * Puppeted France/Britain can no longer leave your faction to create NATO.
+* Fix incorrect traits for advisors in Cuba.
+* [BFTB] Said-i Nursi will no longer fire himself, making him unselectable.
+* [BFTB] Added a bunch of bypasses in the Turkish focus tree.
+* [WTT] If the Netherlands is a puppet of Germany, they will not refuse to release the Kaiser.
 
 **AI**
 
@@ -22,3 +28,9 @@
 
 
 **GFX/UI**
+* [BBA] Turkey will have Jet 2d icons
+* Added small versions of Central Asian portraits
+* Added more unique capitulation pictures
+* Fixed some badly written dynamic pictures
+* [Not NSB] Anna Anderson - Anastasia Romanov will not appear as a man in multiplayer for those without NSB
+ 
