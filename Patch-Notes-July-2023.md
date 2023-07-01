@@ -3,7 +3,9 @@
 
 **Additions**
 * New Union Stabilization mechanic to improve Levantine Union gameplay.
-* Revamped Israeli war tree.
+* Revamed Levantine Union democratic tree.
+* Revamped Israeli war tree and tweaked effects for some focuses.
+* Reshuffled Portugal democratic path to make it more appealing.
 * Additional focuses and decisions for Liechtenstein, including their own gold trade!
 * New focus for Czechoslovakia and Poland for Liechtenstein-owned properties. 
 * Added a new way to kill Hitler
@@ -14,6 +16,8 @@
 * [MtG] Added a news event if Trotsky takes control of Mexico (featuring Frida Kahlo)
 
 **Adjustments and Balance**
+* Changed RT56 Manchukuo tree to not break if you aren't a puppet.
+* Light Tank Recon can no longer get 300 soft attack.
 * Made it so Hungary's 'Liechtenstein Treaty' actually include Liechtenstein.
 * Changed Poland's monarchy from despotism to absolute monarchy.
 * [DoD] Romania getting German licenses will also come with a free military factory.
