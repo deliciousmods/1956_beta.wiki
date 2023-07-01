@@ -5,7 +5,6 @@
 * New Union Stabilization mechanic to improve Levantine Union gameplay.
 * Revamed Levantine Union democratic tree.
 * Revamped Israeli war tree and tweaked effects for some focuses.
-* Reshuffled Portugal democratic path to make it more appealing.
 * Additional focuses and decisions for Liechtenstein, including their own gold trade!
 * New focus for Czechoslovakia and Poland for Liechtenstein-owned properties. 
 * Added a new way to kill Hitler
@@ -13,6 +12,7 @@
 * Added communist focuses and some other improvements for the Norwegian focus tree
 * Added Gyorgy Lukacs for communist Hungary
 * [LaR] Added anarchist commanders
+* [LaR] Reshuffled Portugal democratic path to make it more appealing.
 * [MtG] Added a news event if Trotsky takes control of Mexico (featuring Frida Kahlo)
 
 **Adjustments and Balance**
