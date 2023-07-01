@@ -4,7 +4,7 @@
 **Additions**
 * New Democratic Japan Path
 * Manchurian Investment Tree Overhauled
-* New decisions about partisans in occupied land for Germany
+* New decisions and state modifier for partisans in occupied German land.
 * New Union Stabilization mechanic to improve Levantine Union gameplay.
 * Revamed Levantine Union democratic tree.
 * Revamped Israeli war tree and tweaked effects for some focuses.
