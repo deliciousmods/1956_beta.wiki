@@ -2,6 +2,8 @@
 * For historical flavor, the Soviets will now attack Poland as in real life, with associated content for Poland, their faction leader and Germany.
 
 **Additions**
+* New Democratic Japan Path
+* Manchurian Investment Tree Overhauled
 * New decisions about partisans in occupied land for Germany
 * New Union Stabilization mechanic to improve Levantine Union gameplay.
 * Revamed Levantine Union democratic tree.
