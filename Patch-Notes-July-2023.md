@@ -50,6 +50,6 @@
 * Added more unique capitulation pictures
 * Fixed some badly written dynamic pictures
 * Replaced some focus icons
-* Replaced some Ukraine portraits
+* Replaced some Ukrainian portraits
 * [Not NSB] Anna Anderson - Anastasia Romanov will not appear as a man in multiplayer for those without NSB
  
