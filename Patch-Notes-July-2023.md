@@ -26,11 +26,11 @@
 * [DoD] Romania getting German licenses will also come with a free military factory.
 * The technologies increasing the range and building speed of supply hubs can now be identified under the name: "Supply Node Technologies" in some focus trees.
 
-
 **Fixes**
 * Puppeted France/Britain can no longer leave your faction to create NATO.
 * Fix incorrect traits for advisors in Cuba.
 * Fix a problem about the number of research slots in Armenia 
+* AI Majors should not be obesssed with planes.
 * [BFTB] Said-i Nursi will no longer fire himself, making him unselectable.
 * [BFTB] Added a bunch of bypasses in the Turkish focus tree.
 
@@ -49,5 +49,7 @@
 * Added small versions of Central Asian portraits
 * Added more unique capitulation pictures
 * Fixed some badly written dynamic pictures
+* Replaced some focus icons
+* Replaced some Ukraine portraits
 * [Not NSB] Anna Anderson - Anastasia Romanov will not appear as a man in multiplayer for those without NSB
  
