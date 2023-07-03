@@ -25,6 +25,7 @@
 * Changed Poland's monarchy from despotism to absolute monarchy.
 * [DoD] Romania getting German licenses will also come with a free military factory.
 * The technologies increasing the range and building speed of supply hubs can now be identified under the name: "Supply Node Technologies" in some focus trees.
+* Improved communist canada slightly and changed incorrect traits of some of their chiefs of the Navy and other details.
 
 **Fixes**
 * Puppeted France/Britain can no longer leave your faction to create NATO.
@@ -52,4 +53,5 @@
 * Replaced some focus icons
 * Replaced some Ukrainian portraits
 * [Not NSB] Anna Anderson - Anastasia Romanov will not appear as a man in multiplayer for those without NSB
+* Fixed some starting plane variants using default pictures rather than interwar planes.
  
