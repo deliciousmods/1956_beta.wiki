@@ -1,0 +1,7 @@
+-Kaiserreich
+-Kaiserredux
+-Equestria At War
+-Cold War Iron Curtain
+-Rise of Nations
+-Red Flood
+-New Ways(Icons)
