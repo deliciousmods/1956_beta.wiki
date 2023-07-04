@@ -26,6 +26,7 @@
 * [DoD] Romania getting German licenses will also come with a free military factory.
 * The technologies increasing the range and building speed of supply hubs can now be identified under the name: "Supply Node Technologies" in some focus trees.
 * Improved communist canada slightly and changed incorrect traits of some of their chiefs of the Navy and other details.
+* Enver Hoxha for communist Albania now has a trait, making him more viable in the leader choice event.
 
 **Fixes**
 * Puppeted France/Britain can no longer leave your faction to create NATO.
