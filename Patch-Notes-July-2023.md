@@ -32,13 +32,13 @@
 * Puppeted France/Britain can no longer leave your faction to create NATO.
 * Fix incorrect traits for advisors in Cuba.
 * Fix a problem about the number of research slots in Armenia 
-* AI Majors should not be obesssed with planes.
 * [BFTB] Said-i Nursi will no longer fire himself, making him unselectable.
 * [BFTB] Added a bunch of bypasses in the Turkish focus tree.
+* [WTT] If the Netherlands is a puppet of Germany, they will not refuse to release the Kaiser.
 
 
 **AI**
-* [WTT] If the Netherlands is a puppet of Germany, they will not refuse to release the Kaiser.
+* AI Majors should not be obesssed with planes.
 * Told the AI to use the added R56 technologies they were ignoring since the release of NSB.
 
 
