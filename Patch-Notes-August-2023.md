@@ -8,7 +8,7 @@
 
 **Adjustments and Balance**
 * Nerfed Antonio de Oliveira Salazar's 'Conservative Nationalist' trait.
-* Buffed Belgium starting starting plane significantly.
+* Buffed Belgium starting air strength significantly.
 
 **Fixes**
 * Fixed 'Liechtenstein Gold Trade' from creating negative modifiers.
