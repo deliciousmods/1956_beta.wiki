@@ -6,6 +6,7 @@
 * Added Delaware to the map.
 * Added the Strait of Tiran between Egypt, Saudi Arabia and Israel. 
 * Added some more flavor to Israel
+* New subideology icons, thanks egzs
 
 **Adjustments and Balance**
 * Nerfed Antonio de Oliveira Salazar's 'Conservative Nationalist' trait. 
