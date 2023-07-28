@@ -1,10 +1,11 @@
 **Highlights**
+* Completely redesigned post-independence Palestine tree to address gameplay complaints and make it more unique to play (same for Israel is coming soon!).
 
 
 **Additions**
 * Added Delaware to the map.
 * Added the Strait of Tiran between Egypt, Saudi Arabia and Israel. 
-
+* Added some more flavor to Israel
 
 **Adjustments and Balance**
 * Nerfed Antonio de Oliveira Salazar's 'Conservative Nationalist' trait. 
