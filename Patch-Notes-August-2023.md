@@ -35,5 +35,5 @@
 * The new equipment icons from Lamp's Eqpt Icons for British armor have been integrated with the previously-overlooked tank icons.
 * [BBA] Revamped airframe icons by Abbus.
 
-
+**Credits**
 * Please check out our 'Credits.txt' links for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
