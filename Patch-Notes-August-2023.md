@@ -1,4 +1,5 @@
 **Highlights**
+* Focus tree for Costa Rica.
 * Completely redesigned post-independence Palestine tree to address gameplay complaints and make it more unique to play (same for Israel is coming soon!).
 
 **Additions**
