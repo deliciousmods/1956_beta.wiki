@@ -14,11 +14,14 @@
 * Fixed 'Liechtenstein Gold Trade' from creating negative modifiers.
 * Fixed the Azad Hind not being able to control all of Burma.
 * Fixed a French focus being hidden under 'La Cagoule Coup'.
+* Fixed an Egyptian submarine was incorrectly classified as a Heavy Cruiser I.
+* Fixed an issue where a Heavy Cruiser class of Argentina was incorrectly classified as II.
+* Fixed an issue where a Heavy Cruiser class of Spain and Portugal were incorrectly classified as I.
 
 **AI**
-* Template improved from 9/3 to 9/2, reducing strains on artillery production. Would revisit after width change of Beta.
-* AI would invest less in air equipments.
-* [MtG] German historical AI will not focus capital ship anymore because of a condition misplacement.
+* Template improved from 9/3 to 9/2, reducing strains on artillery production. It will be revisited after the width change of Beta.
+* The AI would invest less in air equipment.
+* [MtG] The German historical AI will not focus on capital ships anymore due to a condition misplacement.
 
 **Localisation**
 * Localization fixes for Liechtenstein. 
@@ -29,4 +32,8 @@
 * A few new political advisor portraits for Liechtenstein. 
 * Minor updates of two loading screens.
 * Revamped ideologies icons by egzs.
+* The new equipment icons from Lamp's Eqpt Icons for British armor have been integrated with the previously-overlooked tank icons.
 * [BBA] Revamped airframe icons by Abbus.
+
+
+* Please check out our 'Credits.txt' links for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
