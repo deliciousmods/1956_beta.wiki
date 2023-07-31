@@ -30,6 +30,7 @@
 * Fixed 3D unit movement on the map being broken around San Marino.
 * Manchuria can no longer get stuck with a high tier of low legitimacy due to Japan doing it for them.
 * Ported the missing tooltip for Bulgaria rearmament negotiations with Britain.
+* [NSB] Fixed a bug that was preventing the light superstructure from being allowed to function as a light tank and use light weapons, such as L3/35 or TKS.
 
 **AI**
 * Template improved from 9/3 to 9/2, reducing strains on artillery production. It will be revisited after the width change of Beta.
