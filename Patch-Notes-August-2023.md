@@ -4,8 +4,9 @@
 
 **Additions**
 * Added Delaware to the map.
+* Additional focuses for Egypt and Liechtenstein. 
 * Added the Strait of Tiran between Egypt, Saudi Arabia and Israel. 
-* Added some more flavor to Israel.
+* Added some more flavour to Israel.
 
 **Adjustments and Balance**
 * Nerfed Antonio de Oliveira Salazar's 'Conservative Nationalist' trait.
@@ -33,6 +34,7 @@
 * [NSB] Fixed a bug that was preventing the light superstructure from being allowed to function as a light tank and use light weapons, such as L3/35 or TKS.
 
 **AI**
+* Alternate history AI game rules for Egypt.
 * Template improved from 9/3 to 9/2, reducing strains on artillery production. It will be revisited after the width change of Beta.
 * The AI would invest less in air equipment.
 * [MtG] The German historical AI will not focus on capital ships anymore due to a condition misplacement.
