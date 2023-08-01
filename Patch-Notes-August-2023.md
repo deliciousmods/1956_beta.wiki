@@ -12,10 +12,7 @@
 * Nerfed Antonio de Oliveira Salazar's 'Conservative Nationalist' trait.
 * Buffed Belgium starting air strength significantly.
 * Changed Namibia back to Namibia as a strategic zone.
-* Quality-focused on German tanks makes modern tanks cheaper again (in contrast to other types). This was not a typo, as modern tanks are overpriced, so this makes them slightly less useless to a quality-focused producer.
-* Undid the linking of German paratrooper and marine focuses and buffed them a little so they might actually be worth doing.
-* Made the German Poland focuses no longer mutually exclusive across all 4 but in sets of 2, since they have mutually exclusive prerequisites.
-* Made the bowing to British naval superiority and the last naval treaty cancelling focus mutually exclusive.
+* Structural and balance changes to Road to 56 Germany, to make paratroopers/marine focuses more attainable and impactful among other things.
 * Iraq now actually gets France's Syria if they successfully demand it. The demand Cyprus focus has been made owner-dynamic and the Gulf colonies demanding no longer works while at war with the UK.
 * [NSB] Updated "Field Test New Tanks" for Czechoslovakia with NSB rewards.
 
@@ -24,12 +21,12 @@
 * Fixed the Azad Hind not being able to control all of Burma.
 * Fixed a French focus being hidden under 'La Cagoule Coup'.
 * Fixed an issue where Operation Charlemagne was not moving with the rest of the French monarchy branch.
-* Fixed an issue where the Battlecruiser Operational achievement was impossible to complete.
+* Battlecruiser Operational achievement is now possible to complete.
 * Fixed an Egyptian submarine was incorrectly classified as a Heavy Cruiser I.
 * Fixed an issue where a Heavy Cruiser class of Argentina was incorrectly classified as II.
 * Fixed an issue where a Heavy Cruiser class of Spain and Portugal were incorrectly classified as I.
 * Fixed 3D unit movement on the map being broken around San Marino.
-* Manchuria can no longer get stuck with a high tier of low legitimacy due to Japan doing it for them.
+* Manchuria can no longer get stuck with a high tier of low legitimacy due to Japan changing the tier of this idea.
 * Ported the missing tooltip for Bulgaria rearmament negotiations with Britain.
 * [NSB] Fixed a bug that was preventing the light superstructure from being allowed to function as a light tank and use light weapons, such as L3/35 or TKS.
 
