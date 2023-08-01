@@ -37,6 +37,7 @@
 * Alternate history AI game rules for Egypt.
 * Template improved from 9/3 to 9/2, reducing strains on artillery production. It will be revisited after the width change of Beta.
 * The AI would invest less in air equipment.
+* Added AI strategy plans for Egypt.
 * [MtG] The German historical AI will not focus on capital ships anymore due to a condition misplacement.
 
 **Localisation**
