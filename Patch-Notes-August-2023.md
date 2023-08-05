@@ -28,6 +28,8 @@
 * Fixed 3D unit movement on the map being broken around San Marino.
 * Manchuria can no longer get stuck with a high tier of low legitimacy due to Japan changing the tier of this idea.
 * Ported the missing tooltip for Bulgaria rearmament negotiations with Britain.
+* Installing a puppet government in Denmark won't give you North Schleswig if you aren't someone with a claim to it.
+* [DoD] End the Regency will correctly instate Peter II as leader.
 * [NSB] Fixed a bug that was preventing the light superstructure from being allowed to function as a light tank and use light weapons, such as L3/35 or TKS.
 
 **AI**
