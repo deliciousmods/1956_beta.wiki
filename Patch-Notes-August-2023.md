@@ -11,7 +11,6 @@
 **Adjustments and Balance**
 * Nerfed Antonio de Oliveira Salazar's 'Conservative Nationalist' trait.
 * Buffed Belgium starting air strength significantly.
-* Changed Namibia back to Namibia as a strategic zone.
 * Structural and balance changes to Road to 56 Germany, to make paratroopers/marine focuses more attainable and impactful among other things.
 * [NSB] Updated "Field Test New Tanks" for Czechoslovakia with NSB rewards.
 
@@ -26,9 +25,9 @@
 * Fixed an issue where a Heavy Cruiser class of Spain and Portugal were incorrectly classified as I.
 * Fixed 3D unit movement on the map being broken around San Marino.
 * Manchuria can no longer get stuck with a high tier of low legitimacy due to Japan changing the tier of this idea.
-* Ported the missing tooltip for Bulgaria rearmament negotiations with Britain.
 * Installing a puppet government in Denmark won't give you North Schleswig if you aren't someone with a claim to it.
 * Iraq now actually gets France's Syria if they successfully demand it. The demand Cyprus focus has been made owner-dynamic and the Gulf colonies demanding no longer works while at war with the UK.
+* Changed Namibia back to Namibia as a strategic zone.
 * [DoD] End the Regency will correctly instate Peter II as leader.
 * [NSB] Fixed a bug that was preventing the light superstructure from being allowed to function as a light tank and use light weapons, such as L3/35 or TKS.
 
