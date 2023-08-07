@@ -12,7 +12,6 @@
 * Nerfed Antonio de Oliveira Salazar's 'Conservative Nationalist' trait.
 * Buffed Belgium starting air strength significantly.
 * Structural and balance changes to Road to 56 Germany, to make paratroopers/marine focuses more attainable and impactful among other things.
-* [NSB] Updated "Field Test New Tanks" for Czechoslovakia with NSB rewards.
 
 **Fixes**
 * Fixed 'Liechtenstein Gold Trade' from creating negative modifiers.
@@ -30,6 +29,7 @@
 * Changed Namibia back to Namibia as a strategic zone.
 * [DoD] End the Regency will correctly instate Peter II as leader.
 * [NSB] Fixed a bug that was preventing the light superstructure from being allowed to function as a light tank and use light weapons, such as L3/35 or TKS.
+* [NSB] Updated "Field Test New Tanks" for Czechoslovakia with NSB rewards.
 
 **AI**
 * Alternate history AI game rules for Egypt.
