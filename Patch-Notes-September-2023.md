@@ -9,6 +9,7 @@
 
 **Fixes**
 * Chilean AI should no longer let a civil war happen on historical.
+* Turkey now correctly starts with Etatism
 
 **AI**
 
