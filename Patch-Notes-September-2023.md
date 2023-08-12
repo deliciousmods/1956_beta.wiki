@@ -8,7 +8,7 @@
 
 
 **Fixes**
-
+* Chilean AI should no longer let a civil war happen on historical.
 
 **AI**
 
