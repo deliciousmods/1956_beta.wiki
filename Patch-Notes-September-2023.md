@@ -10,13 +10,15 @@
 **Fixes**
 * Chilean AI should no longer let a civil war happen on historical.
 * Turkey now correctly starts with Etatism.
-* Fascist Monaco now has it's correct flag.
+* Fascist Monaco now has a flag.
+* [Non-MtG] Portugal no longer starts without ships.
 
 **AI**
 
 
 **Localisation**
-* Local names for Hazaristan. 
+* Local names for Hazaristan.
+* Fixed typo in Dutch operation Stroopwafel.
 
 **GFX/UI**
 * Portrait for Muhammad Ibrahim Khan, leader of Hazaristan.
