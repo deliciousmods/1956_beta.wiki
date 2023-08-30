@@ -1,5 +1,6 @@
 **Highlights**
 * Focus tree for Québec, which for now is only accessible when releasing it.
+* Reworked the Uruguayan focus tree.
 
 **Additions**
 * Expansion to the Liechtenstein focus tree.
