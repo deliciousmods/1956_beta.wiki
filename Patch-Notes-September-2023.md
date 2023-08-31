@@ -4,6 +4,7 @@
 
 **Additions**
 * Expansion to the Liechtenstein focus tree.
+* Netherlands-specific Benelux coring decisions.
 
 **Adjustments and Balance**
 * Venezuelan 'Constitute women's rights' now changes the legal status of women to full equality. 
