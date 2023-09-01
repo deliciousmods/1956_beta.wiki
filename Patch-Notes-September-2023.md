@@ -16,6 +16,7 @@
 * Issues with Yoshisuke Aikawa and Naoki Hoshino advisors for Manchuria resolved.
 * [BBA] Selecting the R56 Swiss tree no longer means getting stuck with unhireable DLC army chiefs.
 * [Non-MtG] Portugal no longer starts without ships.
+* Vienot Agreement now available for Communist France
 
 **AI**
 
