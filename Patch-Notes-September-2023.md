@@ -13,6 +13,8 @@
 * Chilean AI should no longer let a civil war happen on historical.
 * Turkey now correctly starts with Etatism.
 * Fascist Monaco now has a flag.
+* Issues with Yoshisuke Aikawa and Naoki Hoshino advisors for Manchuria resolved.
+* [BBA] Selecting the R56 Swiss tree no longer means getting stuck with unhireable DLC army chiefs.
 * [Non-MtG] Portugal no longer starts without ships.
 
 **AI**
