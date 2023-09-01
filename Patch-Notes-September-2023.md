@@ -23,6 +23,7 @@
 **Localisation**
 * Local names for Hazaristan.
 * Fixed typo in Dutch operation Stroopwafel.
+* Added Carlist and Anarchist operation names. The Carlist names are inspired by Spanish galleons from its golden century while the anarchist names are mostly written in Esperanto.  
 
 **GFX/UI**
 * Portrait for Muhammad Ibrahim Khan, leader of Hazaristan.
