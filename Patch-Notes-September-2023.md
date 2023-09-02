@@ -1,11 +1,11 @@
 **Highlights**
 * Focus tree for Québec, which for now is only accessible when releasing it.
 * Reworked the Uruguayan focus tree.
+* Added CAS '30 , CV CAS '30 , Naval Bomber '30 and CV Naval Bomber '30 for non-BBA interwar counterparts.
 
 **Additions**
 * Expansion to the Liechtenstein focus tree.
 * Netherlands-specific Benelux coring decisions.
-* Added CAS '30 , CV CAS '30 , Naval Bomber '30 and CV Naval Bomber '30 for non-BBA interwar counterparts.
 
 **Adjustments and Balance**
 * Venezuelan 'Constitute women's rights' now changes the legal status of women to full equality. 
