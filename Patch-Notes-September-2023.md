@@ -5,9 +5,11 @@
 **Additions**
 * Expansion to the Liechtenstein focus tree.
 * Netherlands-specific Benelux coring decisions.
+* Added CAS '30 , CV CAS '30 , Naval Bomber '30 and CV Naval Bomber '30 for non-BBA interwar counterparts.
 
 **Adjustments and Balance**
 * Venezuelan 'Constitute women's rights' now changes the legal status of women to full equality. 
+* Historical air orders of battle have been implemented in Bolivia, Brazil, Bulgaria, Canada, Colombia, the Czech Republic, Denmark, United Kingdom and France for both BBA and non-BBA players.
 
 **Fixes**
 * Chilean AI should no longer let a civil war happen on historical.
@@ -30,4 +32,4 @@
 * Portrait for Muhammad Ibrahim Khan, leader of Hazaristan.
 
 **Credits**
-* Please check out our 'Credits.txt' links for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
+* Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
