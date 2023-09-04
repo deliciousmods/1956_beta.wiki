@@ -2,6 +2,7 @@
 * Focus tree for Québec, which for now is only accessible when releasing it.
 * Reworked the Uruguayan focus tree.
 * Added CAS '30 , CV CAS '30 , Naval Bomber '30 and CV Naval Bomber '30 for non-BBA interwar counterparts.
+* Added new combat tactics.
 
 **Additions**
 * Expansion to the Liechtenstein focus tree.
