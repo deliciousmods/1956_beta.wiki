@@ -6,8 +6,7 @@
 
 **Adjustments and Balance**
 * The Italian Air Force is strengthened with 1400 planes, compared to the vanilla 700
-*Starting Italian Divisions is slightly more equipped 
-* The Italian divisions are slightly better equipped at the start
+ * The Italian divisions are slightly better equipped at the start
 
 **Fixes**
 * Restored cores for Naples which are used in Italy fragmentation gamerules.
