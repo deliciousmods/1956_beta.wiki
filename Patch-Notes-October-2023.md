@@ -6,13 +6,15 @@
 
 **Adjustments and Balance**
 * The Italian Air Force is strengthened with 1400 planes, compared to the vanilla 700.
- * The Italian divisions are better equipped at the start.
+* The Italian divisions are better equipped at the start.
 
 **Fixes**
 * Restored cores for Naples which are used in Italy fragmentation gamerules.
-* Completely overhauled Italy alternate history AI and gamerules so they act less randomly (the randomness is now as intended) for both DLC and non-DLC users (where Mussolini can do alternate history foreign policy, unlike for DLC users which have separate leader paths connected).
+* [BBA] Italy should now pick between all its AI plans for going alternate history (Except Roman Empire).
+* [Non-BBA] Italy should now correctly go monarchist, while Mussolini can do alternate history diplomacy that's done by dedicated leaders for BBA users.
 
 **AI**
+
 
 **Localisation**
 
