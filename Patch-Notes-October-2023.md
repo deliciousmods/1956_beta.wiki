@@ -10,10 +10,10 @@
 
 **Fixes**
 * Restored cores for Naples which are used in Italy fragmentation gamerules.
+* Iran's communist plan and Andorra's flexible foreign policy plan should now work.
 * [BBA] Italy should now pick between all its AI plans for going alternate history (Except Roman Empire).
 * [Non-BBA] Italy should now correctly go monarchist, while Mussolini can do alternate history diplomacy that's done by dedicated leaders for BBA users.
 * [BftB] Turkey can no longer defile *and* continue Ataturks legacy.
-* Iran's communist plan and Andorra's flexible foreign policy plan should now work.
 
 **AI**
 
