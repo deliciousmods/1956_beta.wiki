@@ -2,8 +2,8 @@
 * Complete revamp of the Israeli tree, with a revamped independence war and 10 different possible leaders.
 
 **Additions**
-* Revamped the RT56 Turkish Army, Navy, and Airforce tree's. 
 * More unique focuses for Tanu Tuva
+* Revamped the RT56 Turkish Army, Navy, and Airforce tree's. 
 
 **Adjustments and Balance**
 * The Italian Air Force is strengthened with 1400 planes, compared to the vanilla 700.
