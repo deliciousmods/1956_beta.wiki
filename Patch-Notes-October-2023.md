@@ -2,14 +2,14 @@
 
 
 **Additions**
-
+* More unique focuses for Tanu Tuva
 
 **Adjustments and Balance**
 * The Italian Air Force is strengthened with 1400 planes, compared to the vanilla 700.
 * The Italian divisions are better equipped at the start.
 
 **Fixes**
-* Restored cores for Naples which are used in Italy fragmentation gamerules.
+* Restored cores for Naples which are used in Italy fragmentation game rules.
 * Iran's communist plan and Andorra's flexible foreign policy plan should now work.
 * [BBA] Italy should now pick between all its AI plans for going alternate history (Except Roman Empire).
 * [Non-BBA] Italy should now correctly go monarchist, while Mussolini can do alternate history diplomacy that's done by dedicated leaders for BBA users.
