@@ -1,5 +1,5 @@
 **Highlights**
-Complete revamp of the Israeli tree, with a revamped independence war and 10 different possible leaders.
+* Complete revamp of the Israeli tree, with a revamped independence war and 10 different possible leaders.
 
 **Additions**
 * More unique focuses for Tanu Tuva
