@@ -16,6 +16,7 @@
 * Added generic advisors to more tags that were missing them.
 * Azad Hind now has access to an economic focus tree path. [Approval pending]
 * Fixed shared focus "Baltic Unification" not giving cores on all Baltic states for players without WTT. [Approval pending]
+* Fixed missing description of the fall of Ulan Bataar
 * [BftB] Turkey can no longer defile *and* continue Ataturks legacy.
 * [BBA] Italy should now pick between all its AI plans for going alternate history (Except Roman Empire).
 * [Non-BBA] Italy should now correctly go monarchist, while Mussolini can do alternate history diplomacy that's done by dedicated leaders for BBA users.
