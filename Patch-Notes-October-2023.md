@@ -5,7 +5,7 @@
 * More unique focuses for Tanu Tuva
 
 **Adjustments and Balance**
-* The Italian Air Force is strengthened with 1400 planes, compared to the vanilla 700.
+* The Italian Air Force is strengthened with 1400 planes, compared to the vanilla 700 in the start.
 * The Italian divisions are better equipped at the start.
 
 **Fixes**
