@@ -4,6 +4,8 @@
 **Additions**
 * More unique focuses for Tanu Tuva
 * Revamped the RT56 Turkish Army, Navy, and Airforce tree's. 
+* Added the mayor of Cayenne and head of the pro Free France committee as a historical democratic leader for Guyana.
+
 
 **Adjustments and Balance**
 * The Italian Air Force is strengthened with 1400 planes, compared to the vanilla 700.
