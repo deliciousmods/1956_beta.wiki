@@ -2,7 +2,7 @@
 * Complete revamp of the Israeli tree, with a revamped independence war and 10 different possible leaders.
 
 **Additions**
-* More unique focuses for Tanu Tuva
+* More unique focuses for Tannu Tuva
 * Revamped the RT56 Turkish Army, Navy, and Airforce tree's. 
 * Added the mayor of Cayenne and head of the pro Free France committee as a historical democratic leader for Guyana.
 
@@ -10,6 +10,7 @@
 **Adjustments and Balance**
 * The Italian Air Force is strengthened with 1400 planes, compared to the vanilla 700.
 * The Italian divisions are better equipped at the start.
+* German civil war democratic side made to have slightly more divisions, this should make them win more often.
 
 **Fixes**
 * Restored cores for Naples which are used in Italy fragmentation game rules.
@@ -18,7 +19,7 @@
 * Fixed Austrian focus "Restore the Liechtenstein Protectorate" automatically bypassing.
 * Added generic advisors to more tags that were missing them.
 * Azad Hind now has access to an economic focus tree path. [Approval pending]
-* Fixed shared focus "Baltic Unification" not giving cores on all Baltic states for players without WTT. [Approval pending]
+* Fixed shared focus "Baltic Unification" not giving cores on all Baltic states for players without WTT.
 * Fixed missing description of the fall of Ulan Bataar
 * [BftB] Turkey can no longer defile *and* continue Ataturks legacy.
 * [BBA] Italy should now pick between all its AI plans for going alternate history (Except Roman Empire).
