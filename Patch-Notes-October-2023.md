@@ -12,6 +12,7 @@
 * German civil war democratic side made to have slightly more divisions, this should make them win more often.
 
 **Fixes**
+* Fixed the issue of the Soviet Union deploying too many troops in the Far East in a European war.
 * Restored cores for Naples which are used in Italy fragmentation game rules.
 * Iran's communist plan and Andorra's flexible foreign policy AI plans should now work.
 * Fixed Colombian focus "War with the Andeans" automatically bypassing.
@@ -19,7 +20,7 @@
 * Added generic advisors to more tags that were missing them.
 * Azad Hind now has access to an economic focus tree path.
 * Fixed shared focus "Baltic Unification" not giving cores on all Baltic states for players without WTT.
-* Fixed missing description of the fall of Ulan Bataar
+* Fixed missing description of the fall of Ulan Bataar.
 * [BftB] Turkey can no longer defile *and* continue Ataturks legacy.
 * [BBA] Italy should now pick between all its AI plans for going alternate history (Except Roman Empire).
 * [Non-BBA] Italy should now correctly go monarchist, while Mussolini can do alternate history diplomacy that's done by dedicated leaders for BBA users.
