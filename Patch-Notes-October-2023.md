@@ -12,7 +12,6 @@
 * German civil war democratic side made to have slightly more divisions, this should make them win more often.
 
 **Fixes**
-* Fixed the issue of the Soviet Union deploying too many troops in the Far East in a European war.
 * Restored cores for Naples which are used in Italy fragmentation game rules.
 * Iran's communist plan and Andorra's flexible foreign policy AI plans should now work.
 * Fixed Colombian focus "War with the Andeans" automatically bypassing.
@@ -27,7 +26,7 @@
 
 
 **AI**
-
+* Fixed the issue of the Soviet Union deploying too many troops in the Far East in a European war.
 
 **Localisation**
 
