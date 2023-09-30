@@ -29,10 +29,11 @@
 * Fixed the issue of the Soviet Union deploying too many troops in the Far East in a European war.
 
 **Localisation**
-
+* Rewrite localization for supply technologies.
 
 **GFX/UI**
 * Additional fixes and improvements for generic portraits.
+* The Italian Naval Bomber I, SM.79 Sparviero, was replaced by the Caproni Ca.335.
 
 **Credits**
 * Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
