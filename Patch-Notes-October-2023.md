@@ -8,8 +8,9 @@
 
 **Adjustments and Balance**
 * The Italian Air Force is strengthened with 1400 planes, compared to the vanilla 700.
-* The Italian divisions are better equipped at the start.
+* The Italian divisions are overall better equipped at the start.
 * German civil war democratic side made to have slightly more divisions, this should make them win more often.
+* [BBA] Italy starts with the Heavy Machine Gun technology.
 
 **Fixes**
 * Restored cores for Naples which are used in Italy fragmentation game rules.
@@ -27,14 +28,20 @@
 
 
 **AI**
-* Fixed the issue of the Soviet Union deploying too many troops in the Far East in a European war.
+* Soviet Union concentrating too many troops in the Far East during a European war has been resolved.
+* Italy will be more aggressive in the Ethiopian theater.
+* Germany would deploy more troops to the Russian frontline.
+* The minimum required number of supply trucks for AI has been slightly increased.
 
 **Localisation**
-* Rewrite localization for supply technologies.
+* Rewrite localization for Convoy Supply technologies.
 
 **GFX/UI**
 * Additional fixes and improvements for generic portraits.
+* New Chilean portraits have been added for Ariosto Herrera, Olegario Reyes del Río and Emilio Daroch Soto.
+* New icons for CAS 0 and CV CAS 0.
 * [Non-BBA] The Italian Naval Bomber I "SM.79 Sparviero", was replaced by the "Caproni Ca.335".
+
 
 **Credits**
 * Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
