@@ -2,8 +2,7 @@
 * Complete revamp of the Israeli tree, with a revamped independence war and 10 different possible leaders.
 
 **Additions**
-* More unique focuses for Tannu Tuva
-* Revamped the RT56 Turkish Army, Navy, and Airforce tree's. 
+* More unique focuses for Tannu Tuva.
 * Added the mayor of Cayenne and head of the pro Free France committee as a historical democratic leader for Guyana.
 
 
@@ -14,11 +13,11 @@
 
 **Fixes**
 * Restored cores for Naples which are used in Italy fragmentation game rules.
-* Iran's communist plan and Andorra's flexible foreign policy plan should now work.
+* Iran's communist plan and Andorra's flexible foreign policy AI plans should now work.
 * Fixed Colombian focus "War with the Andeans" automatically bypassing.
 * Fixed Austrian focus "Restore the Liechtenstein Protectorate" automatically bypassing.
 * Added generic advisors to more tags that were missing them.
-* Azad Hind now has access to an economic focus tree path. [Approval pending]
+* Azad Hind now has access to an economic focus tree path.
 * Fixed shared focus "Baltic Unification" not giving cores on all Baltic states for players without WTT.
 * Fixed missing description of the fall of Ulan Bataar
 * [BftB] Turkey can no longer defile *and* continue Ataturks legacy.
