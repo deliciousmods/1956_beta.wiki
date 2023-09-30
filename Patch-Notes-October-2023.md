@@ -24,7 +24,7 @@
 * [BftB] Turkey can no longer defile *and* continue Ataturks legacy.
 * [BBA] Italy should now pick between all its AI plans for going alternate history (Except Roman Empire).
 * [Non-BBA] Italy should now correctly go monarchist, while Mussolini can do alternate history diplomacy that's done by dedicated leaders for BBA users.
-* [Non-BBA] Fixed the cost of the first level of the Flying Boat.
+* [Non-BBA] Fixed the cost of the initial level of the Flying Boat.
 
 
 **AI**
