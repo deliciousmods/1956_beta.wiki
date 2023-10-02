@@ -40,7 +40,6 @@
 * Additional fixes and improvements for generic portraits.
 * New Chilean portraits have been added for Anton Pulanich, Olegario Reyes del Río and Emilio Daroch Soto. 
 * New Slovak portraits have been added for Ariosto Herrera, Franz Karmasin, Gustav Husak, Jan Golian, Jozef Nemsila and Rudolf Viest.
-
 * New icons for CAS 0 and CV CAS 0.
 * [Non-BBA] The Italian Naval Bomber I "SM.79 Sparviero", was replaced by the "Caproni Ca.335".
 
