@@ -10,6 +10,7 @@
 * The Italian Air Force is strengthened with ~1400 planes, compared to the vanilla 700.
 * The Italian divisions are overall better equipped at the start.
 * German civil war democratic side made to have slightly more divisions, this should make them win more often.
+* Disabled silly "overlord adjective" "country name" puppet names.
 * [BBA] Italy starts with the Heavy Machine Gun technology.
 
 **Fixes**
