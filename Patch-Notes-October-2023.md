@@ -37,6 +37,7 @@
 
 **Localisation**
 * Rewrite localization for Convoy Supply technologies.
+* Fixed some typos in the German 'Establish Reichskommissariats' decision category.
 
 **GFX/UI**
 * Additional fixes and improvements for generic portraits.
