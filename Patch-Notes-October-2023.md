@@ -9,6 +9,7 @@
 
 **Additions**
 * More unique focuses for Tannu Tuva.
+* Some new achievements. 
 * Added the mayor of Cayenne and head of the pro Free France committee as a historical democratic leader for Guyana.
 * New Slovak commander Stefan Jurech.
 * Added the Sultanate of Darfur to the map.
