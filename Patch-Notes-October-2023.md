@@ -2,10 +2,10 @@
 * Complete revamp of the Israeli tree, with a revamped independence war and 10 different possible leaders.
 
 **AAT-Specific**
-* Gamerules to select focus trees for all new countries.
 * Most new advisors/leaders/commanders etc. processed, with appropriate advisors available depending on chosen tree.
 * A bunch of new states, mainly in Scandinavia.
 * Notably not ported: AI behaviour for new countries (TODO), new combat width meta (do you want this?)
+* [AAT] Gamerules to select focus trees for all new countries.
 
 **Additions**
 * More unique focuses for Tannu Tuva.
