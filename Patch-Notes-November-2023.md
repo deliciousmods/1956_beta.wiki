@@ -1,7 +1,7 @@
 **Highlights**
-* 
 
 **Additions**
+* Converted the decision system of the Polish Sanation rivalry into a BoP, alongside some other bugfixes and tweaks to Poland.
 * Added a new achievement for Israel
 
 **Adjustments and Balance**
