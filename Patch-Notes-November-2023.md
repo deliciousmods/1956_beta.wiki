@@ -1,5 +1,6 @@
 **Highlights**
 * Monarchist path rework for Germany
+* Reworked Army path for RT56 Turkey
 
 **Additions**
 * Converted the decision system of the Polish Sanation rivalry into a BoP, alongside some other bugfixes and tweaks to Poland.
