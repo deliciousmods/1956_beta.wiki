@@ -5,6 +5,7 @@
 * Converted the decision system of the Polish Sanation rivalry into a BoP, alongside some other bugfixes and tweaks to Poland.
 * German Kingdoms now have permeant cores, with a shared military tree.
 * Added a new achievement for Israel.
+* Added small focus tree for Arab nations during the Arab-Israeli war. 
 
 **Adjustments and Balance**
 * Changed strait crossings in Denmark to match vanilla.
