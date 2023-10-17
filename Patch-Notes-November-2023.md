@@ -19,6 +19,7 @@
 * Fixed Orkney Island port being missing along with the British Home Fleet.
 * Fixed Jan Mayen missing a port.
 * Fixed broken railways in Denmark.
+* Fixed MIO's for Poland and Egypt.
 
 
 **AI**
