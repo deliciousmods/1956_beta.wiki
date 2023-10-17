@@ -24,6 +24,7 @@
 **Fixes**
 * Finland and Norway trees should no longer change on reload.
 * Soviet unit models having black textures.
+* Fixed certain technologies not being researchable with MIOs
 * Fixed display of Victory Points.
 * Fixed Orkney Island port being missing along with the British Home Fleet.
 * Fixed Jan Mayen missing a port.
