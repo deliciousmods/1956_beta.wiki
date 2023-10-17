@@ -5,10 +5,17 @@
 * Added a new achievement for Israel
 
 **Adjustments and Balance**
-* 
+* Changed strait crossings in Denmark to match vanilla.
+* Added Scandinavia Shared Focus Tree to Denmark.
+* Renamed Jutland and North Schleswig to use Danish spellings.
 
 **Fixes**
 * Finland and Norway trees should no longer change on reload.
+* Soviet unit models having black textures.
+* Fixed display of Victory Points.
+* Fixed Orkney Island port being missing along with the British Home Fleet.
+* Fixed Jan Mayen missing a port.
+* Fixed broken railways in Denmark.
 
 
 **AI**
@@ -18,7 +25,7 @@
 * 
 
 **GFX/UI**
-* 
+* Incorporated new vanilla Finnish 3D unit models
 
 **Credits**
 * Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
