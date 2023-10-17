@@ -1,8 +1,10 @@
 **Highlights**
+* Monarchist path rework for Germany
 
 **Additions**
 * Converted the decision system of the Polish Sanation rivalry into a BoP, alongside some other bugfixes and tweaks to Poland.
-* Added a new achievement for Israel
+* German Kingdoms now have permeant cores, with a shared military tree.
+* Added a new achievement for Israel.
 
 **Adjustments and Balance**
 * Changed strait crossings in Denmark to match vanilla.
@@ -25,7 +27,8 @@
 * 
 
 **GFX/UI**
-* Incorporated new vanilla Finnish 3D unit models
+* Incorporated new vanilla Finnish 3D unit models.
+* Several new portraits for monarchist figures within Germany.
 
 **Credits**
 * Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
