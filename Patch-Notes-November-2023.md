@@ -7,6 +7,7 @@
 * German Kingdoms now have permeant cores, with a shared military tree.
 * Added a new achievement for Israel.
 * Added small focus tree for Arab nations during the Arab-Israeli war. 
+* Some unique focuses for the Samis
 
 **Adjustments and Balance**
 * Changed strait crossings in Denmark to match vanilla.
