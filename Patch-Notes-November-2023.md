@@ -14,6 +14,7 @@
 * [AAT] Hid some decisions that don't apply when using MIOs, while porting a vanilla decision to select multiple special forces branches.
 
 **AI**
+* Poland no longer signs a mutual defense pact with Lithuania in 1938, as a result of the historical AI working properly since the previous update.
 * [AAT] Denmark, Norway, Finland and Sweden DLC trees have been integrated into the AI behavior decisions and their behavior should now follow AI plans like vanilla, including historical.
 
 **Localisation**
