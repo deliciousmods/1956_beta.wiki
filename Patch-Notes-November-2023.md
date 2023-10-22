@@ -1,5 +1,5 @@
 **Highlights**
-* Reworked Army path for RT56 Turkey (included in but missing from patchnotes last update)
+* Fully redone Army path for RT56 Turkey, and some new national spirits (included in, but missing from the Gunnerside #2 patch notes)
 
 **Additions**
 * Some unique focuses for the Samis
