@@ -13,6 +13,7 @@
 **Fixes**
 * If Indonesia starts independent, it now no longer locks itself out of some buffs in its fascist/communist branches.
 * You can no longer choose the Molotov-Ribbentrop option to get a wargoal on Lithuania in exchange for more Polish lands to the Soviets if Lithuania doesn't exist.
+* Fixed issues with the formation of the United Front in China.
 * [AAT] Denmark no longer has incorrect starting ideas when playing the DLC tree.
 * [AAT] Hid some decisions that don't apply when using MIOs, while porting a vanilla decision to select multiple special forces branches.
 
