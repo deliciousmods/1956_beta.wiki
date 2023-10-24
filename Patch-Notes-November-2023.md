@@ -2,10 +2,13 @@
 * Fully redone Army path for RT56 Turkey, and some new national spirits (included in the Gunnerside #2 update but missing from its patch notes)
 
 **Additions**
-* Some unique focuses for the Samis
+* Some unique focuses for the Samis.
+* Two new MIOs for Germany, Erma Werke and "Hanomag my beloved".
 
 **Adjustments and Balance**
-
+* The German Air Force is strengthened with ~2000 planes, compared to the vanilla 916.
+* German would have started with more airfield in certain historical locations.
+* The steel cost of Infantry Equipment '45 reduced to 5 to align it more closely with other equipment.
 
 **Fixes**
 * If Indonesia starts independent, it now no longer locks itself out of some buffs in its fascist/communist branches.
@@ -15,6 +18,8 @@
 
 **AI**
 * Poland no longer signs a mutual defense pact with Lithuania in 1938, as a result of the historical AI working properly since the previous update.
+* Historical Italy AI is fine-tuned™, focus order is revisited and able to putting up a fierce fight in North and East Africa.
+* AI would stop wasting command points on "Reserve Transfer" and "Extra Fuel Reserves" during peacetime battleplan.
 * [AAT] Denmark, Norway, Finland and Sweden DLC trees have been integrated into the AI behavior decisions and their behavior should now follow AI plans like vanilla, including historical.
 
 **Localisation**
