@@ -9,6 +9,7 @@
 * The German Air Force is strengthened with ~2000 planes, compared to the vanilla 916.
 * Germany started with more airfields in historical locations.
 * The steel cost of Infantry Equipment '45 reduced to 5 to align it more closely with other levels.
+* R56 Germany now has a focus to improve enigma again and a focus to increase synthetic rubber output, aside from some restructuring.
 
 **Fixes**
 * If Indonesia starts independent, it now no longer locks itself out of some buffs in its fascist/communist branches.
