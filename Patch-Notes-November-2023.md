@@ -14,12 +14,12 @@
 * Made the character Shigeru Honjo more coherent, he will be forcefully retired if you purge the Kodoha faction bu will become an influential character surrounding the Emperor as a Jingoistic Aide-de-camp if the Kodoha faction triumphs and establishes a "New Shogunate". 
 * Saudi coring decisions now core the new Jordan states but demand a minimal level of compliance.
 
-
 **Fixes**
 * If Indonesia starts independent, it now no longer locks itself out of some buffs in its fascist/communist branches.
 * You can no longer choose the Molotov-Ribbentrop option to get a wargoal on Lithuania in exchange for more Polish lands to the Soviets if Lithuania doesn't exist.
 * Fixed issues with the formation of the United Front in China.
 * Fixed research bonuses for naval gunnery and naval shells.
+* Fixed Trotsky magically puppeting releasables that can also be released outside Soviet borders.
 * [AAT] Denmark no longer has incorrect starting ideas when playing the DLC tree.
 * [AAT] Hid some decisions that don't apply when using MIOs, while porting a vanilla decision to select multiple special forces branches.
 
@@ -33,8 +33,8 @@
 * 
 
 **GFX/UI**
-* [AAT] Fixed missing MIO buttons when modifying equipment.
 * Planes for the Samis, Québec, Iceland. New Biplane for China.
+* [AAT] Fixed missing MIO buttons when modifying equipment.
 * [AAT] Added the Norwegian and Danish plane models
 
 **Credits**
