@@ -12,6 +12,8 @@
 * The steel cost of Infantry Equipment '45 reduced to 5 to align it more closely with other levels.
 * R56 Germany now has a focus to improve enigma again and a focus to increase synthetic rubber output, aside from some restructuring.
 * Made the character Shigeru Honjo more coherent, he will be forcefully retired if you purge the Kodoha faction bu will become an influential character surrounding the Emperor as a Jingoistic Aide-de-camp if the Kodoha faction triumphs and establishes a "New Shogunate". 
+* Saudi coring decisions now core the new Jordan states but demand a minimal level of compliance.
+
 
 **Fixes**
 * If Indonesia starts independent, it now no longer locks itself out of some buffs in its fascist/communist branches.
