@@ -5,14 +5,15 @@
 * Some unique focuses and characters for the Samis.
 * Two new MIOs for Germany, Erma Werke and Hanomag.
 * Added the port of Viipuri
+* Japanese members of the Kodoha faction will have more historical fates: retired if the control faction purge them and promoted if the Kodoha faction takes over. You will get a new chief of the army. Sadeo Araki received new traits and become a field marshal, another general can now become aide-de-camp of the emperor to control him and ensure the ambitions of the faction.
+
 
 **Adjustments and Balance**
 * The German Air Force is strengthened with ~2000 planes, compared to the vanilla 916.
 * Germany started with more airfields in historical locations.
 * The steel cost of Infantry Equipment '45 reduced to 5 to align it more closely with other levels.
 * R56 Germany now has a focus to improve enigma again and a focus to increase synthetic rubber output, aside from some restructuring.
-* Made the character Shigeru Honjo more coherent, he will be forcefully retired if you purge the Kodoha faction bu will become an influential character surrounding the Emperor as a Jingoistic Aide-de-camp if the Kodoha faction triumphs and establishes a "New Shogunate". 
-* Saudi coring decisions now core the new Jordan states but demand a minimal level of compliance.
+* Saudi coring decisions now core the new Jordan states but they all demand a minimal level of compliance.
 
 **Fixes**
 * If Indonesia starts independent, it now no longer locks itself out of some buffs in its fascist/communist branches.
