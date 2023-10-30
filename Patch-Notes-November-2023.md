@@ -16,6 +16,7 @@
 * The German Air Force is strengthened with ~2000 planes, compared to the vanilla 916.
 * Germany started with more airfields in historical locations.
 * The steel cost of Infantry Equipment '45 reduced to 5 to align it more closely with other levels.
+* Some of the German commanders adjusted, with Brauchitsch and Fritsch taking actual command. Model and Kluge were demoted to the rank of General.
 * R56 Germany now has a focus to improve enigma again and a focus to increase synthetic rubber output, aside from some restructuring.
 * Saudi coring decisions now core the new Jordan states but they all demand a minimal level of compliance.
 
