@@ -23,6 +23,7 @@
 * Fixed issues with the formation of the United Front in China.
 * Fixed research bonuses for naval gunnery and naval shells.
 * Fixed Trotsky magically puppeting releasables that can also be released outside Soviet borders.
+* Fixed UK being able to give Sudenese resources back to Egypt multiple times in the Anglo-Egyptian conference.
 * [AAT] Denmark no longer has incorrect starting ideas when playing the DLC tree.
 * [AAT] Denmark no longer has unintegrated r56 mechanics when playing the DLC tree.
 * [AAT] Danish MIOs can now be upgraded with the r56 tree.
