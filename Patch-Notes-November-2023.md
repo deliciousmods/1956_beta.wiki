@@ -4,7 +4,9 @@
 **Additions**
 * Some unique focuses and characters for the Samis.
 * Two new MIOs for Germany, Erma Werke and Hanomag.
-* Added the port of Viipuri
+* Added the port of Viipuri.
+* Two new achievements for Denmark.
+* Reshuffle and expansion of the democratic Denmark tree.
 * Japanese members of the Kodoha faction will have more historical fates: retired if the control faction purge them and promoted if the Kodoha faction takes over. You will get a new chief of the army. Sadeo Araki received new traits and become a field marshal, another general can now become aide-de-camp of the emperor to control him and ensure the ambitions of the faction.
 
 
@@ -22,6 +24,8 @@
 * Fixed research bonuses for naval gunnery and naval shells.
 * Fixed Trotsky magically puppeting releasables that can also be released outside Soviet borders.
 * [AAT] Denmark no longer has incorrect starting ideas when playing the DLC tree.
+* [AAT] Denmark no longer has unintegrated r56 mechanics when playing the DLC tree.
+* [AAT] Danish MIOs can now be upgraded with the r56 tree.
 * [AAT] Hid some decisions that don't apply when using MIOs, while porting a vanilla decision to select multiple special forces branches.
 
 **AI**
