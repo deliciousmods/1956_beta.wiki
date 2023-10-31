@@ -1,11 +1,13 @@
 **Highlights**
-* Fully redone army, navy, and airforce paths for RT56 Turkey, with new decisions and national spirits to go with. (included in the Gunnerside #2 update, but missing from its patch notes)
+* Fully redone army, navy, and airforce paths for RT56 Turkey, with new decisions and national spirits to go with. (included in the Gunnerside #2 update, but missing from its patch notes).
+* Balance of power and additional focuses for monarchist Germany.
 
 **Additions**
 * Some unique focuses and characters for the Samis.
 * Two new MIOs for Germany, Erma Werke and Hanomag.
 * Added the port of Viipuri.
 * Two new achievements for Denmark.
+* New achievement for Germany.
 * Reshuffle and expansion of the democratic Denmark tree.
 * Japanese members of the Kodoha faction will have more historical fates: retired if the control faction purge them and promoted if the Kodoha faction takes over. You will get a new chief of the army. Sadeo Araki received new traits and become a field marshal, another general can now become aide-de-camp of the emperor to control him and ensure the ambitions of the faction.
 * Added a... new achievement for Israel.
@@ -22,11 +24,11 @@
 
 **Fixes**
 * If Indonesia starts independent, it now no longer locks itself out of some buffs in its fascist/communist branches.
-* You can no longer choose the Molotov-Ribbentrop option to get a wargoal on Lithuania in exchange for more Polish lands to the Soviets if Lithuania doesn't exist.
+* You can no longer choose the Molotov-Ribbentrop option to get a war goal on Lithuania in exchange for more Polish lands to the Soviets if Lithuania doesn't exist.
 * Fixed issues with the formation of the United Front in China.
 * Fixed research bonuses for naval gunnery and naval shells.
-* Fixed Trotsky magically puppeting releasables that can also be released outside Soviet borders.
-* Fixed UK being able to give Sudenese resources back to Egypt multiple times in the Anglo-Egyptian conference.
+* Fixed Trotsky magically puppeting releasable that can also be released outside Soviet borders.
+* Fixed UK being able to give Sudanese resources back to Egypt multiple times in the Anglo-Egyptian conference.
 * [BBA] Fixed missing air techs.
 * [AAT] Denmark no longer has incorrect starting ideas when playing the DLC tree.
 * [AAT] Denmark no longer has unintegrated r56 mechanics when playing the DLC tree.
