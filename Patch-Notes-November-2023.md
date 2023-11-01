@@ -7,10 +7,10 @@
 * Some unique focuses and characters for the Samis.
 * Two new MIOs for Germany, Erma Werke and Hanomag.
 * Added the port of Viipuri.
+* Japanese members of the Kodoha faction will have more historical fates: retired if the control faction purge them and promoted if the Kodoha faction takes over. You will get a new chief of the army. Sadeo Araki received new traits and become a field marshal, another general can now become aide-de-camp of the emperor to control him and ensure the ambitions of the faction.
+* Reshuffle and expansion of the democratic Denmark tree.
 * Two new achievements for Denmark.
 * New achievement for Germany.
-* Reshuffle and expansion of the democratic Denmark tree.
-* Japanese members of the Kodoha faction will have more historical fates: retired if the control faction purge them and promoted if the Kodoha faction takes over. You will get a new chief of the army. Sadeo Araki received new traits and become a field marshal, another general can now become aide-de-camp of the emperor to control him and ensure the ambitions of the faction.
 * Added a... new achievement for Israel.
 * Added some MIOs for Israel. 
 
