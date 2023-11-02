@@ -31,6 +31,7 @@
 * Fixed research bonuses for naval gunnery and naval shells.
 * Fixed Trotsky magically puppeting releasable that can also be released outside Soviet borders.
 * Fixed UK being able to give Sudanese resources back to Egypt multiple times in the Anglo-Egyptian conference.
+* Fixed rare issue of democratic countries being forced to join Germany's democratic faction if they declare war on a non-democratic faction member of them (base game bug).
 * [BBA] Fixed missing air techs.
 * [AAT] Denmark no longer has incorrect starting ideas when playing the DLC tree.
 * [AAT] Denmark no longer has unintegrated r56 mechanics when playing the DLC tree.
