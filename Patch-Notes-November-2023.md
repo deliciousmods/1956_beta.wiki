@@ -12,7 +12,8 @@
 * Two new achievements for Denmark.
 * New achievement for Germany.
 * Added a... new achievement for Israel.
-* Added some MIOs for Israel. 
+* Added some MIOs for Israel.
+* Branch hiding partially implemented for UK.
 
 
 **Adjustments and Balance**
