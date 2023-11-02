@@ -36,6 +36,7 @@
 * [AAT] Danish MIOs can now be upgraded with the r56 tree.
 * [AAT] Hid some decisions that don't apply when using MIOs, while porting a vanilla decision to select multiple special forces branches.
 * [AAT] AAT Events have been disabled for the Road to 56 Sweden Focus Tree. 
+* [AAT] Fixed decisions for Scandinavian countries to refit convoys into destroyers
 
 **AI**
 * Poland no longer signs a mutual defense pact with Lithuania in 1938, as a result of the historical AI working properly since the previous update.
