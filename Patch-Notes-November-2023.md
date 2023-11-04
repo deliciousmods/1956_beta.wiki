@@ -39,6 +39,8 @@
 * [AAT] Hid some decisions that don't apply when using MIOs, while porting a vanilla decision to select multiple special forces branches.
 * [AAT] AAT Events have been disabled for the Road to 56 Sweden Focus Tree. 
 * [AAT] Fixed decisions for Scandinavian countries to refit convoys into destroyers
+* [WTT] Updated the decisions Proclaim Nordic Unity and Restore the Kalmar Union, they should now properly core Denmark and Iceland
+* Sweden can no longer core Missouri
 
 **AI**
 * Poland no longer signs a mutual defense pact with Lithuania in 1938, as a result of the historical AI working properly since the previous update.
