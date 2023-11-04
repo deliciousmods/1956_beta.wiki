@@ -23,6 +23,7 @@
 * Some of the German commanders adjusted, with Brauchitsch and Fritsch taking actual command. Model and Kluge were demoted to the rank of General.
 * R56 Germany now has a focus to improve enigma again and a focus to increase synthetic rubber output, aside from some restructuring.
 * Saudi coring decisions now core the new Jordan states but they all demand a minimal level of compliance.
+* Made it slightly easier for Hatzohar to form a coalition in the Israeli elections.
 
 **Fixes**
 * If Indonesia starts independent, it now no longer locks itself out of some buffs in its fascist/communist branches.
