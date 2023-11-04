@@ -1,7 +1,7 @@
 **Highlights**
 * Fully redone army, navy, and airforce paths for RT56 Turkey, with new decisions and national spirits to go with. (included in the Gunnerside #2 update, but missing from its patch notes).
 * Balance of power and additional focuses for monarchist Germany.
-* Adopted new combat widths of 1.12.
+* Adopted new combat widths of 1.13.
 
 **Additions**
 * Some unique focuses and characters for the Samis.
