@@ -1,17 +1,20 @@
 **Highlights**
-* Fully redone army, navy, and airforce paths for RT56 Turkey, with new decisions and national spirits to go with. (included in the Gunnerside #2 update, but missing from its patch notes).
+* Fully redone army, navy, and air force paths for RT56 Turkey, with new decisions and national spirits to go with. (included in the Gunnerside #2 update, but missing from its patch notes).
 * Balance of power and additional focuses for monarchist Germany.
 * Adopted new combat widths of 1.13.
 
 **Additions**
-* Some unique focuses and characters for the Samis.
-* Two new MIOs for Germany, Erma Werke and Hanomag.
+* Some unique focuses and characters for the Sámis.
+* Additional focuses and political advisors for Liechtenstein.
+* Two new MIOs for Germany - Erma Werke and Hanomag.
+* East and West Germany now have generic advisors. West Germany has it's own MIOs.
+* Additional industrial companies for Liechtenstein.
 * Added the port of Viipuri.
 * Japanese members of the Kodoha faction will have more historical fates: retired if the control faction purge them and promoted if the Kodoha faction takes over. You will get a new chief of the army. Sadeo Araki received new traits and become a field marshal, another general can now become aide-de-camp of the emperor to control him and ensure the ambitions of the faction.
 * Reshuffle and expansion of the democratic Denmark tree.
 * Two new achievements for Denmark.
 * New achievement for Germany.
-* Added a... new achievement for Israel.
+* Added a new achievement for Israel.
 * Added some MIOs for Israel.
 * Branch hiding partially implemented for UK.
 
@@ -48,10 +51,10 @@
 * [AAT] Further progress towards making Finland's historical path work well with Road to 56's different and more accurate starting ideology.
 
 **AI**
-* Poland no longer signs a mutual defense pact with Lithuania in 1938, as a result of the historical AI working properly since the previous update.
+* Poland no longer signs a mutual defence pact with Lithuania in 1938, as a result of the historical AI working properly since the previous update.
 * Historical Italy AI is fine-tuned™, focus order is revisited and able to putting up a fierce fight in North and East Africa.
 * AI would stop wasting command points on "Reserve Transfer" and "Extra Fuel Reserves" during peacetime battle plan.
-* [AAT] Denmark, Norway, Finland and Sweden DLC trees have been integrated into the AI behavior decisions and their behavior should now follow AI plans like vanilla, including historical.
+* [AAT] Denmark, Norway, Finland and Sweden DLC trees have been integrated into the AI behaviour decisions and their behaviour should now follow AI plans like vanilla, including historical.
 
 **Localisation**
 * 
