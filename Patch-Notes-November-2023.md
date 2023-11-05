@@ -31,7 +31,7 @@
 
 **Fixes**
 
-(memory leak on the beta was fixed)
+(serious memory leak issue that was on the beta is fixed)
 
 * If Indonesia starts independent, it now no longer locks itself out of some buffs in its fascist/communist branches.
 * You can no longer choose the Molotov-Ribbentrop option to get a war goal on Lithuania in exchange for more Polish lands to the Soviets if Lithuania doesn't exist.
