@@ -42,7 +42,7 @@
 * [AAT] AAT Events have been disabled for the Road to 56 Sweden Focus Tree. 
 * [AAT] Fixed decisions for Scandinavian countries to refit convoys into destroyers
 * [WTT] Updated the decisions Proclaim Nordic Unity and Restore the Kalmar Union, they should now properly core Denmark and Iceland
-* [AAT] Further progress towards making Finland's historical path work well with Road to 56's different starting ideology.
+* [AAT] Further progress towards making Finland's historical path work well with Road to 56's different and more accurate starting ideology.
 
 **AI**
 * Poland no longer signs a mutual defense pact with Lithuania in 1938, as a result of the historical AI working properly since the previous update.
