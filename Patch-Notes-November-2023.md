@@ -16,6 +16,7 @@
 * New achievement for Germany.
 * Added a new achievement for Israel.
 * Added some MIOs for Israel.
+* German voice lines for the German Kingdoms, alongside East and West Germany.
 * Branch hiding partially implemented for UK.
 
 
@@ -57,7 +58,8 @@
 * [AAT] Denmark, Norway, Finland and Sweden DLC trees have been integrated into the AI behaviour decisions and their behaviour should now follow AI plans like vanilla, including historical.
 
 **Localisation**
-* 
+* Added party names and changed names for East and West Germany.
+* Some descriptions for Liechtenstein focuses and decisions. 
 
 **GFX/UI**
 * Planes for the Samis, Québec, Iceland. New Biplane for China.
