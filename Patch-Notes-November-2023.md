@@ -33,6 +33,7 @@
 * Fixed Trotsky magically puppeting releasable that can also be released outside Soviet borders.
 * Fixed UK being able to give Sudanese resources back to Egypt multiple times in the Anglo-Egyptian conference.
 * Fixed rare issue of democratic countries being forced to join Germany's democratic faction if they declare war on a non-democratic faction member of them (base game bug).
+* Sweden can no longer core Missouri
 * [BBA] Fixed missing air techs.
 * [AAT] Denmark no longer has incorrect starting ideas when playing the DLC tree.
 * [AAT] Denmark no longer has unintegrated r56 mechanics when playing the DLC tree.
@@ -41,7 +42,7 @@
 * [AAT] AAT Events have been disabled for the Road to 56 Sweden Focus Tree. 
 * [AAT] Fixed decisions for Scandinavian countries to refit convoys into destroyers
 * [WTT] Updated the decisions Proclaim Nordic Unity and Restore the Kalmar Union, they should now properly core Denmark and Iceland
-* Sweden can no longer core Missouri
+* [AAT] Further progress towards making Finland's historical path work well with Road to 56's different starting ideology.
 
 **AI**
 * Poland no longer signs a mutual defense pact with Lithuania in 1938, as a result of the historical AI working properly since the previous update.
