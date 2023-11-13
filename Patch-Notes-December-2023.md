@@ -6,7 +6,7 @@
 
 
 **Adjustments and Balance**
-
+* German commander Johannes Blaskowitz loses his controversial trait in the pro-democratic German civil war.
 
 **Fixes**
 * [AAT] Removed anti-democracy traits from some leaders of the historical branch, and made Mannerheim and (spoiler) monarchist leader properly appear.
