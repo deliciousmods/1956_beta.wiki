@@ -9,6 +9,7 @@
 
 
 **Fixes**
+* [AAT] Removed anti-democracy traits from some leaders of the historical branch, and made Mannerheim and (spoiler) monarchist leader properly appear.
 
 **AI**
 
