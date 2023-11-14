@@ -2,7 +2,7 @@
 
 
 **Additions**
-* RT56 Turkey has gained advisors if 'Battle for the Bosphorus' is used.
+* RT56 Turkey has gained several vanilla advisors if 'Battle for the Bosphorus' is used.
 * 
 
 **Adjustments and Balance**
