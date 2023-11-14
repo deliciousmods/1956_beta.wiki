@@ -2,12 +2,12 @@
 
 
 **Additions**
-* RT56 Turkey has gained advisors if 'Battle for the Bosphorus' is used, and now requests Hatay via decision instead of focus.
+* RT56 Turkey has gained advisors if 'Battle for the Bosphorus' is used.
 * 
 
 **Adjustments and Balance**
 * German commander Johannes Blaskowitz loses his controversial trait in the pro-democratic German civil war.
-* RT56 Turkey may scale down, and eventually remove the 'Sectarianism' National Spirit through the focus tree.
+* Several small improvements have been made to the RT56 Turkish tree, to overall improve its gameplay flow, and add flavor.
 
 **Fixes**
 * [AAT] Removed anti-democracy traits from some leaders of the historical branch, and made Mannerheim and (spoiler) monarchist leader properly appear.
