@@ -10,8 +10,9 @@
 * Several small improvements have been made to the RT56 Turkish tree, to overall improve its gameplay flow, and add flavor.
 
 **Fixes**
-* [AAT] Removed anti-democracy traits from some leaders of the historical branch, and made Mannerheim and (spoiler) monarchist leader properly appear.
+* [AAT] Removed anti-democracy traits from some leaders of the Finnish historical branch, fixed Lone Wolf cancelling and made Mannerheim and (spoiler) monarchist leader properly appear.
 * Some errors have been removed from Turkey for non-DLC owners.
+* Fixed refuge for German scientists.
 
 **AI**
 
