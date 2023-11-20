@@ -9,6 +9,7 @@
 
 **Adjustments and Balance**
 * German commander Johannes Blaskowitz loses his controversial trait in the pro-democratic German civil war.
+* Yalta now absorbs all Germany puppets to form the WGR and DDR, and stretches the DDR and Soviet zones of occupation if Poland is not in the war.
 * Several small improvements have been made to the RT56 Turkish tree, to overall improve its gameplay flow, and add flavor.
 
 **Fixes**
@@ -21,6 +22,7 @@
 * Fixed Peruvian cavalry level 2 not displaying properly 
 
 **AI**
+* Peace AI improvements: Restored pre-overhaul code to block the release of tiny/silly/warlord countries and added new German kingdoms to that list.
 
 **Localisation**
 * Several additions and improvements for the RT56 Turkish tree, as well as its associated National Spirits.
