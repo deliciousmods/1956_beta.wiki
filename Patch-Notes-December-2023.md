@@ -2,7 +2,7 @@
 
 
 **Additions**
-* RT56 Turkey has gained several vanilla advisors if 'Battle for the Bosphorus' is used.
+* Several small improvements have been made to the RT56 Turkish tree, to overall improve its gameplay flow, and add flavor.
 * Added some content for Japan mistakenly included in last month patch notes.
 * [AAT] added MIO to multiple countries (to be continued)
 
@@ -10,7 +10,7 @@
 **Adjustments and Balance**
 * German commander Johannes Blaskowitz loses his controversial trait in the pro-democratic German civil war.
 * Yalta now absorbs all Germany puppets to form the WGR and DDR, and stretches the DDR and Soviet zones of occupation if Poland is not in the war.
-* Several small improvements have been made to the RT56 Turkish tree, to overall improve its gameplay flow, and add flavor.
+* RT56 Turkey now has access to several vanilla advisors if 'Battle for the Bosphorus' is used.
 
 **Fixes**
 * [AAT] Removed anti-democracy traits from some leaders of the Finnish historical branch, fixed Lone Wolf cancelling and made Mannerheim and (spoiler) monarchist leader properly appear.
