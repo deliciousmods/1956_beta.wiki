@@ -13,13 +13,15 @@
 * RT56 Turkey now has access to several vanilla advisors if 'Battle for the Bosphorus' is used.
 
 **Fixes**
-* [AAT] Removed anti-democracy traits from some leaders of the Finnish historical branch, fixed Lone Wolf cancelling and made Mannerheim and (spoiler) monarchist leader properly appear.
 * Some errors have been removed from Turkey for non-DLC owners.
 * Fixed refuge for German scientists.
 * The trostkyist leader of Vietnam should now appear in game.
 * Fixed some bad spy portraits
 * Forming the federation of the Benelux as the Netherlands will now puppet the Congo (if it's a puppet of Belgium, it may change the government to democratic rather than keep the status quo though).
-* Fixed Peruvian cavalry level 2 not displaying properly 
+* Fixed Peruvian cavalry level 2 not displaying properly
+* [AAT] Removed anti-democracy traits from some leaders of the Finnish historical branch, fixed Lone Wolf cancelling and made Mannerheim and (spoiler) monarchist leader properly appear.
+* [AAT] Quisling can no longer start a civil war on the historical Norway branch (I assume vanilla think this is a "feature"), you can still do this as a player.
+* [AAT] Denmark should no longer be overly hesitant to join the Allies when the Road to 56 tree is selected.
 
 **AI**
 * Peace AI improvements: Restored pre-overhaul code to block the release of tiny/silly/warlord countries and added new German kingdoms to that list.
