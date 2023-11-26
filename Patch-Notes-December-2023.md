@@ -2,7 +2,7 @@
 
 
 **Additions**
-* Several small improvements have been made to the RT56 Turkish tree, to overall improve its gameplay flow, and add flavor.
+* Completely redone RT56 Turkish economy tree, with many smaller changes also made to other areas of the focus tree.
 * Added some content for Japan mistakenly included in last month patch notes.
 * [AAT] added MIO to multiple countries (to be continued)
 
@@ -10,7 +10,7 @@
 **Adjustments and Balance**
 * German commander Johannes Blaskowitz loses his controversial trait in the pro-democratic German civil war.
 * Yalta now absorbs all Germany puppets to form the WGR and DDR, and stretches the DDR and Soviet zones of occupation if Poland is not in the war.
-* RT56 Turkey now has access to several vanilla advisors if 'Battle for the Bosphorus' is used.
+* RT56 Turkey now has access to most vanilla advisors if 'Battle for the Bosphorus' is used.
 
 **Fixes**
 * Some errors have been removed from Turkey for non-DLC owners.
