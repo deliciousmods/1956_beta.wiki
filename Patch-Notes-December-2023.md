@@ -2,7 +2,7 @@
 
 
 **Additions**
-* Fully redone RT56 Turkish economy tree; many smaller changes also made to the army and political areas of the focus tree.
+* Fully redone RT56 Turkish economy tree; many smaller changes also made to the army & political areas of the focus tree.
 * Added some content for Japan mistakenly included in last month patch notes.
 * [AAT] added MIO to multiple countries (to be continued)
 
