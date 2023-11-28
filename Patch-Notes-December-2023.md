@@ -2,7 +2,7 @@
 
 
 **Additions**
-* Completely redone RT56 Turkish economy tree, with many smaller changes also made to other areas of the focus tree.
+* Fully redone RT56 Turkish economy tree; many smaller changes also made to the army and political areas of the focus tree.
 * Added some content for Japan mistakenly included in last month patch notes.
 * [AAT] added MIO to multiple countries (to be continued)
 
@@ -15,9 +15,9 @@
 **Fixes**
 * Some errors have been removed from Turkey for non-DLC owners.
 * Fixed refuge for German scientists.
-* The trostkyist leader of Vietnam should now appear in game.
+* The trotskyist leader of Vietnam should now appear in game.
 * Fixed some bad spy portraits
-* Forming the federation of the Benelux as the Netherlands will now puppet the Congo (if it's a puppet of Belgium, it may change the government to democratic rather than keep the status quo though).
+* Forming the Benelux Federation as the Netherlands will now puppet the Congo (if it's a puppet of Belgium, it may change the government to democratic rather than keep the status quo though).
 * Fixed Peruvian cavalry level 2 not displaying properly
 * [AAT] Removed anti-democracy traits from some leaders of the Finnish historical branch, fixed Lone Wolf cancelling and made Mannerheim and (spoiler) monarchist leader properly appear.
 * [AAT] Quisling can no longer start a civil war on the historical Norway branch (I assume vanilla think this is a "feature"), you can still do this as a player.
