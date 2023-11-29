@@ -3,12 +3,13 @@
 
 **Additions**
 * Fully redone RT56 Turkish economy tree; many smaller changes also made to the army & political areas of the focus tree.
+* Additional states for Iraq and Cuba.
 * Added some content for Japan mistakenly included in last month patch notes.
-* [AAT] added MIO to multiple countries (to be continued)
+* [AAT] added MIO to multiple countries (to be continued).
 
 
 **Adjustments and Balance**
-* German commander Johannes Blaskowitz loses his controversial trait in the pro-democratic German civil war.
+* German commander Johannes Blaskowitz loses his controversial trait in the democratic German civil war.
 * Yalta now absorbs all Germany puppets to form the WGR and DDR, and stretches the DDR and Soviet zones of occupation if Poland is not in the war.
 * RT56 Turkey now has access to most vanilla advisors if 'Battle for the Bosphorus' is used.
 
@@ -16,7 +17,7 @@
 * Some errors have been removed from Turkey for non-DLC owners.
 * Fixed refuge for German scientists.
 * The trotskyist leader of Vietnam should now appear in game.
-* Fixed some bad spy portraits
+* Fixed some operative portraits not loading.
 * Forming the Benelux Federation as the Netherlands will now puppet the Congo (if it's a puppet of Belgium, it may change the government to democratic rather than keep the status quo though).
 * Fixed Peruvian cavalry level 2 not displaying properly
 * Fixed broken Kalmar Union and Scandinavian Unification formables.
@@ -31,10 +32,11 @@
 * Several additions and improvements for the RT56 Turkish tree, as well as its associated National Spirits.
 
 **GFX/UI**
-* New advisor portraits for Japan
-* Added some missing 3d graphics, especially for Finland. The T28 is available for everyone as an interwar medium tank, German models used by Finland will also be an alternative option for Germany, Bavaria...
-* [NSB] Changed the default 2d icon for some tanks
-* Replaced some focus icons with more relevant ones in the Finnish focus tree
+* New advisor portraits for Japan.
+* Added national spirit icons for the 3 German Kaisers.
+* Added some missing 3d graphics, especially for Finland.
+* Replaced some focus icons with more relevant ones in the Finnish focus tree.
+* [NSB] Changed the default 2d icon for some tanks.
 
 **Credits**
 * Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
