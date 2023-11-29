@@ -19,6 +19,7 @@
 * Fixed some bad spy portraits
 * Forming the Benelux Federation as the Netherlands will now puppet the Congo (if it's a puppet of Belgium, it may change the government to democratic rather than keep the status quo though).
 * Fixed Peruvian cavalry level 2 not displaying properly
+* Fixed broken Kalmar Union and Scandinavian Unification formables.
 * [AAT] Removed anti-democracy traits from some leaders of the Finnish historical branch, fixed Lone Wolf cancelling and made Mannerheim and (spoiler) monarchist leader properly appear.
 * [AAT] Quisling can no longer start a civil war on the historical Norway branch (I assume vanilla think this is a "feature"), you can still do this as a player.
 * [AAT] Denmark should no longer be overly hesitant to join the Allies when the Road to 56 tree is selected.
