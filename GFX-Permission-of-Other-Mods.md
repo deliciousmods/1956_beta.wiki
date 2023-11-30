@@ -1,16 +1,16 @@
--Kaiserreich
+- Kaiserreich
 
--Kaiserredux
+- Kaiserredux
 
--Equestria At War
+- Equestria At War
 
--Cold War Iron Curtain
+- Cold War Iron Curtain
 
--Rise of Nations
+- Rise of Nations
 
--Red Flood
+- Red Flood
 
--New Ways(Icons)
+- New Ways(Icons)
 
 **Bro/Sis please contact Abbus first!**
 
