@@ -5,7 +5,7 @@
 * Fully redone RT56 Turkish economy tree; many smaller changes also made to the army & political areas of the focus tree.
 * Additional states for Iraq and Cuba.
 * Added some content for Japan mistakenly included in last month patch notes.
-* Added an event chain triggering the Mandate of Palestine collapse instead of it being instantaneous. 
+* Added an event chain triggering the Mandate of Palestine collapse instead of it happening out of the blue. 
 * Added a new achievement for Israel.
 * [AAT] added MIO to multiple countries (to be continued).
 
