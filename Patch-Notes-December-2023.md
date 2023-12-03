@@ -8,7 +8,7 @@ Note: Due to map changes, old saves will not be compatible with the new version.
 * Added some content for Japan mistakenly included in last month patch notes.
 * Added an event chain triggering the Mandate of Palestine collapse instead of it happening out of the blue. 
 * Added a new achievement for Israel.
-* Game rule to unify China at game start.
+* Game rule to unify China (under PRC or nationalist, with or without Japanese puppets, etc.) at game start.
 * [AAT] added MIO to multiple countries (to be continued).
 
 
