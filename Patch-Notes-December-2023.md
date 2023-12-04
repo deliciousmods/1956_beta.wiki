@@ -1,6 +1,6 @@
 Note: Due to map changes, old saves will not be compatible with the new version.
 **Highlights**
-
+* [AAT] Many new and tweaked MIOs.
 
 **Additions**
 * Fully redone RT56 Turkish economy tree; many smaller changes also made to the army & political areas of the focus tree.
@@ -9,7 +9,6 @@ Note: Due to map changes, old saves will not be compatible with the new version.
 * Added an event chain triggering the Mandate of Palestine collapse instead of it happening out of the blue. 
 * Added a new achievement for Israel.
 * Game rule to unify China (under PRC or nationalist, with or without Japanese puppets, etc.) at game start.
-* [AAT] added MIO to multiple countries (to be continued).
 
 
 **Adjustments and Balance**
