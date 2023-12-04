@@ -16,6 +16,7 @@ Note: Due to map changes, old saves will not be compatible with the new version.
 * German commander Johannes Blaskowitz loses his controversial trait in the democratic German civil war.
 * Yalta now absorbs all Germany puppets to form the WGR and DDR, and stretches the DDR and Soviet zones of occupation if Poland is not in the war.
 * RT56 Turkey now has access to most vanilla advisors if 'Battle for the Bosphorus' is used.
+* Changes to the Hunt the Bear branch of the Soviets, and restored the "Great Commander" focus with some alterations.
 * [BBA] Nerfed Aircraft Cannons across the board as an indirect buff to Heavy Aircraft Cannons
 * [BBA] Buffed Heavy Aircraft Cannons to further incentivize using them over normal Aircraft Cannons when applicable
 * [BBA] Applied Vanilla tweaks to Aircraft frames across the board. Range reduced on all airframes but cost have almost always been reduced as well, just as in Vanilla.
@@ -28,6 +29,7 @@ Note: Due to map changes, old saves will not be compatible with the new version.
 * Forming the Benelux Federation as the Netherlands will now puppet the Congo (if it's a puppet of Belgium, it may change the government to democratic rather than keep the status quo though).
 * Fixed Peruvian cavalry level 2 not displaying properly
 * Fixed broken Kalmar Union and Scandinavian Unification formables.
+* Made sure this time that Chile doesn't get into a civil war on historical AI.
 * [AAT] Removed anti-democracy traits from some leaders of the Finnish historical branch, fixed Lone Wolf cancelling and made Mannerheim and (spoiler) monarchist leader properly appear.
 * [AAT] Quisling can no longer start a civil war on the historical Norway branch (I assume vanilla think this is a "feature"), you can still do this as a player.
 * [AAT] Denmark should no longer be overly hesitant to join the Allies when the Road to 56 tree is selected.
