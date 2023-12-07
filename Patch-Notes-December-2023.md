@@ -2,15 +2,16 @@ Note: Due to map changes, old saves will not be compatible with the new version.
 
 **Highlights**
 * [AAT] Many new and tweaked MIOs.
-* [MTG|NSB|AAT] AI was able to design proper equipment.
+* [MTG|NSB|BBA] AI is now able to design proper equipment.
 
 **Additions**
 * Fully redone RT56 Turkish economy tree; many smaller changes also made to the army & political areas of the focus tree.
 * Additional states for Iraq and Cuba.
-* Added some content for Japan mistakenly included in last month patch notes.
+* Added some content for Japan mistakenly included in last month patch notes: improved Kodoha Japan (mostly)
 * Added an event chain triggering the Mandate of Palestine collapse instead of it happening out of the blue. 
 * Added a new achievement for Israel.
 * Game rule to unify China (under PRC or nationalist, with or without Japanese puppets, etc.) at game start.
+* Added a decision to get oil out of the Negev desert.
 
 **Adjustments and Balance**
 * German commander Johannes Blaskowitz loses his controversial trait in the democratic German civil war.
@@ -55,6 +56,7 @@ Note: Due to map changes, old saves will not be compatible with the new version.
 * New advisor portraits for Japan.
 * Added national spirit icons for the 3 German Kaisers.
 * Added some missing 3d graphics, especially for Finland.
+* Used some of the Finnish 3d graphics elsewhere. Use the Soviet T-28 when you want to create medium multi turret tanks (with NSB)
 * Replaced some focus icons with more relevant ones in the Finnish focus tree.
 * [NSB] Changed the default 2d icon for some tanks.
 
