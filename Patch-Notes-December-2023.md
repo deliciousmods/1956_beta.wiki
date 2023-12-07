@@ -20,7 +20,7 @@ Note: Due to map changes, old saves will not be compatible with the new version.
 * Japan was able to acquire both the Zero Carrier Fighter and Yamato Class Super Heavy Battleship at the same time.
 * Japan's "Army Expansion" and "Small Arm Modernization" focuses provide two military factories each.
 * Japan's Yamato Class Super Heavy Battleship by focus will be in 75% and 70% completion progress, instead of the vanilla values of 75% and 50%.
-* Super Heavy Battleships were able to utilize Super Heavy Armor. (Banzai!)
+* Super Heavy Battleships were able to utilize Super Heavy Battleship Armor. (Banzai!)
 * Super-Heavy Tank can function either as a field battalion with 30 tanks each or as a supporting brigade with 20 tanks.
 * [BBA] Nerfed Aircraft Cannons across the board as an indirect buff to Heavy Aircraft Cannons
 * [BBA] Buffed Heavy Aircraft Cannons to further incentivize using them over normal Aircraft Cannons when applicable
