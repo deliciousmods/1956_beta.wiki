@@ -1,7 +1,7 @@
 Note: Due to map changes, old saves will not be compatible with the new version.
 
 **Highlights**
-* [AAT] Many new and tweaked MIOs.
+* [AAT] Many new and tweaked MIOs. Lots of MIO effects in focus trees (still WIP, there could be duplicated traits)
 * [MTG|NSB|BBA] AI is now able to design proper equipment.
 
 **Additions**
@@ -38,6 +38,7 @@ Note: Due to map changes, old saves will not be compatible with the new version.
 * Made sure this time that Chile doesn't get into a civil war on historical AI.
 * Most equipment values were cross-referenced with vanilla. (Thanks, WinMerge!)
 * French "SOMUA S35" not "SOUMUA S35".
+* Fixed the Kaiser side of the Kaiser vs Wehrmacht balance of power
 * [AAT] Removed anti-democracy traits from some leaders of the Finnish historical branch, fixed Lone Wolf cancelling and made Mannerheim and (spoiler) monarchist leader properly appear.
 * [AAT] Quisling can no longer start a civil war on the historical Norway branch (I assume vanilla think this is a "feature"), you can still do this as a player.
 * [AAT] Denmark should no longer be overly hesitant to join the Allies when the Road to 56 tree is selected.
