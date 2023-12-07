@@ -2,6 +2,7 @@ Note: Due to map changes, old saves will not be compatible with the new version.
 
 **Highlights**
 * [AAT] Many new and tweaked MIOs.
+* [MTG|NSB|AAT] AI was able to design proper equipment.
 
 **Additions**
 * Fully redone RT56 Turkish economy tree; many smaller changes also made to the army & political areas of the focus tree.
@@ -10,13 +11,14 @@ Note: Due to map changes, old saves will not be compatible with the new version.
 * Added an event chain triggering the Mandate of Palestine collapse instead of it happening out of the blue. 
 * Added a new achievement for Israel.
 * Game rule to unify China (under PRC or nationalist, with or without Japanese puppets, etc.) at game start.
-
+* Added
 
 **Adjustments and Balance**
 * German commander Johannes Blaskowitz loses his controversial trait in the democratic German civil war.
 * Yalta now absorbs all Germany puppets to form the WGR and DDR, and stretches the DDR and Soviet zones of occupation if Poland is not in the war.
 * RT56 Turkey now has access to most vanilla advisors if 'Battle for the Bosphorus' is used.
 * Changes to the Hunt the Bear branch of the Soviets, and restored the "Great Commander" focus with some alterations.
+* Japan was able to acquire both the Zero Carrier Fighter and Yamato Class Super Heavy Battleship at the same time.
 * [BBA] Nerfed Aircraft Cannons across the board as an indirect buff to Heavy Aircraft Cannons
 * [BBA] Buffed Heavy Aircraft Cannons to further incentivize using them over normal Aircraft Cannons when applicable
 * [BBA] Applied Vanilla tweaks to Aircraft frames across the board. Range reduced on all airframes but cost have almost always been reduced as well, just as in Vanilla.
@@ -30,6 +32,8 @@ Note: Due to map changes, old saves will not be compatible with the new version.
 * Fixed Peruvian cavalry level 2 not displaying properly
 * Fixed broken Kalmar Union and Scandinavian Unification formables.
 * Made sure this time that Chile doesn't get into a civil war on historical AI.
+* Most equipment values were cross-referenced with vanilla. (Thanks, WinMerge!)
+* French SOMUA S35 not SOUMUA S35.
 * [AAT] Removed anti-democracy traits from some leaders of the Finnish historical branch, fixed Lone Wolf cancelling and made Mannerheim and (spoiler) monarchist leader properly appear.
 * [AAT] Quisling can no longer start a civil war on the historical Norway branch (I assume vanilla think this is a "feature"), you can still do this as a player.
 * [AAT] Denmark should no longer be overly hesitant to join the Allies when the Road to 56 tree is selected.
