@@ -1,7 +1,7 @@
 Note: Due to map changes, old saves will not be compatible with the new version.
 
 **Highlights**
-* [AAT] Many new and tweaked MIOs. Lots of MIO effects in focus trees (still WIP, there could be duplicated traits)
+* [AAT] Many new and tweaked MIOs. Lots of MIO effects in focus trees (still WIP, there could be duplicated traits as generics have not been removed)
 * [MTG|NSB|BBA] AI is now able to design proper equipment.
 
 **Additions**
