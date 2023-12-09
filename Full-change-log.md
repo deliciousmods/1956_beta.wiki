@@ -4,9 +4,16 @@ This page, which I felt like making, let's me keep track of the many things in R
 
 **New focus trees**
 
+(Countries with DLC trees as well can mostly have their tree selected in the gamerules)
+
+* Austria: Split from Germany and militarize or ally with Italy to reform the Austro-Hungarian empire, or accept German guidance while gradually developing an independent identity of communism, austro-fascism or imperial restoration with German help.
+* Lithuania 
+
 **Vanilla content adjustments**
-* Norway does not have the Quesling coup on historical, which is incredibly inaccurate.
-* Finland starts out democratic, instead of non-aligned, Paradox intentionally misrepresented their government because of their WW2 history.
+* [AAT] Norway: does not have the Quesling coup on historical, which is incredibly inaccurate.
+* [AAT] Finland: starts out democratic, instead of non-aligned, Paradox intentionally misrepresented their government because of their WW2 history.
+* USSR: Added democratic branch and a separate imperial and fascist branch for non-DLC players.
+* Japan: Prime ministers as leader instead of just Hirohito.
 
 **Misc content**
 * More complex Yalta conference featuring border gore fixing and more flexibility to ahistorical events.
