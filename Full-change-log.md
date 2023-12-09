@@ -21,13 +21,29 @@ This page, which I felt like making, let's me keep track of the many things in R
 **Misc content**
 * More complex Yalta conference featuring border gore fixing and more flexibility to ahistorical events.
 * The Soviet Union can join Germany in invading Poland, which allows for ahistorical scenarios where the Allies declare war on them, or for the original Molotov-Ribbentrop pact to happen where Germany gets Lithuania but less of Poland.
+* Troop experience tiers expanded.
+* Buildings to produce steel and aluminium, and split refineries into rubber refineries and oil refineries.
 
 **Game rules**
 * Game rule to disable AI in peace conferences where the player is present (and making all actions cheaper for them), allowing the player to dictate the peacedeals.
+* Additional options to unify regions like hispano- and central- America or China at game start.
+* Additional options to fracture countries at game start, like the USA, Italy, USSR or Poland.
 
 **UI**
 * Enlarged nuke counter so it actually shows progress.
 * Disabled ads for the DLC subscription.
 * Disabled "Slow Interface" when in debug mode.
+
+**Mechanical values**
+* Recruiting unit leaders becomes expensive less fast.
+* Countries start with 3 instead of 2 research slots by default to accommodate extra techs.
+* More XP can be stored.
+* More focus progress can be stored.
+* Microing divisions reduces planning bonus less badly.
+* Field marshalls gain XP almost twice as fast.
+* World tension decays much faster.
+* AI nations are willing to naval invade countries that are further away and stronger.
+* High level railways support more supply, and infrastructure contributes a little bit more as well.
+
 
 **AI**
