@@ -7,7 +7,8 @@ This page, which I felt like making, let's me keep track of the many things in R
 (Countries with DLC trees as well can mostly have their tree selected in the gamerules)
 
 * Austria: Split from Germany and militarize or ally with Italy to reform the Austro-Hungarian empire, or accept German guidance while gradually developing an independent identity of communism, austro-fascism or imperial restoration with German help.
-* Lithuania 
+* Germany: Go through a 3-sided civil war, choosing to either side with democratic or the vastly outnumbered communist forces, or stay historical and go through more flexible foreign policy than vanilla, or restore the Kaisserreich.
+
 
 **Vanilla content adjustments**
 * [AAT] Norway: does not have the Quesling coup on historical, which is incredibly inaccurate.
