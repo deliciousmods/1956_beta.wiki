@@ -15,6 +15,8 @@ This page, which I felt like making, let's me keep track of the many things in R
 * [AAT] Finland: starts out democratic, instead of non-aligned, Paradox intentionally misrepresented their government because of their WW2 history.
 * USSR: Added democratic branch and a separate imperial and fascist branch for non-DLC players.
 * Japan: Prime ministers as leader instead of just Hirohito.
+* [NSB] Iceland: Starts out a personal union as historical instead of being a dominion.
+* [BftB] Turkey: Tree restructuring to make the tree less incredibly slow.
 
 **Misc content**
 * More complex Yalta conference featuring border gore fixing and more flexibility to ahistorical events.
