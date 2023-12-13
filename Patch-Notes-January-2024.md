@@ -6,6 +6,7 @@
 
 **Adjustments and Balance**
 * Puppets giving warscore to overlord gamerule made default like vanilla has done.
+* France's deflation decisions less costly, the decision to fix it quickly less overpriced and command power no longer required for the slow one.
 
 **Fixes**
 * Poland's "Ban the Nazi party" no longer bypasses when forced resistance from the Clamp Down on Danzig focus is active, which caused permanent resistance in the state.
