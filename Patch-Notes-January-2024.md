@@ -2,7 +2,7 @@
 
 
 **Additions**
-
+* If France goes down their democratic path but rises above 50% communism support, they will be put into power, while not abolishing elections and the republic like automatic random events normally might.
 
 **Adjustments and Balance**
 * Puppets giving warscore to overlord gamerule made default like vanilla has done.
