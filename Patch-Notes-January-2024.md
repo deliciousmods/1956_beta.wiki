@@ -1,5 +1,6 @@
 **Highlights**
 * Fixed crash when deploying heavy fighters.
+* Afghanistan focus tree!
 
 **Additions**
 * If France goes down their democratic path but rises above 50% communism support, an event will fire where they will be put into power, while not abolishing elections and the republic like automatic random events normally might.
