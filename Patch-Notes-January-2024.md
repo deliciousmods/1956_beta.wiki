@@ -10,6 +10,7 @@
 
 **Fixes**
 * Poland's "Ban the Nazi party" no longer bypasses when forced resistance from the Clamp Down on Danzig focus is active, which caused permanent resistance in the state.
+* [TfV+WtT] Fixed Qing-Romanov alliance not being doable when the TfV version of Puyi was in power.
 * [AAT] When Norway claims Iceland it will now actually transfer the entire island and not halve of it.
 
 **AI**
