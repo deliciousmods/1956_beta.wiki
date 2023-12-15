@@ -24,6 +24,7 @@
 * "The Rear" state modifier focus reward fixed for China 
 
 **AI**
+* AI will no longer rush ETAX techs
 * Minor Adjustments to various starts
 * AI will no longer gain base equipment capture 
 * AI usage of variants reduced 
