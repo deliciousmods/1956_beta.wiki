@@ -5,6 +5,7 @@
 **Additions**
 * If France goes down their democratic path but rises above 50% communism support, an event will fire where they will be put into power, while not abolishing elections and the republic like automatic random events normally might.
 * China unification game rule expanded.
+* Finland has a new focus "Salpa Line" and high-command advisor to go with it
 * New Achievements
 * Unique Road to 56 Ribbons added  
 * Added new tank modules (Tankette turret and Anti-tank gun #2) 
@@ -15,7 +16,7 @@
 * France Historical Path focus rewards slightly adjusted. 
 * Rebalanced Road to 56 custom tank turrets (heavy nerf)
 * Adjusted stats on various custom Rt56 techs 
-* Finland has a new focus "Salpa Line" and high-command advisor to go with it
+
 
 **Fixes**
 * Poland's "Ban the Nazi party" no longer bypasses when forced resistance from the Clamp Down on Danzig focus is active, which caused permanent resistance in the state.
