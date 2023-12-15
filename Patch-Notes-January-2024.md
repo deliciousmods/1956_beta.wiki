@@ -15,7 +15,7 @@
 * France Historical Path focus rewards slightly adjusted. 
 * Rebalanced Road to 56 custom tank turrets (heavy nerf)
 * Adjusted stats on various custom Rt56 techs 
-* Finland has a new focus "Salpa Line" and high high-command advisor to go with it
+* Finland has a new focus "Salpa Line" and high-command advisor to go with it
 
 **Fixes**
 * Poland's "Ban the Nazi party" no longer bypasses when forced resistance from the Clamp Down on Danzig focus is active, which caused permanent resistance in the state.
@@ -30,7 +30,7 @@
 * The AI were told that armor cars don't exist and were just a part of their imagination. 
 
 **Localisation**
-
+* Minor changes not logged
 
 **GFX/UI**
 * [AAT] Ported contract status indicators in the top bar of the interface.
