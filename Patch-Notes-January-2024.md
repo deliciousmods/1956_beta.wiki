@@ -5,7 +5,7 @@
 
 
 **Adjustments and Balance**
-* Polished, finished and cut some unfinished stuff for R56 Lithuania.
+* Polished, finished and cut the unfinished stuff of R56 Lithuania.
 
 **Fixes**
 * Ported vanilla fix so "A bloody mess certainly" event will now have a description and title.
