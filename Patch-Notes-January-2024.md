@@ -16,7 +16,7 @@
 * France Historical Path focus rewards slightly adjusted. 
 * Rebalanced Road to 56 custom tank turrets (heavy nerf)
 * Adjusted stats on various custom Rt56 techs 
-
+* Polished and finished some unfinished stuff for R56 Lithuania, a part of the monarchist branch remains locked/hidden.
 
 **Fixes**
 * Poland's "Ban the Nazi party" no longer bypasses when forced resistance from the Clamp Down on Danzig focus is active, which caused permanent resistance in the state.
