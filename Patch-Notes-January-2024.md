@@ -9,6 +9,7 @@
 
 **Fixes**
 * Ported vanilla fix so "A bloody mess certainly" event will now have a description and title.
+* Corrected Memel's victory point location.
 
 **AI**
 
