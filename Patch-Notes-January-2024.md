@@ -5,7 +5,7 @@
 
 
 **Adjustments and Balance**
-* Polished and finished some unfinished stuff for R56 Lithuania, a part of the monarchist branch remains locked/hidden.
+* Polished, finished and cut some unfinished stuff for R56 Lithuania.
 
 **Fixes**
 
