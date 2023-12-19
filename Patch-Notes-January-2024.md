@@ -6,10 +6,12 @@
 
 **Adjustments and Balance**
 * Polished, finished and cut the unfinished stuff of R56 Lithuania.
+* Restructured the German foreign policy on the east so the monarchists can access it again.
 
 **Fixes**
 * Ported vanilla fix so "A bloody mess certainly" event will now have a description and title.
 * Corrected Memel's victory point location to actually fall within the province and be coastal.
+* [WtT] Restored ability to form HRE to both Germany trees.
 * [WtT] Qing Dockyards focus no longer places dockyards inland.
 * [AAT] Fixed Norway state-targetting decisions not working in all their states.
 
