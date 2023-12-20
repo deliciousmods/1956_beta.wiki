@@ -28,6 +28,7 @@ This page, which I felt like making, let's me keep track of the many things in R
 * Game rule to disable AI in peace conferences where the player is present (and making all actions cheaper for them), allowing the player to dictate the peacedeals.
 * Additional options to unify regions like hispano- and central- America or China at game start.
 * Additional options to fracture countries at game start, like the USA, Italy, USSR or Poland.
+* Game rule with various options to have puppets match their color to their overlords.
 
 **UI**
 * Enlarged nuke counter so it actually shows progress.
