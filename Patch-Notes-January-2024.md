@@ -19,6 +19,7 @@
 
 
 **Localisation**
+* Removed unmaintained Spanish localization.
 
 **GFX/UI**
 
