@@ -2,6 +2,7 @@
 
 
 **Additions**
+* Added three achievements. 
 * [AAT] Added more MIOs
 
 **Adjustments and Balance**
