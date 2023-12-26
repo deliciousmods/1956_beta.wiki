@@ -1,5 +1,5 @@
 **Highlights**
-
+* Afghanistan has now been fully released with all intended content, big thanks to all that have reported bugs as well.
 
 **Additions**
 * Added three achievements. 
