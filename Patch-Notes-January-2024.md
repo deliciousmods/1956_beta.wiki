@@ -16,6 +16,12 @@
 * [NSB] Rebalanced Cast Armor.
 * [NSB] Rebalanced Welded Armor.
 * Reduced Defense stat on Infantry Equipment from 1939 and forward.
+* Reduced Initiative on Paratroopers from 30% down to 8% as to not give 3 tech levels of value.
+* Shocktroopers - Given 10% Urban Defence, a stat they should have had.
+* Mech. Shock Troopers - Increased Training Time and Supply Consumption.
+* Mech. Shock Troopers - Reduced breakthrough by 25%.
+* [AAT] Shocktrooper SF Doctrine - Reduced multiplier on Max HP and Organization.
+* [NSB] Unit Elitism - Special Forces Cap reduced by 50%.
 
 
 **Fixes**
