@@ -5,6 +5,8 @@
 * Added three achievements. 
 * [AAT] Added more MIOs
 * [NSB] Added in four new cannon modules for tank players to use. ( Advanced Medium Cannon, Modern Medium Cannon, Modern High Velocity Cannon and Modern Heavy Cannon )
+* Added an oil basin in Kazakhstan, a related decision and relevant focuses for Kazakhstan.
+* [MTG] Added communist focuses for the UK that were in the non MtG communist branch.
 
 **Adjustments and Balance**
 * Polished, finished and cut the unfinished stuff of R56 Lithuania. [Silently patched in crash hotfix]
