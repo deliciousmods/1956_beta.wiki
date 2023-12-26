@@ -16,10 +16,15 @@
 * [NSB] Rebalanced Cast Armor.
 * [NSB] Rebalanced Welded Armor.
 * Major rebalancing in Infantry Equipment on Defense Stat as follows:
+
 1939 - Defense Lowered to 26
+
 1942 - Defense lowered to 30
+
 1945 - Defense lowered to 34
+
 1948 - Defense lowered to 34
+
 1952 - Defense lowered to 38
 
 
