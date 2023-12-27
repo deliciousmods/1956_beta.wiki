@@ -18,3 +18,5 @@
 
 Allowed to use our stuff
 - Hearts of Fate
+
+- Fight For the Fatherland (Ernst Thalmann)
