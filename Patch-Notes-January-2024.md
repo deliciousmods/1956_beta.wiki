@@ -21,6 +21,7 @@ Note: Due to map changes, old saves will not be compatible with the new version.
 * Shocktroopers - Given 10% Urban Defence, a stat they should have had.
 * Mech. Shock Troopers - Increased Training Time and Supply Consumption.
 * Mech. Shock Troopers - Reduced breakthrough by 25%.
+* Altered the Nekrowombaticon Activation decision to activate even more of the easter egg chain, it doesn't require (secret condition) to trigger.
 * [BBA] Restricted CAS Anti-Tank cannons to Main Armament and Small Airframes as it was causing balancing issues and game issues with Medium Frames.
 * [NSB] Rebalanced Medium Three Man Tank Turret, Heavy Three Man Tank Turret, Modern Tank Turret, Cast Amor and Welded Armor.
 * [AAT] Shocktrooper SF Doctrine - Reduced multiplier on Max HP and Organization.
