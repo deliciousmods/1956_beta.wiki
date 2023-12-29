@@ -32,6 +32,9 @@ Note: Due to map changes, old saves will not be compatible with the new version.
 **Fixes**
 * Ported vanilla fix so "A bloody mess certainly" event will now have a description and title.
 * Corrected Memel's victory point location to actually fall within the province and be coastal.
+* Fixed Molotov-Ribbentrop pact ahistorical option triggering the Soviet event to give land back to the Germans after taking unusually much of Poland.
+* Malenkow should no longer get stuck with the power struggle trait.
+* [AAT] German civil war sides no longer lose their MIOs.
 * [WtT] Vanilla Germany tree can restore HRE again.
 * [WtT] Qing Dockyards focus no longer places dockyards inland.
 * [AAT] Fixed Norway state-targetting decisions not working in all their states.
