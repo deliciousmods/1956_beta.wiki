@@ -1,3 +1,5 @@
+Note: Due to map changes, old saves will not be compatible with the new version.
+
 **Highlights**
 * Afghanistan has now been fully released with all intended content. Big thanks to all that have played and reported bugs!
 * Added Voice Acting for tons of nations, including Hebrew, Arabic, Hindi, Australian English, and more.
