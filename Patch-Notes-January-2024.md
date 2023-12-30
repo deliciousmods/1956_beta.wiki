@@ -43,7 +43,7 @@ Note: Due to map changes, old saves will not be compatible with the new version.
 
 
 **AI**
-
+* [AAT] Finnish AI will do Lone Wolf slightly earlier, which should make it less likely that they join the Axis in the continuation war.
 
 **Localisation**
 * Removed unmaintained Spanish localization.
