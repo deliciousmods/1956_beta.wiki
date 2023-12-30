@@ -39,6 +39,7 @@ Note: Due to map changes, old saves will not be compatible with the new version.
 * [WtT] Qing Dockyards focus no longer places dockyards inland.
 * [AAT] Fixed Norway state-targetting decisions not working in all their states.
 * [AAT] Fixed some scripted effects not working (such as the paratroopers and marines sabotages).
+* [AAT] Fixed a focus in the Swedish DLC tree lying in its tooltip, and an instance of wrong prerequisites.
 
 
 **AI**
