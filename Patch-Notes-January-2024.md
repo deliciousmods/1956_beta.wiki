@@ -5,7 +5,7 @@ Note: Due to map changes, old saves will not be compatible with the new version.
 * Added Voice Acting for tons of nations, including Hebrew, Arabic, Hindi, Australian English, and more.
 
 **Additions**
-* Added three new achievements. 
+* Added four new achievements. 
 * Additional focuses and balancing for Andorra and Luxembourg.
 * Added an oil basin in Kazakhstan, a related decision and relevant focuses for Kazakhstan.
 * Finished German trade influence focus.
