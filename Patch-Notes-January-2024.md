@@ -12,6 +12,7 @@ Note: Due to map changes, old saves will not be compatible with the new version.
 * [AAT] Added more MIOs.
 * [NSB] Added in four new cannon modules for tank players to use. (Advanced Medium Cannon, Modern Medium Cannon, Modern High Velocity Cannon and Modern Heavy Cannon).
 * [MTG] Added communist focuses for the UK that were in the non MtG communist branch.
+* [BBA] Added vanilla arms trade prohibition resolution related to Ethiopian war. LoN strikes again!
 
 **Adjustments and Balance**
 * Polished, finished and cut the unfinished stuff of R56 Lithuania.
@@ -39,6 +40,7 @@ Note: Due to map changes, old saves will not be compatible with the new version.
 * [AAT] Fixed Norway state-targetting decisions not working in all their states.
 * [AAT] Fixed some scripted effects not working (such as the paratroopers and marines sabotages).
 * [AAT] Fixed Nordic Defense Council branch in the Swedish DLC tree, we hadn't ported some fixes/expansion vanilla made to it.
+* [NSB] Fixed an issue where academy spirits for Ethiopia were unlocked from beginning.
 
 
 **AI**
