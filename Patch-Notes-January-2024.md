@@ -7,6 +7,7 @@ Note: Due to map changes, old saves will not be compatible with the new version.
 **Additions**
 * Added four new achievements. 
 * Additional focuses and balancing for Andorra and Luxembourg.
+* New 'Turkish Revanchism' decision menu for RT56 Turkey, allowing flexible, non-railroaded integration of many states; several focus-tree changes also made to accompany them.
 * Added an oil basin in Kazakhstan, a related decision and relevant focuses for Kazakhstan.
 * Finished German trade influence focus.
 * [AAT] Added more MIOs.
