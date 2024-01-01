@@ -12,7 +12,7 @@ Note: Due to map changes, old saves will not be compatible with the new version.
 * [MTG] Added communist focuses for the UK that were in the non MtG communist branch.
 * [NSB] Added in four new cannon modules for tank players to use. (Advanced Medium Cannon, Modern Medium Cannon, Modern High Velocity Cannon and Modern Heavy Cannon).
 * [BBA] Added vanilla arms trade prohibition resolution related to Ethiopian war. LoN strikes again!
-* [AAT] Added more MIOs.
+* [AAT] Added more MIOs, traits for lots of them.
 
 **Adjustments and Balance**
 * Polished, finished and cut the unfinished stuff of R56 Lithuania.
