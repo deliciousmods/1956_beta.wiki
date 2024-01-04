@@ -46,6 +46,7 @@ Note: Due to map changes, old saves will not be compatible with the new version.
 * [AAT] German civil war sides no longer lose their MIOs.
 
 **AI**
+* Blocked R56 tree Denmark from joining Allies and creating a faction on historical.
 * [AAT] Finnish AI will do Lone Wolf slightly earlier, which should make it less likely that they join the Axis in the continuation war.
 
 **Localisation**
