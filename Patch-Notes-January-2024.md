@@ -12,7 +12,7 @@ Note: Due to map changes, old saves will not be compatible with the new version.
 * [MTG] Added communist focuses for the UK that were in the non MtG communist branch.
 * [NSB] Added in four new cannon modules for tank players to use. (Advanced Medium Cannon, Modern Medium Cannon, Modern High Velocity Cannon and Modern Heavy Cannon).
 * [BBA] Added vanilla arms trade prohibition resolution related to Ethiopian war. LoN strikes again!
-* [AAT] Added more MIOs, traits for lots of them.
+* [AAT] Added more MIOs, traits for lots of them, unique upgrades for a couple of them.
 
 **Adjustments and Balance**
 * Polished, finished and cut the unfinished stuff of R56 Lithuania.
@@ -44,6 +44,9 @@ Note: Due to map changes, old saves will not be compatible with the new version.
 * [AAT] Fixed some scripted effects not working (such as the paratroopers and marines sabotages).
 * [AAT] Fixed Nordic Defense Council branch in the Swedish DLC tree, we hadn't ported some fixes/expansion vanilla made to it.
 * [AAT] German civil war sides no longer lose their MIOs.
+* [BBA] Fixed the Zero fighter only being granted upon researching the corresponding airframe
+* [AAT] Fixed the Soviet merge plants MIO upgrades (replacing decisions) not working
+
 
 **AI**
 * Blocked R56 tree Denmark from joining Allies and creating a faction on historical.
