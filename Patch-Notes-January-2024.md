@@ -8,7 +8,7 @@ Note: Due to map changes, old saves will not be compatible with the new version.
 * Added four new achievements. 
 * Additional focuses and balancing for Andorra and Luxembourg.
 * Added an oil basin in Kazakhstan, a related decision and relevant focuses for Kazakhstan.
-* Finished German trade influence focus.
+* Finished and unlocked German trade influence focus.
 * Two starting commanders and two new advisors for communist Germany.
 * [MTG] Added communist focuses for the UK that were in the non MtG communist branch.
 * [NSB] Added in four new cannon modules for tank players to use. (Advanced Medium Cannon, Modern Medium Cannon, Modern High Velocity Cannon and Modern Heavy Cannon).
