@@ -10,6 +10,7 @@ Note: Due to map changes, old saves will not be compatible with the new version.
 * Added an oil basin in Kazakhstan, a related decision and relevant focuses for Kazakhstan.
 * Finished and unlocked German trade influence focus.
 * Two starting commanders and two new advisors for communist Germany.
+• New decision category for RT56 Turkey, offering options to claim and core several Turkic territories outside of Anatolia itself.
 * [MTG] Added communist focuses for the UK that were in the non MtG communist branch.
 * [NSB] Added in four new cannon modules for tank players to use. (Advanced Medium Cannon, Modern Medium Cannon, Modern High Velocity Cannon and Modern Heavy Cannon).
 * [BBA] Added vanilla arms trade prohibition resolution related to Ethiopian war. LoN strikes again!
@@ -26,6 +27,7 @@ Note: Due to map changes, old saves will not be compatible with the new version.
 * Altered the Nekrowombaticon Activation decision to activate even more of the easter egg chain, it doesn't require (secret condition) to trigger.
 * Penalties for failing MEFO bills will now cost more and last for longer.
 * Germany now starts with Konstantin von Neurath as the hired advisor.
+* Several modifications to the RT56 Turkish tree, primarily but not exclusively related to the new decisions.
 * [NSB] Rebalanced Medium Three Man Tank Turret, Heavy Three Man Tank Turret, Modern Tank Turret, Cast Amor and Welded Armor.
 * [NSB] Unit Elitism - Special Forces Cap reduced by 50%.
 * [BBA] Restricted CAS Anti-Tank cannons to Main Armament and Small Airframes as it was causing balancing issues and game issues with Medium Frames.
@@ -55,6 +57,7 @@ Note: Due to map changes, old saves will not be compatible with the new version.
 
 **Localisation**
 * Removed unmaintained Spanish localization.
+* New descriptions and names for several RT56 Turkey focuses.
 
 **GFX/UI**
 * Increased the range that victory points remain visible on the map.
