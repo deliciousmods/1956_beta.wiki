@@ -1,5 +1,5 @@
 **Highlights**
-
+* The initial strength of the Soviet Air Force has significantly increased from approximately 1,078 aircraft to 8,473 aircraft. Good luck, comrades!
 
 **Additions**
 
