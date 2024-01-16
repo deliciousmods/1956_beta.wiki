@@ -9,13 +9,14 @@
 * Turkey's _The Fading Father_ category has been tweaked to play better with the Road to 56 Turkey focus tree.
 
 **Fixes**
-
+* [AAT] Fixed selecting the Finland and Iceland R56 trees invalidating achievements.
 
 **AI**
 
 
 **Localisation**
-
+* Fix a Lithuanian event mentioning three event options while it only has two.
+* Fix Luxembourg tree referring to Monaco as its capital.
 
 **GFX/UI**
 
