@@ -9,6 +9,7 @@
 * Turkey's _The Fading Father_ category has been tweaked to play better with the Road to 56 Turkey focus tree.
 
 **Fixes**
+* [WtT] Fixed independent Manchuria keeping the Japanese resource extraction idea.
 * [AAT] Fixed selecting the Finland and Iceland R56 trees invalidating achievements.
 
 **AI**
