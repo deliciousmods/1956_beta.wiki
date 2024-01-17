@@ -7,6 +7,7 @@
 
 **Adjustments and Balance**
 * Turkey's _The Fading Father_ category has been tweaked to play better with the Road to 56 Turkey focus tree.
+* Anti-Comintern Pact no longer required for Molotov-Ribbentrop Pact in the R56 Germany tree.
 
 **Fixes**
 * Fixed Croatia sometimes not becoming a puppet of Germany in Fate of Yugoslavia.
