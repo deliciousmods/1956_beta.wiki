@@ -12,7 +12,7 @@
 **Fixes**
 * Fixed Croatia sometimes not becoming a puppet of Germany in Fate of Yugoslavia.
 * The annexation event for the Venezuelan focus _Unify Bolivarian Brothers_ will now core the Colombian state of Choco.
-* The Venezuelan focus _Demand Guyana_ will now be bypassed if you own Guyana, are allied to or at war with their owner.
+* The Venezuelan focus _Demand Guyana_ will now be bypassed if you own Guyana, or are allied to/at-war with their owner.
 
 * [WtT] Fixed independent Manchuria keeping the Japanese resource extraction idea.
 * [AAT] Fixed selecting the Finland and Iceland R56 trees invalidating achievements.
