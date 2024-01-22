@@ -5,13 +5,14 @@
 **Additions**
 
 * Added a political branch for Scotland
-
+* Added a fascist spy for Britain
 
 **Adjustments and Balance**
 * Anti-Comintern Pact no longer required for Molotov-Ribbentrop Pact in the R56 Germany tree.
 * [BFTB] - Turkey's _The Fading Father_ category has been tweaked to play better with the Road to 56 Turkey focus tree.
 * [MTG] - Panzerschiffe has been adjusted to allow for historical designs. 
 * [MTG] - Deutschland-class has been updated to be historical
+* [NSB] updated the army spirit: relief of command to follow the base game upgrade. 
 
 **Fixes**
 * Fixed Croatia sometimes not becoming a puppet of Germany in Fate of Yugoslavia.
