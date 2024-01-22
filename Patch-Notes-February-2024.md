@@ -4,6 +4,8 @@
 
 **Additions**
 
+* Added a political branch for Scotland
+
 
 **Adjustments and Balance**
 * Anti-Comintern Pact no longer required for Molotov-Ribbentrop Pact in the R56 Germany tree.
