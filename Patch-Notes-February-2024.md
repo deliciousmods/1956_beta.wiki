@@ -6,8 +6,8 @@
 
 
 **Adjustments and Balance**
-* [BFTB] - Turkey's _The Fading Father_ category has been tweaked to play better with the Road to 56 Turkey focus tree.
 * Anti-Comintern Pact no longer required for Molotov-Ribbentrop Pact in the R56 Germany tree.
+* [BFTB] - Turkey's _The Fading Father_ category has been tweaked to play better with the Road to 56 Turkey focus tree.
 * [MTG] - Panzerschiffe has been adjusted to allow for historical designs. 
 * [MTG] - Deutschland-class has been updated to be historical
 
