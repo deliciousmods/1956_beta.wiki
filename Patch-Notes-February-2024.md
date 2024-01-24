@@ -9,7 +9,7 @@
 
 **Adjustments and Balance**
 * Anti-Comintern Pact no longer required for Molotov-Ribbentrop Pact in the R56 Germany tree.
-* [BFTB] - Turkey's _The Fading Father_ category has been tweaked to play better with the Road to 56 Turkey focus tree.
+* [BFTB] - Turkey's _The Fading Father_ decision category has been tweaked to play better with the Road to 56 Turkey focus tree.
 * [MTG] - Panzerschiffe has been adjusted to allow for historical designs. 
 * [MTG] - Deutschland-class has been updated to be historical
 * [NSB] updated the army spirit: relief of command to follow the base game upgrade. 
@@ -21,6 +21,7 @@
 * The conditions for the Turkish focus _Expand Officer Schools_ now works as intended for those using Mobile Warfare and Superior Firepower.
 * Fixed the Peruvian-Ecuadorian war happening twice.
 * Revised _Ask for British Colonies_ focus and events of the Saudi focus tree.
+* Fixed a tooltip in the decision unlocking camelry indicating the wrong amount of land XP.
 * [WtT] Fixed independent Manchuria keeping the Japanese resource extraction idea.
 * [AAT] Fixed selecting the Finland and Iceland R56 trees invalidating achievements.
 
