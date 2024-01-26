@@ -1,6 +1,6 @@
 **Highlights**
 * The initial strength of the Soviet Air Force has significantly increased from 1,078 aircraft to 8,473 aircraft. Good luck, comrades!
-* The Road to 56 Turkey focus tree has a brand-new Diplomacy branch, which is coming alongside several changed, and new focuses to spice up the remaining branches!
+* The Road to 56 Turkey focus tree has a brand-new Diplomacy branch, which is coming alongside several significant changes and focus additions to spice up the remainder of the tree.
 
 **Additions**
 
