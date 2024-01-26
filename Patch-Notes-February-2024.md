@@ -22,7 +22,7 @@
 * Fixed the Peruvian-Ecuadorian war happening twice.
 * Revised _Ask for British Colonies_ focus and events of the Saudi focus tree.
 * Fixed a tooltip in the decision unlocking camelry indicating the wrong amount of land XP.
-* [LaR] Selecting the Road to 56 Spain tree should now work a lot better, aside from fixing unusable advisors, DLC players will now have DLC portraits on various R56-tree-exclusive advisors.
+* [LaR] Selecting the Road to 56 Spain tree should now work a lot better, aside from fixing unusable advisors, DLC players will now have DLC portraits on various R56-tree-exclusive advisors and commanders.
 * [WtT] Fixed independent Manchuria keeping the Japanese resource extraction idea.
 * [AAT] Fixed selecting the Finland and Iceland R56 trees invalidating achievements.
 
