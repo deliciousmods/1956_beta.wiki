@@ -14,6 +14,9 @@
 * [MTG] - Deutschland-class has been updated to be historical
 * [NSB] updated the army spirit: relief of command to follow the base game upgrade. 
 
+* [LaR] Vastly improved the potential of the Coordinated Strike Operation by granting an additional attack boost against the target. Critical success can also increase the length of the attack bonus and the number of free air strikes in addition to give you more intel on the enemy [LEIF ENSURE THAT THIS IN AND WORKING BEFORE POSTING THIS LINE AND THE NEXT ONE ABOUT ciphers]
+* [LaR] Increase the potency of stealing the enemy cipher
+
 **Fixes**
 * Fixed Croatia sometimes not becoming a puppet of Germany in Fate of Yugoslavia.
 * The annexation event for the Venezuelan focus _Unify Bolivarian Brothers_ will now core the Colombian state of Choco.
