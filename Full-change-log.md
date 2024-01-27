@@ -24,6 +24,7 @@ This page, which I felt like making, let's me keep track of the many things in R
 * The Soviet Union can join Germany in invading Poland, which allows for ahistorical scenarios where the Allies declare war on them, or for the original Molotov-Ribbentrop pact to happen where Germany gets Lithuania but less of Poland.
 * Troop experience tiers expanded.
 * Buildings to produce steel and aluminium, and split refineries into rubber refineries and oil refineries.
+* Significantly more commanders available across the world.
 
 **Game rules**
 * Game rule to disable AI in peace conferences where the player is present (and making all actions cheaper for them), allowing the player to dictate the peacedeals.
