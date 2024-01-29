@@ -23,11 +23,11 @@
 * The Venezuelan focus _Demand Guyana_ will now be bypassed if you own Guyana, or are allied to/at-war with their owner.
 * The conditions for the Turkish focus _Expand Officer Schools_ now works as intended for those using Mobile Warfare and Superior Firepower.
 * Fixed the Peruvian-Ecuadorian war happening twice.
-* Revised _Ask for British Colonies_ focus (now _Demand Arabian Colonies_) and its events in the Saudi focus tree, blocked it on historical.
+* Revised _Ask for British Colonies_ focus (now _Demand Arabian Colonies_) and its events in the Saudi focus tree, blocked it for historical AI.
 * Fixed a tooltip in the decision unlocking camelry indicating the wrong amount of land XP.
 * Fixed the Raj stealing back land you took as Afghanistan.
 * [LaR] Selecting the Road to 56 Spain tree should now work a lot better, aside from fixing unusable advisors, DLC players will now have DLC portraits on various R56-tree-exclusive advisors and commanders.
-* [WtT] Fixed independent Manchuria keeping the Japanese resource extraction idea.
+* [WtT] Fixed independent Manchuria keeping the Japanese resource extraction idea
 * [AAT] Fixed selecting the Finland and Iceland R56 trees invalidating achievements.
 
 **AI**
