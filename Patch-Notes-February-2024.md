@@ -17,6 +17,7 @@
 * [BFTB] - Turkey's _The Fading Father_ decision category has been tweaked to play better with the Road to 56 Turkey focus tree.
 * [MTG] Panzerschiffe has been adjusted to allow for historical designs. 
 * [MTG] Deutschland-class has been updated to be historical
+* [MTG] Germany has a new naval tree that allows for more accurate historical gameplay. It includes focuses to acquire the Bismarck and Tirpitz as well as focuses for the Plan Z fleet.
 * [NSB] Updated the army spirit: relief of command to follow the base game upgrade. 
 
 * [LaR] Vastly improved the potential of the Coordinated Strike Operation by granting an additional attack boost against the target. Critical success can also increase the length of the attack bonus and the number of free air strikes in addition to give you more intel on the enemy [LEIF ENSURE THAT THIS IN AND WORKING BEFORE POSTING THIS LINE AND THE NEXT ONE ABOUT ciphers]
