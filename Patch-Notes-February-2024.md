@@ -1,10 +1,11 @@
 **Highlights**
+* Focus tree for Cuba.
+* The Road to 56 Turkey focus tree expanded, with more to come.
 * The initial strength of the Soviet Air Force has significantly increased from 1,078 aircraft to 8,473 aircraft. Good luck, comrades!
-* The Road to 56 Turkey focus tree has a brand-new Diplomacy branch, which is coming alongside several significant changes and focus additions to spice up the remainder of the tree.
 
 **Additions**
 
-* Added a political branch for Scotland
+* Added a political branch for Scotland.
 * Added a fascist spy for Britain.
 * Added Latakia as a victory point in Syria.
 
