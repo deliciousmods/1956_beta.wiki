@@ -57,7 +57,7 @@
 * Fix a Lithuanian event mentioning three event options while it only has two.
 * Fix Luxembourg tree referring to Monaco as its capital.
 * Corrected misspelled descriptions in Liechtenstein's and Manchukou's focuses.
-* [non-BftB] clearer tooltip for "Inregrating Bulgaria" decision for Byzantium.
+* [non-BftB] clearer tooltip for "Integrating Bulgaria" decision for Byzantium.
 
 **GFX/UI**
 
