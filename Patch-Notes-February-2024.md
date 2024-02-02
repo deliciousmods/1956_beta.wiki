@@ -51,7 +51,7 @@
 
 **AI**
 * Swedish and Soviet AI will be more keen to pressure foreign governments after promoting ideological rallies.
-* Poland will never go for its focus to get mutual guarantees with Lithuania or Join Allies on historical (unless no wars happen until '41/'42)
+* Poland will never go for its focuses to get mutual guarantees with Lithuania or Join Allies on historical unless no war happens until '41/'42.
 
 **Localisation**
 * Fix a Lithuanian event mentioning three event options while it only has two.
