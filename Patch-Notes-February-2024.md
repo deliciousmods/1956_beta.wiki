@@ -40,6 +40,7 @@
 * Finnish decisions about integrating Karelia now correctly provides extra cores to Karelia.
 * Canada should correctly get warloags on the denier of Labrador and Newfoundland transfer.
 * Fixed Soviet allies and puppets not peacing out with Poland upon Barbarossa, then calling the Soviets back into a war with the Allies.
+* Denmark will always capitulate early if declared war upon by Germany while doing historical and while a puppet will no longer be able to suddenly switch sides and become somebody elses puppet.
 * [BftB] Fixed Bulgaria not boosting opinion with Germany to unlock focuses related to their alliance.
 * [non-BftB] Fixed a mispelled tooltip for communist Bulgaria advisor availability.
 * [non-BftB] Removed the repeated "Greece never dies" event.
