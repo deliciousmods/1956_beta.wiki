@@ -40,6 +40,7 @@
 * Fixed a broken Polish check regarding the status of Tadeusz Kasprzycki.
 * Finnish decisions about integrating Karelia now correctly provides extra cores to Karelia.
 * Canada should correctly get warloags on the denier of Labrador and Newfoundland transfer.
+* Fixed Soviet allies and puppets not peacing out with Poland upon Barbarossa, then calling the Soviets back into a war with the Allies.
 * [non-BftB] Fixed a mispelled tooltip for communist Bulgaria advisor availability.
 * [non-BftB] Removed the repeated "Greece never dies" event.
 * [non-NSB] Replaced the incorrect tooltip for the effect from Iron Wolf Leadership Reshuffle.
