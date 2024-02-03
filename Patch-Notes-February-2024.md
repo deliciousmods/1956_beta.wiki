@@ -4,7 +4,6 @@
 * The initial strength of the Soviet Air Force has significantly increased from 1,078 aircraft to 8,473 aircraft. Good luck, comrades!
 
 **Additions**
-
 * Added a political branch for Scotland.
 * Added a fascist spy for Britain.
 * Added Latakia as a victory point in Syria.
@@ -16,9 +15,9 @@
 * [non-AAT] Removed events about instantaneous coring of occupied lands by Finland.
 * [DoD] Anti-Germany coup should trigger more consistently.
 * [BFTB] - Turkey's _The Fading Father_ decision category has been tweaked to play better with the Road to 56 Turkey focus tree.
-* [MTG] Panzerschiffe has been adjusted to allow for historical designs. 
-* [MTG] Deutschland-class has been updated to be historical
-* [MTG] Germany has a new naval tree that allows for more accurate historical gameplay. It includes focuses to acquire the Bismarck and Tirpitz as well as focuses for the Plan Z fleet.
+* [MtG] Panzerschiffe has been adjusted to allow for historical designs. 
+* [MtG] Deutschland-class has been updated to be historical
+* [MtG] Germany has a new naval tree that allows for more accurate historical gameplay. It includes focuses to acquire the Bismarck and Tirpitz as well as focuses for the Plan Z fleet.
 * [NSB] Updated the army spirit: relief of command to follow the base game upgrade. 
 
 * [LaR] Vastly improved the potential of the Coordinated Strike Operation by granting an additional attack boost against the target. Critical success can also increase the length of the attack bonus and the number of free air strikes in addition to give you more intel on the enemy [LEIF ENSURE THAT THIS IN AND WORKING BEFORE POSTING THIS LINE AND THE NEXT ONE ABOUT ciphers]
@@ -46,7 +45,7 @@
 * [non-BftB] Removed the repeated "Greece never dies" event.
 * [non-NSB] Replaced the incorrect tooltip for the effect from Iron Wolf Leadership Reshuffle.
 * [LaR] Selecting the Road to 56 Spain tree should now work a lot better, aside from fixing unusable advisors, DLC players will now have DLC portraits on various R56-tree-exclusive advisors and commanders.
-* [WTT] Improved the event about Manchuria demanding Tibetan submission.
+* [WtT] Improved the event about Manchuria demanding Tibetan submission.
 * [WtT] Fixed independent Manchuria keeping the Japanese resource extraction idea
 * [NSB] Fighting the Perkonkust now correctly blocks their potential for multiple uprisings in the same game.
 * [AAT] Fixed selecting the Finland and Iceland R56 trees invalidating achievements.
