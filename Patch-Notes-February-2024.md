@@ -60,6 +60,7 @@
 * Fix Luxembourg tree referring to Monaco as its capital.
 * Corrected misspelled descriptions in Liechtenstein's and Manchukou's focuses.
 * [non-BftB] clearer tooltip for "Integrating Bulgaria" decision for Byzantium.
+* [WtT] Greater Germany formable now actually tells you that it cores land.
 
 **GFX/UI**
 
