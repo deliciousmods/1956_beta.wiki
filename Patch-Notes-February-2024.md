@@ -65,7 +65,7 @@ _Due to map changes, saves will not be compatible with the new version, although
 
 **AI**
 * Swedish and Soviet AI will be more keen to pressure foreign governments after promoting ideological rallies.
-* Poland will never go on its focus to get mutual guarantees with Lithuania or Join Allies on historical unless no war happens until '41/'42 (they should join the Allies regardless of Germany's invades). 
+* Poland will never go on its focus to get mutual guarantees with Lithuania or Join Allies on historical unless no war happens until '41/'42 (they should join the Allies regardless if Germany's invades). 
 * Some AI weights that were being calculated all the time were removed in hopes of improving mod performance.
 * A lot of small AI adjustments across a lot of different areas of the Mods.
 
