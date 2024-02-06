@@ -49,6 +49,7 @@
 * Fixed Soviet allies and puppets not peacing out with Poland upon Barbarossa, then calling the Soviets back into a war with the Allies.
 * Fixed rare case in which the Soviets could be pulled into war with the Allies by allying with Kurdistan against Turkey
 * Denmark will always capitulate early if declared war upon by Germany while doing historical and while a puppet will no longer be able to suddenly switch sides and become somebody else puppet.
+* [MtG] Fixed Italy not being able to do its focus tree when Africa is decolonized by gamerule.
 * [AAT] USA will seize Greenland more often again if Denmark falls/puppet is by bad Germany
 * [BftB] Fixed Bulgaria not boosting opinion with Germany to unlock focuses related to their alliance.
 * [non-BftB] Fixed a misspelled tooltip for communist Bulgaria advisor availability.
