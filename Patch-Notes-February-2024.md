@@ -70,9 +70,9 @@
 * Fix a Lithuanian event mentioning three event options while it only has two.
 * Fix Luxembourg tree referring to Monaco as its capital.
 * Corrected misspelled descriptions in Liechtenstein's and Manchukou's focuses.
+* Some Polish focuses will no longer have colored text
 * [non-BftB] clearer tooltip for "Integrating Bulgaria" decision for Byzantium.
 * [WtT] Greater Germany formable now actually tells you that it cores land.
-* Some Polish focuses will no longer have colored text
 * [NSB] Limited Engagement has had it's tactic modifiers localized 
 * Other small changes not logged
 
