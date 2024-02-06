@@ -78,6 +78,7 @@
 
 **GFX/UI**
 * Increased zoom distance to which victory points are visible.
+* [AAT] Made an idea icon for Paasikivi (advisor role we added for the DLC tree).
 
 **Credits**
 * Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
