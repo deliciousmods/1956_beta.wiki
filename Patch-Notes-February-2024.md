@@ -1,3 +1,4 @@
+_Due to map changes, saves will not be compatible with the new version, although the beta might be_
 **Highlights**
 * Focus tree for Cuba.
 * The Road to 56 Turkey focus tree expanded, with more to come.
@@ -14,6 +15,11 @@
 * Anti-Comintern Pact no longer required for Molotov-Ribbentrop Pact in the R56 Germany tree.
 * Prevented the continuous exploitation of the Lutopan Pit.
 * Alaska's chromium will be developed only once.
+* Asymmetrical Warfare reworked 
+* The Legal Status of Women has had a rebalance
+* General reduction of "Stat Bloat" and changes of stats across techs. 
+* Winter/Desert Clothing techs Nerfed 
+* Move the Polish "Start the Fifteen Year Plan" branch to a more logical spot (bottom of the industry tree) 
 * [non-AAT] Removed events about the instantaneous coring of occupied lands by Finland.
 * [DoD] Anti-Germany coup should trigger more consistently.
 * [BFTB] - Turkey's _The Fading Father_ decision category has been tweaked to play better with the Road to 56 Turkey focus tree.
@@ -21,11 +27,6 @@
 * [MtG] Deutschland-class has been updated to be historical
 * [MtG] Germany has a new naval tree that allows for more accurate historical gameplay. It includes focuses to acquire the Bismarck and Tirpitz as well as focuses for the Plan Z fleet.
 * [NSB] Updated the army spirit: relief of command to follow the base game upgrade. 
-* Asymmetrical Warfare reworked 
-* The Legal Status of Women has had a rebalance
-* General reduction of "Stat Bloat" and changes of stats across techs. 
-* Winter/Desert Clothing techs Nerfed 
-* Move the Polish "Start the Fifteen Year Plan" branch to a more logical spot (bottom of the industry tree) 
 
 * [LaR] Vastly improved the potential of the Coordinated Strike Operation by granting an additional attack boost against the target. Critical success can also increase the length of the attack bonus and the number of free air strikes in addition to giving you more intel on the enemy [LEIF ENSURE THAT THIS IN AND WORKING BEFORE POSTING THIS LINE AND THE NEXT ONE ABOUT ciphers]
 * [LaR] Increase the potency of stealing the enemy cipher
