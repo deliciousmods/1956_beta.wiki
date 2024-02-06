@@ -74,7 +74,6 @@
 * [non-BftB] clearer tooltip for "Integrating Bulgaria" decision for Byzantium.
 * [WtT] Greater Germany formable now actually tells you that it cores land.
 * [NSB] Limited Engagement has had it's tactic modifiers localized 
-* Other small changes not logged
 
 **GFX/UI**
 * Increased zoom distance to which victory points are visible.
