@@ -16,7 +16,7 @@ _Due to map changes, saves will not be compatible with the new version, although
 **Adjustments and Balance**
 * Anti-Comintern Pact no longer required for Molotov-Ribbentrop Pact in the R56 Germany tree.
 * Five additional military factories have been added throughout the Soviet Union. (Plant No. 16/18, 26, 29, 35, 126)
-* Some additional airports added in the far east.
+* Some additional airports have been added in the Russian Far East.
 * Prevented the continuous exploitation of the Lutopan Pit.
 * Alaska's chromium will be developed only once. 
 * The Legal Status of Women has had a rebalance
