@@ -4,6 +4,7 @@ _Due to map changes, saves will not be compatible with the new version, although
 * Focus tree for Cuba.
 * The Road to 56 Turkey focus tree expanded, with more to come.
 * The initial strength of the Soviet Air Force has significantly increased from 1,078 aircraft to 8,473 aircraft. Good luck, comrades!
+* Asymmetrical Warfare reworked
 * Various adjustments made in hopes of increasing mods performance (ongoing effort) 
 
 **Additions**
@@ -14,9 +15,10 @@ _Due to map changes, saves will not be compatible with the new version, although
 
 **Adjustments and Balance**
 * Anti-Comintern Pact no longer required for Molotov-Ribbentrop Pact in the R56 Germany tree.
+* Five additional military factories have been added throughout the Soviet Union. (Plant No. 16/18, 26, 29, 35, 126)
+* Some additional airports added in the far east.
 * Prevented the continuous exploitation of the Lutopan Pit.
-* Alaska's chromium will be developed only once.
-* Asymmetrical Warfare reworked 
+* Alaska's chromium will be developed only once. 
 * The Legal Status of Women has had a rebalance
 * General reduction of "Stat Bloat" and changes of stats across techs. 
 * Winter/Desert Clothing techs Nerfed 
