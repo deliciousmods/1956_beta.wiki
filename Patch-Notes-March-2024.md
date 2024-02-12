@@ -3,7 +3,7 @@
 
 **Fixes**
 * Prevented R56 Denmark fixing its army on historical, which blocked the event where they capitulate "instantly" as historical.
-* [WtT] Allowed PRC's infiltration decisions on more states, which were likely missing unintentionally, hid this focus for WtT non-owners who already could not do it.
+* Allowed PRC's infiltration decisions on more states, which were likely missing unintentionally, hid this focus for WtT non-owners who already could not do it.
 
 **AI**
 * Made UK's top priority for political power to invade Iceland, and made Iceland hate the Axis significantly more so they don't join them.
