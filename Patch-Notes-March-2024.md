@@ -24,6 +24,7 @@
 * Fixed a trigger preventing Finland from initiating the Continuation War.
 * Fixed a bug preventing the promotion of new president during Cuban elections.
 * Masters of the Atom are back!
+* Operation Mindaugas decision of Lithuania made available to monarchists.
 * [non-BBA] Fear the technological advances of Laos - correct early fighters are now included on starting tech menu.
 * [non-AAT] Improved tooltips for Swedish Baltic wargoals.
 * [non-AAT] Fixed tooltips about Belgian and Walloon connection to brossel designer.
