@@ -47,6 +47,7 @@
 * Saudi Arabia will enter a sleepy dream and enjoy peace and prosperity with limited amount of soldiers.
 * Fixed an AI strategy where Soviets will not emphasise the Leningrad defence while having a wargoal against Finland.
 * [non-AAT] Denmark should now correctly follow the AI plans.
+* [MtG] Mexico will ignore a focus that grants them communist support that could make them collapse, the US will also never deny their entry into the Allies on historical.
 
 **Localization**
 * Fixed some of the misspelled names and adjectives in Egyptian focus tree.
