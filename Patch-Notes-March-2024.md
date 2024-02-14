@@ -2,7 +2,6 @@
 * Removed starting efficiency debuff from equality ideas, as it could start production lines at 0 efficiency.
 * Marie-Pierre Koenig will not meet his doppelganger if the struggle of Free French (Empire) continues.
 * Charles De Gaulle should appropriately receive his long expected general post in a Free French army.
-* USA presidential candidates are now characters.
 * Aleksander Yegorov now carries a bigger target on his back.
 
 **Fixes**
@@ -49,10 +48,10 @@
 * Fixed an AI strategy where Soviets will not emphasise the Leningrad defence while having a wargoal against Finland.
 * [non-AAT] Denmark should now correctly follow the AI plans.
 
-**Credits**
-* Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
-
 **Localization**
 * Fixed some of the misspelled names and adjectives in Egyptian focus tree.
 * Fixed a few missing options in Indonesian localization.
 * [NSB] Added a missing text about Polish reaction to the successful subjugation of Ruthenia.
+
+**Credits**
+* Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
