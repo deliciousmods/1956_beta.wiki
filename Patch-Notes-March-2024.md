@@ -53,7 +53,8 @@
 
 **Localization**
 * Fixed some of the misspelled names and adjectives in Egyptian focus tree.
-* Fixed a few missing options in Indonesian localization.
+* Fixed a few missing things in the Indonesia localization.
+* Fixed broken state names.
 * [NSB] Added a missing text about Polish reaction to the successful subjugation of Ruthenia.
 
 **Credits**
