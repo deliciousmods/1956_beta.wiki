@@ -4,13 +4,11 @@
 * Charles De Gaulle should appropriately receive his long expected general post in a Free French army.
 * Aleksander Yegorov now carries a bigger target on his back.
 * R56 3-sided civil war now let's you keep all your ship/plane/tank designs and previews the civil war areas pre-war. It's associated achievement for winning as the communist side now forbids deleting your army or building up factories/forts in preparation for too long. The democratic side has been made even stronger to stop it from losing constantly.
-* The security law "Individual Rights" is now also available for Democratic Socialists.
 
 **Fixes**
 * Prevented R56 Denmark fixing its army on historical, which blocked the event where they capitulate "instantly" as historical.
 * Allowed PRC's infiltration decisions on more states, which were likely missing unintentionally, hid this focus for WtT non-owners who already could not do it.
 * Jaeger trait for Finnish generals is now applied correctly.
-* Kyosti Kallio will now properly push his personal agenda.
 * Adel Shehab, Wellington Bassey, Eyolf Mattsson and Aarne Juutilainen now have their proper traits applied.
 * San To trait is back to being superficial modernizer.
 * Sapper Teams combat tactics are now working correctly.
@@ -27,7 +25,6 @@
 * Fixed a bug preventing the promotion of new president during Cuban elections.
 * Masters of the Atom are back!
 * Operation Mindaugas decision of Lithuania made available to monarchists.
-* Fixed "Honour the Confederacy" removing CSA cores on every state.
 * [non-BBA] Fear the technological advances of Laos - correct early fighters are now included on starting tech menu.
 * [non-AAT] Improved tooltips for Swedish Baltic wargoals.
 * [non-AAT] Fixed tooltips about Belgian and Walloon connection to brossel designer.
@@ -36,6 +33,7 @@
 * [NSB] International brigades should work correctly in subtracting manpower from countries.
 * [NSB] Kalinin is now properly renamed to Tver after decommunisation is achieved.
 * [NSB] Fixed a missing event picture when fascist Russia begins to spread influence in Central America.
+* [AAT] Kyosti Kallio will now properly push his personal agenda.
 * [AAT, non-MtG] Danish purchase of ships now work correctly for non-MtG owners. They are still bad, but at least you get something.
 * [AAT] Quisling can now correctly reach the worst psychic condition. Poor collaborator, I guess?
 * [AAT] Denmark can no longer appoint a democratic government if democratic parties were banned.
@@ -51,7 +49,7 @@
 * Italy would prioritize Mediterranean more and ignore the army "situation" while dealing with Ethiopia.
 * Saudi Arabia will enter a sleepy dream and enjoy peace and prosperity with limited amount of soldiers.
 * Fixed an AI strategy where Soviets will not emphasise the Leningrad defence while having a wargoal against Finland.
-* [non-AAT] Denmark should now correctly follow the AI plans.
+* R56 Denmark should now correctly follow the AI plans.
 * [MtG] Mexico will ignore a focus that grants them communist support that could make them collapse, the US will also never deny their entry into the Allies on historical.
 
 **Localization**
