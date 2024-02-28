@@ -41,6 +41,7 @@
 
 **AI**
 * Made UK's top priority for political power to invade Iceland, and made Iceland hate the Axis significantly more so they don't join them.
+* UK should now support France against Germany if France holds off and pushes into Germany, where previously it never helped before late 1941 to prevent their units being lost if France capitulates.
 * Removed some of the outdated AI priorities which sometimes provoked strange behaviour.
 * KMT AI will now prioritize dealing with army corruption much faster.
 * Finland should correctly utilize Scorched Earth tactics against Soviets.
