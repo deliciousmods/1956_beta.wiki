@@ -4,6 +4,7 @@
 * Charles De Gaulle should appropriately receive his long expected general post in a Free French army.
 * Aleksander Yegorov now carries a bigger target on his back.
 * R56 3-sided civil war now let's you keep all your ship/plane/tank designs and previews the civil war areas pre-war. It's associated achievement for winning as the communist side now forbids deleting your army or building up factories/forts in preparation for too long. The democratic side has been made even stronger to stop it from losing constantly.
+* The security law "Individual Rights" is now also available for Democratic Socialists.
 
 **Fixes**
 * Prevented R56 Denmark fixing its army on historical, which blocked the event where they capitulate "instantly" as historical.
@@ -26,6 +27,7 @@
 * Fixed a bug preventing the promotion of new president during Cuban elections.
 * Masters of the Atom are back!
 * Operation Mindaugas decision of Lithuania made available to monarchists.
+* Fixed "Honour the Confederacy" removing CSA cores on every state.
 * [non-BBA] Fear the technological advances of Laos - correct early fighters are now included on starting tech menu.
 * [non-AAT] Improved tooltips for Swedish Baltic wargoals.
 * [non-AAT] Fixed tooltips about Belgian and Walloon connection to brossel designer.
