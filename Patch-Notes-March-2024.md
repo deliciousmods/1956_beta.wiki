@@ -2,7 +2,7 @@
 * Added a Baltic Research Group for those wishing to scientifically cooperate with Lithuania.
 * Added Zanzibar to the map.
 * Decision for both Tanganyika and Zanzibar to unite and form Tanzania.
-* United States aviation has been reworked, with the ~1,600 aircraft, up from 968 in vanilla.
+* United States aviation has been reworked with ~1,600 aircraft, up from 968 in vanilla.
 
 **Adjustments and Balance**
 * Removed starting efficiency debuff from equality ideas, as it could start production lines at 0 efficiency.
