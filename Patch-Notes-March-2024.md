@@ -1,5 +1,7 @@
 **Additions**
 * Added a Baltic Research Group for those wishing to scientifically cooperate with Lithuania.
+* Added Zanzibar to the map.
+* Decision for both Tanganyika and Zanzibar to unite and form Tanzania.
 
 
 **Adjustments and Balance**
@@ -11,6 +13,7 @@
 * Poland will not receive a free sample of Rokossovsky if they become a Soviet puppet.
 * Sinkiang can now join United Front only after the issue of Tunganistan has been dealt with.
 * Improved the reward for setting up a provisional capital for China.
+* Made a Tibetan state impassable.
 * Changed the separate PRC-Japanese peace deal from event to decision, it now also removes PRC from United Front.
 * Improved timings of Cultural Revolution and Economic Reform focuses for PRC.
 * Death of Stalin will not happen earlier just because PRC is at war.
@@ -87,6 +90,7 @@
 * Fixed a few missing things in the Indonesia localization.
 * Fixed broken state names.
 * Added missing names for some of the Lithuania advisors and Queen Elizabeth II.
+* Typo fix on an achievement. 
 * [NSB] Added a missing text about Polish reaction to the successful subjugation of Ruthenia.
 
 **Credits**
