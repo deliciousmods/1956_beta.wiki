@@ -2,10 +2,11 @@
 * Added a Baltic Research Group for those wishing to scientifically cooperate with Lithuania.
 * Added Zanzibar to the map.
 * Decision for both Tanganyika and Zanzibar to unite and form Tanzania.
-
+* United States aviation has been reworked, with the ~1,600 aircraft, up from 968 in vanilla.
 
 **Adjustments and Balance**
 * Removed starting efficiency debuff from equality ideas, as it could start production lines at 0 efficiency.
+* Half of the miscalculated bombers have been removed for the Soviet Union. (Not sorry)
 * Marie-Pierre Koenig will not meet his doppelganger if the struggle of Free French (Empire) continues.
 * Charles De Gaulle should appropriately receive his long expected general post in a Free French army.
 * Aleksander Yegorov now carries a bigger target on his back.
