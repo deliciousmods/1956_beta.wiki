@@ -10,7 +10,7 @@
 * Marie-Pierre Koenig will not meet his doppelganger if the struggle of Free French (Empire) continues.
 * Charles De Gaulle should appropriately receive his long expected general post in a Free French army.
 * Aleksander Yegorov now carries a bigger target on his back.
-* R56 3-sided civil war now let's you keep all your ship/plane/tank designs and previews the civil war areas pre-war. It's associated achievement for winning as the communist side now forbids deleting your army or building up factories/forts in preparation for too long. The democratic side has been made even stronger to stop it from losing constantly.
+* R56 German 3-sided civil war now let's you keep all your ship/plane/tank designs and previews the civil war areas pre-war. It's associated achievement for winning as the communist side now forbids deleting your army or building up factories/forts in preparation for too long. The democratic side has been made even stronger to stop it from losing constantly.
 * Poland will not receive a free sample of Rokossovsky if they become a Soviet puppet.
 * Sinkiang can now join United Front only after the issue of Tunganistan has been dealt with.
 * Improved the reward for setting up a provisional capital for China.
