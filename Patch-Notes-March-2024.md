@@ -1,5 +1,5 @@
 **Additions**
-* Trial of Allegiance compatibility. (Please report details for reproducing any game-crashing bugs, big thanks in advance.)
+* Trial of Allegiance compatibility. (Please report details for reproducing any game-crashing bugs, big thanks in advance)
 * Added a Baltic Research Group for those wishing to scientifically cooperate with Lithuania.
 * Added Zanzibar to the map.
 * Decision for both Tanganyika and Zanzibar to unite and form Tanzania.
