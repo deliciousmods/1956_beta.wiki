@@ -1,5 +1,8 @@
-**Additions**
+**Highlights:**
 * Trial of Allegiance compatibility. (Please report details for reproducing any game-crashing bugs, big thanks in advance)
+* The rework to the Road to 56 Turkish Focus tree has been completed, breathing life across the entire tree.
+
+**Additions**
 * Added a Baltic Research Group for those wishing to scientifically cooperate with Lithuania.
 * Added Zanzibar to the map.
 * Decision for both Tanganyika and Zanzibar to unite and form Tanzania.
