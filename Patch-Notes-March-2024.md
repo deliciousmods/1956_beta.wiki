@@ -31,6 +31,7 @@
 * French economy will not magically fix itself if the country is at war.
 * Improved the timing of Costa Rican and Panaman 1936 elections.
 * [LaR] Republican Spain will now has dominance over seas upon the SCW start.
+* [LaR] If Brazil is a player, Portugal will get a wargoal on them instead of being able to severely sabotage them.
 
 **Fixes**
 * Prevented R56 Denmark fixing its army on historical, which blocked the event where they capitulate "instantly" as historical.
