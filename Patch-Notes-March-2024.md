@@ -7,7 +7,7 @@
 
 **Adjustments and Balance**
 * Removed starting efficiency debuff from equality ideas, as it could start production lines at 0 efficiency.
-* Half of the miscalculated bombers have been removed for the Soviet Union. (Not sorry)
+* Half of the miscalculated bombers have been removed from the Soviet Union. (Not sorry)
 * Marie-Pierre Koenig will not meet his doppelganger if the struggle of Free French (Empire) continues.
 * Charles De Gaulle should appropriately receive his long expected general post in a Free French army.
 * Aleksander Yegorov now carries a bigger target on his back.
