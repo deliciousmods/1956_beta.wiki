@@ -8,7 +8,7 @@
 * 
 
 **Fixes**
-* 
+* [ToA] Fixed DLC events referring to the wrong map states/regions.
 
 **AI**
 * 
