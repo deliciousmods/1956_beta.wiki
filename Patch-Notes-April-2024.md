@@ -8,7 +8,9 @@
 * 
 
 **Fixes**
+* Fixed units appearing in inaccessible areas of the Amazones when actually on neighboring tiles.
 * [ToA] Fixed DLC events referring to the wrong map states/regions.
+* [ToA] Added Colombia to Brazil's "Panama Push"
 
 **AI**
 * 
