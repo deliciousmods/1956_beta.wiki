@@ -12,6 +12,8 @@
 
 - New Ways(Icons)
 
+- Full permission of Portrochen's mod
+
 **Bro/Sis please contact Abbus first!**
 
 
