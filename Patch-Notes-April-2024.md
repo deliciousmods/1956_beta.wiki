@@ -7,7 +7,7 @@
 **Adjustments and Balance**
 * [ToA] Added Colombia to Brazil's "Panama Push"
 * [ToA] Improved the layout of the Paraguay tree, and made several small changes to it.
-* Several small changes and improvements have been made to the Road to 56 Turkish tree.
+* The RT56 Turkish tree has received many small changes, additions, and design improvements.
 * Iran's expansionist content has been reworked. Small changes have also been made to their focus tree.
 
 **Fixes**
