@@ -13,7 +13,7 @@
 **Fixes**
 * Fixed units appearing in inaccessible areas of the Amazones when actually on neighboring tiles
 * [ToA] Fixed DLC events referring to the wrong map states/regions
-* RT56 Turkey's 'No More Humilations' focus will no longer break Ataturk retiring.
+* RT56 Turkey's 'No More Humilations' focus will no longer break the events for Ataturk dying/retiring.
 * RT56 Turkey's fascist path will no longer scrap Fevzi Cakmak's trait/portrait.
 
 **AI**
