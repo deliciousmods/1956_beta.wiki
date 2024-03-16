@@ -13,7 +13,7 @@
 * Fixed units appearing in inaccessible areas of the Amazones when actually on neighboring tiles
 * RT56 Turkey's 'No More Humilations' focus will no longer break the events for Ataturk dying/retiring.
 * RT56 Turkey's fascist path will no longer scrap Fevzi Cakmak's trait/portrait.
-* [non-NSB] Chen Duxiu no longer appears on the USSR.
+* Chen Duxiu no longer appears on the USSR for non-DLC players, instead appearing for all players as PRC-leader if Trotsky returns to the USSR as war the case pre-NSB.
 * [ToA] Fixed DLC events referring to the wrong map states/regions
 
 **AI**
