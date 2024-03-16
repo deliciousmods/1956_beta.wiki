@@ -5,16 +5,16 @@
 * 
 
 **Adjustments and Balance**
+* Iran's expansionist content has been reworked. Small changes have also been made to their focus tree.
 * [ToA] Added Colombia to Brazil's "Panama Push"
 * [ToA] Improved the layout of the Paraguay tree, and made several small changes to it.
-* The RT56 Turkish tree has received many small changes, additions, and design improvements.
-* Iran's expansionist content has been reworked. Small changes have also been made to their focus tree.
 
 **Fixes**
 * Fixed units appearing in inaccessible areas of the Amazones when actually on neighboring tiles
-* [ToA] Fixed DLC events referring to the wrong map states/regions
 * RT56 Turkey's 'No More Humilations' focus will no longer break the events for Ataturk dying/retiring.
 * RT56 Turkey's fascist path will no longer scrap Fevzi Cakmak's trait/portrait.
+* [non-NSB] Chen Duxiu no longer appears on the USSR.
+* [ToA] Fixed DLC events referring to the wrong map states/regions
 
 **AI**
 * 
