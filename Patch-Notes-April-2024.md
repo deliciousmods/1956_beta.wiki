@@ -7,6 +7,7 @@
 **Adjustments and Balance**
 * Iran's expansionist content has been reworked. Small changes have also been made to their focus tree.
 * Buffed Japan's Supremacy of Technology so it is a bit less inferior to Supremacy of Will.
+* Rebalanced some of the R56-only laws so they are more comparable in value.
 * [ToA] Added Colombia to Brazil's "Panama Push"
 * [ToA] Improved the layout of the Paraguay tree, and made several small changes to it.
 
