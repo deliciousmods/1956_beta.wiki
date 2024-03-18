@@ -8,6 +8,8 @@
 * Iran's expansionist content has been reworked. Small changes have also been made to their focus tree.
 * Buffed Japan's Supremacy of Technology so it is a bit less inferior to Supremacy of Will.
 * Rebalanced some of the R56-only laws so they are more comparable in value.
+* Added a unification tree for the united Guiana and tweaked the decision to create the union.
+* Removed two requirements for Canadian MIO now that TvF will be integrated.
 * [ToA] Added Colombia to Brazil's "Panama Push"
 * [ToA] Improved the layout of the Paraguay tree, and made several small changes to it.
 
@@ -16,7 +18,15 @@
 * RT56 Turkey's 'No More Humilations' focus will no longer break the events for Ataturk dying/retiring.
 * RT56 Turkey's fascist path will no longer scrap Fevzi Cakmak's trait/portrait.
 * Chen Duxiu no longer appears on the USSR for non-DLC players, instead sometimes appearing for all players as PRC-leader if Trotsky comes to power in the USSR as was the case pre-NSB.
+* Mali and Nigeria will no longer create factions while being puppets.
+* Migrants won't come to wastelands, tiny islands and enclaves.
+* Fixed an oversight in Korea where it checked for an overlord but not if the country was a puppet.
+* Added a vanilla military police bonus to the doctrine "People's Army"
+* Fixed Stalin being able to become a field marshal after having been assassinated.
+* [LaR] Victorious communist republican Spain will not become a puppet of the Russia if it has expelled the communists (or started the process)
 * [ToA] Fixed DLC events referring to the wrong map states/regions
+
+
 
 **AI**
 * 
