@@ -14,6 +14,7 @@
 * [ToA] Improved the layout of the Paraguay tree, and made several small changes to it.
 
 **Fixes**
+* Fixed India's provincial elections.
 * Fixed units appearing in inaccessible areas of the Amazones when actually on neighboring tiles
 * RT56 Turkey's 'No More Humilations' focus will no longer break the events for Ataturk dying/retiring.
 * RT56 Turkey's fascist path will no longer scrap Fevzi Cakmak's trait/portrait.
