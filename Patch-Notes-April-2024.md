@@ -1,5 +1,5 @@
 **Highlights**
-*
+* Major fixes to DLC content we didn't have time to include by last update.
 
 **Additions**
 * Restored Transport Plane tier 2, its a separate tech for non-BBA owners, and under medium frame 1940 for BBA owners.
