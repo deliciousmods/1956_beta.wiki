@@ -2,7 +2,7 @@
 *
 
 **Additions**
-* 
+* Restored Transport Plane tier 2, its a separate tech for non-BBA owners, and under medium frame 1940 for BBA owners.
 
 **Adjustments and Balance**
 * Iran's expansionist content has been reworked. Small changes have also been made to their focus tree.
