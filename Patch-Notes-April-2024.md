@@ -15,7 +15,7 @@
 
 **Fixes**
 * Fixed India's provincial elections.
-* Fixed units appearing in inaccessible areas of the Amazones when actually on neighboring tiles
+* Fixed units appearing to be in inaccessible areas of the Amazones when actually on neighboring tiles
 * RT56 Turkey's 'No More Humilations' focus will no longer break the events for Ataturk dying/retiring.
 * RT56 Turkey's fascist path will no longer scrap Fevzi Cakmak's trait/portrait.
 * Chen Duxiu no longer appears on the USSR for non-DLC players, instead sometimes appearing for all players as PRC-leader if Trotsky comes to power in the USSR as was the case pre-NSB.
