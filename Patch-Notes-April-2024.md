@@ -25,6 +25,7 @@
 * Fixed an oversight in Korea where it checked for an overlord but not if the country was a puppet.
 * Added a vanilla military police bonus to the doctrine "People's Army"
 * Fixed Stalin being able to become a field marshal after having been assassinated.
+* Fixed multiple issues with Operation Countenance, the (Anglo-)Soviet invasion of Iran.
 * [LaR] Victorious communist republican Spain will not become a puppet of the Russia if it has expelled the communists (or started the process)
 * [ToA] Fixed DLC events referring to the wrong map states/regions
 
