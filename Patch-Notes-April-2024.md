@@ -10,6 +10,7 @@
 * Rebalanced some of the R56-only laws so they are more comparable in value.
 * Added a unification tree for the united Guiana and tweaked the decision to create the union.
 * Removed two requirements for Canadian MIO now that TvF will be integrated.
+* RT56 Turkey has received several minor additions, and changes to existing focuses.
 * [ToA] Added Colombia to Brazil's "Panama Push"
 * [ToA] Improved the layout of the Paraguay tree, and made several small changes to it.
 
