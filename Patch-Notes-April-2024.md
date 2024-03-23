@@ -29,7 +29,9 @@
 * [LaR] Victorious communist republican Spain will not become a puppet of the Russia if it has expelled the communists (or started the process)
 * [ToA] Fixed DLC events referring to the wrong map states/regions
 
-
+**Map** (not savegame-breaking)
+* More of Niger now falls outside the desert and is passable in its south.
+* Reassigned some provinces to Brittany and updated some victory points in the area.
 
 **AI**
 * 
