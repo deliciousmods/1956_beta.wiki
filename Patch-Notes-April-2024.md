@@ -19,13 +19,14 @@
 * Fixed units appearing to be in inaccessible areas of the Amazones when actually on neighboring tiles
 * RT56 Turkey's 'No More Humilations' focus will no longer break the events for Ataturk dying/retiring.
 * RT56 Turkey's fascist path will no longer scrap Fevzi Cakmak's trait/portrait.
-* Chen Duxiu no longer appears on the USSR for non-DLC players, instead sometimes appearing for all players as PRC-leader if Trotsky comes to power in the USSR as was the case pre-NSB.
+* Chen Duxiu no longer appears on the USSR for non-DLC players, instead sometimes appearing as PRC leader if Trotsky comes to power in the USSR as intended, now also for DLC players.
 * Mali and Nigeria will no longer create factions while being puppets.
 * Migrants won't come to wastelands, tiny islands and enclaves.
 * Fixed an oversight in Korea where it checked for an overlord but not if the country was a puppet.
 * Added a vanilla military police bonus to the doctrine "People's Army"
 * Fixed Stalin being able to become a field marshal after having been assassinated.
 * Fixed multiple issues with Operation Countenance, the (Anglo-)Soviet invasion of Iran.
+* [BftB] Turkish DLC tree AI will only do the Balkan Pact if there are at least 2 candidates, instead of when there is less than 2 as wrongly set.
 * [LaR] Victorious communist republican Spain will not become a puppet of the Russia if it has expelled the communists (or started the process)
 * [ToA] Fixed DLC events referring to the wrong map states/regions
 
