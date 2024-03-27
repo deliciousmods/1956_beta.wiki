@@ -1,6 +1,6 @@
 **Highlights**
 * Major fixes to DLC content we didn't have time to include by last update.
-* Decisions for the fate of Germany and Austria after the Yalta conference instead of the immediate release of East and West Germany.
+* Decisions for the fate of Germany and Austria (and Iran) after the Yalta conference instead of the immediate release of East and West Germany.
 
 **Additions**
 * Restored Transport Plane tier 2, its a separate tech for non-BBA owners, and under medium frame 1940 for BBA owners.
