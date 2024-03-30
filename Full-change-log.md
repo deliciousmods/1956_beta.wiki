@@ -25,6 +25,7 @@ This page, which I felt like making, let's me keep track of the many things in R
 * Troop experience tiers expanded.
 * Buildings to produce steel and aluminium, and split refineries into rubber refineries and oil refineries.
 * Significantly more commanders available across the world.
+* AI countries will automatically disband their factions if they cannot find anyone to join it.
 
 **Game rules**
 * Game rule to disable AI in peace conferences where the player is present (and making all actions cheaper for them), allowing the player to dictate the peacedeals.
