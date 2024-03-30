@@ -26,9 +26,13 @@
 * Added a vanilla military police bonus to the doctrine "People's Army"
 * Fixed Stalin being able to become a field marshal after having been assassinated.
 * Fixed multiple issues with Operation Countenance, the (Anglo-)Soviet invasion of Iran.
+* Told the game something most HOI4 gamers may not know, women are actually women. (this is not an April fool's joke)
 * [BftB] Turkish DLC tree AI will only do the Balkan Pact if there are at least 2 candidates, instead of when there is less than 2 as was wrongly set.
 * [LaR] Victorious communist republican Spain will not become a puppet of the Russia if it has expelled the communists (or started the process)
 * [ToA] Fixed DLC events referring to the wrong map states/regions
+
+**GFX**
+* [LaR] Portrait for the British spy Peter Tennant
 
 **Map** (not savegame-breaking)
 * More of Niger now falls outside the desert and is passable in its south.
