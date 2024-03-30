@@ -34,14 +34,5 @@
 * More of Niger now falls outside the desert and is passable in its south.
 * Reassigned some provinces to Brittany and updated some victory points in the area.
 
-**AI**
-* 
-
-**Localisation**
-* 
-
-**GFX/UI**
-* 
-
 **Credits**
 * Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
