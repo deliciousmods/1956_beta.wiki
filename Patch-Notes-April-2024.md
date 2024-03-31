@@ -1,4 +1,5 @@
 **Highlights**
+* The Emporium has returned and they have new services to offer.
 * Major fixes to DLC content we didn't have time to include by last update.
 * Decisions for the fate of Germany and Austria (and Iran) after the Yalta conference instead of the immediate release of East and West Germany (still being expanded).
 
