@@ -24,3 +24,5 @@ Allowed to use our stuff
 - Führerrerux
 
 - Fight For the Fatherland (Ernst Thalmann *only*)
+
+- The New World Dawn of Europe (Map)
