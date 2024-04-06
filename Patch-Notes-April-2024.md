@@ -12,7 +12,8 @@
 * Rebalanced some of the R56-only laws so they are more comparable in value.
 * Added a unification tree for the united Guiana and tweaked the decision to create the union.
 * RT56 Turkey has received several minor additions, and changes to existing focuses.
-* [ToA] Added Colombia to Brazil's "Panama Push"
+* [NSB] Finland can no longer do the Continuation War if the Winter War didn't happen.
+* [ToA] Added Colombia to Brazil's "Panama Push".
 * [ToA] Improved the layout of the Paraguay tree, and made several small changes to it.
 
 **Fixes**
