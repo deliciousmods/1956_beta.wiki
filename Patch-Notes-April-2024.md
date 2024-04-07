@@ -5,8 +5,11 @@
 
 **Additions**
 * Restored Transport Plane tier 2, its a separate tech for non-BBA owners, and under medium frame 1940 for BBA owners.
+* Added an Italian anti-fascist and a British communist advisor.
+* [LaR] Added new operatives (except those used differently by r56).
 
 **Adjustments and Balance**
+* Lots of city fall events which were checked by the game every 2 days for no reason now use less CPU intensive triggers
 * Iran's expansionist content has been reworked. Small changes have also been made to their focus tree.
 * Buffed Japan's Supremacy of Technology so it is a bit less inferior to Supremacy of Will.
 * Rebalanced some of the R56-only laws so they are more comparable in value.
@@ -15,6 +18,8 @@
 * [NSB] Finland can no longer do the Continuation War if the Winter War didn't happen.
 * [ToA] Added Colombia to Brazil's "Panama Push".
 * [ToA] Improved the layout of the Paraguay tree, and made several small changes to it.
+
+
 
 **Fixes**
 * Fixed India's provincial elections.
@@ -31,10 +36,13 @@
 * Told the game something most HOI4 gamers may not know, women are actually women. (this is not an April fool's joke)
 * [BftB] Turkish DLC tree AI will only do the Balkan Pact if there are at least 2 candidate members, instead of when there is less than 2 as was wrongly set.
 * [LaR] Victorious communist republican Spain will not become a puppet of the Russia if it has expelled the communists (or started the process)
+* [LaR] A number of agents have now learned that we have changed the early game to include the mandate of Palestine.
 * [ToA] Fixed DLC events referring to the wrong map states/regions
 
 **GFX**
 * [LaR] Portrait for the British spy Peter Tennant
+* New capitulation pictures mostly for the USSR
+
 
 **Map** (not savegame-breaking)
 * More of Niger now falls outside the desert and is passable in its south.
