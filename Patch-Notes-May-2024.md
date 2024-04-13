@@ -4,7 +4,7 @@
 **Fixes**
 * Fixed releasing Ukraine forcing you to play as Ukraine.
 * Fixed Argentina starting with the wrong leader.
-* Fixed multiple small issues in the Road to 56 Lithuania tree.
+* Fixed multiple small issues in the R56 Lithuania tree.
 * Nerfed the Turkish Red Army idea from the R56 Turkey tree to 2% conscription from 10%.
 
 **Credits**
