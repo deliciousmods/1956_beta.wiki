@@ -3,6 +3,8 @@
 
 **Additions**
 * Added a few historical characters to Sinkiang 
+* Added a character trait to the commander version of Yan Xishan based on a note I left to myself years ago...
+
 
 **Fixes**
 * Fixed releasing Ukraine forcing you to play as Ukraine.
