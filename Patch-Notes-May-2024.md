@@ -1,5 +1,5 @@
 **Highlights**
-* The Emporium has cancelled their plan for world domination and retracted their services. Use the Game Rules if you wish to go back in time!
+* The Emporium has cancelled their plan for world domination and retracted their services. Use the Game Rules to go back in time!
 
 **Fixes**
 * Fixed releasing Ukraine forcing you to play as Ukraine.
