@@ -2,7 +2,7 @@
 * The Emporium has cancelled their plan for world domination and retracted their services. Use the Game Rules to go back in time!
 
 **Additions**
-* Added a few historical characters to Sinkiang 
+* Added a few historical characters to Sinkiang and other cliques
 * Added a character trait to the commander version of Yan Xishan based on a note I left to myself years ago...
 
 
