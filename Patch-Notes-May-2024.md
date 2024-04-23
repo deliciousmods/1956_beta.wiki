@@ -4,7 +4,8 @@
 **Additions**
 * Added a few historical characters to Sinkiang and other cliques.
 * Added a character trait to the commander version of Yan Xishan.
-
+* Added new states in Xibei San Ma and Czechoslovakia.
+* Added Easter Island to the map.
 
 **Fixes**
 * Fixed releasing Ukraine forcing you to play as Ukraine.
