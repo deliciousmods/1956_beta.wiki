@@ -7,6 +7,9 @@
 * Added new states in Xibei San Ma and Czechoslovakia.
 * Added Easter Island to the map.
 
+**Additions**
+* Removed Canadian, Australian and New Zealander TfV trees.
+
 **Fixes**
 * Fixed releasing Ukraine forcing you to play as Ukraine.
 * Fixed Argentina starting with the wrong leader.
