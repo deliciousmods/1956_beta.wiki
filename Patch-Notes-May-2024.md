@@ -6,9 +6,10 @@
 * Added a character trait to the commander version of Yan Xishan.
 * Added new states in Xibei San Ma and Czechoslovakia.
 * Added Easter Island to the map.
-
-**Additions**
 * Removed Canadian, Australian and New Zealander TfV trees.
+* Beersheba is now controlled by the Arab forces upon the collapse of the mandate
+
+
 
 **Fixes**
 * Fixed releasing Ukraine forcing you to play as Ukraine.
@@ -17,6 +18,8 @@
 * Nerfed the Turkish Red Army idea from the R56 Turkey tree to 2% conscription from 10%.
 * Fixed the capitulation pictures which had been wrongly implemented last time.
 * Fixed a democratic Venezuelan advisor having a missing requirement for recruitment.
+* The 1936 Arab Revolt will now trigger at the historical date (19th of April 1936)
+* Iraq will no longer get the Israeli ceasefire event if they didn't join the war in the first place.
 * [NSB] Fixed an oversight in the r56 Ethiopian focus tree caused by a condition originally in the BBA Ethiopian tree.
 
 
