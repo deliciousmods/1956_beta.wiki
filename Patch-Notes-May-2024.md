@@ -8,6 +8,8 @@
 * Added Easter Island to the map.
 * Removed Canadian, Australian and New Zealander TfV trees.
 * Beersheba is now controlled by the Arab forces upon the collapse of the mandate
+* Jordan can now rename itself from the Emirate of Transjordan to the Hashemite Kingdom of Jordan if it controls the west bank (Doing so will also core any controlled states west of the Jordan river)
+
 
 
 
