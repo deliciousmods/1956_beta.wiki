@@ -22,12 +22,19 @@
 * Fixed a democratic Venezuelan advisor having a missing requirement for recruitment.
 * The 1936 Arab Revolt will now trigger at the historical date (19th of April 1936)
 * Iraq will no longer get the Israeli ceasefire event if they didn't join the war in the first place.
+* Ending Finnish civil wars will return your capital to Helsinki.
+* Fixed typos in an event describing an assassination of Hitler.
+* Found and buried the evil clone of Jakob Labart (unless it was the other one? What could possibly go wrong?)
+* [MtG] Fixed a Mexican event granting tank licenses but not taking into account the NSB system
+* [NSB] Added a missing Ethiopian scripted trigger regarding military academies.
 * [NSB] Fixed an oversight in the r56 Ethiopian focus tree caused by a condition originally in the BBA Ethiopian tree.
 
+* Removed lines regarding the now integrated DLCs (it will probably takes some time to remove all of them)
 
 **GFX**
 * Added new unique capitulation pictures
-
+* Iran will have the Romanian R1 (actually a Czech tankette)
+* Peruvian tank textures (based on Czech tanks)
 
 **Credits**
 * Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
