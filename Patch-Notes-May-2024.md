@@ -4,8 +4,8 @@
 **Additions**
 * Added a few historical characters to Sinkiang and other cliques.
 * Added a character trait to the commander version of Yan Xishan.
-* Added new states in Xibei San Ma and Czechoslovakia.
-* Added Easter Island to the map.
+* Added a new state in Xibei San Ma.
+* Added Easter Island and the Channel Islands to the map.
 * Removed Canadian, Australian and New Zealander TfV trees.
 * Beersheba is now controlled by the Arab forces upon the collapse of the mandate
 * Jordan can now rename itself from the Emirate of Transjordan to the Hashemite Kingdom of Jordan if it controls the west bank (Doing so will also core any controlled states west of the Jordan river)
