@@ -1,3 +1,6 @@
+Warning: This update brings savegame-breaking mapchanges
+Tip: You can switch between the Beta and Main release during the beta week to ensure you won't lose your saves. Map changes on the beta but you have a savegame going? Finish your save on the release version then go to the beta. And vice versa.
+
 **Highlights**
 * The Emporium has cancelled their plan for world domination and retracted their services. Use the Game Rules to go back in time!
 
