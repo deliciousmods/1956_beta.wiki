@@ -8,12 +8,17 @@
 * Added Easter Island and the Channel Islands to the map.
 * Removed Canadian, Australian and New Zealander TfV trees.
 * Added the Italian and German invasions of Monaco. Also added the death of Louis II.
-* Beersheba is now controlled by the Arab forces upon the collapse of the mandate
-* Jordan can now rename itself from the Emirate of Transjordan to the Hashemite Kingdom of Jordan if it controls the west bank (Doing so will also core any controlled states west of the Jordan river)
-* Added a new ruler for communist Germany
-* Tooltip changes for communist and democratic Germany to make the focus effects more easy to understand
-
-
+* Beersheba is now controlled by the Arab forces upon the collapse of the mandate.
+* Jordan can now rename itself from the Emirate of Transjordan to the Hashemite Kingdom of Jordan if it controls the west bank (Doing so will also core any controlled states west of the Jordan river).
+* Added a new ruler for communist Germany.
+* Tooltip changes for communist and democratic Germany to make the focus effects more easy to understand.
+* [AI] - The AI has been updated, see the full list bellow
+* The AI has been told how to design proper tanks. This is an ongoing process though and it is currently primarily the Major Nations that do these new designs.
+* The AI has been told how to design proper planes, this ranges from Fighters and CAS to Medium Bombers.
+* The AI will now field better Tank Divisions, making those who field tanks a larger threat, Anti-Tank research is recommended.
+* The AI will now devote some research slots at appropriate timings to for Tank, Air and Artillery Research
+* The Italian AI will no longer send hundreds of thousands to die in Eastern Africa after beating up the Ethiopians
+* Added a new Formable Nation for Ukraine and Ruthenia, the Republic of Greater Ukraine
 
 
 **Fixes**
@@ -31,8 +36,19 @@
 * [MtG] Fixed a Mexican event granting tank licenses but not taking into account the NSB system
 * [NSB] Added a missing Ethiopian scripted trigger regarding military academies.
 * [NSB] Fixed an oversight in the r56 Ethiopian focus tree caused by a condition originally in the BBA Ethiopian tree.
+* Added National Spirit that prevents Vichy France from instantly rejoining the Axis upon the completion of the German Focus Case Anton.
+* Issue with the Soviet Non-Communist Civil War has been fixed, countries should now rebel when appropriate once more.
+* Removed Volkswagen and Deutsche Arbeitsfront ideas and merged into Volksgemeinschaft to reduce Idea Icon Bloat on Germany
 
 * Removed lines regarding the now integrated DLCs (it will probably takes some time to remove all of them)
+
+**Balancing**
+* [BBA] - IC cost has been increased across the board
+* [BBA] - Medium Airframe 1 and 2 have had their Speed increased
+* [BBA] - Medium Airframe 1, 2 and 3 have had their Air Defense increased
+* [NSB] - Light Tank 1936 has been moved to 1937
+* Improved and Advanced Equipment conversion Technologies have been removed and had their bonuses transferred over into Machine Tool tech line at a reduced bonus.
+
 
 **GFX**
 * Added new unique capitulation pictures
