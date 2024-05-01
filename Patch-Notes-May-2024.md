@@ -10,6 +10,8 @@
 * Added the Italian and German invasions of Monaco. Also added the death of Louis II.
 * Beersheba is now controlled by the Arab forces upon the collapse of the mandate
 * Jordan can now rename itself from the Emirate of Transjordan to the Hashemite Kingdom of Jordan if it controls the west bank (Doing so will also core any controlled states west of the Jordan river)
+* Added a new ruler for communist Germany
+* Tooltip changes for communist and democratic Germany to make the focus effects more easy to understand
 
 
 
