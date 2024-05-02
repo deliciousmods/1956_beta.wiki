@@ -5,7 +5,7 @@ Tip: You can switch between the Beta and Main release during the beta week to en
 **Highlights**
 * The Emporium has cancelled their plan for world domination and retracted their services. Use the Game Rules to go back in time!
 * All resources have been rebalanced to fit historical production in 1936!
-* Overhauled/reworked focus tree for the following nations:
+* Overhauled/reworked focus trees for the following nations:
   * Philippines
   * Indonesia (Dutch East Indies)
   * Tibet
