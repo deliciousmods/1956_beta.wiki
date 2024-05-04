@@ -37,7 +37,6 @@ Tip: You can switch between the Beta and Main release during the beta week to en
 * Tonga, Easter Island and Channel Islands have been added.
 * Tibet's borders have been completely redrawn, they will also start with Arunachal Pradesh (Lhoyü), check India for more content regarding that.
 * Jafurah state has been added in Arabia, Rub' al Khali has been redrawn and made impassable.
-* Sudetenland has been split into two states, North and South Sudetenland, Austria players rejoice!
 * Some parts of the British Pacific colonies have been transferred to Australia, most notably Nauru and parts of the Solomon Islands.
 * Many other islands and other borders have received minor tweaks, most major one being Okinawa which has been downsized.
 * Removed Volkswagen and Deutsche Arbeitsfront ideas and merged into Volksgemeinschaft to reduce Idea Icon Bloat on Germany.
