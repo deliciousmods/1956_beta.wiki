@@ -17,18 +17,10 @@ Tip: You can switch between the Beta and Main release during the beta week to en
 * Nepal no longer starts as a British protectorate.
 * Added a few historical characters to Sinkiang and other cliques.
 * Added a character trait to the commander version of Yan Xishan.
-* Removed Canadian, Australian and New Zealander TfV trees.
 * Added the Italian and German invasions of Monaco. Also added the death of Louis II.
 * Beersheba is now controlled by the Arab forces upon the collapse of the mandate.
 * Jordan can now rename itself from the Emirate of Transjordan to the Hashemite Kingdom of Jordan if it controls the west bank (Doing so will also core any controlled states west of the Jordan river).
 * Added a new ruler for communist Germany.
-* Tooltip changes for communist and democratic Germany to make the focus effects more easy to understand.
-* [AI] - The AI has been updated, see the full list bellow
-* The AI has been told how to design proper tanks. This is an ongoing process though and it is currently primarily the Major Nations that do these new designs.
-* The AI has been told how to design proper planes, this ranges from Fighters and CAS to Medium Bombers.
-* The AI will now field better Tank Divisions, making those who field tanks a larger threat, Anti-Tank research is recommended.
-* The AI will now devote some research slots at appropriate timings to for Tank, Air and Artillery Research.
-* The Italian AI will no longer send hundreds of thousands to die in Eastern Africa after beating up the Ethiopians.
 * Added a new Formable Nation for Ukraine and Ruthenia, the Republic of Greater Ukraine.
 
 **Adjustments**
@@ -40,6 +32,8 @@ Tip: You can switch between the Beta and Main release during the beta week to en
 * Some parts of the British Pacific colonies have been transferred to Australia, most notably Nauru and parts of the Solomon Islands.
 * Many other islands and other borders have received minor tweaks, most major one being Okinawa which has been downsized.
 * Removed Volkswagen and Deutsche Arbeitsfront ideas and merged into Volksgemeinschaft to reduce Idea Icon Bloat on Germany.
+* Removed Canadian, Australian and New Zealander TfV trees.
+* Tooltip changes for communist and democratic Germany to make the focus effects more easy to understand.
 
 **Fixes**
 * Fixed releasing Ukraine forcing you to play as Ukraine.
@@ -70,6 +64,13 @@ Tip: You can switch between the Beta and Main release during the beta week to en
 * Added new unique capitulation pictures
 * Iran will have the Romanian R1 (actually a Czech tankette)
 * Peruvian tank textures (based on Czech tanks)
+
+**AI**
+* The AI will now field better tank divisions, making those who can field tanks a larger threat, anti-tank may now actually be useful against AI.
+* The AI will now devote some research slots at appropriate timings to for tank, air and artillery research.
+* The Italian AI will avoid stationing lots of troops in East Africa where they are likely to be cut off.
+* [BBA] The AI has been told how to design proper planes, this ranges from Fighters and CAS to Medium Bombers.
+* [NSB] The AI has been told how to design proper tanks. This is an ongoing process though and it is currently primarily the Major Nations that do these new designs.
 
 **Credits**
 * Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
