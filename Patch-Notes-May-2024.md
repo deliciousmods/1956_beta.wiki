@@ -40,6 +40,7 @@ Tip: You can switch between the Beta and Main release during the beta week to en
 * Sudetenland has been split into two states, North and South Sudetenland, Austria players rejoice!
 * Some parts of the British Pacific colonies have been transferred to Australia, most notably Nauru and parts of the Solomon Islands.
 * Many other islands and other borders have received minor tweaks, most major one being Okinawa which has been downsized.
+* Removed Volkswagen and Deutsche Arbeitsfront ideas and merged into Volksgemeinschaft to reduce Idea Icon Bloat on Germany.
 
 **Fixes**
 * Fixed releasing Ukraine forcing you to play as Ukraine.
@@ -53,20 +54,18 @@ Tip: You can switch between the Beta and Main release during the beta week to en
 * Ending Finnish civil wars will return your capital to Helsinki.
 * Fixed typos in an event describing an assassination of Hitler.
 * Found and buried the evil clone of Jakob Labart (unless it was the other one? What could possibly go wrong?)
+* Added National Spirit that prevents Vichy France from instantly rejoining the Axis upon the completion of the German Focus Case Anton.
 * [MtG] Fixed a Mexican event granting tank licenses but not taking into account the NSB system
 * [NSB] Added a missing Ethiopian scripted trigger regarding military academies.
 * [NSB] Fixed an oversight in the r56 Ethiopian focus tree caused by a condition originally in the BBA Ethiopian tree.
-* Added National Spirit that prevents Vichy France from instantly rejoining the Axis upon the completion of the German Focus Case Anton.
-* Issue with the Soviet Non-Communist Civil War has been fixed, countries should now rebel when appropriate once more.
-* Removed Volkswagen and Deutsche Arbeitsfront ideas and merged into Volksgemeinschaft to reduce Idea Icon Bloat on Germany.
-* Removed lines regarding the now integrated DLCs (it will probably takes some time to remove all of them).
+* [NSB] Issue with the Soviet Non-Communist Civil War has been fixed, countries should now rebel when appropriate once more.
 
 **Balancing**
-* [BBA] - IC cost has been increased across the board
+* Improved and Advanced Equipment conversion Technologies have been removed and had their bonuses transferred over into Machine Tool tech line at a reduced bonus
+* [BBA] - Plane IC cost has been increased across the board, with non-jet engine cost scaling more similar to their performance scaling.
 * [BBA] - Medium Airframe 1 and 2 have had their Speed increased
 * [BBA] - Medium Airframe 1, 2 and 3 have had their Air Defense increased
 * [NSB] - Light Tank 1936 has been moved to 1937
-* Improved and Advanced Equipment conversion Technologies have been removed and had their bonuses transferred over into Machine Tool tech line at a reduced bonus
 
 **GFX**
 * Added new unique capitulation pictures
