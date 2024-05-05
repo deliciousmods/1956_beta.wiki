@@ -5,35 +5,32 @@ Tip: You can switch between the Beta and Main release during the beta week to en
 **Highlights**
 * The Emporium has cancelled their plan for world domination and retracted their services. Use the Game Rules to go back in time!
 * All resources have been rebalanced to fit historical production in 1936!
-* Overhauled/reworked focus trees for the following nations:
-  * Philippines
-  * Indonesia (Dutch East Indies)
-  * Tibet
-  * Saudi Arabia
-  * Bhutan
+* Overhauled/reworked focus trees for the Philippines, Dutch East Indies, Tibet, Saudi Arabia and Bhutan!
 
 **Additions**
-* The Majapahit formable has been replaced by the Pan-Malay Confederation, now also available for the Philippines.
-* Nepal no longer starts as a British protectorate.
+* Tonga, Easter Island and Channel Islands have been added on the map.
 * Added a few historical characters to Sinkiang and other cliques.
 * Added a character trait to the commander version of Yan Xishan.
 * Added the Italian and German invasions of Monaco. Also added the death of Louis II.
-* Beersheba is now controlled by the Arab forces upon the collapse of the mandate.
 * Jordan can now rename itself from the Emirate of Transjordan to the Hashemite Kingdom of Jordan if it controls the west bank (Doing so will also core any controlled states west of the Jordan river).
 * Added a new ruler for communist Germany.
-* Added a new Formable Nation for Ukraine and Ruthenia, the Republic of Greater Ukraine.
+* Added a new Formable nation for Ukraine and Ruthenia, the Republic of Greater Ukraine.
+* [LaR] Added a new spy to the Soviet Union.
 
 **Adjustments**
-* Many nation's have received rebalancing to their population to fit the historical population!
+* The Majapahit formable has been replaced by the Pan-Malay Confederation, now also available for the Philippines.
+* Nepal no longer starts as a British protectorate.
+* Beersheba is now controlled by the Arab forces upon the collapse of the mandate.
+* Many nation's have received rebalancing to their population to fit the historical population.
 * Xibei San Ma's states have been redrawn to fit both Greater Tibet and Greater Mongolia.
-* Tonga, Easter Island and Channel Islands have been added.
-* Tibet's borders have been completely redrawn, they will also start with Arunachal Pradesh (Lhoyü), check India for more content regarding that.
+* Tibet's borders have been completely redrawn and they will also start with Arunachal Pradesh (Lhoyü).
 * Jafurah state has been added in Arabia, Rub' al Khali has been redrawn and made impassable.
 * Some parts of the British Pacific colonies have been transferred to Australia, most notably Nauru and parts of the Solomon Islands.
-* Many other islands and other borders have received minor tweaks, most major one being Okinawa which has been downsized.
-* Removed Volkswagen and Deutsche Arbeitsfront ideas and merged into Volksgemeinschaft to reduce Idea Icon Bloat on Germany.
+* Many islands and borders regions have received minor tweaks, prominent being the downsized Okinawa.
+* Removed Volkswagen and Deutsche Arbeitsfront ideas and merged them into Volksgemeinschaft to reduce idea icon bloat on Germany.
 * Removed Canadian, Australian and New Zealander TfV trees.
 * Tooltip changes for communist and democratic Germany to make the focus effects more easy to understand.
+* Many of the world's leaders have abandoned despotism and now strife towards more fitting authoritarian ideologies.
 
 **Fixes**
 * Fixed releasing Ukraine forcing you to play as Ukraine.
@@ -46,9 +43,9 @@ Tip: You can switch between the Beta and Main release during the beta week to en
 * Iraq will no longer get the Israeli ceasefire event if they didn't join the war in the first place.
 * Ending Finnish civil wars will return your capital to Helsinki.
 * Fixed typos in an event describing an assassination of Hitler.
-* Found and buried the evil clone of Jakob Labart (unless it was the other one? What could possibly go wrong?)
-* Added National Spirit that prevents Vichy France from instantly rejoining the Axis upon the completion of the German Focus Case Anton.
-* [MtG] Fixed a Mexican event granting tank licenses but not taking into account the NSB system
+* Found and buried the evil clone of Jakob Labart (unless it was the other one? What could possibly go wrong?).
+* Added National Spirit that prevents Vichy France from instantly rejoining the Axis upon the completion of the German focus "Case Anton".
+* [MtG] Fixed a Mexican event granting tank licenses but not taking into account the NSB system.
 * [NSB] Added a missing Ethiopian scripted trigger regarding military academies.
 * [NSB] Fixed an oversight in the r56 Ethiopian focus tree caused by a condition originally in the BBA Ethiopian tree.
 * [NSB] Issue with the Soviet Non-Communist Civil War has been fixed, countries should now rebel when appropriate once more.
@@ -61,14 +58,14 @@ Tip: You can switch between the Beta and Main release during the beta week to en
 * [NSB] - Light Tank 1936 has been moved to 1937
 
 **GFX**
-* Added new unique capitulation pictures
-* Iran will have the Romanian R1 (actually a Czech tankette)
-* Peruvian tank textures (based on Czech tanks)
+* Added new unique capitulation pictures.
+* Iran will have the Romanian R1 (actually a Czech tankette).
+* Peruvian tank textures (based on Czech tanks).
 
 **AI**
 * The AI will now field better tank divisions, making those who can field tanks a larger threat, anti-tank may now actually be useful against AI.
-* The AI will now devote some research slots at appropriate timings to for tank, air and artillery research.
-* The Italian AI will avoid stationing lots of troops in East Africa where they are likely to be cut off.
+* AI will now devote some research slots at appropriate timings for tank, air and artillery research.
+* Italian AI will avoid stationing lots of troops in East Africa where they are likely to be cut off.
 * [BBA] The AI has been told how to design proper planes, this ranges from Fighters and CAS to Medium Bombers.
 * [NSB] The AI has been told how to design proper tanks. This is an ongoing process though and it is currently primarily the Major Nations that do these new designs.
 
