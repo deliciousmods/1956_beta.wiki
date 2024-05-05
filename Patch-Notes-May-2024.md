@@ -45,6 +45,7 @@ Tip: You can switch between the Beta and Main release during the beta week to en
 * Fixed typos in an event describing an assassination of Hitler.
 * Found and buried the evil clone of Jakob Labart (unless it was the other one? What could possibly go wrong?).
 * Added National Spirit that prevents Vichy France from instantly rejoining the Axis upon the completion of the German focus "Case Anton".
+* Saarland no longer enters the void when Germany is disunited into Kingdoms by gamerule.
 * [MtG] Fixed a Mexican event granting tank licenses but not taking into account the NSB system.
 * [NSB] Added a missing Ethiopian scripted trigger regarding military academies.
 * [NSB] Fixed an oversight in the r56 Ethiopian focus tree caused by a condition originally in the BBA Ethiopian tree.
