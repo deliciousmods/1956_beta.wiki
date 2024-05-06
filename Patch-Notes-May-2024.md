@@ -68,6 +68,7 @@ Tip: You can switch between the Beta and Main release during the beta week to en
 **AI**
 * The AI will now field better tank divisions, making those who can field tanks a larger threat, anti-tank may now actually be useful against AI.
 * AI will now devote some research slots at appropriate timings for tank, air and artillery research.
+* China is now more hesitant to use wargoals on Xinjiang if it is guaranteed by the Soviets.
 * Italian AI will avoid stationing lots of troops in East Africa where they are likely to be cut off.
 * [BBA] The AI has been told how to design proper planes, this ranges from Fighters and CAS to Medium Bombers.
 * [NSB] The AI has been told how to design proper tanks. This is an ongoing process though and it is currently primarily the Major Nations that do these new designs.
