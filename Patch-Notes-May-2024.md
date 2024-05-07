@@ -20,6 +20,7 @@ Tip: You can switch between the Beta and Main release during the beta week to en
 * [LaR] Added two decisions to Francoist Spain featuring concessions to carlists.
 * [AAT] Added Deutsche Werke, builder of the Lützow and the Graf Zeppelin as an MIO.
 * [ToA] The Inuit state will use the shared arctic military branch.
+* Adjusted two define values to reduce in-game CPU usage (Noticeable for those with weaker CPUs. Not so noticeable change if at all for those with good CPUs) 
 
 
 **Adjustments**
