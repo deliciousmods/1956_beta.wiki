@@ -63,6 +63,7 @@ Tip: You can switch between the Beta and Main release during the beta week to en
 * Removed an unexpecte cameo of Francisco Franco in Republican Spain.
 * Cuban and Panaman elections of 1936 will now promote a correct candidate.
 * Improved timings of several resignations and death events for UK.
+* [non-BBA] Added missing branch hiding in the Italian tree.
 * [MtG] Fixed a Mexican event granting tank licenses but not taking into account the NSB system.
 * [LaR] Franco from now on will not be replaced by his incompetent doppelganger who was only willing to restore the Spanish monarchy.
 * [NSB] Fixed two Mexican character with large portraits as their small portrait when they are given a high command role.
