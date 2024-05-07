@@ -15,14 +15,15 @@ Tip: You can switch between the Beta and Main release during the beta week to en
 * Added the Italian and German invasions of Monaco. Also added the death of Louis II.
 * Jordan can now rename itself from the Emirate of Transjordan to the Hashemite Kingdom of Jordan if it controls the west bank (Doing so will also core any controlled states west of the Jordan river).
 * Added a new ruler for communist Germany.
-* Added a new Formable nation for Ukraine and Ruthenia, the Republic of Greater Ukraine.
-* [AAT] Added Deutsche Werke, builder of the Lützow and the Graf Zeppelin as an MIO
+* Added a new formable nation for Ukraine and Ruthenia, the Republic of Greater Ukraine.
 * [LaR] Added a new spy to the Soviet Union.
 * [LaR] Added two decisions to Francoist Spain featuring concessions to carlists.
-* [ToA] The Inuit state will use the shared arctic military branch
+* [AAT] Added Deutsche Werke, builder of the Lützow and the Graf Zeppelin as an MIO.
+* [ToA] The Inuit state will use the shared arctic military branch.
 
 
 **Adjustments**
+* Removed Canadian, South African, Australian and New Zealander TfV trees.
 * The Majapahit formable has been replaced by the Pan-Malay Confederation, now also available for the Philippines.
 * Nepal no longer starts as a British protectorate.
 * Beersheba is now controlled by the Arab forces upon the collapse of the mandate.
@@ -34,10 +35,13 @@ Tip: You can switch between the Beta and Main release during the beta week to en
 * Yaren is now the capital of Nauru.
 * Many islands and borders regions have received minor tweaks, prominent being the downsized Okinawa.
 * Removed Volkswagen and Deutsche Arbeitsfront ideas and merged them into Volksgemeinschaft to reduce idea icon bloat on Germany.
-* Removed Canadian, Australian and New Zealander TfV trees.
 * Tooltip changes for communist and democratic Germany to make the focus effects more easy to understand.
 * Many of the world's leaders have abandoned despotism and now strife towards more fitting authoritarian ideologies.
 * Implemented the change to the high command commando traits and boosted the generic special forces spirit.
+* Made "Versailles Denounced" to be a timed national spirit for Germany.
+* [LaR] Carlists should no longer rise up on historical settings.
+* [BBA] Haile Selassie will be less reckless and will try to leave Ethiopia a few days earlier.
+* [BBA] Slightly buffed the "Temporare Moral Boost" national spirit for Ethiopia.
 
 
 **Fixes**
@@ -55,9 +59,12 @@ Tip: You can switch between the Beta and Main release during the beta week to en
 * Added National Spirit that prevents Vichy France from instantly rejoining the Axis upon the completion of the German focus "Case Anton".
 * Saarland no longer enters the void when Germany is disunited into Kingdoms by gamerule.
 * The Celtic Union will gain a core on the Isle of Mann.
-* The Papal States won't trigger the fall of Rome
-* [LaR] Franco from now on will not be replaced by his incompetent doppelganger who was only willing to restore the Spanish monarchy.
+* The Papal States won't trigger the fall of Rome.
+* Removed an unexpecte cameo of Francisco Franco in Republican Spain.
+* Cuban and Panaman elections of 1936 will now promote a correct candidate.
+* Improved timings of several resignations and death events for UK.
 * [MtG] Fixed a Mexican event granting tank licenses but not taking into account the NSB system.
+* [LaR] Franco from now on will not be replaced by his incompetent doppelganger who was only willing to restore the Spanish monarchy.
 * [NSB] Fixed two Mexican character with large portraits as their small portrait when they are given a high command role.
 * [NSB] Added a missing Ethiopian scripted trigger regarding military academies.
 * [NSB] Fixed an oversight in the r56 Ethiopian focus tree caused by a condition originally in the BBA Ethiopian tree.
@@ -84,6 +91,12 @@ Tip: You can switch between the Beta and Main release during the beta week to en
 * Italian AI will avoid stationing lots of troops in East Africa where they are likely to be cut off.
 * [BBA] The AI has been told how to design proper planes, this ranges from Fighters and CAS to Medium Bombers.
 * [NSB] The AI has been told how to design proper tanks. This is an ongoing process though and it is currently primarily the Major Nations that do these new designs.
+
+**Localization**
+* Fixed broken localization in Manchurian focus tree.
+
+**Misc**
+* Removed the "replace" folder with .gfx files, effectively merging its content with the one from parent directory.
 
 **Credits**
 * Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
