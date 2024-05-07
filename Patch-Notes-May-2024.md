@@ -9,14 +9,18 @@ Tip: You can switch between the Beta and Main release during the beta week to en
 
 **Additions**
 * Tonga, Easter Island and Channel Islands have been added on the map.
+* Mauritius now claims Diego Garcia as their own.
 * Added a few historical characters to Sinkiang and other cliques.
 * Added a character trait to the commander version of Yan Xishan.
 * Added the Italian and German invasions of Monaco. Also added the death of Louis II.
 * Jordan can now rename itself from the Emirate of Transjordan to the Hashemite Kingdom of Jordan if it controls the west bank (Doing so will also core any controlled states west of the Jordan river).
 * Added a new ruler for communist Germany.
 * Added a new Formable nation for Ukraine and Ruthenia, the Republic of Greater Ukraine.
+* [AAT] Added Deutsche Werke, builder of the Lützow and the Graf Zeppelin as an MIO
 * [LaR] Added a new spy to the Soviet Union.
 * [LaR] Added two decisions to Francoist Spain featuring concessions to carlists.
+* [ToA] The Inuit state will use the shared arctic military branch
+
 
 **Adjustments**
 * The Majapahit formable has been replaced by the Pan-Malay Confederation, now also available for the Philippines.
@@ -27,11 +31,14 @@ Tip: You can switch between the Beta and Main release during the beta week to en
 * Tibet's borders have been completely redrawn and they will also start with Arunachal Pradesh (Lhoyü).
 * Jafurah state has been added in Arabia, Rub' al Khali has been redrawn and made impassable.
 * Some parts of the British Pacific colonies have been transferred to Australia, most notably Nauru and parts of the Solomon Islands.
+* Yaren is now the capital of Nauru.
 * Many islands and borders regions have received minor tweaks, prominent being the downsized Okinawa.
 * Removed Volkswagen and Deutsche Arbeitsfront ideas and merged them into Volksgemeinschaft to reduce idea icon bloat on Germany.
 * Removed Canadian, Australian and New Zealander TfV trees.
 * Tooltip changes for communist and democratic Germany to make the focus effects more easy to understand.
 * Many of the world's leaders have abandoned despotism and now strife towards more fitting authoritarian ideologies.
+* Implemented the change to the high command commando traits and boosted the generic special forces spirit.
+
 
 **Fixes**
 * Fixed releasing Ukraine forcing you to play as Ukraine.
@@ -47,11 +54,16 @@ Tip: You can switch between the Beta and Main release during the beta week to en
 * Found and buried the evil clone of Jakob Labart (unless it was the other one? What could possibly go wrong?).
 * Added National Spirit that prevents Vichy France from instantly rejoining the Axis upon the completion of the German focus "Case Anton".
 * Saarland no longer enters the void when Germany is disunited into Kingdoms by gamerule.
+* The Celtic Union will gain a core on the Isle of Mann.
+* The Papal States won't trigger the fall of Rome
 * [LaR] Franco from now on will not be replaced by his incompetent doppelganger who was only willing to restore the Spanish monarchy.
 * [MtG] Fixed a Mexican event granting tank licenses but not taking into account the NSB system.
+* [NSB] Fixed two Mexican character with large portraits as their small portrait when they are given a high command role.
 * [NSB] Added a missing Ethiopian scripted trigger regarding military academies.
 * [NSB] Fixed an oversight in the r56 Ethiopian focus tree caused by a condition originally in the BBA Ethiopian tree.
 * [NSB] Issue with the Soviet Non-Communist Civil War has been fixed, countries should now rebel when appropriate once more.
+* [ToA] Indigenous tags will not miss starting r56 techs
+* [ToA] Fixed a focus tree overlap when selecting the democratic branch in Argentina
 
 **Balancing**
 * Improved and Advanced Equipment conversion Technologies have been removed and had their bonuses transferred over into Machine Tool tech line at a reduced bonus
