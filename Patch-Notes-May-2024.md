@@ -97,8 +97,5 @@ Tip: You can switch between the Beta and Main release during the beta week to en
 **Localization**
 * Fixed broken localization in Manchurian focus tree.
 
-**Misc**
-* Removed the "replace" folder with .gfx files, effectively merging its content with the one from parent directory.
-
 **Credits**
 * Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
