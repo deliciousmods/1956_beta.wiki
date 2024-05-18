@@ -1,6 +1,7 @@
 **Highlights**
 
 **Additions**
+* The Venezuela focus tree layout has been adjusted to be more compact.
 
 **Adjustments**
 
