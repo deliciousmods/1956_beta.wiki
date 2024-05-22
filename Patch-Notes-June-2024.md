@@ -2,8 +2,10 @@
 
 **Additions**
 * The Venezuela focus tree layout has been adjusted to be more compact.
+* Redesigned and expanded the Irgun path for Israel
 
 **Adjustments**
+* Mandate of Palestine collapse war is now set as a civil war, meaning that once one side capitulates they will be instantly annexed instead of triggering a peace deal.
 
 **Bugfixes**
 * Reverted performance tweak of increasing event checking interval as it broke some events.
