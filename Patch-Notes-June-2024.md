@@ -6,9 +6,10 @@
 **Adjustments**
 * Mandate of Palestine collapse war is now set as a civil war, meaning that once one side capitulates they will be instantly annexed instead of triggering a peace deal.
 * The Venezuela focus tree layout has been adjusted to be more compact.
+* Going Greater Italy now grants a free wargoal on Switzerland
 
 **Bugfixes**
-* Missing state cores for the Macedonian Empire, and (insert other fixed formables when done) have been fixed.
+* Fixed gaps in cores of the Macedonian Empire and Roman Empire formable decisions, Bosporan Kingdom gets puppeted when released.
 * Reverted performance tweak of increasing event checking interval as it broke some events.
 * Removed crossing ability between France and the Channel Islands introduced last update, as it confused the AI and allowed convoy-less trade between France and UK.
 
