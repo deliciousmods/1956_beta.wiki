@@ -9,7 +9,7 @@
 * Going Greater Italy now grants a free wargoal on Switzerland
 
 **Bugfixes**
-* Fixed gaps in cores of the Macedonian Empire and Roman Empire formable decisions, Bosporan Kingdom gets puppeted when released.
+* Fixed gaps in cores of the Macedonian Empire, Greater Italy and Roman Empire formable decisions, Bosporan Kingdom gets puppeted when released.
 * Reverted performance tweak of increasing event checking interval as it broke some events.
 * Removed crossing ability between France and the Channel Islands introduced last update, as it confused the AI and allowed convoy-less trade between France and UK.
 
