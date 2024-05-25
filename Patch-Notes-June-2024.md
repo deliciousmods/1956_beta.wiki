@@ -7,6 +7,7 @@
 * Mandate of Palestine collapse war is now set as a civil war, meaning that once one side capitulates they will be instantly annexed instead of triggering a peace deal.
 * The Venezuela focus tree layout has been adjusted to be more compact.
 * Going Greater Italy now grants a free wargoal on Switzerland
+* Intermarium and a Baltic Alliance are no longer indirectly mutually exclusive for Poland.
 
 **Bugfixes**
 * Fixed gaps in cores of the Macedonian Empire, Greater Italy and Roman Empire formable decisions, Bosporan Kingdom gets puppeted when released.
