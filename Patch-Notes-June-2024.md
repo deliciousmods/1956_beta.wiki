@@ -15,5 +15,8 @@
 * Removed crossing ability between France and the Channel Islands introduced last update, as it confused the AI and allowed convoy-less trade between France and UK.
 * Fixed a bug where Batista's influence would not be removed from Cuba upon turning communist. 
 
+**Localization**
+* Portugal's Fascist name has been switched from 'Nacista Portugal' to 'Portuguese Empire'.
+
 **Credits**
 * Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
