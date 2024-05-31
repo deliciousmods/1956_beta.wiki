@@ -3,6 +3,10 @@
 **Additions**
 * Redesigned and expanded the Irgun path for Israel
 * Added Decisions to allow Prince Gustaf's Coup Path Sweden to Re-Establish the Livonian Protectorate along with a series of Decisions to expand it
+* Added some communist advisors for Bulgaria.
+* Added an option to disable the AI Coordination Decisions showcase.
+* Added a new character for Manchuria.
+* Added a few focuses to Qing and pro-Japanese Manchurian branches.
 
 **Adjustments**
 * Mandate of Palestine collapse war is now set as a civil war, meaning that once one side capitulates they will be instantly annexed instead of triggering a peace deal.
@@ -11,15 +15,40 @@
 * Intermarium and a Baltic Alliance are no longer indirectly mutually exclusive for Poland.
 * Redesigned Prince Gustaf's Coup Coring Decisions and expanded upon them
 * Kashubia have had their claim on Hinterpommern replaced with a claim on Poznan
+* Improved tooltips and added helpful indicators for decisions regarding the support of puppet governments.
+* Increased Chinese minimum capitulation threshold from 0% to 3%.
+* Persian liberation of Arabia now features a dynamic wargoal.
+* "Mechanized Marine Commandos" now provides extra +10% hard attack instead of inactive armour upgrade.
+* Decolonized SEA countries will not receive samples of free native commanders.
+* Set R56 Norway tree as default and added shared council branch for AAT owners.
+* Manchuria can't focus on warlords until they have dealt a solid strike to KMT/PRC.
+* Added a missing general role for one of the  Guatemalan commanders.
+* [non-BftB] Added a clarifying tooltip about army reform to a Greek r56 focus tree.
+* [MtG] UK can now evacuate colonial assets while being capitulated.
+* [BftB] Less political power spent in Bulgarian communist branch and for communist revolutionary.
+* [BftB] Integrating, destroying or Zveno-ying faction now hides effects on their loyalty in Bulgaria.
+* [BftB] Improved an event about a new communist Bulgaria leadership.
+* [BftB] Turkey will now be able to change ideology if party support is very high.
+* [NSB] Increased requirements to achieve the Third Rome legacy.
+* [BBA] Italy will lose the status of atomic innovator like in vanilla game.
+* [ToA] Replaced the starting Argentina dynamic modifiers with ideas.
 
 **Bugfixes**
 * Fixed gaps in cores of the Macedonian Empire, Greater Italy and Roman Empire formable decisions, Bosporan Kingdom gets puppeted when released.
 * Reverted performance tweak of increasing event checking interval as it broke some events.
 * Removed crossing ability between France and the Channel Islands introduced last update, as it confused the AI and allowed convoy-less trade between France and UK.
-* Fixed a bug where Batista's influence would not be removed from Cuba upon turning communist. 
+* Fixed a bug where Batista's influence would not be removed from Cuba upon turning communist.
+* Fixed Hormuz strait allowing ships to pass. 
+* [NSB] Added a sanity check for willingly becoming a Japanese Russia.
+
+**AI**
+* Soviets should be now more prepared to war with Finland if Karelia issue was not resolved.
+* Democratic AI will prioritise "Limited Autonomy" occupation law more often as long as resistance target is kept low enough.
+* PRC will be more reluctant to attack neighbouring warlords while being at war with one of their neighbours.
 
 **Localization**
-* Portugal's Fascist name has been switched from 'Nacista Portugal' to 'Portuguese Empire'.
+* Portugal's Fascist name has been switched from 'Nacista Portugal' to 'Portuguese Empire'.#
+* Fixed a missing loc on some Danish ideas regardding North Sea pact.
 
 **Credits**
 * Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
