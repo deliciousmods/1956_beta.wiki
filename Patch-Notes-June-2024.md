@@ -47,8 +47,8 @@
 * PRC will be more reluctant to attack neighbouring warlords while being at war with one of their neighbours.
 
 **Localization**
-* Portugal's Fascist name has been switched from 'Nacista Portugal' to 'Portuguese Empire'.#
-* Fixed a missing loc on some Danish ideas regardding North Sea pact.
+* Portugal's Fascist name has been switched from 'Nacista Portugal' to 'Portuguese Empire'.
+* Fixed missing localization on some Danish ideas related to the North Sea pact.
 
 **Credits**
 * Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
