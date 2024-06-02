@@ -40,7 +40,9 @@
 * Reverted performance tweak of increasing event checking interval as it broke some events.
 * Removed crossing ability between France and the Channel Islands introduced last update, as it confused the AI and allowed convoy-less trade between France and UK.
 * Fixed a bug where Batista's influence would not be removed from Cuba upon turning communist.
-* Fixed Hormuz strait allowing ships to pass. 
+* Fixed Hormuz strait allowing ships to pass.
+* Bessarabia should no longer be demanded from countries at war with the USSR.
+* [MtG] NKVD units inherited by some countries after dissolving the USSR by gamerule will now have their template unlocked.
 * [NSB] Added a sanity check for willingly becoming a Japanese Russia.
 * [ToA] Fixed a high command for Paraguay having no trait.
 * [ToA] Nerfed Paraguayan "French Volunteers" from 350k manpower (why, Paradox?) to 32k.
