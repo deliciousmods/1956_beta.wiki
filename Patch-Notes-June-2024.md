@@ -33,7 +33,7 @@
 * [BftB] Turkey will now be able to change ideology if party support is very high.
 * [NSB] Increased requirements to achieve the Third Rome legacy.
 * [BBA] Italy will lose the status of atomic innovator like in vanilla game.
-* [ToA] Replaced the starting Argentina dynamic modifiers with ideas.
+* [MtG] Disunited Soviet Union now has a focus to gain claims on lost land instead of starting with them, this makes them less of an immediate threat when playing one of the released countries.
 
 **Bugfixes**
 * Fixed gaps in cores of the Macedonian Empire, Greater Italy and Roman Empire formable decisions, Bosporan Kingdom gets puppeted when released.
