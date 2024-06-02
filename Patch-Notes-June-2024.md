@@ -42,6 +42,8 @@
 * Fixed a bug where Batista's influence would not be removed from Cuba upon turning communist.
 * Fixed Hormuz strait allowing ships to pass. 
 * [NSB] Added a sanity check for willingly becoming a Japanese Russia.
+* [ToA] Fixed a high command for Paraguay having no trait.
+* [ToA] Nerfed Paraguayan "French Volunteers" from 350k manpower (why, Paradox?) to 32k.
 
 **AI**
 * Soviets should be now more prepared to war with Finland if Karelia issue was not resolved.
