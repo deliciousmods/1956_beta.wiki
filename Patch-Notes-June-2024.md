@@ -24,7 +24,8 @@
 * Set R56 Norway tree as default and added shared council branch for AAT owners.
 * Manchuria can't focus on warlords until they have dealt a solid strike to KMT/PRC.
 * Added a missing general role for one of the  Guatemalan commanders.
-* Various adjustments to communist Germany
+* Various adjustments to communist Germany.
+* Player side of the 3-sided German civil war will now keep focus completion.
 * [non-BftB] Added a clarifying tooltip about army reform to a Greek r56 focus tree.
 * [MtG] UK can now evacuate colonial assets while being capitulated.
 * [BftB] Less political power spent in Bulgarian communist branch and for communist revolutionary.
