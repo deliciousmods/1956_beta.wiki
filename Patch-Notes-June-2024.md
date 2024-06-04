@@ -1,21 +1,22 @@
 **Highlights**
+* Redesigned and expanded the Irgun path for Israel.
+* Monarchist path for Mexico.
 
 **Additions**
-* Redesigned and expanded the Irgun path for Israel
-* Added Decisions to allow Prince Gustaf's Coup Path Sweden to Re-Establish the Livonian Protectorate along with a series of Decisions to expand it
+* Added Decisions to allow Prince Gustaf's Coup Path Sweden to Re-Establish the Livonian Protectorate along with a series of Decisions to expand it.
 * Added some communist advisors for Bulgaria.
 * Added an option to disable the AI Coordination Decisions showcase.
 * Added a new character for Manchuria.
 * Added a few focuses to Qing and pro-Japanese Manchurian branches.
-* Added elections to democratic Germany
+* Added elections to democratic Germany.
 
 **Adjustments**
 * Mandate of Palestine collapse war is now set as a civil war, meaning that once one side capitulates they will be instantly annexed instead of triggering a peace deal.
 * The Venezuela focus tree layout has been adjusted to be more compact.
-* Going Greater Italy now grants a free wargoal on Switzerland
+* Going Greater Italy now grants a free wargoal on Switzerland.
 * Intermarium and a Baltic Alliance are no longer indirectly mutually exclusive for Poland.
-* Redesigned Prince Gustaf's Coup Coring Decisions and expanded upon them
-* Kashubia have had their claim on Hinterpommern replaced with a claim on Poznan
+* Redesigned Prince Gustaf's Coup Coring Decisions and expanded upon them.
+* Kashubia have had their claim on Hinterpommern replaced with a claim on Poznan.
 * Improved tooltips and added helpful indicators for decisions regarding the support of puppet governments.
 * Increased Chinese minimum capitulation threshold from 0% to 3%.
 * Persian liberation of Arabia now features a dynamic wargoal.
@@ -55,7 +56,7 @@
 * PRC will be more reluctant to attack neighbouring warlords while being at war with one of their neighbours.
 
 **Localization**
-* Portugal's Fascist name has been switched from 'Nacista Portugal' to 'Portuguese Empire'.
+* Portugal's fascist name has been switched from 'Nacista Portugal' to 'Portuguese Empire'.
 * Fixed missing localization on some Danish ideas related to the North Sea pact.
 
 **Credits**
