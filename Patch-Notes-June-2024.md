@@ -14,6 +14,7 @@
 * Added a more historical 'Little Entente', replacing the mutual guarantees from CZE, ROM and YUG.
 * Iraq's tree and content has seen a minor overhaul in terms of effects, GFX etc.
 * More straight-forward Loya Jirga for Afghanistan as well as more decisions for the Tribal BoP, other content included.
+ * Syria's independenc war is now a bit more fleshed out if someone wishes to play as them.
 
 **Adjustments**
 * Mandate of Palestine collapse war is now set as a civil war, meaning that once one side capitulates they will be instantly annexed instead of triggering a peace deal.
