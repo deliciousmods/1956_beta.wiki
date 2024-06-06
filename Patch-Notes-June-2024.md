@@ -9,6 +9,10 @@
 * Added a new character for Manchuria.
 * Added a few focuses to Qing and pro-Japanese Manchurian branches.
 * Added elections to democratic Germany.
+* Added historical content, characters and GFX for the following nations: Yugoslavia, Belgium, Albania, Pakistan, Oman and Iran (as well as other nations).
+* Added a more historical 'Little Entente', replacing the mutual guarantees from CZE, ROM and YUG.
+* Iraq's tree and content has seen a minor overhaul in terms of effects, GFX etc.
+* More straight-forward Loya Jirga for Afghanistan as well as more decisions for the Tribal BoP, other content included.
 
 **Adjustments**
 * Mandate of Palestine collapse war is now set as a civil war, meaning that once one side capitulates they will be instantly annexed instead of triggering a peace deal.
@@ -27,6 +31,8 @@
 * Added a missing general role for one of the  Guatemalan commanders.
 * Various adjustments to communist Germany.
 * Player side of the 3-sided German civil war will now keep focus completion.
+* Most nations have had their starting civilian factories rebalanced to fit their historical industrial capacities.
+* Further resource adjustments. Most notably Greece.
 * [non-BftB] Added a clarifying tooltip about army reform to a Greek r56 focus tree.
 * [MtG] UK can now evacuate colonial assets while being capitulated.
 * [BftB] Less political power spent in Bulgarian communist branch and for communist revolutionary.
@@ -45,6 +51,7 @@
 * Fixed Hormuz strait allowing ships to pass.
 * Bessarabia should no longer be demanded from countries at war with the USSR.
 * Romania can no longer steal Bulgaria when it is already a puppet, instead the subjugation event is sent to Bulgaria's overlord when applicable.
+* Various fixes regarding newly added trees such as Tibet, Philippines and Saudi Arabia. Most notably, the event for Tibet will now display the correct effect.
 * [MtG] NKVD units inherited by some countries after dissolving the USSR by gamerule will now have their template unlocked.
 * [NSB] Added a sanity check for willingly becoming a Japanese Russia.
 * [ToA] Fixed a high command for Paraguay having no trait.
