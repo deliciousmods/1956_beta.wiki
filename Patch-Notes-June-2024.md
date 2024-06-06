@@ -1,6 +1,7 @@
 **Highlights**
 * Redesigned and expanded the Irgun path for Israel.
 * Monarchist path for Mexico.
+* Most nations have had their starting civilian factories rebalanced to fit their historical industrial capacities.
 
 **Additions**
 * Added Decisions to allow Prince Gustaf's Coup Path Sweden to Re-Establish the Livonian Protectorate along with a series of Decisions to expand it.
@@ -31,7 +32,6 @@
 * Added a missing general role for one of the  Guatemalan commanders.
 * Various adjustments to communist Germany.
 * Player side of the 3-sided German civil war will now keep focus completion.
-* Most nations have had their starting civilian factories rebalanced to fit their historical industrial capacities.
 * Further resource adjustments. Most notably Greece.
 * [non-BftB] Added a clarifying tooltip about army reform to a Greek r56 focus tree.
 * [MtG] UK can now evacuate colonial assets while being capitulated.
