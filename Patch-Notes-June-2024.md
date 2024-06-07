@@ -2,7 +2,6 @@
 * Redesigned and expanded the Irgun path for Israel.
 * Monarchist path for Mexico.
 * Most nations have had their starting civilian factories rebalanced to fit their historical industrial capacities.
-* Player controlled peace no longer applies when having 0 warscore or being on the losing side.
 
 **Additions**
 * Added Decisions to allow Prince Gustaf's Coup Path Sweden to Re-Establish the Livonian Protectorate along with a series of Decisions to expand it.
@@ -13,12 +12,14 @@
 * Added elections to democratic Germany.
 * Added historical content, characters and GFX for the following nations: Yugoslavia, Belgium, Albania, Pakistan, Oman and Iran (as well as other nations).
 * Added a more historical 'Little Entente', replacing the mutual guarantees from CZE, ROM and YUG.
+* Added additional characters for Liechtenstein and San Marino.
 * Iraq's tree and content has seen a minor overhaul in terms of effects, GFX etc.
 * More straight-forward Loya Jirga for Afghanistan as well as more decisions for the Tribal BoP, other content included.
  * Syria's independence war is now a bit more fleshed out if someone wishes to play as them.
 
 **Adjustments**
 * Mandate of Palestine collapse war is now set as a civil war, meaning that once one side capitulates they will be instantly annexed instead of triggering a peace deal.
+* Player controlled peace no longer applies when having 0 warscore or being on the losing side.
 * The Venezuela focus tree layout has been adjusted to be more compact.
 * Going Greater Italy now grants a free wargoal on Switzerland.
 * Intermarium and a Baltic Alliance are no longer indirectly mutually exclusive for Poland.
