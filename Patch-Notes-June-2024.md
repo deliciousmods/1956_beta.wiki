@@ -54,6 +54,7 @@
 * Bessarabia should no longer be demanded from countries at war with the USSR.
 * Romania can no longer steal Bulgaria when it is already a puppet, instead the subjugation event is sent to Bulgaria's overlord when applicable.
 * Various fixes regarding newly added trees such as Tibet, Philippines and Saudi Arabia. Most notably, the event for Tibet will now display the correct effect.
+* Made the Texas achievement actually possible.
 * [MtG] NKVD units inherited by some countries after dissolving the USSR by gamerule will now have their template unlocked.
 * [NSB] Added a sanity check for willingly becoming a Japanese Russia.
 * [ToA] Fixed a high command for Paraguay having no trait.
