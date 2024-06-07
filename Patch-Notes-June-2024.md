@@ -2,6 +2,7 @@
 * Redesigned and expanded the Irgun path for Israel.
 * Monarchist path for Mexico.
 * Most nations have had their starting civilian factories rebalanced to fit their historical industrial capacities.
+* Player controlled peace no longer applies when having 0 warscore or being on the losing side.
 
 **Additions**
 * Added Decisions to allow Prince Gustaf's Coup Path Sweden to Re-Establish the Livonian Protectorate along with a series of Decisions to expand it.
