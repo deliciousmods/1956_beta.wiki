@@ -34,7 +34,7 @@
 * Added a missing general role for one of the  Guatemalan commanders.
 * Various adjustments to communist Germany.
 * Player side of the 3-sided German civil war will now keep focus completion.
-* Further resource adjustments. Most notably Greece.
+* Further resource adjustments. Most notably Greece and for Tungsten.
 * [non-BftB] Added a clarifying tooltip about army reform to a Greek r56 focus tree.
 * [MtG] UK can now evacuate colonial assets while being capitulated.
 * [BftB] Less political power spent in Bulgarian communist branch and for communist revolutionary.
