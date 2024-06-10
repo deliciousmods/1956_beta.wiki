@@ -4,6 +4,7 @@
 **Additions**
 
 **Adjustments**
+* Returned non-unique Benelux decision to Luxembourg (Belgium and Netherlands have unique decisions).
 
 **Bugfixes**
 * Fixed some coring decisions for monarchist Mexico.
