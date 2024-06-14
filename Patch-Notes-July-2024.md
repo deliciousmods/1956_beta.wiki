@@ -5,9 +5,11 @@
 
 **Adjustments**
 * Returned non-unique Benelux decision to Luxembourg (Belgium and Netherlands have unique decisions).
+* France is now willing to forgive Czechoslovakia for changing government while in the Little Entente.
 
 **Bugfixes**
 * Fixed some coring decisions for monarchist Mexico.
+* Democratic France can no longer do Invite [Country] focuses when not the faction leader, these had no effect.
 * [non-MtG] Fixed superheavy ships not being constructable.
 
 **AI**
