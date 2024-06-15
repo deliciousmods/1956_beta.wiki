@@ -10,6 +10,7 @@
 **Bugfixes**
 * Fixed some coring decisions for monarchist Mexico.
 * Democratic France can no longer do Invite [Country] focuses when not the faction leader, these had no effect.
+* Fixed the Mandate of Palestine going crazy on historical AI.
 * [non-MtG] Fixed superheavy ships not being constructable.
 
 **AI**
