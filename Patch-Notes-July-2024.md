@@ -11,6 +11,7 @@
 * Fixed some coring decisions for monarchist Mexico.
 * Democratic France can no longer do Invite [Country] focuses when not the faction leader, these had no effect.
 * Fixed the Mandate of Palestine going crazy on historical AI.
+* In case of lower-than-usual world tension on historical, Poland will join the Allies by focus instead of being divided without world war.
 * [non-MtG] Fixed superheavy ships not being constructable.
 
 **AI**
