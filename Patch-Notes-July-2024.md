@@ -15,6 +15,7 @@
 * Hungary will no longer do the ahistorical focus "Claim Overlordship over Slovakia" on historical, then leave Axis when it fails.
 * Fixed it being impossible for Romania to do the focus that unlocks switching to the Allies while at war with the Allies.
 * [LaR] R56 Germany's Case Anton focus now declares war on Vichy, which should prevent issues with Germany not attacking them.
+* [LaR] If Vichy France capitulates and French Indochina is still their subject, it will become a German subject to avoid Indochina becoming independent and joining Japan while at war with Germany the USSR.
 * [non-MtG] Fixed superheavy ships not being constructable.
 
 **AI**
