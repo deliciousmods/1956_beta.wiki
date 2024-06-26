@@ -13,10 +13,10 @@
 * Fixed the Mandate of Palestine going crazy on historical AI.
 * In case of lower-than-usual world tension on historical, Poland will join the Allies by focus instead of being divided without world war.
 * Hungary will no longer do the ahistorical focus "Claim Overlordship over Slovakia" on historical, then leave Axis when it fails.
+* [LaR] Vichy France should now no longer like Germany prior to Case Anton, which caused them to immediately restore military access and a non-agression pact.
 * [non-MtG] Fixed superheavy ships not being constructable.
 
 **AI**
-
 
 **Localization**
 * Clarified that the Lithuanian AI behavior game rule is only linked to the DLC tree.
