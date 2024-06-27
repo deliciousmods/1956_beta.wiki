@@ -4,8 +4,6 @@
 **Additions**
 
 **Adjustments**
-* Returned non-unique Benelux decision to Luxembourg (Belgium and Netherlands have unique decisions).
-* France is now willing to forgive Czechoslovakia for changing government while in the Little Entente.
 
 **Bugfixes**
 * Fixed some coring decisions for monarchist Mexico.
@@ -15,11 +13,13 @@
 * Hungary will no longer do the ahistorical focus "Claim Overlordship over Slovakia" on historical, then leave Axis when it fails.
 * Fixed it being impossible for Romania to do the focus that unlocks switching to the Allies while at war with the Allies.
 * Mongolia should no longer steal states through border wars on historical.
+* Returned non-unique Benelux decision to Luxembourg (Belgium and Netherlands have unique decisions).
 * [LaR] R56 Germany's Case Anton focus now declares war on Vichy, which should prevent issues with Germany not attacking them.
 * [LaR] If Vichy France capitulates and French Indochina is still their subject, it will become a German subject to avoid Indochina becoming independent and joining Japan while at war with Germany and the USSR.
 * [non-MtG] Fixed superheavy ships not being constructable.
 
 **AI**
+* France is now willing to forgive Czechoslovakia for changing government while in the Little Entente.
 
 **Localization**
 * Clarified that the Lithuanian AI behavior game rule is only linked to the DLC tree.
