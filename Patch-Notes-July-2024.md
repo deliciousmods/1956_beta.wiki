@@ -18,12 +18,16 @@
 * [LaR] R56 Germany's Case Anton focus now declares war on Vichy, which should prevent issues with Germany not attacking them.
 * [LaR] If Vichy France capitulates and French Indochina is still their subject, it will become a German subject to avoid Indochina becoming independent and joining Japan while at war with Germany and the USSR.
 * [non-MtG] Fixed superheavy ships not being constructable.
+* Fixed formation of multiple nations not getting their proper cores and who is allowed to form them.
+* Removed an issue that could break the formation of the Baltic-Belarus SSR caused by you claiming all provinces before the civil war starts.
+* England can now reign in the Ray again, when going non historical, as the state that needed to be garissoned is adjusted.
 
 **AI**
 * France is now willing to forgive Czechoslovakia for changing government while in the Little Entente.
 
 **Localization**
 * Clarified that the Lithuanian AI behavior game rule is only linked to the DLC tree.
+* Addition of proper descriptions for all of the Ukranian focuses.
 
 **Credits**
 * Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
