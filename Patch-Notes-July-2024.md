@@ -1,9 +1,10 @@
 **Highlights**
-
+* [NSB] Tank module expansion and rebalance.
 
 **Additions**
 
 **Adjustments**
+* Piercing now consists almost entirely out of the highest value in the division, while armor is now more based on the average.
 
 **Bugfixes**
 * The coring decisions unlocked by Mexico's _Integrate the South_ will now function correctly with the Monarchist path.
