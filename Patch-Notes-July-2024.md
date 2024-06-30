@@ -27,7 +27,7 @@
 
 **Localization**
 * Clarified that the Lithuanian AI behavior game rule is only linked to the DLC tree.
-* Addition of proper descriptions for all of the Ukranian focuses.
+* Addition of proper descriptions for all of the Ukrainian focuses.
 
 **Credits**
 * Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
