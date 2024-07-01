@@ -16,7 +16,7 @@
 
 **Bugfixes**
 * Fixed monarchist Mexico not being able to core Central America.
-* Fixed democratic France inviting people to their faction despite not being in one.
+* Democratic France can no longer do "Invite [Country]" focuses while not being the faction leader.
 * Fixed the Mandate of Palestine AI not sticking to historical.
 * Poland will now do a focus that makes them join the allies when attacked regardless of guarantees, this prevents them being conquered without world war when tension sits below 25%.
 * Fixed Hungary claiming Slovakia on historical, then leaving Axis when it fails.
