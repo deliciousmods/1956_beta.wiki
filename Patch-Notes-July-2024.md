@@ -9,9 +9,8 @@
 **Adjustments**
 * Slovenia is now required and cored as a part of the HRE formable.
 * Clarified that the Lithuanian AI behavior game rule is only linked to the DLC tree.
-* Piercing now consists almost entirely out of the highest value in the division, while armor is now more based on the average.
+* Piercing now consists almost entirely out of the highest value in the division, while armor is now more based on the average which reduces the effectiveness of space marines.
 * Armored cars have been made more potent across the board to make them actually usable outside of very niche situations revolving around suppression.
-* The ratio which decides how much Armor a division gets based on the average has been reduced (From 40% to 20%), to combat the strength of Space Marine Divisions.
 * [AAT] Reduced the effects of Norway's combat bonuses against Sweden, Denmark, Germany and the Soviet Union in both length and in strength.
 
 **Bugfixes**
