@@ -1,9 +1,9 @@
 **Highlights**
-* New Romanian focus tree.
+* New focus tree for Romania.
 * [NSB] Tank module expansion and rebalance.
 
 **Additions**
-* Monarchist Luxembourg can form the Holy Roman Empire.
+* Monarchist Luxembourg can now form the Holy Roman Empire.
 * Focus descriptions for Ukraine.
 
 **Adjustments**
@@ -19,7 +19,7 @@
 * Fixed democratic France inviting people to their faction despite not being in one.
 * Fixed the Mandate of Palestine AI not sticking to historical.
 * Poland will now do a focus that makes them join the allies when attacked regardless of guarantees, this prevents them being conquered without world war when tension sits below 25%.
-* Fixed Hungary doing the focus "Claim Overlordship over Slovakia" on historical, then leave Axis when it fails.
+* Fixed Hungary claiming Slovakia on historical, then leaving Axis when it fails.
 * Fixed it being impossible for Romania to do the focus that unlocks switching to the Allies while at war with the Allies.
 * Fixed Mongolia stealing states with border wars on historical.
 * Fixed Luxembourg not being able to form the Benelux.
@@ -28,7 +28,7 @@
 * [NSB] Removed an issue that could break the formation of the Baltic-Belarus SSR caused by you claiming all provinces before the civil war starts.
 * [LaR] R56 Germany's Case Anton focus now declares war on Vichy, which should prevent issues with Germany not attacking them.
 * [LaR] If Vichy France capitulates and French Indochina is still their subject, it will become a German subject to avoid Indochina becoming independent and joining Japan while at war with Germany and the USSR.
-* [non-MtG] Fixed Superheavy ships not being constructible.
+* [non-MtG] Fixed super heavy battleships not being constructible.
 
 **GFX**
 * Added new portraits for Luxembourg, Belgium, Liechtenstein, Romania and Mexico.
