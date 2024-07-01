@@ -27,7 +27,7 @@
 * [non-MtG] Fixed Superheavy ships not being constructible.
 
 **GFX**
-* Added new portraits for Luxembourg, Liechtenstein, Romania and Mexico.
+* Added new portraits for Luxembourg, Belgium, Liechtenstein, Romania and Mexico.
 
 **AI**
 * France is now willing to forgive Czechoslovakia for changing government while in the Little Entente.
