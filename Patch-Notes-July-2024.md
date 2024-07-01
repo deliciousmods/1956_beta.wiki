@@ -1,6 +1,6 @@
 **Highlights**
+* New Romanian focus tree.
 * [NSB] Tank module expansion and rebalance.
-* Complete Overhaul of the Romanian Focus Tree
 
 **Additions**
 
@@ -24,7 +24,10 @@
 * [NSB] Removed an issue that could break the formation of the Baltic-Belarus SSR caused by you claiming all provinces before the civil war starts.
 * [LaR] R56 Germany's Case Anton focus now declares war on Vichy, which should prevent issues with Germany not attacking them.
 * [LaR] If Vichy France capitulates and French Indochina is still their subject, it will become a German subject to avoid Indochina becoming independent and joining Japan while at war with Germany and the USSR.
-* [non-MtG] Fixed Superheavy ships not being constructable.
+* [non-MtG] Fixed Superheavy ships not being constructible.
+
+**GFX**
+* Added new portraits for Luxembourg, Liechtenstein, Romania and Mexico.
 
 **AI**
 * France is now willing to forgive Czechoslovakia for changing government while in the Little Entente.
