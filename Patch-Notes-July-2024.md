@@ -24,6 +24,8 @@
 * Fixed Luxembourg not being able to form the Benelux.
 * Fixed formation of multiple nations not getting their proper cores and who is allowed to form them.
 * Fixed and issue where Liechtenstein gold trade would get very high modifiers.
+* Fixed some industrial technology categories of the base game not being added in the rt56 tech tree.
+* Fixed monarchist Scotland larping as the French Empire by pretending to still be a republic too...
 * England can now reign in the Ray again, when going non historical, as the state that needed to be garrisoned is adjusted.
 * [NSB] Removed an issue that could break the formation of the Baltic-Belarus SSR caused by you claiming all provinces before the civil war starts.
 * [LaR] R56 Germany's Case Anton focus now declares war on Vichy, which should prevent issues with Germany not attacking them.
