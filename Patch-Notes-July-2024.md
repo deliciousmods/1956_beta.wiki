@@ -5,6 +5,8 @@
 **Additions**
 * Monarchist Luxembourg can now form the Holy Roman Empire.
 * Focus descriptions for Ukraine.
+* Reworked many of the Non-Aligned subideologies as well as adding a couple new ones. 
+* Reworked descriptions for most subideologies [WIP].
 
 **Adjustments**
 * Slovenia is now required and cored as a part of the HRE formable.
