@@ -13,7 +13,7 @@
 
 **Bugfixes**
 * Germany should now lose cores on all of the Sudetenland and Austria after Yalta.
-* Neutral Germany gets some free democracy support to not immediately go back to fascist.
+* Neutral Germany gets some free democracy support to not immediately go back to fascism.
 
 **GFX**
 
