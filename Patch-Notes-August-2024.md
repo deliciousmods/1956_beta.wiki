@@ -1,3 +1,5 @@
+Warning: This update changes the map, saves of the previous version are incompatible. Finish your saves during the beta-week on the main release, then switch to the beta before these changes are also made on the main.
+
 **Highlights**
 
 
