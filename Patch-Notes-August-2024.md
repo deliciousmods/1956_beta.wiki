@@ -6,6 +6,7 @@ Warning: This update changes the map, saves of the previous version are incompat
 **Additions**
 * After Japan capitulates, colonial lands in Indonesia and Vietnam previously held by them will spawn anti-colonialist rebellions.
 * Finished and unlocked previously unusable decisions for the occupation of Germany.
+* In the "Fate of Korea" event, Korea can now be split into north and south Korea by the United States/Soviet Union in reasonably historical games.
 
 **Adjustments**
 * French Indochina is now restored after WW2, however if liberated by a Chinese nation, it can demand the French treaty port for its return.
