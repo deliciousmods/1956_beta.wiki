@@ -1,12 +1,22 @@
 Warning: This update changes the map, saves of the previous version are incompatible. Finish your saves during the beta-week on the main release, then switch to the beta after, before these changes are also made on the main which you can then keep playing on.
 
 **Highlights**
+* New focus tree for Liechtenstein.
+* Various map additions across the world, with many new releasable nations on the map.
 
 
 **Additions**
 * After Japan capitulates, colonial lands in Indonesia and Vietnam previously held by them will spawn anti-colonialist rebellions.
 * Finished and unlocked previously unusable decisions for the occupation of Germany.
 * In the "Fate of Korea" event, Korea can now be split into north and south Korea by the United States/Soviet Union in reasonably historical games.
+* Added the nations of Sint Maarten, St Kitts & Nevis, Antigua & Barbuda, Dominica, Martinique, Saint Lucia, Saint Vincent & the Grenadines, Barbados, Grenada to the map as releasables.
+* Added the nations of Palau, Nauru, Kiribati, Tuvalu, and Vanuatu to the map as releasables.
+* Restored the ToA airzones in South America.
+* Split the Ivory Coast into three different airzones. 
+* Added Burgenland as a state.
+* Added the Chatham islands for New Zealand.
+* Added new provinces to Luxembourg, Austria, West Africa, Guyana, Central America and the Caribbean. 
+ 
 
 **Adjustments**
 * French Indochina is now restored after WW2, however if liberated by a Chinese nation, it can demand the French treaty port for its return.
@@ -19,7 +29,9 @@ Warning: This update changes the map, saves of the previous version are incompat
 * Neutral Germany gets some free democracy support to not immediately go back to fascism.
 
 **GFX**
-
+* Replaced many generics with new portraits.
+* New Neville Chamberlain portrait.
+* New company, focus and advisor GFX for Liechtenstein and Nepal.
 
 **AI**
 
