@@ -12,7 +12,7 @@ Warning: This update changes the map, saves of the previous version are incompat
 * French Indochina is now restored after WW2, however if liberated by a Chinese nation, it can demand the French treaty port for its return.
 * USA's Marshall Plan now sends an event to most of Europe instead of just allies, while the NATO focus has been moved down to make it optional and more chronologically correct.
 * When the Italian Social Republic becomes a puppet of Germany, its north is ceded to Germany as historically.
-
+* [AAT] Denmark now only capitulates when neighbors invade it, no longer also doing so if the attacker is close and has a strong navy, as it didn't consider allied navies.
 
 **Bugfixes**
 * Germany should now lose cores on all of the Sudetenland and Austria after Yalta.
