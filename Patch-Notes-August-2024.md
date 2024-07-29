@@ -33,6 +33,7 @@ Warning: This update changes the map, saves of the previous version are incompat
 * Replaced many generics with new portraits.
 * New Neville Chamberlain portrait.
 * New company, focus and advisor GFX for Liechtenstein and Nepal.
+* New monarch national spirits for the United Kingdom.
 
 **AI**
 
