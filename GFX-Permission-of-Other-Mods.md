@@ -26,3 +26,5 @@ Allowed to use our stuff
 - Fight For the Fatherland (Ernst Thalmann *only*)
 
 - The New World Dawn of Europe (Map)
+
+- Steam Workshop::The Great Model State | A Manchukuo Focus Tree & future mods of the author
