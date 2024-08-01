@@ -2,6 +2,7 @@ Warning: This update changes the map, saves of the previous version are incompat
 
 **Highlights**
 * New focus tree for Liechtenstein.
+* New BoP, party support mechanic, easter eggs and more for Peru.
 * Various map additions across the world, with many new releasable nations on the map.
 
 
@@ -15,7 +16,7 @@ Warning: This update changes the map, saves of the previous version are incompat
 * Split the Ivory Coast into three different airzones. 
 * Added Burgenland as a state.
 * Added the Chatham islands for New Zealand.
-* Added new provinces to Luxembourg, Austria, West Africa, Guyana, Central America and the Caribbean. 
+* Added new provinces to Luxembourg, Austria, West Africa, Guyana, Central America and the Caribbean.
  
 
 **Adjustments**
@@ -23,6 +24,7 @@ Warning: This update changes the map, saves of the previous version are incompat
 * USA's Marshall Plan now sends an event to most of Europe instead of just allies, while the NATO focus has been moved down to make it optional and more chronologically correct.
 * When the Italian Social Republic becomes a puppet of Germany, its north is ceded to Germany as historically.
 * Reduced the size of Gibraltar and Zara.
+* More and more accurate advisors for various warlords and Nepal.
 * [AAT] Denmark now only capitulates instantly when neighbors invade it, no longer also doing so if the attacker is close and has a strong navy, as it didn't consider allied navies.
 
 **Bugfixes**
@@ -33,11 +35,8 @@ Warning: This update changes the map, saves of the previous version are incompat
 **GFX**
 * Replaced many generics with new portraits.
 * New Neville Chamberlain portrait.
-* New company, focus and advisor GFX for Liechtenstein and Nepal.
+* New company, focus and advisor GFX for Liechtenstein, Chinese warlords and Nepal.
 * New monarch national spirits for the United Kingdom.
-
-**AI**
-
 
 **Credits**
 * Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
