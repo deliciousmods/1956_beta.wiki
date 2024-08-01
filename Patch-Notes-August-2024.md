@@ -26,6 +26,7 @@ Warning: This update changes the map, saves of the previous version are incompat
 * [AAT] Denmark now only capitulates instantly when neighbors invade it, no longer also doing so if the attacker is close and has a strong navy, as it didn't consider allied navies.
 
 **Bugfixes**
+* Balkan Pact and Little Entente events now work as intended
 * Germany should now lose cores on all of the Sudetenland and Austria after Yalta.
 * Neutral Germany gets some free democracy support to not immediately go back to fascism.
 
