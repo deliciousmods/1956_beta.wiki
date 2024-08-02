@@ -36,7 +36,7 @@ Warning: This update changes the map, saves of the previous version are incompat
 * Fixed Honduras being able to demand Belize but demanding to controlling first forcing you to declare war first anyway.
 * Added some missing country names
 * To avoid unintended consequence the UK focus Indian autonomy now demand that the Raj has a % of occupied territory.
-
+* Fixed bad generic portraits (there are still a few)
 **GFX**
 * Replaced many generics with new portraits.
 * New Neville Chamberlain portrait.
