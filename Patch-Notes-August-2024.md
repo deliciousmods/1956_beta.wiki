@@ -39,6 +39,8 @@ Warning: This update changes the map, saves of the previous version are incompat
 * To avoid unintended consequence the UK focus Indian autonomy now demand that the Raj has a % of occupied territory.
 * Fixed bad generic portraits (there are still a few)
 * Removed a decision to install a monarch in Poland if it's a puppet of Germany as it caused more arm than good.
+* Fixed a CTD upon the completion of the Italian focus "The King of the Skies" due to slight difference in ace abilities in r56
+
 
 **GFX**
 * Replaced many generics with new portraits.
