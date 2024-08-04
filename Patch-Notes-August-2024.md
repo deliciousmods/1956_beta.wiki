@@ -12,6 +12,7 @@ Warning: This update changes the map, saves of the previous version are incompat
 * In the "Fate of Korea" event, Korea can now be split into north and south Korea by the United States/Soviet Union in reasonably historical games.
 * Added the nations of Sint Maarten, St Kitts & Nevis, Antigua & Barbuda, Dominica, Martinique, Saint Lucia, Saint Vincent & the Grenadines, Barbados, Grenada to the map as releasables.
 * Added the nations of Palau, Nauru, Kiribati, Tuvalu, and Vanuatu to the map as releasables.
+* Most of the Spain changes from update 1.14.6 now carry over.
 * Restored the ToA airzones in South America.
 * Split the Ivory Coast into three different airzones. 
 * Added Burgenland as a state.
