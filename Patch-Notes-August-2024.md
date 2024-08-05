@@ -32,14 +32,15 @@ Warning: This update changes the map, saves of the previous version are incompat
 * Balkan Pact and Little Entente events now work as intended
 * Germany should now lose cores on all of the Sudetenland and Austria after Yalta.
 * Neutral Germany gets some free democracy support to not immediately go back to fascism.
-* [ToA] fixed Bolivian decision demanding the wrong states
 * Fixed Japan being able to develop oil in North Sakhalin despite losing resource rights there.
-* Fixed Honduras being able to demand Belize but demanding to controlling first forcing you to declare war first anyway.
+* Fixed Honduras being able to demand Belize but demanding to controlling first forcing you to declare war first anyway
 * Added some missing country names
-* To avoid unintended consequence the UK focus Indian autonomy now demand that the Raj has a % of occupied territory.
+* To avoid unintended consequence the UK focus Indian autonomy now demands that the Raj has a % of occupied territory
 * Fixed bad generic portraits (there are still a few)
-* Removed a decision to install a monarch in Poland if it's a puppet of Germany as it caused more arm than good.
+* Removed a decision to install a monarch in Poland if it's a puppet of Germany as it caused more harm than good
 * Fixed a CTD upon the completion of the Italian focus "The King of the Skies" due to slight difference in ace abilities in r56
+* The Albanian tree no longer breaks after they are overthrown by Yugoslavia
+* [ToA] fixed Bolivian decision demanding the wrong states
 
 
 **GFX**
