@@ -43,6 +43,8 @@ Warning: This update changes the map, saves of the previous version are incompat
 * Fixed a CTD upon the completion of the Italian focus "The King of the Skies" due to slight difference in ace abilities in r56
 * The Albanian tree no longer breaks after they are overthrown by Yugoslavia
 * Remove the prerequisite to have a core on Littorale to restore the Rijeka naval academy for Austro-Hungarian candidates (except Austria)
+* [BftB] Turkish fundamentalists demands for the closure of factories should appear as intended.
+* [BftB] Bulgarian allies will be more likely to get annexed if tension is very high.
 * [ToA] fixed Bolivian decision demanding the wrong states
 
 
