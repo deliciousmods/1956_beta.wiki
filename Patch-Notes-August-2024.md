@@ -18,7 +18,7 @@ Warning: This update changes the map, saves of the previous version are incompat
 * Added Burgenland as a state.
 * Added the Chatham islands for New Zealand.
 * Added new provinces to Luxembourg, Austria, West Africa, Guyana, Central America and the Caribbean.
- 
+* Added a weekly manpower focus to communist Bhutan 
 
 **Adjustments**
 * French Indochina is now restored after WW2, however if liberated by a Chinese nation, it can demand the French treaty port for its return.
@@ -26,6 +26,7 @@ Warning: This update changes the map, saves of the previous version are incompat
 * When the Italian Social Republic becomes a puppet of Germany, its north is ceded to Germany as historically.
 * Reduced the size of Gibraltar and Zara.
 * More and more accurate advisors for various warlords and Nepal.
+* Removed the non aligned leader of Sardinia as he is already active for Italy.
 * [AAT] Denmark now only capitulates instantly when neighbors invade it, no longer also doing so if the attacker is close and has a strong navy, as it didn't consider allied navies.
 
 **Bugfixes**
@@ -40,6 +41,7 @@ Warning: This update changes the map, saves of the previous version are incompat
 * Removed a decision to install a monarch in Poland if it's a puppet of Germany as it caused more harm than good
 * Fixed a CTD upon the completion of the Italian focus "The King of the Skies" due to slight difference in ace abilities in r56
 * The Albanian tree no longer breaks after they are overthrown by Yugoslavia
+* Remove the prerequisite to have a core on Littorale to restore the Rijeka naval academy for Austro-Hungarian candidates (except Austria)
 * [ToA] fixed Bolivian decision demanding the wrong states
 
 
