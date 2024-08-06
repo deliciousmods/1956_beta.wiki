@@ -27,6 +27,7 @@ Warning: This update changes the map, saves of the previous version are incompat
 * Reduced the size of Gibraltar and Zara.
 * More and more accurate advisors for various warlords and Nepal.
 * Removed the non aligned leader of Sardinia as he is already active for Italy.
+* Every Belgian focus that creates wargoals, or sends threatening events will now create war justification alerts.
 * [AAT] Denmark now only capitulates instantly when neighbors invade it, no longer also doing so if the attacker is close and has a strong navy, as it didn't consider allied navies.
 
 **Bugfixes**
