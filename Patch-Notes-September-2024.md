@@ -6,7 +6,7 @@
 
 
 **Adjustments**
-
+* Anti-Soviet Japan can no longer ally a communist/democratic faction by decision when Germany is not fascist, however it can now ally other fascist/non-aligned factions than Germany, even if Germany is fascist, as long as these factions border the Soviet Union (bordering the USSR not required if they are no longer a valid enemy).
 
 **Bugfixes**
 * [BBA] Switzerland may behave more randomly than before on ahistorical as it no longer tries to pursue multiple ideology paths at once.
