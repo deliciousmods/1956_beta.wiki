@@ -10,6 +10,7 @@
 * [AAT] Iceland no longer stops being democratic when it breaks with Denmark (Something Paradox did so it'd still be called a Kingdom).
 
 **Bugfixes**
+* USA has been told to not guarantee Iceland on historical when the UK may invade it. Just in case, the UK has also been told not to attack Iceland when anyone but their enemies guarantees it.
 * [BBA] Switzerland may behave more randomly than before on ahistorical as it no longer tries to pursue multiple ideology paths at once.
 
 **GFX**
