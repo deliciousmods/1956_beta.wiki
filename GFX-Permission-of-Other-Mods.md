@@ -28,3 +28,5 @@ Allowed to use our stuff
 - The New World Dawn of Europe (Map)
 
 - Steam Workshop::The Great Model State | A Manchukuo Focus Tree & future mods of the author
+
+- Sleeping Dragon - China Focus Tree
