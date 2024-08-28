@@ -1,5 +1,5 @@
 **Highlights**
-
+* Complete overhaul of the Austrian focus tree and associated content, complete with 11 political paths and 8 potential leaders.
 
 
 **Additions**
