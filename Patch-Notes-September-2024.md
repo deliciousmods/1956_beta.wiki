@@ -19,6 +19,7 @@
 **GFX**
 
 **AI**
+* USSR should focus more on military factories after 1939.
 * Peacedeal improvements: AI now avoids unnecessarily fragmenting Yugoslavia and creating a German state exclusively in non-German land like Austria.
 
 
