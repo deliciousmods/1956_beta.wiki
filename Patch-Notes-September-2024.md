@@ -1,10 +1,6 @@
 **Highlights**
 * Complete overhaul of the Austrian focus tree and associated content, complete with 11 political paths and 8 potential leaders.
 
-
-**Additions**
-
-
 **Adjustments**
 * Anti-Soviet Japan can no longer ally a communist/democratic faction by decision when Germany is not fascist, however it can now ally other fascist/non-aligned factions than Germany, even if Germany is fascist, as long as these factions border the Soviet Union (bordering the USSR not required if they are no longer a valid enemy).
 * Yalta is now slightly more flexible in firing, and does a few more border fixes.
@@ -17,12 +13,12 @@
 * Fixed CTD after Wallonia/Flanders creation.
 * [BBA] Switzerland may behave more randomly than before on ahistorical as it no longer tries to pursue multiple ideology paths at once.
 
-**GFX**
-
 **AI**
 * USSR should focus more on military factories after 1939.
 * Peacedeal improvements: AI now avoids unnecessarily fragmenting Yugoslavia and creating a German state exclusively in non-German land like Austria.
 
+**Localization**
+* Fixed a bunch of typos
 
 **Credits**
 * Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
