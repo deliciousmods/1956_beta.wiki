@@ -11,7 +11,7 @@
 * When Belgium turns into Flanders/Wallonia by event or game rule, part of the Belgian advisors are sent over to these new countries.
 * Balance pass for certain paths for France, Poland, Greece, Switzerland, Finland and Norway.
 * USSR should focus more on military factories after 1939.
-* Fixed Liechtenstein's historical AI strategy not working.
+* Fixed Liechtenstein's historical AI strategy not working as intended.
 * Peace deal improvements: AI now avoids unnecessarily fragmenting Yugoslavia and creating a German state exclusively in non-German land like Austria.
 * [AAT] Iceland no longer stops being democratic when it breaks with Denmark (Something Paradox presumably did so it'd still be called a Kingdom).
 
