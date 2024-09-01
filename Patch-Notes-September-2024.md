@@ -1,15 +1,18 @@
 **Highlights**
-* Complete overhaul of the Austrian focus tree and associated content, complete with 11 political paths and 8 potential leaders.
+* New focus tree for Austria
 
 **Additions**
-* Dutch East Indies leaders and advisors have been reworked
+* Dutch East Indies leaders and advisors have been reworked.
+* Added two new achievements.
 
 **Adjustments**
 * Anti-Soviet Japan can no longer ally a communist/democratic faction by decision when Germany is not fascist, however it can now ally other fascist/non-aligned factions than Germany, even if Germany is fascist, as long as these factions border the Soviet Union (bordering the USSR not required if they are no longer a valid enemy).
 * Yalta is now slightly more flexible in firing, and does a few more border fixes.
-* When Belgium turns into Flanders/Wallonie by event or gamerule, part of the Belgian advisors are sent over to these new countries.
-* Added two new achievements.
-* Balance pass for certain paths for France, Poland, Greece, Switzerland, Finland and Norway
+* When Belgium turns into Flanders/Wallonie by event or game rule, part of the Belgian advisors are sent over to these new countries.
+* Balance pass for certain paths for France, Poland, Greece, Switzerland, Finland and Norway.
+* USSR should focus more on military factories after 1939.
+* Fixed Liechtenstein's historical AI strategy not working.
+* Peace deal improvements: AI now avoids unnecessarily fragmenting Yugoslavia and creating a German state exclusively in non-German land like Austria.
 * [AAT] Iceland no longer stops being democratic when it breaks with Denmark (Something Paradox presumably did so it'd still be called a Kingdom).
 
 **Bugfixes**
@@ -19,12 +22,8 @@
 * Fixed CTD after Wallonia/Flanders creation.
 * [BBA] Switzerland may behave more randomly than before on ahistorical as it no longer tries to pursue multiple ideology paths at once.
 
-**AI**
-* USSR should focus more on military factories after 1939.
-* Peacedeal improvements: AI now avoids unnecessarily fragmenting Yugoslavia and creating a German state exclusively in non-German land like Austria.
-
 **Localization**
-* Fixed a bunch of typos
+* Fixed a bunch of typos.
 
 **Credits**
 * Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
