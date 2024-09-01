@@ -5,11 +5,13 @@
 * Anti-Soviet Japan can no longer ally a communist/democratic faction by decision when Germany is not fascist, however it can now ally other fascist/non-aligned factions than Germany, even if Germany is fascist, as long as these factions border the Soviet Union (bordering the USSR not required if they are no longer a valid enemy).
 * Yalta is now slightly more flexible in firing, and does a few more border fixes.
 * When Belgium turns into Flanders/Wallonie by event or gamerule, part of the Belgian advisors are sent over to these new countries.
+* Added two new achievements.
 * [AAT] Iceland no longer stops being democratic when it breaks with Denmark (Something Paradox presumably did so it'd still be called a Kingdom).
 
 **Bugfixes**
 * USA has been told to not guarantee Iceland on historical when the UK may invade it. Just in case, the UK has also been told not to attack Iceland when anyone but their enemies guarantees it.
 * Mongolia no longer does its focus to demand Buryatia on historical.
+* Fixed Liechtenstein not gaining cores on Austria after completing 'A New Union' focus.
 * Fixed CTD after Wallonia/Flanders creation.
 * [BBA] Switzerland may behave more randomly than before on ahistorical as it no longer tries to pursue multiple ideology paths at once.
 
