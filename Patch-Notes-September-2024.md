@@ -1,11 +1,15 @@
 **Highlights**
 * Complete overhaul of the Austrian focus tree and associated content, complete with 11 political paths and 8 potential leaders.
 
+**Additions**
+* Dutch East Indies leaders and advisors have been reworked
+
 **Adjustments**
 * Anti-Soviet Japan can no longer ally a communist/democratic faction by decision when Germany is not fascist, however it can now ally other fascist/non-aligned factions than Germany, even if Germany is fascist, as long as these factions border the Soviet Union (bordering the USSR not required if they are no longer a valid enemy).
 * Yalta is now slightly more flexible in firing, and does a few more border fixes.
 * When Belgium turns into Flanders/Wallonie by event or gamerule, part of the Belgian advisors are sent over to these new countries.
 * Added two new achievements.
+* Balance pass for certain paths for France, Poland, Greece, Switzerland, Finland and Norway
 * [AAT] Iceland no longer stops being democratic when it breaks with Denmark (Something Paradox presumably did so it'd still be called a Kingdom).
 
 **Bugfixes**
