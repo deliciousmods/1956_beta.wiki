@@ -10,7 +10,6 @@
 * Yalta is now slightly more flexible in firing, and does a few more border fixes.
 * When Belgium turns into Flanders/Wallonia by event or game rule, part of the Belgian advisors are sent over to these new countries.
 * Balance pass for certain paths for France, Poland, Greece, Switzerland, Finland and Norway.
-* Fixed Liechtenstein's historical AI strategy not working as intended.
 * [AAT] Iceland no longer stops being democratic when it breaks with Denmark (Something Paradox presumably did so it'd still be called a Kingdom).
 
 **Bugfixes**
@@ -18,6 +17,7 @@
 * Mongolia no longer does its focus to demand Buryatia on historical.
 * Fixed Liechtenstein not gaining cores on Austria after completing 'A New Union' focus.
 * Fixed CTD after Wallonia/Flanders creation.
+* Fixed Liechtenstein's historical AI strategy not working as intended.
 * [BBA] Switzerland may behave more randomly than before on ahistorical as it no longer tries to pursue multiple ideology paths at once.
 
 **AI**
