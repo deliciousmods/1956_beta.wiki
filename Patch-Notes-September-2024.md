@@ -10,9 +10,7 @@
 * Yalta is now slightly more flexible in firing, and does a few more border fixes.
 * When Belgium turns into Flanders/Wallonia by event or game rule, part of the Belgian advisors are sent over to these new countries.
 * Balance pass for certain paths for France, Poland, Greece, Switzerland, Finland and Norway.
-* USSR should focus more on military factories after 1939.
 * Fixed Liechtenstein's historical AI strategy not working as intended.
-* Peace deal improvements: AI now avoids unnecessarily fragmenting Yugoslavia and creating a German state exclusively in non-German land like Austria.
 * [AAT] Iceland no longer stops being democratic when it breaks with Denmark (Something Paradox presumably did so it'd still be called a Kingdom).
 
 **Bugfixes**
@@ -21,6 +19,10 @@
 * Fixed Liechtenstein not gaining cores on Austria after completing 'A New Union' focus.
 * Fixed CTD after Wallonia/Flanders creation.
 * [BBA] Switzerland may behave more randomly than before on ahistorical as it no longer tries to pursue multiple ideology paths at once.
+
+**AI**
+* USSR should focus more on military factories after 1939.
+* Peace deal improvements: AI now avoids unnecessarily fragmenting Yugoslavia and creating a German state exclusively in non-German land like Austria.
 
 **Localization**
 * Fixed a bunch of typos.
