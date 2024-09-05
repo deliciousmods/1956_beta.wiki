@@ -13,6 +13,8 @@
 * [AAT] Iceland no longer stops being democratic when it breaks with Denmark (Something Paradox presumably did so it'd still be called a Kingdom).
 
 **Bugfixes**
+* Finland social democratic path now works as intended.
+* Nationalist Spain now properly recieves Franco as a field marshal
 * USA has been told to not guarantee Iceland on historical when the UK may invade it. Just in case, the UK has also been told not to attack Iceland when anyone but their enemies guarantees it.
 * Mongolia no longer does its focus to demand Buryatia on historical.
 * Fixed Liechtenstein not gaining cores on Austria after completing 'A New Union' focus.
