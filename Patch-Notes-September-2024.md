@@ -4,6 +4,8 @@
 **Additions**
 * Dutch East Indies leaders and advisors have been reworked.
 * Added two new achievements.
+* Added election events to the United Kingdom with Clement Attlee as a new potential leader.
+* Press C in the construction menu to toggle a new GUI that shows you your construction bonuses for each building.
 
 **Adjustments**
 * Anti-Soviet Japan can no longer ally a communist/democratic faction by decision when Germany is not fascist, however it can now ally other fascist/non-aligned factions than Germany, even if Germany is fascist, as long as these factions border the Soviet Union (bordering the USSR not required if they are no longer a valid enemy).
