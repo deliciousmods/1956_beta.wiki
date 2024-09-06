@@ -22,6 +22,7 @@
 * Fixed Liechtenstein not gaining cores on Austria after completing 'A New Union' focus.
 * Fixed CTD after Wallonia/Flanders creation.
 * Fixed Liechtenstein's historical AI strategy not working as intended.
+* Fixed Historical Germany being around a month late to every major annexation (Anschluss, Sudetenland, etc)
 * [BBA] Switzerland may behave more randomly than before on ahistorical as it no longer tries to pursue multiple ideology paths at once.
 
 **AI**
