@@ -2,14 +2,14 @@
 
 
 **Additions**
-
+* Added new generals and advisors to nationalist China.
 
 **Adjustments**
 
 
 **Bugfixes**
 * Fixed a typo that made democratic neutral Germany form on historical instead of East/West Germany.
-* Fixed Mongolia annexing Tanna Tuva on historical.
+* Fixed Mongolia annexing Tannu Tuva on historical.
 
 **AI**
 * Historical AI for Cuba.
@@ -19,7 +19,7 @@
 
 
 **GFX**
-
+* Improved several portraits and advisor sprites for nationalist China.
 
 **Credits**
 * Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
