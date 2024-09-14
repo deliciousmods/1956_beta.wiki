@@ -10,6 +10,7 @@
 **Bugfixes**
 * Fixed a typo that made democratic neutral Germany form on historical instead of East/West Germany.
 * Fixed Mongolia annexing Tannu Tuva on historical.
+* Finland should no longer form the Nordic Defense Front on historical.
 
 **AI**
 * Historical AI for Cuba.
