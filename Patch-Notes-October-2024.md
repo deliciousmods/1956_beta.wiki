@@ -10,7 +10,8 @@
 **Bugfixes**
 * Fixed a typo that made democratic neutral Germany form on historical instead of East/West Germany.
 * Fixed Mongolia annexing Tannu Tuva on historical.
-* Finland should no longer form the Nordic Defense Front on historical.
+* Fixed Iraq not being to join and call people into wars.
+* Fixed Iran granting Germany resource access to a state with no resources.
 
 **AI**
 * Historical AI for Cuba.
