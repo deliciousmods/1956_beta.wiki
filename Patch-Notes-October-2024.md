@@ -12,7 +12,7 @@
 * Fixed Mongolia annexing Tannu Tuva on historical.
 * Fixed Iraq not being to join and call people into wars.
 * Fixed Iran granting Germany resource access to a state with no resources.
-* Fixed Finland Joining the Allies/forming the Northern Defense Front on historical
+* Fixed Finland joining the Allies/forming the Northern Defense Front on historical
 
 **AI**
 * Historical AI for Cuba.
