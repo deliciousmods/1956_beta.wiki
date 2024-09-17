@@ -25,6 +25,12 @@ This page, which I felt like making, let's me keep track of the many things in R
 * [NSB] Iceland: Starts out a personal union as historical instead of being a dominion.
 * [BftB] Turkey: Tree restructuring to make the tree less incredibly slow.
 
+**New technology/equipment**
+* Post-1945 non-DLC planes, tanks and ships.
+* Unlock a 2nd tier of transport planes.
+* Research technology reducing terrain penalties, and create terrain-specialized troops.
+* [BBA] Unlock later tiers of jet engines and plane-based weapons.
+
 **Misc content**
 * More complex Yalta conference featuring border gore fixing and more flexibility to ahistorical events.
 * The Soviet Union can join Germany in invading Poland, which allows for ahistorical scenarios where the Allies declare war on them, or for the original Molotov-Ribbentrop pact to happen where Germany gets Lithuania but less of Poland.
