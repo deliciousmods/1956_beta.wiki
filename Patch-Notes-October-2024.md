@@ -3,7 +3,7 @@
 
 **Additions**
 * Added new generals and advisors to nationalist China.
-* The vanilla Bulgaria focus tree will now take advance of focus auto-hiding.
+* The vanilla Bulgaria focus tree will now take advantage of focus auto-hiding.
 
 **Adjustments**
 * More starting compliance for Germany's Reichskommissariats to reduce the amount of rebellions.
