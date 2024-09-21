@@ -4,6 +4,7 @@
 **Additions**
 * Added new generals and advisors to nationalist China.
 * The vanilla Bulgaria focus tree will now take advantage of focus auto-hiding.
+* Expanded the communist branch and added post-yalta content for Czechoslovakia, the Soviets can now if they wish do the historical thing of initially letting Czechoslovakia be democratic. Much of the original political/alliance tree gets hidden after Czechoslovakia gets annexed/the yalta focuses, to avoid late-game shenanigans such as simping a capitulated Germany.
 
 **Adjustments**
 * More starting compliance for Germany's Reichskommissariats to reduce the amount of rebellions.
