@@ -15,10 +15,12 @@
 * Fixed Mongolia annexing Tannu Tuva on historical.
 * Fixed Iraq not being to join and call people into wars.
 * Fixed Iran granting Germany resource access to a state with no resources.
-* Fixed Finland joining the Allies/forming the Northern Defense Front on historical.
-* Czechoslovakia can no longer invite Romania/Yugoslavia while not having a faction.
-* Fixed Duchess Charlotte of Luxembourgh's trait.
+* Czechoslovakia can no longer invite Romania/Yugoslavia/Hungary while not having a faction.
+* Fixed Duchess Charlotte of Luxembourgh having the wrong trait.
 * Prevented duplicate Arthur Seyss-Inquart and Luis Gonzalez de Ubieta.
+* Fix duplicate city of Bonn.
+* Fix most micronations having a delayed calculation of building count.
+* Fixed Finland joining the Allies/forming the Northern Defense Front on historical.
 
 **AI**
 * Historical AI for Cuba.
