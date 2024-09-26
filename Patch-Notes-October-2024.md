@@ -21,6 +21,7 @@
 * Fix duplicate city of Bonn.
 * Fix most micronations having a delayed calculation of building count.
 * Fixed Finland joining the Allies/forming the Northern Defense Front on historical.
+* Fixed Pearl Harbor very rarely not happening on historical due to Japan bypassing "Strike on the Southern Resource Area".
 
 **AI**
 * Historical AI for Cuba.
