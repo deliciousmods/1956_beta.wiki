@@ -20,8 +20,9 @@
 * Prevented duplicate Arthur Seyss-Inquart and Luis Gonzalez de Ubieta.
 * Fix duplicate city of Bonn.
 * Fix most micronations having a delayed calculation of building count.
-* Fixed Finland joining the Allies/forming the Northern Defense Front on historical.
 * Fixed Pearl Harbor very rarely not happening on historical due to Japan bypassing "Strike on the Southern Resource Area".
+* [AAT] Fixed Finland joining the Allies/forming the Northern Defense Front on historical.
+* [AAT] Fixed Finland's fascist civil war seemingly flipping democratic.
 
 **AI**
 * Historical AI for Cuba.
