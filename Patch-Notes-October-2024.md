@@ -26,6 +26,7 @@
 
 **AI**
 * Historical AI for Cuba.
+* South Africa no longer requests UK colonies on historical.
 * Yalta Peacedeal: AI now avoids expanding puppeted loser countries.
 
 **Localization**
