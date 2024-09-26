@@ -28,7 +28,7 @@
 * Yalta Peacedeal: AI now avoids expanding puppeted loser countries.
 
 **Localization**
-
+* Shortened the extremely long bypass tooltip for Japan's "Strike on the Southern Resource Area".
 
 **GFX**
 * Improved several portraits and advisor sprites for nationalist China.
