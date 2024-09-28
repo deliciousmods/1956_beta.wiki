@@ -2,6 +2,7 @@
 
 **Additions**
 * Added a small focus tree to Jordan and reworked the way British protectorates enter the Arab-Israeli war. (To play Jordan, start as the Mandate of Palestine, trigger the collapse of the Mandate as the Arab forces and you will get the event to switch to Jordan around two weeks after the collapse.)
+* Added more focuses and advisors to Liechtenstein.
 * Added new generals and advisors to nationalist China.
 * The vanilla Bulgaria focus tree will now take advantage of focus auto-hiding.
 * Expanded the communist branch and added post-yalta content for Czechoslovakia, the Soviets can now if they wish do the historical thing of initially letting Czechoslovakia be democratic.
@@ -16,6 +17,7 @@
 * Fixed Mongolia annexing Tannu Tuva on historical.
 * Fixed Iraq not being to join and call people into wars.
 * Fixed Iran granting Germany resource access to a state with no resources.
+* Fixed a bug where Yugoslavia would surrender Slovakia to Austria instead of Liechtenstein.
 * Czechoslovakia can no longer invite Romania/Yugoslavia/Hungary while not having a faction.
 * Fixed Duchess Charlotte of Luxembourgh having the wrong trait.
 * Prevented duplicate Arthur Seyss-Inquart and Luis Gonzalez de Ubieta.
