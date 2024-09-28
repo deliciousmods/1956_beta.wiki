@@ -7,6 +7,7 @@
 * Expanded the communist branch and added post-yalta content for Czechoslovakia, the Soviets can now if they wish do the historical thing of initially letting Czechoslovakia be democratic.
 
 **Adjustments**
+* Reshuffled the opening part of the Romanian focus tree to hopefully make the alternate history paths more viable.
 * More starting compliance for Germany's Reichskommissariats to reduce the amount of rebellions.
 * Shortened late-game research-bonus-only focuses for Czechoslovakia. Many of the no-longer-relevant Czechoslovakian political/alliance focuses hide after their annexation or involvement in the Yalta conference as a losing country.
 
