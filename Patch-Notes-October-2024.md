@@ -13,6 +13,8 @@
 * Shortened late-game research-bonus-only focuses for Czechoslovakia. Many of the no-longer-relevant Czechoslovakian political/alliance focuses hide after their annexation or involvement in the Yalta conference as a losing country.
 
 **Bugfixes**
+
+* Fixed many issues with the Austrian civil war, such as troops being incorrectly divided between each side.
 * Fixed a typo that made democratic neutral Germany form on historical instead of East/West Germany.
 * Fixed Mongolia annexing Tannu Tuva on historical.
 * Fixed Iraq not being to join and call people into wars.
