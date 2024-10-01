@@ -14,7 +14,7 @@
 
 **Bugfixes**
 
-* Fixed many issues with the Austrian civil war, such as troops being incorrectly divided between each side.
+* Fixed many issues with the Austrian civil war, such as troops being incorrectly divided between each side or the civil war triggering when Austria was close to capitulation..
 * Fixed a typo that made democratic neutral Germany form on historical instead of East/West Germany.
 * Fixed Mongolia annexing Tannu Tuva on historical.
 * Fixed Iraq not being to join and call people into wars.
