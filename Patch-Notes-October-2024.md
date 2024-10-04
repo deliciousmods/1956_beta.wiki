@@ -1,7 +1,7 @@
 **Highlights**
 
 **Additions**
-* Added a small focus tree to Jordan and reworked the way British protectorates enter the Arab-Israeli war. (To play Jordan, start as the Mandate of Palestine, trigger the collapse of the Mandate as the Arab forces and you will get the event to switch to Jordan around two weeks after the collapse.)
+* Added a small focus tree to Jordan and reworked the way British protectorates enter the Arab-Israeli war. (To play Jordan, start as the Mandate of Palestine, trigger the collapse of the Mandate by favouring the Arab side and you will get the event to switch to Jordan around two weeks after the collapse.)
 * Added more focuses and advisors to Liechtenstein.
 * Added new generals and advisors to nationalist China.
 * The vanilla Bulgaria focus tree will now take advantage of focus auto-hiding.
