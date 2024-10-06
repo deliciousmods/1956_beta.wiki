@@ -4,6 +4,7 @@
 * Added a small focus tree to Jordan and reworked the way British protectorates enter the Arab-Israeli war. (To play Jordan, start as the Mandate of Palestine, trigger the collapse of the Mandate by favouring the Arab side and you will get the event to switch to Jordan around two weeks after the collapse.)
 * Added more focuses and advisors to Liechtenstein.
 * Added new generals and advisors to nationalist China.
+* Added an achievement to Venezuela.
 * The vanilla Bulgaria focus tree will now take advantage of focus auto-hiding.
 * Expanded the communist branch and added post-yalta content for Czechoslovakia, the Soviets can now if they wish do the historical thing of initially letting Czechoslovakia be democratic.
 
@@ -23,7 +24,8 @@
 * Czechoslovakia can no longer invite Romania/Yugoslavia/Hungary while not having a faction.
 * Fixed Duchess Charlotte of Luxembourgh having the wrong trait.
 * Prevented duplicate Arthur Seyss-Inquart and Luis Gonzalez de Ubieta.
-* Fix duplicate city of Bonn.
+* Fix a duplicate city of Bonn.
+* Fixed several Caribbean nations not receiving the unification sub-branch.
 * Fix most micronations having a delayed calculation of building count.
 * Fixed Pearl Harbor very rarely not happening on historical due to Japan bypassing "Strike on the Southern Resource Area".
 * [AAT] Fixed Finland joining the Allies/forming the Northern Defense Front on historical.
