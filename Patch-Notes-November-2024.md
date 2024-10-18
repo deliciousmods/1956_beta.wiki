@@ -1,0 +1,11 @@
+This page is for the day-1 release, this page is public, do NOT list changes to content that Paradox has not shared
+
+**Highlights**
+* Götterdämmerung compatibility
+
+**Bugfixes**
+* Actually fixed a duplicate city of Bonn this time.
+* [NSB] Fixed broken code for Baltic Forest Brothers divisions, should make their communist civil wars more even.
+
+**Credits**
+* Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
