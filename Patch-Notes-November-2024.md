@@ -5,6 +5,7 @@ This page is for the day-1 release, this page is public, do NOT list changes to 
 
 **Bugfixes**
 * Actually fixed a duplicate city of Bonn this time.
+* Fixed requirements for the Afghani focus "Operation Countenance".
 * [NSB] Fixed broken code for Baltic Forest Brothers divisions, should make their communist civil wars more even.
 
 **Credits**
