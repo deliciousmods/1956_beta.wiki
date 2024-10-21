@@ -6,6 +6,7 @@ This page is for the day-1 release, this page is public, do NOT list changes to 
 **Bugfixes**
 * Actually fixed a duplicate city of Bonn this time.
 * Fixed requirements for the Afghani focus "Operation Countenance".
+* [BBA] Fixed Ethiopia asking majors that they are at war with for assistance against Italy.
 * [NSB] Fixed broken code for Baltic Forest Brothers divisions, should make their communist civil wars more even.
 
 **Credits**
