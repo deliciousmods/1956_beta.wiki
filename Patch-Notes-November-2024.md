@@ -3,6 +3,9 @@ This page is for the day-1 release, this page is public, do NOT list changes to 
 **Highlights**
 * Götterdämmerung compatibility
 
+**Adjustments**
+* Papal States can no longer be released by AI.
+
 **Bugfixes**
 * Actually fixed a duplicate city of Bonn this time.
 * Fixed requirements for the Afghani focus "Operation Countenance".
