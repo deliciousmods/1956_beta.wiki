@@ -15,5 +15,8 @@ This page is for the day-1 release, this page is public, do NOT list changes to 
 * [BBA] Fixed Ethiopia asking majors that they are at war with for assistance against Italy.
 * [NSB] Fixed broken code for Baltic Forest Brothers divisions, should make their communist civil wars more even.
 
+**Localization**
+* Added focus descriptions for a bunch of focuses in the Rt56 Lithuania tree.
+
 **Credits**
 * Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
