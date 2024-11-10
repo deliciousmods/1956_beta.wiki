@@ -5,16 +5,19 @@ This page is for the day-1 release, this page is public, do NOT list changes to 
 
 **Adjustments**
 * Papal States can no longer be released by AI.
+* 
 
 **Bugfixes**
+* Fixed many small bugs across all tech pages
 * Actually fixed a duplicate city of Bonn this time.
 * Fixed requirements for the Afghani focus "Operation Countenance".
-* Fix Lithuania's "Kings Party" checking christian democrats instead of social democrats due to a typo.
+* Fix Lithuania's "Kings Party" checking Christian Democrats instead of social democrats due to a typo.
 * Fixed the Scarecrow achievement.
 * [MtG] Fix Korean focus tree trying to add Quebecois ships.
 * [AAT] Fix Finland adding resources in land they don't own, then offering resource access to that state to their faction leader.
 * [BBA] Fixed Ethiopia asking majors that they are at war with for assistance against Italy.
-* [NSB] Fixed broken code for Baltic Forest Brothers divisions, should make their communist civil wars more even.
+* [NSB] Fixed broken code for Baltic Forest Brothers divisions, which should make their communist civil wars more even.
+
 
 **Localization**
 * Added focus descriptions for a bunch of focuses in the Rt56 Lithuania tree.
