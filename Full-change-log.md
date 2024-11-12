@@ -27,7 +27,6 @@ This page, which I felt like making, let's me keep track of the many things in R
 
 **New technology/equipment**
 * Post-1945 non-DLC planes, tanks and ships.
-* Unlock a 2nd tier of transport planes.
 * Research technology reducing terrain penalties, and create terrain-specialized troops.
 * [BBA] Unlock later tiers of jet engines and plane-based weapons.
 
