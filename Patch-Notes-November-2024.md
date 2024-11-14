@@ -27,7 +27,7 @@ This page is for the day-1 release, this page is public, do NOT list changes to 
 * [NSB] Fixed broken code for Baltic Forest Brothers divisions, which should make their communist civil wars more even.
 
 **GFX**
-* Added some portraits a portrait to Liechtenstein and the United Kingdom.
+* Added a new portrait to Liechtenstein and the United Kingdom.
 * New generic portraits.
 
 **Credits**
