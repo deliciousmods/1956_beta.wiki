@@ -1,7 +1,5 @@
-This page is for the day-1 release, this page is public, do NOT list changes to content that Paradox has not shared
-
 **Highlights**
-* Götterdämmerung compatibility
+* Updated the mod to be compatible with Götterdämmerung.
 
 **Additions**
 * Added a new achievement.
