@@ -7,7 +7,7 @@ This page is for the day-1 release, this page is public, do NOT list changes to 
 * Added a new achievement.
 * Added more states in Nepal.
 * Added Niue to the map.
-* 
+* Added focus descriptions to most of the r56 Lithuania tree.
 
 **Adjustments**
 * Papal States can no longer be released in peace deals by AI.
@@ -24,10 +24,6 @@ This page is for the day-1 release, this page is public, do NOT list changes to 
 * [AAT] Fix Finland adding resources in land they don't own, then offering resource access to that state to their faction leader.
 * [BBA] Fixed Ethiopia asking majors that they are at war with for assistance against Italy.
 * [NSB] Fixed broken code for Baltic Forest Brothers divisions, which should make their communist civil wars more even.
-
-
-**Localization**
-* Added focus descriptions for a bunch of focuses in the Rt56 Lithuania tree.
 
 **GFX**
 * Added some portraits a portrait to Liechtenstein and the United Kingdom.
