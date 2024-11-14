@@ -13,7 +13,7 @@
 
 **Bugfixes**
 * Fixed numerous errors on the tech screen.
-* Fixed Bonn duplicating itself.
+* Fixed the city of Bonn duplicating itself.
 * Fixed requirements for the Afghani focus 'Operation Countenance'.
 * Fix Lithuania's "Kings Party" checking Christian Democrats instead of social democrats due to a typo.
 * Fixed the Scarecrow achievement.
