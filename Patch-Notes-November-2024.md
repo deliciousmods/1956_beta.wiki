@@ -4,7 +4,7 @@ This page is for the day-1 release, this page is public, do NOT list changes to 
 * Götterdämmerung compatibility
 
 **Adjustments**
-* Papal States can no longer be released by AI.
+* Papal States can no longer be released in peacedeals by AI.
 
 **Bugfixes**
 * Fixed many small bugs across all tech pages
