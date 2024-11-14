@@ -6,7 +6,7 @@ This page is for the day-1 release, this page is public, do NOT list changes to 
 **Additions**
 * Added a new achievement.
 * Added more states in Nepal.
-* Added Niue to the map.
+* Added Niue and American Samoa to the map.
 * Added focus descriptions to most of the r56 Lithuania tree.
 
 **Adjustments**
