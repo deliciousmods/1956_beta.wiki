@@ -20,6 +20,7 @@ This page is for the day-1 release, this page is public, do NOT list changes to 
 * Fix Lithuania's "Kings Party" checking Christian Democrats instead of social democrats due to a typo.
 * Fixed the Scarecrow achievement.
 * Fixed a typo in an Austrian event.
+* Fixed ceasefires for Israeli independence war not working properly.
 * [MtG] Fix Korean focus tree trying to add Quebecois ships.
 * [AAT] Fix Finland adding resources in land they don't own, then offering resource access to that state to their faction leader.
 * [BBA] Fixed Ethiopia asking majors that they are at war with for assistance against Italy.
