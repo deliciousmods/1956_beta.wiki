@@ -1,5 +1,6 @@
 **Adjustments**
 * Scientist refuge decisions now give special project speed like vanilla.
+* States and victory points now rename like in vanilla when ownership changes instead of control.
 
 **Bugfixes**
 * Fixed references to Schleswig in the German tree pointing to Friuli.
