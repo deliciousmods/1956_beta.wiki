@@ -7,7 +7,8 @@
 * Fixed references to Schleswig in the German tree pointing to Friuli.
 * Fix army chief Werner von Fritz having no trait.
 * Restored the Rhine releasable to the map.
-* Fix duplicate Otto Skorzeny
+* Fix duplicate Otto Skorzeny.
+* [GD] Disabled various events, advisors and the troop balance decision category from the Road to 56 Austria tree when using the DLC tree.
 
 **Credits**
 * Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
