@@ -4,10 +4,12 @@
 * Reduced the political power penalty of the German inner circle.
 
 **Bugfixes**
+
 * Fixed references to Schleswig in the German tree pointing to Friuli.
 * Fix army chief Werner von Fritz having no trait.
 * Restored the Rhine releasable to the map.
 * Fix duplicate Otto Skorzeny.
+* Any French events demanding Wallonia will now grant control of both Walloon states.
 * [GD] Disabled various events, advisors and the troop balance decision category from the Road to 56 Austria tree when using the DLC tree.
 
 **Credits**
