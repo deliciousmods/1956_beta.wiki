@@ -13,6 +13,8 @@
 * French events demanding Wallonia will now grant control of both Walloon states.
 * Fixed the German RKs not having the correct territory to be formed or assigned.
 * Fixed HRE and Benelux formables.
+* [Non-AAT] Fixed duplicate German design companies.
+* [GD} Fixed missing localization for Congo behavior.
 * [GD] Fixed references to Burgenland in the Hungarian tree pointing to Indonesia and a missing agriculture idea.
 * [GD] Disabled various events, advisors and the troop balance decision category from the Road to 56 Austria tree when using the DLC tree.
 
