@@ -9,7 +9,7 @@
 * Fix army chief Werner von Fritz having no trait.
 * Restored the Rhine releasable to the map.
 * Fix duplicate Otto Skorzeny.
-* Any French events demanding Wallonia will now grant control of both Walloon states.
+* French events demanding Wallonia will now grant control of both Walloon states.
 * [GD] Disabled various events, advisors and the troop balance decision category from the Road to 56 Austria tree when using the DLC tree.
 
 **Credits**
