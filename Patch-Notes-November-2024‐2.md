@@ -12,6 +12,8 @@
 * Fix duplicate Otto Skorzeny.
 * French events demanding Wallonia will now grant control of both Walloon states.
 * [WuW] Disabled various events, advisors and the troop balance decision category from the Road to 56 Austria tree when using the DLC tree.
+* Fixed the German RKs not having the correct territory to be formed or assigned.
+* Fixed HRE and Benelux Formable.
 
 **Credits**
 * Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
