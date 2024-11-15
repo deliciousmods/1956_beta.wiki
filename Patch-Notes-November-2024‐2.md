@@ -2,6 +2,7 @@
 * Scientist refuge decisions now give special project speed like vanilla.
 * States and victory points now rename like in vanilla when ownership changes instead of control.
 * Reduced the political power penalty of the German inner circle.
+* The Japanese focus _Nishina Okochi Directive_ will now grant progress towards a nuclear breakthrough
 
 **Bugfixes**
 
