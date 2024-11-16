@@ -14,10 +14,11 @@
 * Fixed the German RKs not having the correct territory to be formed or assigned.
 * Fixed HRE and Benelux formables.
 * Nuclear engine special project is now available for non-DLC players and uses our pre-DLC modules.
-* [Non-AAT] Fixed duplicate German design companies.
+* [GD] Air independent propulsion for submarines now unlocks the modules it should.
 * [GD] Fixed missing localization for Congo behavior.
 * [GD] Fixed references to Burgenland in the Hungarian DLC tree pointing to Indonesia and a missing agriculture idea.
 * [GD] Disabled various events, advisors and the troop balance decision category from the Road to 56 Austria tree when using the DLC tree.
+* [Non-AAT] Fixed duplicate German design companies.
 
 **Credits**
 * Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
