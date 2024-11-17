@@ -5,7 +5,9 @@
 * New Special Project 'Naval high-frequency Location Finder.' Which improves Submarine Detection. 
 * The Technocrats are back in Germany with two new focuses in the Economy tree.
 * New decision for lowering MEFO Bill costs that reloads every 180 days but with an increasing cost each time... 
-* New Achievement 'Vampire Economy' for Germany 
+* New Achievement 'Vampire Economy' for Germany
+* New political advisors and monarch for Czechoslovakia
+* Overhauled generals and admirals for France
 
 **Adjustments**
 * Scientist refuge decisions now give special project speed like vanilla.
