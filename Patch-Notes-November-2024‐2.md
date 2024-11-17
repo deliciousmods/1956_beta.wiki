@@ -1,5 +1,5 @@
 **Highlights**
-* Content that gave Tech Bonus for Rockets, Nukes, Jets, and Radar now comes with breakthrough, and in some cases a related National Spirt. 
+* Content that gave Tech Bonus for Rockets, Nukes, Jets, and Radar now comes with breakthrough, and in some cases a related National Spirit. 
 
 **Additions** 
 * The Technocrats are back in Germany with two new focuses in the Economy tree.
