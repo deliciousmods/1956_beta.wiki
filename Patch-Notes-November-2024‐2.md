@@ -1,5 +1,6 @@
 **Highlights**
 * Content that gave Tech Bonus for Rockets, Nukes, Jets, and Radar now comes with breakthrough, and in some cases a related National Spirit. 
+* 80+ new scientist characters have been added to the mod
 
 **Additions** 
 * New Special Project 'Naval high-frequency Location Finder.' Which improves Submarine Detection. 
