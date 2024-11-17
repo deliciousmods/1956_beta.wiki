@@ -1,3 +1,6 @@
+**Highlights**
+* Content that gave Tech Bonus for Rockets, Nukes, Jets, and Radar now comes with breakthrough, and in some cases a related National Spirt. 
+
 **Additions** 
 * The Technocrats are back in Germany with two new focuses in the Economy tree.
 * New decision for lowering MEFO Bill costs that reloads every 180 days but with an increasing cost each time... 
