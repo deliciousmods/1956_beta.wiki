@@ -29,6 +29,7 @@
 * Fixed HRE and Benelux formables.
 * The nuclear engine special project is now available for non-DLC players and uses our pre-DLC modules.
 * Radar 1940 no longer requires a Special Project that never existed. Its existence was counter-revolutionary propaganda. 
+* Some Other Bad State references have been fixed throughout the mod
 * [GD] Air independent propulsion for submarines now unlocks the modules it should.
 * [GD] Fixed missing localization for Congo behavior.
 * [GD] Fixed references to Burgenland in the Hungarian DLC tree and decisions pointing to Indonesia, also fixed a missing agriculture idea.
