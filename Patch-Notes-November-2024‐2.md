@@ -14,6 +14,7 @@
 * The Japanese focus _Nishina Okochi Directive_ will now grant progress towards a nuclear breakthrough
 * Combat Report Decisions now grant breakthrough
 * The AOI can now form as a contested puppet if you're at war with Ethiopia in exile 
+* Various military advisors who didn't already now provide a maximum command power boost instead of taking from it
 
 **Bugfixes**
 
