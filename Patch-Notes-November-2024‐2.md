@@ -6,6 +6,7 @@
 * The Technocrats are back in Germany with two new focuses in the Economy tree.
 * New decision for lowering MEFO Bill costs that reloads every 180 days but with an increasing cost each time... 
 * New Achievement 'Vampire Economy' for Germany 
+* The AOI can now form as a contested puppet if you're at war with Ethiopia in exile 
 
 **Adjustments**
 * Scientist refuge decisions now give special project speed like vanilla.
