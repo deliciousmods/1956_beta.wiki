@@ -16,6 +16,7 @@
 * The AOI can now form as a contested puppet if you're at war with Ethiopia in exile 
 * Various military advisors who didn't already now provide a maximum command power boost instead of taking from it
 * Soviets free pile of guns has been greatly reduced 
+* Army Spirits have been brought into line with Vanilla's values
 * Four Year Plan focus gives one more civ
 
 **Bugfixes**
