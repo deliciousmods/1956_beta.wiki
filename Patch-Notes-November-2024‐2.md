@@ -2,6 +2,7 @@
 * Content that gave Tech Bonus for Rockets, Nukes, Jets, and Radar now comes with breakthrough, and in some cases a related National Spirit. 
 
 **Additions** 
+* New Special Project 'Naval high-frequency Location Finder.' Which improves Submarine Detection. 
 * The Technocrats are back in Germany with two new focuses in the Economy tree.
 * New decision for lowering MEFO Bill costs that reloads every 180 days but with an increasing cost each time... 
 * New Achievement 'Vampire Economy' for Germany 
@@ -27,7 +28,7 @@
 * [GD] Fixed references to Burgenland in the Hungarian DLC tree and decisions pointing to Indonesia, also fixed a missing agriculture idea.
 * [GD] Disabled various events, advisors and the troop balance decision category from the Road to 56 Austria tree when using the DLC tree.
 * [Non-AAT] Fixed duplicate German design companies.
-* [LaR] Some agents for Japan and Germany has been ported over from Vanilla
+* [LaR] Some agents for Japan and Germany have been ported over from Vanilla
 
 **Credits**
 * Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
