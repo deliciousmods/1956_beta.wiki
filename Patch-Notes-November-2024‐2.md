@@ -18,6 +18,7 @@
 * Soviets free pile of guns has been greatly reduced 
 * Army Spirits have been brought into line with Vanilla's values
 * Four Year Plan focus gives one more civ
+* [GD] Belgium no longer becomes "Flanders"
 
 **Bugfixes**
 
@@ -30,10 +31,15 @@
 * Fixed HRE and Benelux formables.
 * The nuclear engine special project is now available for non-DLC players and uses our pre-DLC modules.
 * Radar 1940 no longer requires a Special Project that never existed. Its existence was counter-revolutionary propaganda. 
-* Some Other Bad State references have been fixed throughout the mod
+* Some Other Bad State references have been fixed throughout the mod.
+* Fixed an Icelandic air chief having high command trait, and a navy high command having a chief trait.
+* Fixed a broken icon in the mandate of palestine focus tree.
+* Fixed Livonia having no name.
+* Disabled construction modifier GUI as it currently doesn't work.
+* [GD] Fixed Belgium having bicycle templates but not its associated technology.
 * [GD] Air independent propulsion for submarines now unlocks the modules it should.
 * [GD] Fixed missing localization for Congo behavior.
-* [GD] Fixed references to Burgenland in the Hungarian DLC tree and decisions pointing to Indonesia, also fixed a missing agriculture idea.
+* [GD] Fixed references to Burgenland in the Hungarian DLC tree and decisions pointing to Indonesia, misplaced oil and also a missing agriculture idea.
 * [GD] Disabled various events, advisors and the troop balance decision category from the Road to 56 Austria tree when using the DLC tree.
 * [Non-AAT] Fixed duplicate German design companies.
 * [LaR] Some agents for Japan and Germany have been ported over from Vanilla
