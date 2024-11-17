@@ -15,6 +15,7 @@
 * Combat Report Decisions now grant breakthrough
 * The AOI can now form as a contested puppet if you're at war with Ethiopia in exile 
 * Various military advisors who didn't already now provide a maximum command power boost instead of taking from it
+* Soviets free pile of guns has been greatly reduced 
 
 **Bugfixes**
 
