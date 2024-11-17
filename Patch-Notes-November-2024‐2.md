@@ -48,7 +48,6 @@
 * [LaR] Some agents for Japan and Germany have been ported over from Vanilla
 
 **GFX** 
-
 * Soviet Scientist Nikolai Dukhov was given a custom portrait GFX
 
 **Credits**
