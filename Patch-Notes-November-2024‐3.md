@@ -1,4 +1,5 @@
 **Additions** 
+* Added two new achievements. 
 
 **Adjustments**
 
