@@ -4,12 +4,17 @@
 **Adjustments**
 * Adjusted German 'Support a Coup in Liechtenstein' to account for Liechtenstein existing. 
 * Increased the amount of authoritarian support the Cuban 'Military Coup' branch gives.
+* New Support Companies stats scale with later techs similar to vanilla. 
+* Support techs research times are now in line with Vanilla. 
+* “Combat Service support” now longer gives +5% Supply range but instead +5% Air field repair speed. 
+* Motorized Highway Techs now grant land breakthrough and now count as motorized techs for the purpose of related MIO’s. 
 
 **Bugfixes**
 * Fixed Slovakia, Bosnia, Croatia, Slovenia and Montenegro having a broken shared tree instead of their own or generic.
 * Fixed Katanga having no name.
 * Fixed Alsace-Lorraine having no cores.
 * USA can no longer offer itself Marshall Aid when it is the overlord of puppets in Europe.
+* [AAT] Fixed some bugs with Motorized MIO’s tech research for support companies that went unnoticed. 
 * [WuW] Fixed Austria getting cores on the wrong states instead of Hungary.
 
 **Credits**
