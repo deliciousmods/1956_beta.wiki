@@ -3,7 +3,7 @@
 
 **Adjustments**
 * Adjusted German 'Support a Coup in Liechtenstein' to account for Liechtenstein existing. 
-* Increased the amount of authoritarian support the 'Military Coup' Cuban branch gives.
+* Increased the amount of authoritarian support the Cuban 'Military Coup' branch gives.
 
 **Bugfixes**
 * Fixed Slovakia, Bosnia, Croatia, Slovenia and Montenegro having a broken shared tree instead of their own or generic.
