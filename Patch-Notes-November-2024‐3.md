@@ -6,8 +6,9 @@
 * Increased the amount of authoritarian support the Cuban 'Military Coup' branch gives.
 * New Support Companies stats scale with later techs similar to vanilla. 
 * Support techs research times are now in line with Vanilla. 
-* “Combat Service support” now longer gives +5% Supply range but instead +5% Air field repair speed. 
-* Motorized Highway Techs now grant land breakthrough and now count as motorized techs for the purpose of related MIO’s. 
+* “Combat Service support” no longer gives +5% Supply range but instead +5% Air field repair speed. 
+* Motorized Highway Techs now grant land breakthrough and now count as motorized techs for the purpose of related MIO’s.
+* [BBA] Axial Jet Engine and Supersonic Jet now unlock Road to 56 engine modules instead of the DLC axial engine and supersonic frame.
 
 **Bugfixes**
 * Fixed Slovakia, Bosnia, Croatia, Slovenia and Montenegro having a broken shared tree instead of their own or generic.
