@@ -16,7 +16,7 @@
 * Fixed Alsace-Lorraine having no cores.
 * USA can no longer offer itself Marshall Aid when it is the overlord of puppets in Europe.
 * [AAT] Fixed some bugs with Motorized MIO’s tech research for support companies that went unnoticed. 
-* [WuW] Fixed Austria getting cores on the wrong states instead of Hungary.
+* [GD] Fixed Austria getting cores on the wrong states instead of Hungary.
 
 **Credits**
 * Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
