@@ -16,6 +16,7 @@
 * Fixed Katanga having no name.
 * Fixed Alsace-Lorraine having no cores.
 * USA can no longer offer itself Marshall Aid when it is the overlord of puppets in Europe.
+* Fixed Otto Skorzeny being removed entirely in the last updates when solving him duplicating.
 * [AAT] Fixed some bugs with Motorized MIO’s tech research for support companies that went unnoticed.
 * [ToA] Argentina can no longer force the Allies to declare war on them, resulting in a war support hit.
 * [GD] Fixed Austria getting cores on the wrong states instead of Hungary.
