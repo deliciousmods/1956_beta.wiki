@@ -1,5 +1,6 @@
 **Highlight** 
 * Most Tech bugs with Special Projects have been fixed, but some remain. 
+* More scientists across a few tags
 
 **Additions** 
 * Added New Special Project: "Heavy Tank Studies" 
