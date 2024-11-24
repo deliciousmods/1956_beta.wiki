@@ -14,6 +14,7 @@
 * Motorized Highway Techs now grant land breakthroughs and now count as motorized techs for the purpose of related MIO’s.
 * [BBA] Axial Jet Engine and Supersonic Jet now unlock Road to 56 engine modules instead of the DLC axial engine and supersonic frame.
 * [GD] Germany no longer loses democracy support when abandoning the 4-year plan.
+* Factory counts on France and Soviets factory count are in line with Vanilla
 
 **Bugfixes**
 * Fixed Slovakia, Bosnia, Croatia, Slovenia and Montenegro having a broken shared tree instead of their own or generic.
