@@ -1,4 +1,5 @@
 **Additions** 
+* Added New Special Project "Heavy Tank Studies" 
 * Added two new achievements. 
 
 **Adjustments**
@@ -24,6 +25,9 @@
 * [GD] Fixed broken Belgian MIO bonuses.
 * [GD] Fix broken Hungarian transition to Ferenc Szalasi.
 * [GD] Fix Hungary being able to leave civilian economy while having Treaty of Trianon.
+
+**GFX** 
+Custom Rt56 Special Projects now have their own Custom GFX
 
 **Credits**
 * Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
