@@ -2,7 +2,7 @@ The Abbreviation for the DLC is WuW guys.
 
 **Bugfixes**
 * Fix states going to Finland/Sweden breaking their victory point and state names.
-* Fixed British decolonisation releasing Barbados in Africa.
+* Fixed Barbados and Barotseland being mixed up.
 * [WuW] Fix Austrian DLC events.
 
 **Credits**
