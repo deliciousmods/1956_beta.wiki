@@ -1,5 +1,5 @@
 **Adjustments**
-* [ToA] State preparation decisions for democratic Norway halved in cost to match vanilla.
+* [AAT] State preparation decisions for democratic Norway halved in cost to match vanilla.
 
 **Bugfixes**
 * Fix states going to Finland/Sweden breaking their victory point and state names.
