@@ -4,7 +4,6 @@
 * Minor focus tree reworks for: Algeria, Colombia, Costa Rica, Danzig, Ecuador.
 
 **Addition**
-* Added some unique focuses for Greenland.
 * New portraits and historical characters for many countries, such as Afghanistan, Armenia, Ecuador, El Salvador, Guatemala, Honduras Mengkukuo etc.
 * New achievement added: 'Napoleon Reborn'
 * Added historical war names, such as "Second Italo-Ethiopian War", "Great Patriotic War", "Winter War", "Second Russian Civil War" etc.
