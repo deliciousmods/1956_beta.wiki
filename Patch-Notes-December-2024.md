@@ -15,6 +15,7 @@
 * Standardized tech for releasables in West Africa and Siberia.
 * Historical population rebalancing for states.
 * Form Polynesia decision category reworked.
+* Germany has been given a new start date idea that serves as an attempt to prevent some exploits (WIP)
 * [ToA] Argentina's focus tree, decisions and mechanics rebalanced.
 * [AAT] State preparation decisions for democratic Norway halved in cost to match vanilla.
 
