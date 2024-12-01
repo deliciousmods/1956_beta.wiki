@@ -4,7 +4,6 @@
 * Minor focus tree reworks for: Algeria, Colombia, Costa Rica, Danzig, Ecuador.
 
 **Addition**
-* Added Sokoto, Biafra and other new countries on the starting map.
 * Added some unique focuses for Greenland.
 * New portraits and historical characters for many countries, such as Afghanistan, Armenia, Ecuador, El Salvador, Guatemala, Honduras Mengkukuo etc.
 * New achievement added: 'Napoleon Reborn'
