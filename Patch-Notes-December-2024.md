@@ -10,7 +10,6 @@
 * Added even more scientists!
 
 **Adjustments**
-* Resource prospecting decisions can now be selected by countries with resource rights over an area.
 * Added a new focus for the UK added by the 1.15 update.
 * Standardized tech for releasables in West Africa and Siberia.
 * Historical population rebalancing for states.
