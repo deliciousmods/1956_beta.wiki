@@ -10,6 +10,7 @@
 * Added even more scientists!
 
 **Adjustments**
+* Resource prospecting decisions can now be selected by countries with resource rights over an area.
 * Added a new focus for the UK added by the 1.15 update.
 * Standardized tech for releasables in West Africa and Siberia.
 * Historical population rebalancing for states.
@@ -19,6 +20,7 @@
 * [AAT] State preparation decisions for democratic Norway halved in cost to match vanilla.
 
 **Bugfixes**
+* Fixes aimed at trying to fix the 1942 CTD
 * Fixed MEFO bill not having it's remove effect
 * Fix states going to Finland/Sweden breaking their victory point and state names.
 * Fixed Barbados and Barotseland being mixed up.
