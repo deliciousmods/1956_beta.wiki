@@ -9,14 +9,14 @@
 * Added historical war names, such as "Second Italo-Ethiopian War", "Operation Barbarossa", "Winter War", "Second Russian Civil War" etc.
 
 **Adjustments**
-* [ToA] Argentina's focus tree, decisions and mechanics rebalanced.
-* [AAT] State preparation decisions for democratic Norway halved in cost to match vanilla.
 * Resource prospecting decisions can now be selected by countries with resource rights over an area.
 * Added more scientists.
 * Added a new focus for the UK added by the 1.15 update.
 * Standardized tech for releasables in West Africa and Siberia.
 * Historical population rebalancing for states.
 * Form Polynesia decision category reworked.
+* [ToA] Argentina's focus tree, decisions and mechanics rebalanced.
+* [AAT] State preparation decisions for democratic Norway halved in cost to match vanilla.
 
 **Bugfixes**
 * Fix states going to Finland/Sweden breaking their victory point and state names.
