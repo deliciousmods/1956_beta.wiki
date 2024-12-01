@@ -7,10 +7,10 @@
 * New portraits and historical characters for many countries, such as Afghanistan, Armenia, Ecuador, El Salvador, Guatemala, Honduras Mengkukuo etc.
 * New achievement added: 'Napoleon Reborn'
 * Added historical war names, such as "Second Italo-Ethiopian War", "Great Patriotic War", "Winter War", "Second Russian Civil War" etc.
+* Added even more scientists!
 
 **Adjustments**
 * Resource prospecting decisions can now be selected by countries with resource rights over an area.
-* Added more scientists.
 * Added a new focus for the UK added by the 1.15 update.
 * Standardized tech for releasables in West Africa and Siberia.
 * Historical population rebalancing for states.
