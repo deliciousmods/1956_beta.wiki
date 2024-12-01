@@ -1,12 +1,14 @@
 **Highlights**
-* New reworked/overhauled focus trees for: Mengkukuo (New!), Afghanistan, Armenia, Shared Tree for N. Ireland, Wales, Britanny and Scotland, Colombia, Costa Rica, Danzig, Ecuador, Guatemala, Shared Tree for West-Africa, Uruguay.
+* New focus tree for Mengkukuo.
+* Major focus tree reworks for: Afghanistan, Armenia, Guatemala, Uruguay, Shared Tree for N. Ireland, Wales, Britanny and Scotland, Shared Tree for West-Africa.
+* Minor focus tree reworks for: Algeria, Colombia, Costa Rica, Danzig, Ecuador.
 
 **Addition**
 * Added Sokoto, Biafra and other new countries on the starting map.
 * Added some unique focuses for Greenland.
 * New portraits and historical characters for many countries, such as Afghanistan, Armenia, Ecuador, El Salvador, Guatemala, Honduras Mengkukuo etc.
 * New achievement added: 'Napoleon Reborn'
-* Added historical war names, such as "Second Italo-Ethiopian War", "Operation Barbarossa", "Winter War", "Second Russian Civil War" etc.
+* Added historical war names, such as "Second Italo-Ethiopian War", "Great Patriotic War", "Winter War", "Second Russian Civil War" etc.
 
 **Adjustments**
 * Resource prospecting decisions can now be selected by countries with resource rights over an area.
