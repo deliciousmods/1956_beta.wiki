@@ -24,7 +24,6 @@
 * France's assimilate Wallonia now includes the Ardennes.
 * Operation Bolivar no longer remains visible in the German tree when going alt-hist.
 * Fixed Anschluss tooltip not matching the code.
-* Fixed the confusion between South Schwelvig and Friuli.
 * Fixed incorrect focus requirement in a German MIO.
 * Chinese Warlordism GUI has been fixed.
 * [GD] Fixed missing cores of Greater Hungary and the EU.
