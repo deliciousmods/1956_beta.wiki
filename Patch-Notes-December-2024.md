@@ -16,6 +16,7 @@
 * Historical population rebalancing for states.
 * Form Polynesia decision category reworked.
 * Germany has been given a new start date idea that serves as an attempt to prevent some exploits (WIP)
+* Both Axial Jet Engine and Supersonic Jet special projects no longer require DLC as they now solely unlock Road to 56 equipment.
 * [ToA] Argentina's focus tree, decisions and mechanics rebalanced.
 * [AAT] State preparation decisions for democratic Norway halved in cost to match vanilla.
 
