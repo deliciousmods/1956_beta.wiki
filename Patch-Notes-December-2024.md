@@ -11,6 +11,7 @@
 * Rework chiefs and high command for Australia
 * New field marshal and commander for South Africa
 * Added even more scientists!
+* [AAT] Added support equipment MIOs for the US and the UK
 
 **Adjustments**
 * Resource prospecting decisions can now be selected by countries with resource rights over an area.
