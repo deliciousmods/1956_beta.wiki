@@ -39,7 +39,7 @@
 * [GD] Fix Hungary releasing Venice as a ghost puppet without any states.
 * [GD] Fix Austrian DLC events.
 * [GD] Fix Germany getting Friuli when demanding Schleswig.
-* [GD] Added missing MIO.
+* A lot of small bugfixes (more than usual).
 
 
 **Credits**
