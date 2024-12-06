@@ -10,6 +10,7 @@
 * Overhauled characters for New Zealand
 * Rework chiefs and high command for Australia
 * New field marshal and commander for South Africa
+* New Swiss noble as non aligned leader
 * Added even more scientists!
 * [AAT] Added support equipment MIOs for the US and the UK
 
