@@ -1,27 +1,27 @@
 
 
-Highlights
+**Highlights**
 
 
-Addition
-
-
-
-Adjustments
+**Addition**
 
 
 
-Bugfixes
+**Adjustments**
 
-    [MtG] Fixed naval radar 3 being unavailable 
 
-GFX
 
-    Infantry model for Ukraine
+**Bugfixes**
 
-    Used German alternative infantry models to represent German Jaegers and Jungle troops 
+    * [MtG] Fixed naval radar 3 being unavailable 
 
-    Removed the r56 Argentine infantry model which relied on obsolete files.
+**GFX**
+
+    * Infantry model for Ukraine
+
+    * Used German alternative infantry models to represent German Jaegers and Jungle troops 
+
+    * Removed the r56 Argentine infantry model which relied on obsolete files.
 
 Credits
 
