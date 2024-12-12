@@ -16,8 +16,11 @@ Bugfixes
     [MtG] Fixed naval radar 3 being unavailable 
 
 GFX
+
     Infantry model for Ukraine
+
     Used German alternative infantry models to represent German Jaegers and Jungle troops 
+
     Removed the r56 Argentine infantry model which relied on obsolete files.
 
 Credits
