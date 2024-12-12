@@ -9,7 +9,7 @@
 
 **Adjustments**
 * Some restructuring of the German tree to be more flexible and logical.
-* Reworked the code that returns French Indochina after WW2 with newly added code.
+* Reworked the code that returns French Indochina after WW2.
 * Improved UK branch hiding.
 
 
