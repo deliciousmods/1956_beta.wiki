@@ -26,6 +26,7 @@
 
 **AI**
 * Improved the historical AI of Denmark, Germany and the Chinese warlords.
+* AI no longer puppets Thuringen and the Rhineland in peacedeals, which usually lead to horrible borders.
 
 **Credits**
 
