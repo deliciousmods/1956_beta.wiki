@@ -11,6 +11,7 @@
 * Some restructuring of the German tree to be more flexible and logical.
 * Reworked the code that returns French Indochina after WW2.
 * Improved UK branch hiding.
+* [BBA] Italian monarchy focuses are now locked after Yalta, instead completing based on the outcome of the monarchy referendum. (except the  "Christian Democracy" now turns you into a Republic instead of a Constitutional Monarchy)
 
 
 **Bugfixes**
