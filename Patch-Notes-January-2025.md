@@ -4,6 +4,9 @@
 
 
 **Addition**
+* New high command and generals for Belgium
+* reworked chief and high command for Norway
+* Overhauled characters for the Baltics countries
 * The USSR can now pressure Finland into a mutual defense treaty in their cold war branch if Finland signed the Moscow Armistice (historical).
 * [BBA] Italy can now do a communist civil war after the Yalta conference if their support is high enough, and ask support from the USSR and Yugoslavia.
 
