@@ -13,7 +13,7 @@
 
 **Adjustments**
 * Some restructuring of the German tree to be more flexible and logical.
-* Reworked the code that returns French Indochina after WW2.
+* Improved the code that returns French Indochina after WW2, it now doesn't appear in the Japan capitulation peacedeal.
 * Improved UK branch hiding.
 * Improved Germany Enigma Focus and National Spirit for those without LaR.
 * [BBA] Italian monarchy focuses are now locked after Yalta, instead completing based on the outcome of the monarchy referendum. (except the  "Christian Democracy" now turns you into a Republic instead of a Constitutional Monarchy)
