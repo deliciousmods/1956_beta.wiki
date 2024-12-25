@@ -23,6 +23,7 @@
 **Bugfixes**
 * Fixed a CTD that happened for some peacedeals.
 * Fix caste system debuff duplicating for India.
+* [GD] Fixed Burundi/Rwanda starting compliance issues that majorly messed up historical.
 * [MtG] Ported a bunch more ship module icons.
 * [MtG] Fixed naval radar 3 being unavailable.
 * [MtG] Adjusted Dutch focus requirements to keep in mind new German focuses.
