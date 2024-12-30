@@ -34,7 +34,7 @@
 * Removed the r56 Argentine infantry model which relied on obsolete files.
 
 **AI**
-* Improved the historical AI of Denmark, Germany and the Chinese warlords.
+* Improved the historical AI of Albania, Denmark, Germany and the Chinese warlords.
 * AI no longer puppets Thuringen and the Rhineland in peacedeals, which usually lead to horrible borders.
 
 **Credits**
