@@ -1,7 +1,7 @@
 
 
 **Highlights**
-
+* New Luxembourg focus tree
 
 **Addition**
 * New high command and generals for Belgium
