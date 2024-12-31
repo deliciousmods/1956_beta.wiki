@@ -25,6 +25,7 @@
 * Fix caste system debuff duplicating for India.
 * [GD] Fixed Burundi/Rwanda starting compliance issues that majorly messed up historical.
 * [GD] Fixed multiple issues with Belgian democratic leaders.
+* [Non-BBA] Fixed certain jet frames being unobtainable.
 * [MtG] Ported a bunch more ship module icons.
 * [MtG] Fixed naval radar 3 being unavailable.
 * [MtG] Adjusted Dutch focus requirements to keep in mind new German focuses.
