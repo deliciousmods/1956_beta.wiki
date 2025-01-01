@@ -1,15 +1,16 @@
 
 
 **Highlights**
-* New Luxembourg focus tree
+* New Luxembourg focus tree.
 
-**Addition**
-* New high command and generals for Belgium
-* Reworked chief and high command for Norway
-* Overhauled characters for the Baltics countries
+**Additions**
+* New high command and generals for Belgium.
+* Reworked chief and high command for Norway.
+* Overhauled characters for the Baltics countries.
+* Added two additional landmarks.
 * The USSR can now pressure Finland into a mutual defense treaty in their cold war branch if Finland signed the Moscow Armistice (historical).
 * [BBA] Italy can now do a communist civil war after the Yalta conference if their support is high enough, and ask support from the USSR and Yugoslavia.
-* [MtG] New democratic leaders for the Netherlands
+* [MtG] New democratic leaders for the Netherlands.
 
 
 **Adjustments**
@@ -17,7 +18,7 @@
 * Improved the code that returns French Indochina after WW2, it now doesn't appear in the Japan capitulation peacedeal.
 * Improved UK branch hiding.
 * Improved Germany Enigma Focus and National Spirit for those without LaR.
-* [BBA] Italian monarchy focuses are now locked after Yalta, instead completing based on the outcome of the monarchy referendum. (except the  "Christian Democracy" now turns you into a Republic instead of a Constitutional Monarchy)
+* [BBA] Italian monarchy focuses are now locked after Yalta, instead completing based on the outcome of the monarchy referendum. (except the  "Christian Democracy" now turns you into a Republic instead of a Constitutional Monarchy).
 
 
 **Bugfixes**
