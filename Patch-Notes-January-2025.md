@@ -6,8 +6,11 @@
 **Additions**
 * New high command and generals for Belgium.
 * Reworked chief and high command for Norway.
-* Overhauled characters for the Baltics countries.
+* Overhauled characters for the Baltic countries.
+* Added new Kazakh characters.
 * Added two additional landmarks.
+* Added the nations of Niue, Marshall Islands, and Chatham Islands to the map as releasables.
+* Added the Goodwill Mission to New Zealand.
 * The USSR can now pressure Finland into a mutual defense treaty in their cold war branch if Finland signed the Moscow Armistice (historical).
 * [BBA] Italy can now do a communist civil war after the Yalta conference if their support is high enough, and ask support from the USSR and Yugoslavia.
 * [MtG] New democratic leaders for the Netherlands.
