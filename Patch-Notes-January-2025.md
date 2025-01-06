@@ -38,6 +38,7 @@
 * Infantry model for Ukraine
 * Used German alternative infantry models to represent German Jaegers and Jungle troops 
 * Removed the r56 Argentine infantry model which relied on obsolete files.
+* Improved multiple portraits for Indonesia.
 
 **AI**
 * Improved the historical AI of Albania, Denmark, Germany and the Chinese warlords.
