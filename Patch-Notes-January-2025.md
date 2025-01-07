@@ -4,6 +4,7 @@
 * New Luxembourg focus tree.
 
 **Additions**
+* New Special Projects: Improved Friend or Foe Identification and Anti Tank Rifle grenade
 * New high command and generals for Belgium.
 * Reworked chief and high command for Norway.
 * Overhauled characters for the Baltic countries.
