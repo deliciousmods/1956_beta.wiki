@@ -44,6 +44,7 @@
 **AI**
 * Improved the historical AI of Albania, Denmark, Germany and the Chinese warlords.
 * AI no longer puppets Thuringen and the Rhineland in peacedeals, which usually lead to horrible borders.
+* Adjusted Fascist Japan AI to not want to invite a fascist Ruthina Ukraine to it’s faction which led to some edge cases of Japan declaring war on  Fascist German. 
 
 **Credits**
 
