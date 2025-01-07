@@ -34,6 +34,7 @@
 * [MtG] Ported a bunch more ship module icons.
 * [MtG] Fixed naval radar 3 being unavailable.
 * [MtG] Adjusted Dutch focus requirements to keep in mind new German focuses.
+* Reduced amount the amount of GFX Model bugs across the mod as a byproduct of streamlining and debugging entry files
 
 **GFX**
 * Infantry model for Ukraine
@@ -41,10 +42,11 @@
 * Removed the r56 Argentine infantry model which relied on obsolete files.
 * Improved multiple portraits for Indonesia.
 
+
 **AI**
 * Improved the historical AI of Albania, Denmark, Germany and the Chinese warlords.
 * AI no longer puppets Thuringen and the Rhineland in peacedeals, which usually lead to horrible borders.
-* Adjusted Fascist Japan AI to not want to invite a fascist Ruthina Ukraine to it’s faction which led to some edge cases of Japan declaring war on  Fascist German. 
+* Adjusted Fascist Japan AI to not want to invite a fascist Carpathia Ukraine to it’s faction which led to some rare edge cases of Japan declaring war on Fascist German. 
 
 **Credits**
 
