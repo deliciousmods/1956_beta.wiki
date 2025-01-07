@@ -23,6 +23,8 @@
 * Improved UK branch hiding.
 * Improved Germany Enigma Focus and National Spirit for those without LaR.
 * [BBA] Italian monarchy focuses are now locked after Yalta, instead completing based on the outcome of the monarchy referendum. (except the  "Christian Democracy" now turns you into a Republic instead of a Constitutional Monarchy).
+* Mass Assault first three doctrines have been adjusted to match the stats given out in Vanilla 
+* Mass Mobilization branch of Mass Assault doctrine has been slightly nerfed. -5% less recovery rate and out of supply penalties respectfully. 
 
 
 **Bugfixes**
