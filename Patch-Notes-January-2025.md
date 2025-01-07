@@ -22,26 +22,26 @@
 * Improved the code that returns French Indochina after WW2, it now doesn't appear in the Japan capitulation peacedeal.
 * Improved UK branch hiding.
 * Improved Germany Enigma Focus and National Spirit for those without LaR.
-* [BBA] Italian monarchy focuses are now locked after Yalta, instead completing based on the outcome of the monarchy referendum. (except the  "Christian Democracy" now turns you into a Republic instead of a Constitutional Monarchy).
 * RDF tech branch reworked 
 * Mass Assault first three doctrines have been adjusted to match the stats given out in Vanilla.
 * Mass Mobilization branch of Mass Assault doctrine has been slightly nerfed. -5% less recovery rate and out of supply penalty reduction respectfully. 
 * Asymmetrical Warfare slightly buffed by reverting some old nerfs.  
-* [AAT] All Special Force Doctrines first Doctrine techs now grant its 5 Org to only leg special forces and not all special forces.
+* Mechanized Shock Troops now unlock with Shock Troops 3 tech.
 * [AAT] Shocktroop Special Force Doctrine adjusted. Less Hard Attack, More Breakthrough. 
-* Mechanized Shock Troops now unlock with Shock Troops 3 tech. 
+* [AAT] All Special Force Doctrines first Doctrine techs now grant its 5 Org to only leg special forces and not all special forces.
+* [BBA] Italian monarchy focuses are now locked after Yalta, instead completing based on the outcome of the monarchy referendum. (except the  "Christian Democracy" now turns you into a Republic instead of a Constitutional Monarchy).
 
 
 **Bugfixes**
 * Fixed a CTD that happened for some peacedeals.
 * Fix caste system debuff duplicating for India.
+* Reduced amount the amount of GFX Model bugs across the mod as a byproduct of streamlining and debugging entry files
 * [GD] Fixed Burundi/Rwanda starting compliance issues that majorly messed up historical.
 * [GD] Fixed multiple issues with Belgian democratic leaders.
 * [Non-BBA] Fixed certain jet frames being unobtainable.
 * [MtG] Ported a bunch more ship module icons.
 * [MtG] Fixed naval radar 3 being unavailable.
 * [MtG] Adjusted Dutch focus requirements to keep in mind new German focuses.
-* Reduced amount the amount of GFX Model bugs across the mod as a byproduct of streamlining and debugging entry files
 
 **GFX**
 * Infantry model for Ukraine
