@@ -38,6 +38,9 @@
 * Reduced amount the amount of GFX Model bugs across the mod as a byproduct of streamlining and debugging entry files
 * [GD] Fixed Burundi/Rwanda starting compliance issues that majorly messed up historical.
 * [GD] Fixed multiple issues with Belgian democratic leaders.
+* [GD] Fixed multiple issues regarding the Habsburg leaders A-H can install as puppets
+* [GD] Fixed incorrect scientist portraits, added some historical ones.
+* [GD - AAT] Adapted some MIO to the new system. 
 * [Non-BBA] Fixed certain jet frames being unobtainable.
 * [MtG] Ported a bunch more ship module icons.
 * [MtG] Fixed naval radar 3 being unavailable.
@@ -45,10 +48,11 @@
 
 **GFX**
 * Infantry model for Ukraine
-* Used German alternative infantry models to represent German Jaegers and Jungle troops 
+* Iran now has a dive bomber with national roundels
+* Used German alternative infantry models to represent German Jaegers and Jungle troops.
 * Removed the r56 Argentine infantry model which relied on obsolete files.
 * Improved multiple portraits for Indonesia.
-
+* [NSB - GD] added the GD tanks to the NSB GFX system. The Belgian light tank destroyer is now "generic". 
 
 **AI**
 * Improved the historical AI of Albania, Denmark, Germany and the Chinese warlords.
