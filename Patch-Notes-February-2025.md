@@ -1,6 +1,7 @@
 **Bugfixes**
 * Fix China not getting Wartime Corruption when Japan attacks.
 * Fix Trieste Shipyards MIO having an impossible requirement for their use.
+* Fix Burma breaking from the Raj despite the UK agreeing to let the Raj keep it.
 
 **Credits**
 
