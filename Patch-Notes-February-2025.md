@@ -2,7 +2,7 @@
 * Fix China not getting Wartime Corruption when Japan attacks.
 * Fix Burma breaking from the Raj despite the UK agreeing to let the Raj keep it.
 * Fix Patton dying multiple times. (ouch)
-* Hopefully fix gold-seizing decisions for Germany.
+* Hopefully fix gold-seizing decisions and events for Germany.
 * [AAT] Fix Trieste Shipyards MIO having an impossible requirement for their use.
 
 **Credits**
