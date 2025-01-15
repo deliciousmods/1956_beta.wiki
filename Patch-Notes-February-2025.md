@@ -1,3 +1,6 @@
+**Adjustments**
+* [LaR] Spain no longer loses cores after the Spanish civil war, instead gaining mild debuffs in all states that sided with their most fervent enemies.
+
 **Bugfixes**
 * Fix China not getting Wartime Corruption when Japan attacks.
 * Fix Burma breaking from the Raj despite the UK agreeing to let the Raj keep it.
