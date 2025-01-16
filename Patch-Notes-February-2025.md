@@ -1,4 +1,5 @@
 **Adjustments**
+* UK is more likely to join a joint invasion of Iran, especially on historical.
 * [LaR] Spain no longer loses cores after the Spanish civil war, instead gaining mild debuffs in all states that sided with their most fervent enemies.
 
 **Bugfixes**
