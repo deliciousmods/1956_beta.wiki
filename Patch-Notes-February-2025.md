@@ -15,7 +15,7 @@
 * [GD] Ported gamerule options for Belgian and Hungarian AI (random AI still WIP).
 
 
-**Graphics**
+**GFX**
 * Greenlandic planes with extra polar bears
 
 **Credits**
