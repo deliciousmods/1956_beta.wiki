@@ -14,6 +14,7 @@
 * [AAT] Disable Finland anti-democratic personal agendas, because democratic is their starting ideology in Rt56 (replacements are being considered).
 * [AAT] Fix Trieste Shipyards MIO having an impossible requirement for their use.
 * [AAT] Fix Iran having 2 infantry MIO
+* [Non-NSB] Fix crashes when zooming into the Baltics.
 * [GD] Fix Congo getting a core in southern Iran instead of in western Zambia
 * [GD] Ported gamerule options for Belgian and Hungarian AI (random AI still WIP).
 
