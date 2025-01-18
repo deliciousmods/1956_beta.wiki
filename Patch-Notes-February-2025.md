@@ -1,3 +1,6 @@
+**Additions**
+* Greenland can form an Inuit Union.
+
 **Adjustments**
 * UK is more likely to join a joint invasion of Iran, especially on historical.
 * A Paraguayan admiral is now a naval scientist instead
