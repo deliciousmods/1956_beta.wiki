@@ -1,16 +1,18 @@
 **Adjustments**
 * UK is more likely to join a joint invasion of Iran, especially on historical.
-* [LaR] Spain no longer loses cores after the Spanish civil war, instead gaining mild debuffs in all states that sided with their most fervent enemies.
 * A Paraguayan admiral is now a naval scientist instead
+* [LaR] Spain no longer loses cores after the Spanish civil war, instead gaining mild debuffs in all states that sided with their most fervent enemies.
 
 **Bugfixes**
 * Fix China not getting Wartime Corruption when Japan attacks.
 * Fix Burma breaking from the Raj despite the UK agreeing to let the Raj keep it.
 * Fix Patton dying multiple times. (ouch)
 * Hopefully fix gold-seizing decisions and events for Germany.
+* [AAT] Disable Finland anti-democratic personal agendas, because democratic is their starting ideology in Rt56 (replacements are being considered).
 * [AAT] Fix Trieste Shipyards MIO having an impossible requirement for their use.
 * [AAT] Fix Iran having 2 infantry MIO
 * [GD] Fix Congo getting a core in southern Iran instead of in western Zambia
+* [GD] Ported gamerule options for Belgian and Hungarian AI (random AI still WIP).
 
 
 **Graphics**
