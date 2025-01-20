@@ -11,6 +11,8 @@
 * Fix Burma breaking from the Raj despite the UK agreeing to let the Raj keep it.
 * Fix Patton dying multiple times. (ouch)
 * Hopefully fix gold-seizing decisions and events for Germany.
+* Fixed The German Empire forgetting a bit of Czechia when carving Czechoslovakia
+* [BBA] Fascist Switzerland will no longer keep the ban on foreign Nazi propaganda.
 * [AAT] Disable Finland anti-democratic personal agendas, because democratic is their starting ideology in Rt56 (replacements are being considered).
 * [AAT] Fix Trieste Shipyards MIO having an impossible requirement for their use.
 * [AAT] Fix Iran having 2 infantry MIO
