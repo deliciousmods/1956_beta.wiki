@@ -19,7 +19,7 @@
 * [Non-NSB] Fix crashes when zooming into the Baltics.
 * [GD] Fix Congo getting a core in southern Iran instead of in western Zambia
 * [GD] Ported gamerule options for Belgian and Hungarian AI (random AI still WIP).
-
+* Fixed some 3d planes being invisible without the Eastern Front Plane pack
 
 **GFX**
 * Greenlandic planes with extra polar bears
