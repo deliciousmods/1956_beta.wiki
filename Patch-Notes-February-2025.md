@@ -1,5 +1,4 @@
 **Bugfixes**
-* Fix China not getting Wartime Corruption when Japan attacks.
 * Fixed The German Empire forgetting a bit of Czechia when carving Czechoslovakia
 * Fixed some 3d planes being invisible without the Eastern Front Plane pack
 * Fix Indonesia rising up against the Netherlands after Japan capitulates, while the puppet of someone other than the Netherlands.
