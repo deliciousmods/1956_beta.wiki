@@ -1,8 +1,8 @@
 **Bugfixes**
 * Fix China not getting Wartime Corruption when Japan attacks.
 * Fixed The German Empire forgetting a bit of Czechia when carving Czechoslovakia
-* [BBA] Fascist Switzerland will no longer keep the ban on foreign Nazi propaganda.
 * Fixed some 3d planes being invisible without the Eastern Front Plane pack
+* [BBA] Fascist Switzerland will no longer keep the ban on foreign Nazi propaganda.
 
 
 **Credits**
