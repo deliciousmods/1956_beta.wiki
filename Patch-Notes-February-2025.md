@@ -1,3 +1,6 @@
+**Adjustments**
+* [AAT] AI-lead Iceland can no longer use the British Isles infiltration decisions.
+
 **Bugfixes**
 * Fixed The German Empire forgetting a bit of Czechia when carving Czechoslovakia
 * Fixed some 3d planes being invisible without the Eastern Front Plane pack
