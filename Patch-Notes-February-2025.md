@@ -1,5 +1,6 @@
 **Adjustments**
 * [AAT] AI-lead Iceland can no longer use the British Isles infiltration decisions.
+* [GD] Ported vanilla price increase to land cruisers.
 
 **Bugfixes**
 * Fixed The German Empire forgetting a bit of Czechia when carving Czechoslovakia
