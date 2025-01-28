@@ -5,8 +5,9 @@
 **Bugfixes**
 * Fixed The German Empire forgetting a bit of Czechia when carving Czechoslovakia
 * Fixed some 3d planes being invisible without the Eastern Front Plane pack
-* Fix Indonesia rising up against the Netherlands after Japan capitulates, while the puppet of someone other than the Netherlands.
-* Fix the Golden Square coup offering to support Iraq when you're at war with them.
+* Fixed Indonesia rising up against the Netherlands after Japan capitulates, while the puppet of someone other than the Netherlands.
+* Fixed the Golden Square coup offering to support Iraq when you're at war with them.
+* Fixed multiple German events not being up-to-date, causing 1.15 mechanics like freeing Thalmann or the navy uprising to not work.
 * [BBA] Fascist Switzerland will no longer keep the ban on foreign Nazi propaganda.
 
 
