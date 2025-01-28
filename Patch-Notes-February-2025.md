@@ -9,6 +9,7 @@
 * Fixed the Golden Square coup offering to support Iraq when you're at war with them.
 * Fixed multiple German events not being up-to-date, causing 1.15 mechanics like freeing Thalmann or the navy uprising to not work.
 * Fixed duplicate 3D ports when zooming in.
+* Fixed an event used by Finland/Italy/USSR giving countries wargoals on themselves instead of the ultimatum-sender getting those. 
 * [BBA] Fascist Switzerland will no longer keep the ban on foreign Nazi propaganda.
 
 
