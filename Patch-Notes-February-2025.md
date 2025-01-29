@@ -1,3 +1,6 @@
+**Addition**
+* Added a focus for Tanu Tuva
+
 **Adjustments**
 * [AAT] AI-lead Iceland can no longer use the British Isles infiltration decisions.
 * [GD] Ported vanilla price increase to land cruisers.
@@ -11,7 +14,7 @@
 * Fixed duplicate 3D ports when zooming in.
 * Fixed an event used by Finland/Italy/USSR giving countries wargoals on themselves instead of the ultimatum-sender getting those. 
 * [BBA] Fascist Switzerland will no longer keep the ban on foreign Nazi propaganda.
-
+* Added missing texts for Romania (to be continued)
 
 **Credits**
 
