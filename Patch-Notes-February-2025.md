@@ -1,5 +1,7 @@
 **Addition**
-* Added a focus for Tanu Tuva
+* Added a focus for Tanu Tuva.
+* Minor content for Samoa.
+* Bhutan and Sikkim are now part of the Himalayan Strategic Airzone.
 
 **Adjustments**
 * [AAT] AI-lead Iceland can no longer use the British Isles infiltration decisions.
