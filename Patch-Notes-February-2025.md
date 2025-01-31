@@ -1,5 +1,7 @@
+**Highlights**
+* New focus tree for Portugal and Tannu Tuva.
+
 **Addition**
-* Added a focus for Tanu Tuva.
 * Minor content for Samoa.
 * Bhutan and Sikkim are now part of the Himalayan Strategic Airzone.
 
