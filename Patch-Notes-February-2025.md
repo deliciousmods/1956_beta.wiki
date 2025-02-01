@@ -19,6 +19,7 @@
 * Fixed an event used by Finland/Italy/USSR giving countries wargoals on themselves instead of the ultimatum-sender getting those. 
 * Fixed the autonomous state modifier still present in Spain if you own LaR DLC but play with the r56 tree.
 * Added missing texts for Romania (to be continued)
+* Fix broken fleets for Japan.
 * [BBA] Fascist Switzerland will no longer keep the ban on foreign Nazi propaganda.
 
 **Credits**
