@@ -6,6 +6,7 @@
 * Bhutan and Sikkim are now part of the Himalayan Strategic Airzone.
 
 **Adjustments**
+* Peace AI improvements: Fixed a vanilla bug where the territory of large nations would never be puppeted, made democratic nations take states without cores to have less instances of countries surviving in 1 random island.
 * [AAT] AI-lead Iceland can no longer use the British Isles infiltration decisions.
 * [GD] Ported vanilla price increase to land cruisers.
 
