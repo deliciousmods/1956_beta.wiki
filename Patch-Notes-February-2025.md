@@ -1,5 +1,6 @@
 **Highlights**
-* New focus tree for Portugal and Tannu Tuva.
+* New focus tree for Portugal 
+* Extra focuses for Tannu Tuva.
 
 **Addition**
 * Minor content for Samoa.
