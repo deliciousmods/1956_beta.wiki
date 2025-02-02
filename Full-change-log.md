@@ -50,7 +50,6 @@ This page, which I felt like making, let's me keep track of the many things in R
 * Game rule with various options to have puppets match their color to their overlords.
 
 **UI**
-* Enlarged nuke counter so it actually shows progress.
 * Disabled ads for the DLC subscription.
 * Disabled "Slow Interface" when in debug mode.
 
