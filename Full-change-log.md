@@ -30,6 +30,9 @@ This page, which I felt like making, let's me keep track of the many things in R
 * Research technology reducing terrain penalties, and create terrain-specialized troops.
 * [BBA] Unlock later tiers of jet engines and plane-based weapons.
 
+**Balance**
+*  Division penetration is a lot more based on division max, while division armor is less based on division, this means space marines are less viable, while having a dedicated tank destroyer battalion is a lot more viable.
+
 **Misc content**
 * More complex Yalta conference featuring border gore fixing and more flexibility to ahistorical events.
 * The Soviet Union can join Germany in invading Poland, which allows for ahistorical scenarios where the Allies declare war on them, or for the original Molotov-Ribbentrop pact to happen where Germany gets Lithuania but less of Poland.
