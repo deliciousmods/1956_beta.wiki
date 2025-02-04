@@ -23,6 +23,7 @@
 * Fixed the autonomous state modifier still present in Spain if you own LaR DLC but play with the r56 tree.
 * Added missing texts for Romania (to be continued)
 * Fix broken fleets for Japan.
+* Fixed an invitation to cooperate with Italy about Naval research which was repeatedly activated by the AI.
 * [AAT] Fixed some issues when selecting the DLC Sweden tree.
 * [BBA] Fascist Switzerland will no longer keep the ban on foreign Nazi propaganda.
 
