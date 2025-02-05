@@ -27,6 +27,7 @@
 * Fixed Brasil's New Capital focus setting the wrong province as capital.
 * [AAT] Fixed some issues when selecting the DLC Sweden tree.
 * [BBA] Fascist Switzerland will no longer keep the ban on foreign Nazi propaganda.
+* [NSB] Fixed missing cores in the Siberian decision to core Manchuria.
 
 **Credits**
 
