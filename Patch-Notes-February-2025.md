@@ -9,6 +9,7 @@
 
 **Adjustments**
 * Peace AI improvements: Fixed a vanilla bug where the territory of large nations would never be puppeted, made democratic nations take states without cores to have less instances of countries surviving in 1 random island.
+* Changed Integrate the North Sea Islands decision to a state decision.
 * [AAT] AI-lead Iceland can no longer use the British Isles infiltration decisions.
 * [GD] Ported vanilla price increase to land cruisers.
 
