@@ -4,12 +4,12 @@
 
 **Addition**
 * Minor content for Samoa.
-* Bhutan and Sikkim are now part of the Himalayan Strategic Airzone.
 * Replaced the dysfunctional achievement button in the top bar with a button that changes whether certain states are displayed in English or the local language (e.g. Moscow).
 
 **Adjustments**
 * Peace AI improvements: Fixed a vanilla bug where the territory of large nations would never be puppeted, made democratic nations take states without cores to have less instances of countries surviving in 1 random island.
 * Changed Integrate the North Sea Islands decision to a state decision.
+* Bhutan and Sikkim are now part of the Himalayan Strategic Airzone.
 * [AAT] AI-lead Iceland can no longer use the British Isles infiltration decisions.
 * [GD] Ported vanilla price increase to land cruisers.
 
