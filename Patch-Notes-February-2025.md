@@ -1,5 +1,5 @@
 **Highlights**
-* New focus tree for Portugal 
+* New focus tree for Portugal, complete with a fresh coat of paint for their advisors and generals.
 * Extra focuses for Tannu Tuva.
 
 **Addition**
@@ -26,9 +26,11 @@
 * Fixed an invitation to cooperate with Italy about Naval research which was repeatedly activated by the AI.
 * Fixed Brasil's New Capital focus setting the wrong province as capital.
 * Fixed Integrate the North Sea Islands decision.
+* Fixed Italy's focus **Caligula's Pride** always being unavailable; other Italian special project changes have also been ported over.
 * [AAT] Fixed some issues when selecting the DLC Sweden tree.
 * [BBA] Fascist Switzerland will no longer keep the ban on foreign Nazi propaganda.
 * [NSB] Fixed missing cores in the Siberian decision to core Manchuria.
+* [BFTB] Fixed the cores granted by Turkey's focus **Unite the Azeri Diaspora**.
 
 **Credits**
 
