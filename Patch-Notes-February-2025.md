@@ -31,6 +31,7 @@
 * [AAT] Fixed some issues when selecting the DLC Sweden tree.
 * [BBA] Fascist Switzerland will no longer keep the ban on foreign Nazi propaganda.
 * [NSB] Fixed missing cores in the Siberian decision to core Manchuria.
+* [NSB] Fixed some old decisions only checking for non-NSB armor technology.
 * [BFTB] Fixed the cores granted by Turkey's focus **Unite the Azeri Diaspora**.
 
 **Graphical**
