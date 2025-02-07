@@ -33,6 +33,14 @@
 * [NSB] Fixed missing cores in the Siberian decision to core Manchuria.
 * [BFTB] Fixed the cores granted by Turkey's focus **Unite the Azeri Diaspora**.
 
+**Graphical**
+* Adjusted portraits for various countries.
+* Fixed advisor icons for KR's generic portraits.
+* Added new generic goal icons from KR.
+* Added and adjusted goal icons for Canada.
+* Replace French and Italy latest infantry equipments with MAS-49/20 and Model 58 (domestic AR project that is competitive with the FAL) respectively.
+
+
 **Credits**
 
 * Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
