@@ -38,7 +38,7 @@
 * Fixed advisor icons for KR's generic portraits.
 * Added new generic goal icons from KR.
 * Added and adjusted goal icons for Canada.
-* Replace French and Italy latest infantry equipments with MAS-49/20 and Model 58 (domestic AR project that is competitive with the FAL) respectively.
+* Replace French and Italy latest infantry equipments with MAS-49/20 and Model 58 (prototype created in order to compete against the Italian BM59 trials) respectively.
 
 
 **Credits**
