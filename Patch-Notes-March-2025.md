@@ -1,8 +1,11 @@
+**Adjustments**
+* Portugal's territorial ultimatum to Britain will now grant a war goal if they refuse Portuguese demands.
+
 **Bugfixes**
 * Fixed wrong size for a generic portrait army chief of Japan.
 * Fixed Turkey not granting strait access to its overlord when puppeted.
 * Fixed Albania's path to install Egyptian royalty.
-
+* Fixed Portugal's decision to proclaim the Fifth Empire blocking Brazilian integration.
 
 **Credits**
 
