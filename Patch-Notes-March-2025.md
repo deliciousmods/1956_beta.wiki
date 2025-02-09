@@ -1,4 +1,5 @@
 **Adjustments**
+* Added victory points to the local/English name toggle button added last update.
 * Portugal's territorial ultimatum to Britain will now grant a war goal if they refuse Portuguese demands.
 
 **Bugfixes**
