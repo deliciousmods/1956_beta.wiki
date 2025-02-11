@@ -9,6 +9,7 @@
 * Fixed Turkey not granting strait access to its overlord when puppeted.
 * Fixed Albania's path to install Egyptian royalty.
 * Fixed Portugal's decision to proclaim the Fifth Empire blocking Brazilian integration.
+* [AAT] Fixed a Chinese MIO not applying the correct bonuses.
 
 **Credits**
 
