@@ -3,12 +3,14 @@
 * Portugal's territorial ultimatum to Britain will now grant a war goal if they refuse Portuguese demands.
 * Buffed Japan's "Supremacy of Technology" focus.
 * [BBA] Slightly nerfed Japan's Zero focus.
+* Australia's focus tree now features auto-hiding for mutually-exclusive paths.
 
 **Bugfixes**
 * Fixed wrong size for a generic portrait army chief of Japan.
 * Fixed Turkey not granting strait access to its overlord when puppeted.
 * Fixed Albania's path to install Egyptian royalty.
 * Fixed Portugal's decision to proclaim the Fifth Empire blocking Brazilian integration.
+* Fixed Portugal's decision to integrate the Spanish states being unintentionally blocked.
 * [AAT] Fixed a Chinese MIO not applying the correct bonuses.
 
 **Credits**
