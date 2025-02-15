@@ -3,6 +3,7 @@
 * Australia's focus tree now features auto-hiding for mutually-exclusive paths.
 * Portugal's territorial ultimatum to Britain will now grant a war goal if they refuse Portuguese demands.
 * Buffed Japan's "Supremacy of Technology" focus.
+* Malaysia now cores Singapore at the start of the game.
 * Tannu Tuva now has a proper Kamby Lama.
 * [BBA] Slightly nerfed Japan's Zero focus.
 
