@@ -1,3 +1,7 @@
+**Additions**
+* Added two American fascists as advisor and commander
+* Added commanders for Ossetia
+
 **Adjustments**
 * Added victory points to the local/English name toggle button added last update.
 * Australia's focus tree now features auto-hiding for mutually-exclusive paths.
@@ -12,13 +16,24 @@
 * Fixed Samoa not being able to request American Samoa.
 * Fixed Portugal's decision to proclaim the Fifth Empire blocking Brazilian integration.
 * Fixed Portugal's decision to integrate the Spanish states being unintentionally blocked.
+* Fixed Italy requesting presence in a naval tech sharing group even if you are in it or have refused
+* Fixed Ukraine being able to press Otto rule in Hungary even when a Hapsburg is already in charge.
 * [AAT] Fixed a Chinese MIO not applying the correct bonuses.
+* [NSB] Fixed the Siberian decision to core Manchuria not granting all the expected cores 
+* [GD] Added the Austro-Hungarian shared tree for Czechoslovakia
+* [GD] Added Mate Zalka in the communist Godderdamerung Hungarian tree
 
 **Balance**
 * Added 1 military factory to the USSR to match vanilla.
 * Previous rebalance of supply sources reversed to hopefully reduce the Axis rolling through low supply areas like China and the USSR.
 * Buffed Japan's "Supremacy of Technology" focus.
 * [BBA] Slightly nerfed Japan's Zero focus.
+
+
+**GFX**
+* Reichkomissariats will now use German infantry models
+* [GD] Added Supersonic fighter model (it may have caused crashes)
+* [AAT] Added missing Swedish DLC trees
 
 **Credits**
 * Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
