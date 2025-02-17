@@ -1,6 +1,7 @@
 **Additions**
 * Added two American fascists as advisor and commander
 * Added commanders for Ossetia
+* [GD] Added a gamerule that let's you select whether to use the DLC or Rt56 alt-history branches for Germany.
 
 **Adjustments**
 * Added victory points to the local/English name toggle button added last update.
@@ -8,7 +9,7 @@
 * Portugal's territorial ultimatum to Britain will now grant a war goal if they refuse Portuguese demands.
 * Malaysia now cores Singapore at the start of the game.
 * Tannu Tuva now has a proper Kamby Lama.
-* The non-DLC monarchist path can now access the Asia section of the foreign policy of the fascist branch.
+* The Germany non-DLC monarchist path can now access the Asia section of the foreign policy of the fascist branch.
 
 **Bugfixes**
 * Fixed wrong size for a generic portrait army chief of Japan.
