@@ -30,6 +30,7 @@
 * Previous rebalance of supply sources reversed to hopefully reduce the Axis rolling through low supply areas like China and the USSR.
 * Buffed Japan's "Supremacy of Technology" focus.
 * [BBA] Slightly nerfed Japan's Zero focus.
+* [BBA] Reverted plane engine rebalance.
 
 
 **GFX**
