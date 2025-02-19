@@ -10,6 +10,7 @@
 * Malaysia now cores Singapore at the start of the game.
 * Tannu Tuva now has a proper Kamby Lama.
 * The Germany non-DLC monarchist path can now access the Asia section of the foreign policy of the fascist branch.
+* Economic and trade laws of governments in exile will be return to normal when the country is no longer capitulated instead of only at the end of a peace conference.
 
 **Bugfixes**
 * Fixed wrong size for a generic portrait army chief of Japan.
