@@ -7,6 +7,7 @@
 * Added victory points to the local/English name toggle button added last update.
 * Australia's focus tree now features auto-hiding for mutually-exclusive paths.
 * Portugal's territorial ultimatum to Britain will now grant a war goal if they refuse Portuguese demands.
+* Portugal's focus **Embark Upon the European Continent** can no longer send an ultimatum to Galicia's owner if you are war with them.
 * Malaysia now cores Singapore at the start of the game.
 * Tannu Tuva now has a proper Kamby Lama.
 * The Germany non-DLC monarchist path can now access the Asia section of the foreign policy of the fascist branch.
