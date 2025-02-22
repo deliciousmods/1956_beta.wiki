@@ -1,7 +1,8 @@
 **Additions**
 * Added two American fascists as advisor and commander
 * Added commanders for Ossetia
-* [GD] Added a gamerule that let's you select whether to use the DLC or Rt56 alt-history branches for Germany. Also restored some focuses for the monarchist path and a fascist wargoal on Yugoslavia that had been lost while updating to Götterdammerung.
+* [GD] Added a gamerule that let's you select whether to use the DLC or Rt56 alt-history branches for Germany.
+* [GD} Restored some focuses for the German monarchist path and a fascist wargoal on Yugoslavia that had been lost while updating to Götterdammerung.
 
 **Adjustments**
 * Added victory points to the local/English name toggle button added last update.
