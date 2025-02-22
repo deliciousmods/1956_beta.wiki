@@ -25,14 +25,19 @@
 * [AAT] Fixed a Chinese MIO not applying the correct bonuses.
 * [NSB] Fixed the Siberian decision to core Manchuria not granting all the expected cores 
 * [GD] Added the Austro-Hungarian shared tree for Czechoslovakia
-* [GD] Added Mate Zalka in the communist Godderdamerung Hungarian tree
+* [GD] Added Mate Zalka in the communist Gotterdammerung Hungarian tree
 
 **Balance**
 * Added 1 military factory to the USSR to match vanilla.
-* Previous rebalance of supply sources reversed to hopefully reduce the Axis rolling through low supply areas like China and the USSR.
+* Previous rebalance of supply sources reversed to reduce the Axis rolling through low supply areas like China and the USSR.
 * Buffed Japan's "Supremacy of Technology" focus.
 * [BBA] Slightly nerfed Japan's Zero focus.
 * [BBA] Reverted plane engine rebalance.
+
+**AI**
+* Fix Chinese warlords wasting political power on the leadership struggle, when they are locked out of the follow-up focus.
+* New Zealand should now go down its focus tree correctly, where not doing so previously lead to it drifting communist.
+* [GD] Hungary no longer demands Slovakia on historical.
 
 
 **GFX**
