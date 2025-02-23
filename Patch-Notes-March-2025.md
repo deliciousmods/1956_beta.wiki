@@ -38,7 +38,8 @@
 **AI**
 * Fix Chinese warlords wasting political power on the leadership struggle, when they are locked out of the follow-up focus.
 * New Zealand should now go down its focus tree correctly, where not doing so previously lead to it drifting communist.
-* [GD] Hungary no longer demands Slovakia on historical.
+* The AI will now always let the Golden Square coup succeed on historical.
+* [GD] Hungary no longer demands Slovakia or proclaims Greater Hungary on historical.
 
 
 **GFX**
