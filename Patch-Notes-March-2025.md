@@ -43,8 +43,7 @@
 
 **GFX**
 * Reichkomissariats will now use German infantry models
-* [GD] Added Supersonic fighter model (it may have caused crashes)
-* [AAT] Added missing Swedish DLC trees
+* [AAT] Added missing Swedish DLC planes
 
 **Credits**
 * Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
