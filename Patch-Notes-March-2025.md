@@ -16,6 +16,7 @@
 * Tannu Tuva now has a proper Kamby Lama.
 * The Germany non-DLC monarchist path can now access the Asia section of the foreign policy of the fascist branch.
 * Economic and trade laws of governments in exile will be return to normal when the country is no longer capitulated instead of only at the end of a peace conference.
+* Case Anton now returns French colonies to Free France like vanilla, although with less bugs than vanilla.
 
 **Bugfixes**
 * Fixed wrong size for a generic portrait army chief of Japan.
