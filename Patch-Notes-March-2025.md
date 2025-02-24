@@ -1,6 +1,6 @@
 **Highlights**
 * [GD] Added a gamerule that let's you select whether to use the DLC or Rt56 alt-history branches for Germany.
-* A lot of fixes, and a few bits of new content, to improve the experience with historical AI enabled.
+* A lot of fixes, supply balance changes, and a few bits of new content, to improve the experience with historical AI enabled.
 
 **Additions**
 * Added two American fascists as advisor and commander
