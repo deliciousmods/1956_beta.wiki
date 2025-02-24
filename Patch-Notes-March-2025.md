@@ -41,7 +41,9 @@
 * Fix Chinese warlords wasting political power on the leadership struggle, when they are locked out of the follow-up focus.
 * New Zealand should now go down its focus tree correctly, where not doing so previously lead to it drifting communist.
 * The AI will now always let the Golden Square coup succeed on historical.
-* Fixed Germany puppeting Spain on historical.
+* The AI will now always refuse to become a Soviet puppet through "Preemptive Invasion of Iran" on historical.
+* Fixed multiple causes for Spain joining the Axis on historical.
+* Fixed Denmark asserting independence on historical and prematurely firing part of the Yalta peacedeal.
 * [GD] Hungary no longer demands Slovakia or proclaims Greater Hungary on historical.
 
 
