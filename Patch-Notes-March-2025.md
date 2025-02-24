@@ -38,6 +38,7 @@
 * Buffed Japan's "Supremacy of Technology" focus.
 * [BBA] Slightly nerfed Japan's Zero focus.
 * [BBA] Reverted plane engine rebalance.
+* [NSB] Reverted Tank chassis rebalance due to emerging negative play patterns which involved not researching tank tech
 
 **AI**
 * Fix Chinese warlords wasting political power on the leadership struggle, when they are locked out of the follow-up focus.
