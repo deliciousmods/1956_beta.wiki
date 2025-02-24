@@ -46,6 +46,7 @@
 * Fixed multiple causes for Spain joining the Axis on historical.
 * Fixed Denmark asserting independence on historical and prematurely firing part of the Yalta peacedeal.
 * Fixed Yugoslavia not being given back its territory in the Yalta peacedeal.
+* Fixed Uruguay forming the Treaty of Montevideo on historical.
 * [GD] Hungary no longer demands Slovakia or proclaims Greater Hungary on historical.
 
 
