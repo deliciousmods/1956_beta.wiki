@@ -6,6 +6,7 @@
 * Added two American fascists as advisor and commander
 * Added commanders for Ossetia
 * Restored some focuses for the German monarchist path and a fascist wargoal on Yugoslavia that had been lost while updating to Götterdammerung.
+* Extra content for Tanu Tuva
 
 **Adjustments**
 * Added victory points to the local/English name toggle button added last update.
@@ -13,7 +14,6 @@
 * Portugal's territorial ultimatum to Britain will now grant a war goal if they refuse Portuguese demands.
 * Portugal's focus **Embark Upon the European Continent** can no longer send an ultimatum to Galicia's owner if you are war with them.
 * Malaysia now cores Singapore at the start of the game.
-* Tannu Tuva now has a proper Kamby Lama.
 * The Germany non-DLC monarchist path can now access the Asia section of the foreign policy of the fascist branch.
 * Economic and trade laws of governments in exile will be return to normal when the country is no longer capitulated instead of only at the end of a peace conference.
 * Case Anton now returns French colonies to Free France like vanilla, although with less bugs than vanilla.
