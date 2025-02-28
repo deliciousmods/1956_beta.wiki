@@ -30,6 +30,7 @@
 * Fixed Italy requesting presence in a naval tech sharing group even if you are in it or have refused
 * Fixed Ukraine being able to press Otto rule in Hungary even when a Hapsburg is already in charge.
 * [AAT] Fixed a Chinese MIO not applying the correct bonuses.
+* [AAT] Fixed a vanilla bug where Denmark breaking free doesn't peace them out with their overlord's enemies, despite the tooltip saying that.
 * [NSB] Fixed the Siberian decision to core Manchuria not granting all the expected cores 
 * [GD] Added the Austro-Hungarian shared tree for Czechoslovakia
 * [GD] Added Mate Zalka in the communist Gotterdammerung Hungarian tree
