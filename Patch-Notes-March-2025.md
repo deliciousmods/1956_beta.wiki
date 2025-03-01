@@ -7,8 +7,7 @@
 * Added two American fascists as advisor and commander
 * Added commanders for Ossetia
 * Restored some focuses for the German monarchist path and a fascist wargoal on Yugoslavia that had been lost while updating to Götterdammerung.
-* [R56] If La Resistance is enabled, Portugal will gain access to several of the vanilla focus tree's decisions.
-
+* Iran after it is freed from historical Allied occupation will gain some focuses, which lead to the 1953 coup in Iran, through Operation Ajax.
 
 **Adjustments**
 * Added victory points to the local/English name toggle button added last update.
@@ -19,6 +18,7 @@
 * The Germany non-DLC monarchist path can now access the Asia section of the foreign policy of the fascist branch.
 * Economic and trade laws of governments in exile will be return to normal when the country is no longer capitulated instead of only at the end of a peace conference.
 * Case Anton now returns French colonies to Free France like vanilla, although with less bugs than vanilla.
+* [LaR] Portugal with Rt56 tree will gain access to several of the vanilla focus tree's decisions.
 
 **Bugfixes**
 * Fixed wrong size for a generic portrait army chief of Japan.
