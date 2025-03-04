@@ -3,11 +3,12 @@
 * Many fixes, supply balance changes, and a few bits of new content, to improve the experience with historical AI enabled.
 
 **Additions**
-* Extra content for Tanu Tuva
-* Added two American fascists as advisor and commander
-* Added commanders for Ossetia
+* Extra content for Tanu Tuva.
+* Added two American fascists as advisor and commander.
+* Added commanders for Ossetia.
 * Restored some focuses for the German monarchist path and a fascist wargoal on Yugoslavia that had been lost while updating to Götterdammerung.
 * Iran after it is freed from historical Allied occupation will gain some focuses, which lead to the 1953 coup in Iran, through Operation Ajax.
+* More options for Indonesian Monarch candidates.
 
 **Adjustments**
 * Added victory points to the local/English name toggle button added last update.
