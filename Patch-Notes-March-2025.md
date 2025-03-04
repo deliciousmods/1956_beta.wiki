@@ -1,6 +1,7 @@
 Note: Old savegames are not compatible with this update, revert to the Beta to continue savegames.
 
 **Highlights**
+* Updated the mod to be compatible with Graveyard of Empires. 
 * [GD] Added a gamerule that let's you select whether to use the DLC or Rt56 alt-history branches for Germany.
 * Many fixes, supply balance changes, and a few bits of new content, to improve the experience with historical AI enabled.
 
