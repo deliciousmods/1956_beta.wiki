@@ -46,10 +46,10 @@ Note 2: We are aware this update is buggier than usual, we decided to prioritize
 * Added 1 military factory to the USSR to match vanilla.
 * Previous rebalance of supply sources to Vanilla values reversed to reduce the Axis rolling through low supply areas like China and the USSR.
 * Buffed Japan's "Supremacy of Technology" focus.
+* Reverted Tank Destroyer rebalance to Vanilla. 
 * [BBA] Slightly nerfed Japan's Zero focus.
 * [BBA] Reverted plane engine rebalance to Vanilla Values.
 * [NSB] Reverted Tank chassis rebalance to Vanilla Values due to unhealthy play patterns emerging because of them. 
-* Reverted Tank Destory rebalance to Vanilla. 
 
 **AI**
 * Fix Chinese warlords wasting political power on the leadership struggle, when they are locked out of the follow-up focus.
