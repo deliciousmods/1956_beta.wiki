@@ -1,4 +1,5 @@
 Note: Old savegames are not compatible with this update, revert to the Beta to continue savegames.
+
 Note 2: We are aware this update is buggier than usual, we decided to prioritize getting a decently functional version out over delaying the update weeks to get a perfect bug-free version.
 
 **Highlights**
