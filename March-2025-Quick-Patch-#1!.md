@@ -7,4 +7,4 @@
 **Adjustments:**
 
 **Bugfixes:**
-
+* Iran's **Request Membership in the Allies** will now bypass if you are in a faction with the UK or United States.
