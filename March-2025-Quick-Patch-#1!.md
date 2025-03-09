@@ -1,5 +1,5 @@
 **Highlights:**
-* [MTG] The Mexican focus tree has received a significant revamp, along with a complete rework to the monarchist path, which is now an easter-egg in the Legion of Christ branch.
+* [MTG] The Mexican focus tree has received a significant revamp, along with a complete rework to its monarchist branch (which is now an easter-egg path :wink)
 
 **Additions:**
 
