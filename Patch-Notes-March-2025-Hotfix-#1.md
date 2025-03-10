@@ -1,10 +1,10 @@
 **Highlights:**
-* [MTG] The Mexican focus tree has received a significant revamp, along with a complete rework to its monarchist branch (which is now an easter-egg path :wink)
 
 **Additions:**
 
 
 **Adjustments:**
+* [GoE] Hid India and Afghanistan focus tree selection gamerule, as the PDX trees still needed lots of porting work, are smaller and still buggy.
 
 **Bugfixes:**
 * Iraq's country-preview leader will no longer be Paradox's placeholder dog.
