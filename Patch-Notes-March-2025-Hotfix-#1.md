@@ -1,13 +1,14 @@
+Note: We have decided to (likely temporarily) remove support for the GoE India and Afghanistan trees, which were very buggy due to unfinished porting work and accessible solely through gamerules, this allows us to focus on polishing other content first and for us to wait on Paradox to polish this content.
+
 **Highlights:**
 
 **Additions:**
-Added a Tuvan focus and two decisions to exploit the resources of the region
+* Added a Tuvan focus and two decisions to exploit the resources of the region
 
 **Adjustments:**
 * The Showa aircraft plant focus for Japan now correctly grants a military factory instead of a civilian one 
 * Granted a nuclear breakthrough bonus to the Celtic nuclear focus.
 * Removed a number of generic MIO where historical ones were available (to be continued)
-* [GoE] Hid India and Afghanistan focus tree selection gamerule, as the PDX trees still needed lots of porting work, are smaller and still buggy.
 
 **Bugfixes:**
 * Fixed a core given by the Caribbean Union in Zambia instead of on the Barbados
