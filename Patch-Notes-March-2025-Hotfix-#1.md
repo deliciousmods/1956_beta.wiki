@@ -1,6 +1,7 @@
 Note: We have decided to (likely temporarily) remove support for the GoE India and Afghanistan trees, which were very buggy due to unfinished porting work and accessible solely through gamerules, this allows us to focus on polishing other content first and for us to wait on Paradox to polish this content.
 
 **Highlights:**
+* [MTG] Mexico has received a small polish/balance overhaul to its focus tree, as well as a complete rework of the monarchist path (which is now an easter-egg path) :)
 
 **Additions:**
 * Added a Tuvan focus and two decisions to exploit the resources of the region
