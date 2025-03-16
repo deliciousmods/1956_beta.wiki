@@ -14,7 +14,7 @@ Note: We have decided to (likely temporarily) remove support for the GoE India a
 **Bugfixes:**
 * Fixed a core given by the Caribbean Union in Zambia instead of on the Barbados
 * Gave a sprite to the trait of the advisor version of Fumimaro Konoe
-* Iraq's country-preview leader will no longer be Paradox's placeholder dog.
+* Iraq's country-preview leader will no longer be Paradox's placeholder dog if you don't have Graveyard of Empires.
 * Iran's **Request Membership in the Allies** will now bypass if you are in a faction with the UK or United States.
 * [GOE] Added the missing landmarks in Tehran and Istanbul
 
@@ -24,7 +24,6 @@ Note: We have decided to (likely temporarily) remove support for the GoE India a
 
 **Localization:**
 * Fixed the spelling on Germany's Election Commission leader.
-
 
 
 **Credits**
