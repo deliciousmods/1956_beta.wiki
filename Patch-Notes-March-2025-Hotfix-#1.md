@@ -4,7 +4,7 @@ Note: We have decided to (likely temporarily) remove support for the GoE India a
 * [MTG] Mexico has received a small polish/balance overhaul to its focus tree, as well as a complete rework of the monarchist path (which is now an easter-egg path) :)
 
 **Additions:**
-* Added a Tuvan focus and two decisions to exploit the resources of the region
+* Added two Tuvan focuses and two decisions to exploit the resources of the region
 * The post-war branch for Iran was polished, expanded and copied into the DLC tree.
 
 **Adjustments:**
@@ -27,6 +27,7 @@ Note: We have decided to (likely temporarily) remove support for the GoE India a
 
 **Localization:**
 * Fixed the spelling on Germany's Election Commission leader.
+* r56 Austria now has correct party names
 
 
 **Credits**
