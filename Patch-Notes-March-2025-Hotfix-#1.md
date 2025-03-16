@@ -18,7 +18,7 @@ Note: We have decided to (likely temporarily) remove support for the GoE India a
 * Gave a sprite to the trait of the advisor version of Fumimaro Konoe
 * Iraq's country-preview leader will no longer be Paradox's placeholder dog if you don't have Graveyard of Empires.
 * Iran's **Request Membership in the Allies** will now bypass if you are in a faction with the UK or United States.
-* Fixed rt56 monarchist Germany's anti-France focus having no effect under certain circumstances.
+* Fixed Rt56 monarchist Germany's anti-France focus having no effect under certain circumstances.
 * [GOE] Added the missing landmarks in Tehran and Istanbul
 
 **GFX:**
