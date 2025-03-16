@@ -5,6 +5,7 @@ Note: We have decided to (likely temporarily) remove support for the GoE India a
 
 **Additions:**
 * Added a Tuvan focus and two decisions to exploit the resources of the region
+* The post-war branch for Iran was polished, expanded and copied into the DLC tree.
 
 **Adjustments:**
 * The Showa aircraft plant focus for Japan now correctly grants a military factory instead of a civilian one 
