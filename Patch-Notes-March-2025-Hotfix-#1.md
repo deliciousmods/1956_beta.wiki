@@ -26,6 +26,7 @@ Note: We have decided to (likely temporarily) remove support for the GoE India a
 * Iran's **Request Membership in the Allies** will now bypass if you are in a faction with the UK or United States.
 * Fixed Rt56 monarchist Germany's anti-France focus having no effect under certain circumstances.
 * Fixed bad implementation of special projects as conditions for the fallen vase news event and the divine wind Japanese focus.
+* Fixed about 40 advisors having the same internal ID, leading to hiring one of them causing the other to disappear from the advisor list.
 * [GOE] Added the missing landmarks in Tehran and Istanbul
 
 **GFX:**
