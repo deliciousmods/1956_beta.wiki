@@ -4,6 +4,12 @@ Note: We have decided to (likely temporarily) remove support for the GoE India a
 * [MTG] Mexico has received a small polish/balance overhaul to its focus tree, as well as a complete rework of the monarchist path (which is now an easter-egg path) :)
 
 **Additions:**
+* New political advisors for Bulgaria Yugoslavia India and Romania
+* Overhauled political and military advisors for Albania
+* New generals and admiral for Albania
+* New general and admirals and overhauled high command for Austria
+* New admiral for Czechoslovakia
+* New leninst leader for Czechoslovakia
 * Added two Tuvan focuses and two decisions to exploit the resources of the region
 * The post-war branch for Iran was polished, expanded and copied into the DLC tree.
 
