@@ -9,9 +9,10 @@ Note: We have decided to (likely temporarily) remove support for the GoE India a
 * New generals and admiral for Albania
 * New general and admirals and overhauled high command for Austria
 * New admiral for Czechoslovakia
-* New leninst leader for Czechoslovakia
+* New Leninist leader for Czechoslovakia
 * Added two Tuvan focuses and two decisions to exploit the resources of the region
-* The post-war branch for Iran was polished, expanded and copied into the DLC tree.
+* Added portraits for Anthony Eden, and a late-game event for him to take over from Churchill
+* The post-war branch for Iran was polished, expanded and copied into the DLC tree
 
 **Adjustments:**
 * The Showa aircraft plant focus for Japan now correctly grants a military factory instead of a civilian one.
