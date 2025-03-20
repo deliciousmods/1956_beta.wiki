@@ -7,7 +7,7 @@ Note: We have decided to (likely temporarily) remove support for the GoE India a
 * New political advisors for Bulgaria, Yugoslavia, India and Romania
 * Overhauled political and military advisors, along with some added generals and one admiral for Albania
 * New general and admirals, and overhauled high command for Austria
-* New admiral have been added to Czechoslovakia, alongside a new Communist country leader
+* A new admiral has been added to Czechoslovakia, alongside a new Communist country leader
 * Added two Tuvan focuses and two decisions to exploit the resources of the region
 * Added portraits for Anthony Eden, and a late-game event for him to take over from Churchill
 * The post-war branch for Iran was polished, expanded and copied into the DLC tree
