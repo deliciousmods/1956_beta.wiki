@@ -4,15 +4,14 @@ Note: We have decided to (likely temporarily) remove support for the GoE India a
 * [MTG] Mexico has received a small polish/balance overhaul to its focus tree, as well as a complete rework of the monarchist path (which is now an easter-egg path) :)
 
 **Additions:**
-* New political advisors for Bulgaria Yugoslavia India and Romania
-* Overhauled political and military advisors for Albania
-* New generals and admiral for Albania
-* New general and admirals and overhauled high command for Austria
-* New admiral for Czechoslovakia
-* New Leninist leader for Czechoslovakia
+* New political advisors for Bulgaria, Yugoslavia, India and Romania
+* Overhauled political and military advisors, along with some added generals and one admiral for Albania
+* New general and admirals, and overhauled high command for Austria
+* New admiral have been added to Czechoslovakia, alongside a new Communist country leader
 * Added two Tuvan focuses and two decisions to exploit the resources of the region
 * Added portraits for Anthony Eden, and a late-game event for him to take over from Churchill
 * The post-war branch for Iran was polished, expanded and copied into the DLC tree
+* Yugoslavia has received focus auto-hiding support, an overhaul to the Greater Yugoslavia section of the tree, along with other smaller changes.
 
 **Adjustments:**
 * The Showa aircraft plant focus for Japan now correctly grants a military factory instead of a civilian one.
@@ -37,6 +36,7 @@ Note: We have decided to (likely temporarily) remove support for the GoE India a
 **Localization:**
 * Fixed the spelling on Germany's Election Commission leader.
 * r56 Austria now has correct party names
+* Localized descriptions have been added to most of the fascist Liechtenstein branch.
 
 
 **Credits**
