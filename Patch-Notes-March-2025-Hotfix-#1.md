@@ -11,6 +11,7 @@ Note: We have decided to (likely temporarily) remove support for the GoE India a
 * Added two Tuvan focuses and two decisions to exploit the resources of the region
 * Added portraits for Anthony Eden, and a late-game event for him to take over from Churchill
 * The post-war branch for Iran was polished, expanded and copied into the DLC tree
+* [R56] Portugal has received support for Paradox's new Bypass-Effects system.
 * Yugoslavia has received focus auto-hiding support, an overhaul to the Greater Yugoslavia section of the tree, along with other smaller changes.
 
 **Adjustments:**
@@ -18,6 +19,7 @@ Note: We have decided to (likely temporarily) remove support for the GoE India a
 * Granted a nuclear breakthrough bonus to the Celtic nuclear focus.
 * The Rt56 Germany monarchist path can now do Naval Cooperation with Japan.
 * Removed a number of generic MIO where historical ones were available (to be continued)
+* [R56] Every Portuguese national spirit or decision that provides or reduces factory output now gives the same effect in Dockyard Output.
 
 **Bugfixes:**
 * Fixed a core given by the Caribbean Union in Zambia instead of on the Barbados
