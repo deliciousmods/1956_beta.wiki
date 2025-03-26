@@ -11,6 +11,7 @@
 
 **Historical**
 * USSR will now always offer UK to join in invading Iran.
+* [GoE] Golden Square coup occurs much closer to the real-life date with the DLC tree, and if the UK does exceptionally well in capitulating them, they can now still offer to become a puppet while capitulated.
 
 **Localization**
 * **Lisbon**'s name will now switch to **Lisboa** if local city names are on
