@@ -10,7 +10,7 @@
 * Fixed one of the reductions of Portugal's **Disgruntled Republicans** in the historical path unintentionally removing too much stability
 
 **Historical**
-* Iran will now always offer UK to join in invading Iran.
+* USSR will now always offer UK to join in invading Iran.
 
 **Localization**
 * **Lisbon**'s name will now switch to **Lisboa** if local city names are on
