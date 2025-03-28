@@ -2,6 +2,8 @@
 
 **Adjustments**
 * The vanilla state infrastructure changes from the recent War Effort patch's have been incorporated
+* Improved armored cars
+* [NSB] Rocket artillery can be added for free with the Superior Firepower doctrine academy spirit, alongside all the other types of artillery. 
 
 **Bugfixes**
 * Fixed one of the reductions of Portugal's **Disgruntled Republicans** in the historical path unintentionally removing too much stability.
