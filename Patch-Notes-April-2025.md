@@ -4,6 +4,7 @@
 * The vanilla state infrastructure changes from the recent War Effort patch's have been incorporated
 * Improved armored cars
 * [NSB] Rocket artillery can be added for free with the Superior Firepower doctrine academy spirit, alongside all the other types of artillery. 
+* If Portugal does the decision **Join Forces With the Spanish Popular Front** and starts their civil war before Spain does, they will no longer be called into wars versus Spanish breakaways, and will no longer be able to peacefully form the Iberian Union.
 
 **Bugfixes**
 * Fixed one of the reductions of Portugal's **Disgruntled Republicans** in the historical path unintentionally removing too much stability.
@@ -17,6 +18,7 @@
 
 **Localization**
 * **Lisbon**'s name will now switch to **Lisboa** if local city names are on
+* Added a tooltip to the Portuguese decision **Join Forces With the Spanish Popular Front** which explains how to peacefully form the Iberian Union after the Spanish Civil War.
 
 **Credits**
 * Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
