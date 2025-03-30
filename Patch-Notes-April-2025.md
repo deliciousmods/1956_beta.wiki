@@ -10,6 +10,7 @@
 
 **Bugfixes**
 * Fixed one of the reductions of Portugal's **Disgruntled Republicans** in the historical path unintentionally removing too much stability.
+* Fixed an exploit where Lithuania could do multiple paths at once.
 * [GD] Hungary's missing Industrial Concern's from vanilla have been added.
 * [GD] Hungarian focus's claiming or integrating parts of Slovenia and Slovakia now affect Slovenia's Prekmurje, and Czechoslovakia's Uzhorod respectively.
 * [GoE] Persian _Swear Fealty_ is no longer horribly broken (vanilla bug).
