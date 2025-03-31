@@ -10,6 +10,8 @@
 * Added as many fixes of the 1.16.3 patch as possible
 * Fixed one of the reductions of Portugal's **Disgruntled Republicans** in the historical path unintentionally removing too much stability.
 * Fixed an exploit where Lithuania could do multiple paths at once.
+* Liechtenstein's focus **German Equipment** will now correctly give a license production to the player.
+* The Hungarian and Hindustan Reichskommissariats should no longer have missing states.
 * [MTG] Fixed light cruiser hulls slightly losing speed between hull generations
 * [NSB] Fixed Improved medium tank having way more breakthrough than other chassis
 * [GD] Hungary's missing Industrial Concern's from vanilla have been added.
@@ -23,6 +25,7 @@
 **Localization**
 * Romania's Armed Forces branch has been fully localized.
 * **Lisbon**'s name will now switch to **Lisboa** if local city names are on.
+* Most of Portugal's decisions and national spirit's will now feature descriptions.
 * Added a tooltip to the Portuguese decision **Join Forces With the Spanish Popular Front** which explains how to peacefully form the Iberian Union after the Spanish Civil War.
 
 **Credits**
