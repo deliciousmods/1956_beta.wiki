@@ -21,6 +21,7 @@
 * [GoE] Golden Square coup occurs much closer to the real-life date with the DLC tree, and if the UK does exceptionally well in capitulating them, they can now still offer to become a puppet while capitulated.
 
 **Localization**
+* Romania's Armed Forces branch has been fully localized.
 * **Lisbon**'s name will now switch to **Lisboa** if local city names are on.
 * Added a tooltip to the Portuguese decision **Join Forces With the Spanish Popular Front** which explains how to peacefully form the Iberian Union after the Spanish Civil War.
 
