@@ -17,6 +17,7 @@
 * [GD] Hungary's missing Industrial Concern's from vanilla have been added.
 * [GD] Hungarian focus's claiming or integrating parts of Slovenia and Slovakia now affect Slovenia's Prekmurje, and Czechoslovakia's Uzhorod respectively.
 * [GoE] Persian _Swear Fealty_ is no longer horribly broken (vanilla bug).
+* Fixed many MIO's being permanently unavailable on Estonia due to focus's which don't exist.
 
 **Historical**
 * USSR will now always offer UK to join in invading Iran.
