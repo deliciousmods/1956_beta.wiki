@@ -4,6 +4,7 @@
 * Many Portuguese focus's will now remain completable if you capitulate.
 * If Portugal does the decision **Join Forces With the Spanish Popular Front** and starts their civil war before Spain does, they will no longer be called into wars versus Spanish breakaways, and will no longer be able to peacefully form the Iberian Union.
 * Austria-Hungary is now formable as Slovakia, Slovenia, Transylvania, Bosnia and Silesia.
+* Yugoslavia now loses its cores on Istria when releasing Croatia/Slovenia so the AI gives lands to those instead to avoid bordergore.
 * [NSB] Rocket artillery can be added for free with the Superior Firepower doctrine academy spirit, alongside all the other types of artillery. 
 
 **Bugfixes**
