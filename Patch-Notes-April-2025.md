@@ -20,15 +20,19 @@
 * [GD] Hungarian focus's claiming or integrating parts of Slovenia and Slovakia now affect Slovenia's Prekmurje, and Czechoslovakia's Uzhorod respectively.
 * [GoE] Persian _Swear Fealty_ is no longer horribly broken (vanilla bug).
 * Fixed many MIO's being permanently unavailable on Latvia and Estonia due to focus's which don't exist.
+* [ToA] The US event to intervene against the communist in a South American civil war won't happen if the US is communist or has a civil war.
 
 **Historical**
 * USSR will now always offer UK to join in invading Iran.
 * [GoE] Golden Square coup occurs much closer to the real-life date with the DLC tree, and if the UK does exceptionally well in capitulating them, they can now still offer to become a puppet while capitulated.
 * Added lists of historical aces for some nations (SIA, ROM, JAP, CHI, POL, CAN for now), so even generated pilots will be referencing real people.
+* Added two starting aces for SOV and JAP respectively.
 
 **GFX**
 * Fixed a duplicate icon in the Japanese National Spirit **Army Expansion**.
 * Added missing historical base game ace base game portraits
+* [NSB] The USSR will make better use of existing models, 2d tank icons.
+* [eastern front plane pack] fixed SOV planes models not being used. 
 
 **Localization**
 * Romania's Armed Forces branch has been fully localized.
