@@ -24,9 +24,11 @@
 **Historical**
 * USSR will now always offer UK to join in invading Iran.
 * [GoE] Golden Square coup occurs much closer to the real-life date with the DLC tree, and if the UK does exceptionally well in capitulating them, they can now still offer to become a puppet while capitulated.
+* Added lists of historical aces for some nations (SIA, ROM, JAP, CHI, POL, CAN for now), so even generated pilots will be referencing real people.
 
 **GFX**
 * Fixed a duplicate icon in the Japanese National Spirit **Army Expansion**.
+* Added missing historical base game ace base game portraits
 
 **Localization**
 * Romania's Armed Forces branch has been fully localized.
