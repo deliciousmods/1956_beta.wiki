@@ -8,7 +8,7 @@
 * The Portuguese colonial branch has received buffs to make holding onto and developing the colonies more important.
 * If Madrid is cored by Portugal, their decision to **Move the Capital to Madrid** will now grant war support and party popularity. 
 * Portugal now starts with a National Spirit representing their illiteracy at this time, which can be removed by economic and political focus's that grant Research Slots.
-* To account for the changes accompanying Portugal this update, and to overall imprve the tree for various playstyles, much of the focus tree has received slight balance and quality of life changes.
+* To account for the changes accompanying Portugal this update, and to overall improve the tree for various playstyles, much of the focus tree has received slight balance and quality of life changes.
 * If Portugal does the decision **Join Forces With the Spanish Popular Front** and starts their civil war before Spain does, they will no longer be called into wars versus Spanish breakaways, and will no longer be able to peacefully form the Iberian Union.
 
 **Bugfixes**
