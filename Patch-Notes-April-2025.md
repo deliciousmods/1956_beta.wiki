@@ -1,12 +1,15 @@
 **Adjustments**
 * The vanilla state infrastructure changes from the recent War Effort patch's have been incorporated.
 * Improved armored cars to account for the recent War Effort changes.
-* Many Portuguese focus's will now remain completable if you capitulate.
-* If Madrid is cored by Portugal, their decision to **Move the Capital to Madrid** will now grant war support and party popularity. 
-* If Portugal does the decision **Join Forces With the Spanish Popular Front** and starts their civil war before Spain does, they will no longer be called into wars versus Spanish breakaways, and will no longer be able to peacefully form the Iberian Union.
 * Austria-Hungary is now formable as Slovakia, Slovenia, Transylvania, Bosnia and Silesia.
 * Yugoslavia now loses its cores on Istria when releasing Croatia/Slovenia so the AI gives lands to those instead to avoid bordergore.
 * [NSB] Rocket artillery can be added for free with the Superior Firepower doctrine academy spirit, alongside all the other types of artillery. 
+* Many Portuguese focus's will now remain completable if you capitulate.
+* The Portuguese colonial branch has received buffs to make holding onto and developing the colonies more important.
+* If Madrid is cored by Portugal, their decision to **Move the Capital to Madrid** will now grant war support and party popularity. 
+* Portugal now starts with a National Spirit representing their illiteracy at this time, which can be removed by economic and political focus's that grant Research Slots.
+* To account for the changes accompanying Portugal this update, and to overall balance the tree and various playstyles, much of the focus tree has received slight balance changes.
+* If Portugal does the decision **Join Forces With the Spanish Popular Front** and starts their civil war before Spain does, they will no longer be called into wars versus Spanish breakaways, and will no longer be able to peacefully form the Iberian Union.
 
 **Bugfixes**
 * Added as many fixes of the 1.16.3 patch as possible
@@ -37,7 +40,7 @@
 **Localization**
 * Romania's Armed Forces branch has been fully localized.
 * **Lisbon**'s name will now switch to **Lisboa** if local city names are on.
-* Most of Portugal's decisions and national spirit's will now feature descriptions.
+* The remaining Portuguese decisions and national spirit's that didn't have any will now feature descriptions.
 * Added a tooltip to the Portuguese decision **Join Forces With the Spanish Popular Front** which explains how to peacefully form the Iberian Union after the Spanish Civil War.
 
 **Credits**
