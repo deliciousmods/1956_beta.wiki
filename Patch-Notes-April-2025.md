@@ -39,6 +39,7 @@
 
 **Localization**
 * Romania's Armed Forces branch has been fully localized.
+* Most of Czechoslovakia's cold war content has been fully localized.
 * **Lisbon**'s name will now switch to **Lisboa** if local city names are on.
 * The remaining Portuguese decisions and national spirit's that didn't have any will now feature descriptions.
 * Added a tooltip to the Portuguese decision **Join Forces With the Spanish Popular Front** which explains how to peacefully form the Iberian Union after the Spanish Civil War.
