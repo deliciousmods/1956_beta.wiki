@@ -1,3 +1,9 @@
+**Highlights**
+* Much of the Road to 56 Portugal focus tree has received slight balance and quality of life changes.
+
+**Additions**
+* Added two starting aces for SOV and JAP respectively.
+
 **Adjustments**
 * The vanilla state infrastructure changes from the recent War Effort patch's have been incorporated.
 * Improved armored cars to account for the recent War Effort changes.
@@ -7,7 +13,6 @@
 * The Portuguese colonial branch has received buffs to make holding onto and developing the colonies more important.
 * If Madrid is cored by Portugal, their decision to **Move the Capital to Madrid** will now grant war support and party popularity. 
 * Portugal now starts with a National Spirit representing their illiteracy at this time, which can be removed by economic and political focus's that grant Research Slots.
-* To account for the changes accompanying Portugal this update, and to overall improve the tree for various playstyles, much of the focus tree has received slight balance and quality of life changes.
 * If Portugal does the decision **Join Forces With the Spanish Popular Front** and starts their civil war before Spain does, they will no longer be called into wars versus Spanish breakaways, and will no longer be able to peacefully form the Iberian Union.
 * [NSB] Rocket artillery can be added for free with the Superior Firepower doctrine academy spirit, alongside all the other types of artillery. 
 
@@ -27,9 +32,8 @@
 
 **Historical**
 * USSR will now always offer UK to join in invading Iran.
-* [GoE] Golden Square coup occurs much closer to the real-life date with the DLC tree, and if the UK does exceptionally well in capitulating them, they can now still offer to become a puppet while capitulated.
 * Added lists of historical aces for some nations (SIA, ROM, JAP, CHI, POL, CAN for now), so even generated pilots will be referencing real people.
-* Added two starting aces for SOV and JAP respectively.
+* [GoE] Golden Square coup occurs much closer to the real-life date with the DLC tree, and if the UK does exceptionally well in capitulating them, they can now still offer to become a puppet while capitulated.
 
 **GFX**
 * Fixed a duplicate icon in the Japanese National Spirit **Army Expansion**.
