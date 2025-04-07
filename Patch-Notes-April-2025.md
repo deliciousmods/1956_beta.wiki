@@ -1,6 +1,6 @@
 **Highlights**
 * Much of the Road to 56 Portugal focus tree has received slight balance and quality of life changes.
-* Some April fools systems enabled.
+* Some April fools surprises enabled.
 
 **Additions**
 * Added two starting aces for SOV and JAP respectively.
