@@ -1,7 +1,7 @@
 **Highlights**
+* The April Fools surprises have been disabled.
 
 **Additions**
-
 
 **Adjustments**
 
