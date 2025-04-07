@@ -35,7 +35,7 @@
 * Fixed a duplicate icon in the Japanese National Spirit **Army Expansion**.
 * Added missing historical base game ace base game portraits
 * [NSB] The USSR will make better use of existing models, 2d tank icons.
-* [eastern front plane pack] fixed SOV planes models not being used. 
+* [Eastern Front Plane Pack] Fixed SOV planes models not being used. 
 
 **Localization**
 * Romania's Armed Forces branch has been fully localized.
