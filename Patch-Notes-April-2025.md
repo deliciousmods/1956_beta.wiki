@@ -12,7 +12,7 @@
 * Many Portuguese focus's will now remain completable if you capitulate.
 * The Portuguese colonial branch has received buffs to make holding onto and developing the colonies more important.
 * If Madrid is cored by Portugal, their decision to **Move the Capital to Madrid** will now grant war support and party popularity. 
-* Portugal now starts with a National Spirit representing their illiteracy at this time, which can be removed by economic and political focus's that grant Research Slots.
+* Portugal now starts with a National Spirit representing their illiteracy at this time, which can be removed by economic and political focuses that grant Research Slots.
 * If Portugal does the decision **Join Forces With the Spanish Popular Front** and starts their civil war before Spain does, they will no longer be called into wars versus Spanish breakaways, and will no longer be able to peacefully form the Iberian Union.
 * [NSB] Rocket artillery can be added for free with the Superior Firepower doctrine academy spirit, alongside all the other types of artillery. 
 
