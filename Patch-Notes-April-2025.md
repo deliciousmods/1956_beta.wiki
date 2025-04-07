@@ -4,6 +4,7 @@
 
 **Additions**
 * Added two starting aces for SOV and JAP respectively.
+* A few extra focuses for Czechoslovakia, and a few advisors restored and revised.
 
 **Adjustments**
 * The vanilla state infrastructure changes from the recent War Effort patch's have been incorporated.
