@@ -6,6 +6,7 @@
 **Adjustments**
 
 **Bugfixes**
+- [AAT] If Norway decides to put Trotsky into house-arrest, and later decides to deport him, Mexico will now get the correct event for his arrival.
 
 **Historical**
 
