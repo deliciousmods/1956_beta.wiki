@@ -4,6 +4,7 @@
 **Additions**
 
 **Adjustments**
+* Siam's focus **Negotiations With France** will now send its event requesting Cambodia and Laos to France instead of French Indochina.
 
 **Bugfixes**
 - [AAT] If Norway decides to put Trotsky into house-arrest, and later decides to deport him, Mexico will now get the correct event for his arrival.
@@ -11,6 +12,7 @@
 **Historical**
 
 **GFX**
+- Albania's focus **Albania's Pact of Defense** now features a unique icon.
 
 **Localization**
 - Added descriptions to Portugal's country leaders
