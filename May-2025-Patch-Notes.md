@@ -1,5 +1,6 @@
 **Highlights**
-* The April Fools surprises have been disabled.
+- The April Fools surprises have been disabled.
+- Most changes from Patch 1.16.5 have been integrated into the mod.
 
 **Additions**
 
