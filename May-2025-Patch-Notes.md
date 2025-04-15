@@ -5,7 +5,8 @@
 **Additions**
 
 **Adjustments**
-* Siam's focus **Negotiations With France** will now send its event requesting Cambodia and Laos to France instead of French Indochina.
+- Siam's focus **Negotiations With France** will now send its event requesting Cambodia and Laos to France instead of French Indochina.
+- Switzerland's focus **General Fortifications Program** now gives **Swiss Fortifications** state modifier.
 
 **Bugfixes**
 - [AAT] If Norway decides to put Trotsky into house-arrest, and later decides to deport him, Mexico will now get the correct event for his arrival.
@@ -14,6 +15,7 @@
 
 **GFX**
 - Albania's focus **Albania's Pact of Defense** now features a unique icon.
+- Switzerland's national spirit **Frantic Naval Production** now features a unique icon.
 
 **Localization**
 - Added descriptions to Portugal's country leaders
