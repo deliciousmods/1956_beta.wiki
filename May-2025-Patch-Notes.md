@@ -7,7 +7,7 @@
 
 **Adjustments**
 - Siam's focus **Negotiations With France** will now send its event requesting Cambodia and Laos to France instead of French Indochina.
-- Switzerland's focus **General Fortifications Program** now gives **Swiss Fortifications** state modifier.
+- [R56] Switzerland's focus **General Fortifications Program** now gives **Swiss Fortifications** state modifier.
 
 **Bugfixes**
 - [R56] Belgium's focus **Restore the Auto-Cannon Unit** now correctly grants MiO funds.
@@ -17,7 +17,7 @@
 
 **GFX**
 - Albania's focus **Albania's Pact of Defense** now features a unique icon.
-- Switzerland's national spirit **Frantic Naval Production** now features a unique icon.
+- [R56] Switzerland's national spirit **Frantic Naval Production** now features a unique icon.
 
 **Localization**
 - Added descriptions to Portugal's country leaders
