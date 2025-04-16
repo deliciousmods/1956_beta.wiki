@@ -7,17 +7,18 @@
 
 **Adjustments**
 - Siam's focus **Negotiations With France** will now send its event requesting Cambodia and Laos to France instead of French Indochina.
-- [R56] Switzerland's focus **General Fortifications Program** now gives **Swiss Fortifications** state modifier.
+- [Non-BBA] Switzerland's focus **General Fortifications Program** now gives **Swiss Fortifications** state modifier.
 
 **Bugfixes**
-- [R56] Belgium's focus **Restore the Auto-Cannon Unit** now correctly grants MiO funds.
+- [Non-GVD] Belgium's focus **Restore the Auto-Cannon Unit** now correctly grants MiO funds.
+- [LaR] If removed, **Recovering From the Spanish Civil War** will no longer re-apply itself with certain focus's. 
 - [AAT] If Norway decides to put Trotsky into house-arrest, and later decides to deport him, Mexico will now get the correct event for his arrival.
 
 **Historical**
 
 **GFX**
 - Albania's focus **Albania's Pact of Defense** now features a unique icon.
-- [R56] Switzerland's national spirit **Frantic Naval Production** now features a unique icon.
+- [Non-BBA] Switzerland's national spirit **Frantic Naval Production** now features a unique icon.
 
 **Localization**
 - Added descriptions to Portugal's country leaders
