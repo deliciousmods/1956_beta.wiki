@@ -11,7 +11,8 @@
 
 **Bugfixes**
 - [Non-GVD] Belgium's focus **Restore the Auto-Cannon Unit** now correctly grants MiO funds.
-- [LaR] If removed, **Recovering From the Spanish Civil War** will no longer re-apply itself with certain focus's. 
+- [LaR] If removed, **Recovering From the Spanish Civil War** will no longer re-apply itself with certain focus's.
+- [LaR] If you complete the Spanish Civil War too quickly, Falangist Spain will no longer be stuck with the Carlism debuff.
 - [AAT] If Norway decides to put Trotsky into house-arrest, and later decides to deport him, Mexico will now get the correct event for his arrival.
 
 **Historical**
