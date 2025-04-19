@@ -21,6 +21,7 @@
 **GFX**
 - Albania's focus **Albania's Pact of Defense** now features a unique icon.
 - Rt56 Switzerland's national spirit **Frantic Naval Production** now features a unique icon.
+- Removed many duplicate national spirit icons throughout the United States, Germany, Sweden and Ireland.
 
 **Localization**
 - Added descriptions to Portugal's country leaders
