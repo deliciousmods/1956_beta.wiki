@@ -6,11 +6,11 @@
 - [AAT] Added the Miesse 
 
 **Adjustments**
-- Siam's focus **Negotiations With France** will now send its event requesting Cambodia and Laos to France instead of French Indochina.
-- Rt56 Switzerland's focus **General Fortifications Program** now gives **Swiss Fortifications** state modifier.
+- Siam's focus *Negotiations With France* will now send its event requesting Cambodia and Laos to France instead of French Indochina.
+- Rt56 Switzerland's focus *General Fortifications Program* now gives *Swiss Fortifications* state modifier.
 
 **Bugfixes**
-- Rt56 Belgium's focus **Restore the Auto-Cannon Unit** now correctly grants MIO funds.
+- Rt56 Belgium's focus *Restore the Auto-Cannon Unit* now correctly grants MIO funds.
 - Fix Greater Italy decision never appearing.
 - [LaR] If removed, **Recovering From the Spanish Civil War** will no longer re-apply itself with certain focus's.
 - [LaR] If you complete the Spanish Civil War too quickly, Falangist Spain will no longer be stuck with the Carlism debuff.
@@ -18,10 +18,11 @@
 
 **Historical**
 * Fixed historical AI issues for old soviet tree (which is now gamerule-only, with the NSB tree rehabilitated).
+* [GD] Hungary no longer does *Demand Transylvania*, when Germany has a focus to give them it.
 
 **GFX**
 - Albania's focus **Albania's Pact of Defense** now features a unique icon.
-- Rt56 Switzerland's national spirit **Frantic Naval Production** now features a unique icon.
+- Rt56 Switzerland's national spirit *Frantic Naval Production* now features a unique icon.
 - Removed many duplicate national spirit icons throughout the United States, Germany, Sweden and Ireland.
 
 **Localization**
