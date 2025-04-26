@@ -3,7 +3,8 @@
 - Most changes from Patch 1.16.5 have been integrated into the mod.
 
 **Additions**
-- [AAT] Added the Miesse 
+- Old Soviet tree can now assassinate Trotsky.
+- [AAT] Added a Miesse MIO.
 
 **Adjustments**
 - Siam's focus *Negotiations With France* will now send its event requesting Cambodia and Laos to France instead of French Indochina.
@@ -11,8 +12,9 @@
 
 **Bugfixes**
 - Rt56 Belgium's focus *Restore the Auto-Cannon Unit* now correctly grants MIO funds.
-- Fix Greater Italy decision never appearing.
-- [LaR] If removed, **Recovering From the Spanish Civil War** will no longer re-apply itself with certain focus's.
+- Fixed Greater Italy decision never appearing.
+- Fixed Old Soviet Tree not allowing volunteers to Sinkiang despite completing the related focus.
+- [LaR] If removed, *Recovering From the Spanish Civil War* will no longer re-apply itself with certain focuses.
 - [LaR] If you complete the Spanish Civil War too quickly, Falangist Spain will no longer be stuck with the Carlism debuff.
 - [AAT] If Norway decides to put Trotsky into house-arrest, and later decides to deport him, Mexico will now get the correct event for his arrival.
 
@@ -21,8 +23,7 @@
 * [GD] Hungary no longer does *Demand Transylvania*, when Germany has a focus to give them it.
 
 **GFX**
-- Albania's focus **Albania's Pact of Defense** now features a unique icon.
-- Rt56 Switzerland's national spirit *Frantic Naval Production* now features a unique icon.
+- Several new focus icons.
 - Removed many duplicate national spirit icons throughout the United States, Germany, Sweden and Ireland.
 
 **Localization**
