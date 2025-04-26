@@ -14,6 +14,7 @@
 - Rt56 Belgium's focus *Restore the Auto-Cannon Unit* now correctly grants MIO funds.
 - Fixed Greater Italy decision never appearing.
 - Fixed Old Soviet Tree not allowing volunteers to Sinkiang despite completing the related focus.
+- If anyone defeats Poland's faction leader without joining their war against the USSR, the USSR now gets to keep East Poland instead of it wrongly appearing in the peacedeal.
 - [LaR] If removed, *Recovering From the Spanish Civil War* will no longer re-apply itself with certain focuses.
 - [LaR] If you complete the Spanish Civil War too quickly, Falangist Spain will no longer be stuck with the Carlism debuff.
 - [AAT] If Norway decides to put Trotsky into house-arrest, and later decides to deport him, Mexico will now get the correct event for his arrival.
