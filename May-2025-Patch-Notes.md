@@ -18,6 +18,7 @@
 - [LaR] If removed, *Recovering From the Spanish Civil War* will no longer re-apply itself with certain focuses.
 - [LaR] If you complete the Spanish Civil War too quickly, Falangist Spain will no longer be stuck with the Carlism debuff.
 - [AAT] If Norway decides to put Trotsky into house-arrest, and later decides to deport him, Mexico will now get the correct event for his arrival.
+- [LaR] Karl Pius von Habsburg will now be chosable as a Carlist claimant... unless he is crowned by Peru earlier in the game.
 
 **Historical**
 * Fixed historical AI issues for old soviet tree (which is now gamerule-only, with the NSB tree rehabilitated).
