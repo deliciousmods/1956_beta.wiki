@@ -5,6 +5,7 @@
 **Additions**
 - Old Soviet tree can now assassinate Trotsky.
 - Added historical ace names for multiple countries (Germany, Japan, Siam, Romania, Canada...)
+- Britain, Portugal, Sweden, Turkey and the British RAJ have all received new advisors.
 - [MtG] Ported Dutch changes such as the availability of Fokker and DAF.  
 - [AAT] Added a Miesse MIO.
 
@@ -15,6 +16,8 @@
 - Romanian focus "increase air research", grants an aeronautical research centre
 - Disallowed the potentially of cloning Karl Pius von Habsburg and Vasyl Vyshyvanyi
 - The Papal States now start as a bastion of Catholicism
+- Britain's Ernest Bevin now has the better Trade Unionist trait instead of Quartermaster General.
+- Portugal's Jose Hipolito Raposo now has the Minister of the Interior trait, in addition to his existing demagogue role.
 - [Got]Submarine anechoic tiles are now available for 1940 submarines and cruiser submarines like in the base game
 - [ToA] Communist USA will no longer be able to intervene against communism in Latin America
 - [LaR] random agency upgrade reward now includes RT56 upgrades too (except the costlier one)
@@ -41,6 +44,7 @@
 - Removed many duplicate national spirit icons throughout the United States, Germany, Sweden and Ireland.
 - Fixed some Eastern Front Pack planes GFX not being used
 - [LaR] changed a number of Spanish focus icons
+- [LaR] Added several missing Portuguese advisor portraits for those with the DLC enabled.
 
 **Localization**
 - Added descriptions to Portugal's country leaders
