@@ -4,14 +4,14 @@
 
 **Additions**
 - Old Soviet tree can now assassinate Trotsky.
-- Added historical ace names for multiple countries (GER, JAP, SIA, ROM, CAN...) 
+- Added historical ace names for multiple countries (Germany, Japan, Siam, Romania, Canada...)
+- [MtG] Ported Dutch changes such as the availability of Fokker and DAF.  
 - [AAT] Added a Miesse MIO.
 
 
 **Adjustments**
 - Siam's focus *Negotiations With France* will now send its event requesting Cambodia and Laos to France instead of French Indochina.
 - Rt56 Switzerland's focus *General Fortifications Program* now gives *Swiss Fortifications* state modifier.
-- Military police gives a breakthrough buff to penal troops
 - Romanian focus "increase air research", grants an aeronautical research centre
 - Disallowed the potentially of cloning Karl Pius von Habsburg and Vasyl Vyshyvanyi
 - The Papal States now start as a bastion of Catholicism
