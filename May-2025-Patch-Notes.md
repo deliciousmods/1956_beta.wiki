@@ -12,6 +12,7 @@
 - Siamese focus 'Negotiations With France' will now send its event requesting Cambodia and Laos to France instead of French Indochina.
 - Rt56 Switzerland focus 'General Fortifications Program' now gives the 'Swiss Fortifications' state modifier.
 - Romanian focus 'Increase Air Research' now grants an aeronautical research centre.
+- Buffed the effects of several focuses in the Egyptian military tree.
 - Disallowed the potential of cloning Karl Pius von Habsburg and Vasyl Vyshyvanyi.
 - The Papal States now start as a bastion of Catholicism.
 - United Kingdom advisor Ernest Bevin now has the better Trade Unionist trait instead of Quartermaster General.
