@@ -5,7 +5,8 @@
 **Additions**
 - Added historical ace names for Germany, Japan, Siam, Romania, Canada, etc.
 - New advisors for the United Kingdom, Portugal, Sweden, Turkey and the British RAJ.
-- [MtG] Ported Dutch changes such as the availability of Fokker and DAF.  
+- [MtG] Ported Dutch changes such as the availability of Fokker and DAF.
+- [MtG] Countries that were historically British Protectorates will now be released as such once UK decolonizes in its Communist tree.
 - [AAT] Added a MIO for Belgium.
 
 **Adjustments**
