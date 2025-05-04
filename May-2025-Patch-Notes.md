@@ -1,6 +1,6 @@
 **Highlights**
 - The April Fools surprises have been disabled by default; they can be re-enabled in the Custom Game rules.
-- Most Iran/Iraq changes from Patch 1.16.5 have been integrated into the mod, with India and Afghanistan soon to come.
+- Most Germany/Iran/Iraq changes from recent patches have been integrated into the mod, with India and Afghanistan soon to come.
 
 **Additions**
 - Added historical ace names for Germany, Japan, Siam, Romania, Canada, etc.
