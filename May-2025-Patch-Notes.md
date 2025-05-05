@@ -26,6 +26,7 @@
 - Integrated as many bugfixes from the 1.16.5 patch as possible.
 - Rt56 Belgium's focus Restore the Auto-Cannon Unit now correctly grants MIO funds.
 - Fixed Greater Italy decision never appearing.
+- Fixed various Has Researched RADAR tech requirements never functioning.
 - If anyone defeats Poland's faction leader without joining their war against the USSR, the USSR now gets to keep East Poland instead of it wrongly appearing in the peace deal.
 - [MTG] Fixed Mexico's focus Triumph of Synarchism still appearing in some instances where it is supposed to hide. 
 - [LaR] If removed, the Recovering From the Spanish Civil War spirit will no longer re-apply itself with certain focuses.
