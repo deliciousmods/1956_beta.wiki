@@ -4,15 +4,15 @@
 
 **Additions**
 - Added historical ace names for Germany, Japan, Siam, Romania, Canada, etc.
-- New advisors for the United Kingdom, Portugal, Sweden, Turkey and the British RAJ.
+- New advisors for the United Kingdom, British RAJ, Portugal, Sweden, Turkey, the Netherlands, and Dutch East Indies.
 - [MtG] Ported Dutch changes such as the availability of Fokker and DAF.
 - [MtG] Countries that were historically British Protectorates will now be released as such once UK decolonizes in its Communist tree.
 - [AAT] Added an MIO for Belgium.
 
 **Adjustments**
 - Siam's focus Negotiations With France will now send its event requesting Cambodia and Laos to France instead of French Indochina.
-- Rt56 Switzerland focus 'General Fortifications Program' now gives the 'Swiss Fortifications' state modifier.
-- Romanian focus 'Increase Air Research' now grants an aeronautical research centre.
+- Rt56 Switzerland focus General Fortifications Program now gives the Swiss Fortifications state modifier.
+- Romanian focus Increase Air Research now grants an aeronautical research centre.
 - Buffed the effects of several focuses in the Egyptian military tree.
 - Disallowed the potential of cloning Karl Pius von Habsburg and Vasyl Vyshyvanyi.
 - The Papal States now start as a bastion of Catholicism.
@@ -24,7 +24,7 @@
 
 **Bugfixes**
 - Integrated as many bugfixes from the 1.16.5 patch as possible.
-- Rt56 Belgium's focus 'Restore the Auto-Cannon Unit' now correctly grants MIO funds.
+- Rt56 Belgium's focus Restore the Auto-Cannon Unit now correctly grants MIO funds.
 - Fixed Greater Italy decision never appearing.
 - If anyone defeats Poland's faction leader without joining their war against the USSR, the USSR now gets to keep East Poland instead of it wrongly appearing in the peace deal.
 - [MTG] Fixed Mexico's focus Triumph of Synarchism still appearing in some instances where it is supposed to hide. 
