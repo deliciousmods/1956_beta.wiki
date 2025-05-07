@@ -18,6 +18,7 @@
 - The Papal States now start as a bastion of Catholicism.
 - United Kingdom advisor Ernest Bevin now has the better Trade Unionist trait instead of Quartermaster General.
 - Portugal's advisor Jose Hipolito Raposo now has Minister of the Interior, in addition to his Fascist demagogue trait.
+- The Peru-Chile border now has 2 tiles (was 1) on both sides, which should improve the quality of life of fighting wars in the region.
 - R56 Portugal has received some small balance updates to strengthens air builds, and slightly weaken the Communist/Democratic branches while buffing the Fascist/Non-Aligned paths.
 - [LaR] Random agency upgrades reward now includes RT56 upgrades too.
 - [ToA] Communist USA will no longer be able to intervene against communism in Latin America.
