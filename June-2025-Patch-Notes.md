@@ -5,7 +5,7 @@
 - 
 
 **Adjustments**
-- 
+- Fixed a few traits.
 
 **Bugfixes**
 - Fixed numerous typos.
