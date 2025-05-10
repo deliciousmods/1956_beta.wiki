@@ -6,9 +6,11 @@
 
 **Adjustments**
 - Fixed a few traits.
+- Improved numerous tooltips.
 
 **Bugfixes**
 - Fixed numerous typos.
+- [NSB] Estonian focus "Unite the Finnic Identity" now gives core on Trøndelag.
 
 **GFX**
 - Added Pre-GD Focus Icons for Germany.
