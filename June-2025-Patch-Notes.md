@@ -10,6 +10,7 @@
 
 **Bugfixes**
 - Fixed numerous typos.
+- German focus "Claim Old Colonies in the East" is not covered by "Ally Chiang Kai-Shek" focus.
 - [NSB] Estonian focus "Unite the Finnic Identity" now gives core on Trøndelag.
 
 **GFX**
