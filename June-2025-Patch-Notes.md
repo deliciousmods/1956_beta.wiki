@@ -11,6 +11,7 @@
 
 **Bugfixes**
 - Fixed numerous typos.
+- The German event to switch to Economy of Conquest will now fire as intended.
 - German focus "Claim Old Colonies in the East" is not covered by "Ally Chiang Kai-Shek" focus.
 - [NSB] Estonian focus "Unite the Finnic Identity" now gives core on Trøndelag.
 
