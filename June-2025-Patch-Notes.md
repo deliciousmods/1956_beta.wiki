@@ -7,6 +7,7 @@
 **Adjustments**
 - Fixed a few traits.
 - Improved numerous tooltips.
+- Adjusted fascist Romania so less focuses are mutually exclusive.
 
 **Bugfixes**
 - Fixed numerous typos.
