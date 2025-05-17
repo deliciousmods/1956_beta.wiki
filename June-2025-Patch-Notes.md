@@ -8,6 +8,7 @@
 - Fixed a few traits.
 - Improved numerous tooltips.
 - Adjusted fascist Romania so less focuses are mutually exclusive.
+- Soviet focus "Improve Railway Network* grants improvements to the Trans Siberian Railway
 
 **Bugfixes**
 - Fixed numerous typos.
