@@ -9,6 +9,7 @@
 - Romania's attack-USSR branch will now function if Soviets break Molotov-Ribbentrop.
 - Romania's AI should no longer run into the wall with their war-declaration focuses.
 - Soviet focus "Improve Railway Network* grants improvements to the Trans Siberian Railway
+- China's "Request German Intervention" will now be available if the Tripartite Pact has been created.
 
 **Bugfixes**
 - Romania should no longer pull countries from factions.
