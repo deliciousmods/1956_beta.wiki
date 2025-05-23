@@ -2,7 +2,7 @@
 - 
 
 **Additions**
-- 
+- Merged the Finnish focus trees from Arms Against Tyranny and Road to 56; most improvements will be seen for those without the DLC.
 
 **Adjustments**
 - Fixed a few traits.
@@ -13,7 +13,7 @@
 - Soviet focus "Improve Railway Network* grants improvements to the Trans Siberian Railway
 
 **Bugfixes**
-- Fixed numerous typos.
+
 - Romania should no longer pull countries from factions.
 - The German event to switch to Economy of Conquest will now fire as intended.
 - German focus "Claim Old Colonies in the East" is not covered by "Ally Chiang Kai-Shek" focus.
@@ -21,6 +21,9 @@
 
 **GFX**
 - Added many Pre-GD Focus Icons for Germany.
+
+**Localization**
+- Fixed numerous typos.
 
 **Credits**
 - Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
