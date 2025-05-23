@@ -8,10 +8,13 @@
 - Fixed a few traits.
 - Improved numerous tooltips.
 - Adjusted fascist Romania so less focuses are mutually exclusive.
+- Romania's attack-USSR branch will now function if Soviets break Molotov-Ribbentrop.
+- Romania's AI should no longer run into the wall with their war-declaration focuses.
 - Soviet focus "Improve Railway Network* grants improvements to the Trans Siberian Railway
 
 **Bugfixes**
 - Fixed numerous typos.
+- Romania should no longer pull countries from factions.
 - The German event to switch to Economy of Conquest will now fire as intended.
 - German focus "Claim Old Colonies in the East" is not covered by "Ally Chiang Kai-Shek" focus.
 - [NSB] Estonian focus "Unite the Finnic Identity" now gives core on Trøndelag.
