@@ -9,7 +9,7 @@
 - Romania's attack-USSR branch will now function if Soviets break Molotov-Ribbentrop.
 - Soviet focus "Improve Railway Network* grants improvements to the Trans Siberian Railway
 - China's "Request German Intervention" will now be available if the Tripartite Pact has been created.
-- Many AI have had their focus wargoal AI overhauled; they should be much less likely to declare wars they cannot win.
+- Many wargoal focuses will now, as intended, provide warnings to players; they will also be much less likely to declare wars they cannot win.
 
 **Bugfixes**
 - Romania should no longer pull countries from factions.
