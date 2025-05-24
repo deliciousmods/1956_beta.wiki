@@ -7,9 +7,9 @@
 - Fixed a few traits.
 - Adjusted fascist Romania so less focuses are mutually exclusive.
 - Romania's attack-USSR branch will now function if Soviets break Molotov-Ribbentrop.
-- Romania's AI should no longer run into the wall with their war-declaration focuses.
 - Soviet focus "Improve Railway Network* grants improvements to the Trans Siberian Railway
 - China's "Request German Intervention" will now be available if the Tripartite Pact has been created.
+- Many AI have had their focus wargoal AI overhauled; they should be much less likely to declare wars they cannot win.
 
 **Bugfixes**
 - Romania should no longer pull countries from factions.
