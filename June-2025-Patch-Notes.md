@@ -1,7 +1,7 @@
 **Highlights**
 
 **Additions**
-- Merged the Finnish focus trees from Arms Against Tyranny and Road to 56; most improvements will be seen for those without the DLC.
+- The Finnish tree has seen a minor overhaul to polish and add more content; non-DLC owners will feel these changes most.
 
 **Adjustments**
 - Fixed a few traits.
