@@ -2,18 +2,20 @@
 - The Finnish tree has seen a minor overhaul to polish and add more content; non-DLC owners will feel these changes most.
 
 **Additions**
-- Added the "Strengthen Warlord Activity" branch for Warlords.
-- [BFB] Greek recent War Effort changes, as well as focus-autohiding support have been incorporated into the mod.
+- Added the "Strengthen Warlord Activity" branch for Warlords from vanilla.
+- [BFtB] focus auto-hiding and recent war effort adjustments for the Greek tree have been integrated into the mod.
 
 **Adjustments**
-- Fixed a few traits.
+- Rebalanced several focuses on the Dutch East Indies.
+- Made several adjustments for Egypt to make it easier to handle Sudanese separatism. 
 - Adjusted fascist Romania so less focuses are mutually exclusive.
 - Romanian attack-USSR branch will now function if Soviets break Molotov-Ribbentrop.
 - Soviet focus "Improve Railway Network* grants improvements to the Trans Siberian Railway
 - Chinese "Request German Intervention" will now be available if the Tripartite Pact has been created.
-- Many wargoal focuses will now, as intended, provide warnings to players; they will also be much less likely to declare wars they cannot win.
+- Many war goal focuses will now, as intended, provide warnings to players; they will also be much less likely to declare wars they cannot win.
 
 **Bugfixes**
+- Fixed a few traits.
 - Romania should no longer pull countries from factions.
 - The German event to switch to Economy of Conquest will now fire as intended.
 - German focus "Claim Old Colonies in the East" is not covered by "Ally Chiang Kai-Shek" focus.
