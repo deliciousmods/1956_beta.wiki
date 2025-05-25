@@ -1,9 +1,9 @@
 **Highlights**
-- The Finnish tree has seen a minor overhaul to polish and add more content; non-DLC owners will feel these changes most.
+- The Rt56 and AAT Finnish tree have been combined into one with the old Rt56 alternate history branches available to non-DLC owners.
 
 **Additions**
 - Added the "Strengthen Warlord Activity" branch for Warlords from vanilla.
-- [BFtB] focus auto-hiding and recent war effort adjustments for the Greek tree have been integrated into the mod.
+- [BFtB] Focus auto-hiding and recent war effort adjustments for the Greek tree have been integrated into the mod.
 
 **Adjustments**
 - Rebalanced several focuses on the Dutch East Indies.
