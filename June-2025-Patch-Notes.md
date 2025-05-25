@@ -1,7 +1,7 @@
 **Highlights**
+- The Finnish tree has seen a minor overhaul to polish and add more content; non-DLC owners will feel these changes most.
 
 **Additions**
-- The Finnish tree has seen a minor overhaul to polish and add more content; non-DLC owners will feel these changes most.
 - Added the "Strengthen Warlord Activity" branch for Warlords.
 - [BFB] Greek recent War Effort changes, as well as focus-autohiding support have been incorporated into the mod.
 
