@@ -16,6 +16,7 @@
 - Romania should no longer pull countries from factions.
 - The German event to switch to Economy of Conquest will now fire as intended.
 - German focus "Claim Old Colonies in the East" is not covered by "Ally Chiang Kai-Shek" focus.
+- [MtG] Finland's decision "Mining the Sea" doesn't lay mines in Northern Brazil.
 - [BFB] Greece's focus "Realign Ourselves with the Central Powers" now works for nations using Götterdämmerung focus trees.
 - [NSB] Estonian focus "Unite the Finnic Identity" now gives core on Trøndelag.
 
