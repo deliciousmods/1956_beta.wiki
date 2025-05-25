@@ -2,6 +2,7 @@
 
 **Additions**
 - The Finnish tree has seen a minor overhaul to polish and add more content; non-DLC owners will feel these changes most.
+- [BFB] Greece's recent War Effort changes, as well as focus-autohiding support have been incorporated into the mod.
 
 **Adjustments**
 - Fixed a few traits.
@@ -15,6 +16,7 @@
 - Romania should no longer pull countries from factions.
 - The German event to switch to Economy of Conquest will now fire as intended.
 - German focus "Claim Old Colonies in the East" is not covered by "Ally Chiang Kai-Shek" focus.
+- [BFB] Greece's focus "Realign Ourselves with the Central Powers" now works for nations using Götterdämmerung focus trees.
 - [NSB] Estonian focus "Unite the Finnic Identity" now gives core on Trøndelag.
 
 **GFX**
