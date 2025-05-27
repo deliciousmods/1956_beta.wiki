@@ -20,8 +20,9 @@
 - The German event to switch to Economy of Conquest will now fire as intended.
 - German focus "Claim Old Colonies in the East" is not covered by "Ally Chiang Kai-Shek" focus.
 - [MtG] Finnish decision "Mining the Sea" doesn't lay mines in Northern Brazil.
-- [BFB] Greek focus "Realign Ourselves with the Central Powers" now works for nations using Götterdämmerung focus trees.
+- [BftB] Greek focus "Realign Ourselves with the Central Powers" now works for nations using Götterdämmerung focus trees.
 - [NSB] Estonian focus "Unite the Finnic Identity" now gives core on Trøndelag.
+- [ToA] Brazilian focus "Expand Fordlandia" adds resources to Pará instead of Lesotho.
 
 **GFX**
 - Added many Pre-GD Focus Icons for Germany.
