@@ -3,7 +3,7 @@
 
 **Additions**
 - Added the "Strengthen Warlord Activity" branch for Warlords from vanilla.
-- [BFtB] Focus auto-hiding and recent war effort adjustments for the Greek tree have been integrated into the mod.
+- [BftB] Focus auto-hiding and recent war effort adjustments for the Greek tree have been integrated into the mod.
 
 **Adjustments**
 - Rebalanced several focuses on the Dutch East Indies.
