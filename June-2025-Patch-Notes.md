@@ -22,7 +22,7 @@
 - [MtG] Finnish decision "Mining the Sea" doesn't lay mines in Northern Brazil.
 - [BftB] Greek focus "Realign Ourselves with the Central Powers" now works for nations using Götterdämmerung focus trees.
 - [NSB] Estonian focus "Unite the Finnic Identity" now gives core on Trøndelag.
-- [ToA] Brazilian focus "Expand Fordlandia" adds resources to Pará instead of Lesotho.
+- [ToA] Brazilian focus "Expand Fordlandia" correctly grants its effects.
 
 **GFX**
 - Added many Pre-GD Focus Icons for Germany.
