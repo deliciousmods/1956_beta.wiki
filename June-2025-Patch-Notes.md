@@ -4,13 +4,15 @@
 **Additions**
 - Added the "Strengthen Warlord Activity" branch for Warlords from vanilla.
 - [BftB] Focus auto-hiding and recent war effort adjustments for the Greek tree have been integrated into the mod.
+- [GoE] Added the "Saadabad Pact" branch from vanilla.
+- [GoE] Added the option to switch between Afghanistan trees.
 
 **Adjustments**
 - Rebalanced several focuses on the Dutch East Indies.
 - Made several adjustments for Egypt to make it easier to handle Sudanese separatism. 
 - Adjusted fascist Romania so less focuses are mutually exclusive.
 - Romanian attack-USSR branch will now function if Soviets break Molotov-Ribbentrop.
-- Soviet focus "Improve Railway Network* grants improvements to the Trans Siberian Railway
+- Soviet focus "Improve Railway Network" grants improvements to the Trans Siberian Railway
 - Chinese "Request German Intervention" will now be available if the Tripartite Pact has been created.
 - Many war goal focuses will now, as intended, provide warnings to players; they will also be much less likely to declare wars they cannot win.
 
