@@ -15,6 +15,7 @@
 - Soviet focus "Improve Railway Network" grants improvements to the Trans Siberian Railway
 - Chinese "Request German Intervention" will now be available if the Tripartite Pact has been created.
 - Several war goal focuses that previously didn't will now provide warnings for players; AI will also be much less likely to begin war goal focuses if they are not ready to declare them.
+- Imported several vanilla Intelligence Agencies.
 
 **Bugfixes**
 - Fixed a few traits.
