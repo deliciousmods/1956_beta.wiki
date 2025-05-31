@@ -1,8 +1,10 @@
 **Highlights**
-- 
+- New focus tree for Czechoslovakia
+- Revamped focus tree for Slovakia
 
 **Additions**
-- 
+- New countries added: Sudetenland `SDT`, Zaolzie `ZAO`
+
 **Adjustments**
 - 
 
