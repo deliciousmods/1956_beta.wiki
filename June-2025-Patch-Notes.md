@@ -1,5 +1,6 @@
 **Highlights**
 - The Rt56 and AAT Finnish tree have been combined into one with the old Rt56 alternate history branches available to non-DLC owners.
+- Improvements for Australia: the Labor party path is now available, all the leader have traits and some focus rewards have been improved.
 - [GoE] Added the "Saadabad Pact" branch from vanilla.
 - [GoE] Added the option to switch between Afghanistan trees.
 
@@ -7,6 +8,7 @@
 - Added the "Strengthen Warlord Activity" branch for Warlords from vanilla.
 - Added dozens of advisors.
 - [BftB] Focus auto-hiding and recent war effort adjustments for the Greek tree have been integrated into the mod.
+- [AAT] added special forces doctrine cost reduction in special force focuses instead of granting special forces training tech boosts (as those are not used with the dlc)
 
 **Adjustments**
 - Rebalanced several focuses on the Dutch East Indies.
@@ -18,7 +20,10 @@
 - Several war goal focuses that previously didn't will now provide warnings for players; AI will also be much less likely to begin war goal focuses if they are not ready to declare them.
 - Imported several vanilla Intelligence Agencies.
 - Around a dozen advisors have different traits.
+- The USA will not do warplan focuses against countries it's allied with.
 - [NSB] Alberts Kviesis is the starting country leader for Latvia.
+- [GOT, GoE] More tags can use some some monuments: the Papal States benefit from the Colosseum, Prussia the Reichtag, Greece Hagia Sophia.
+- [AAT] Removed some redundant generic MIOs
 
 **Bugfixes**
 - Fixed a few traits.
@@ -29,9 +34,18 @@
 - [BftB] Greek focus "Realign Ourselves with the Central Powers" now works for nations using Götterdämmerung focus trees.
 - [NSB] Estonian focus "Unite the Finnic Identity" now gives core on Trøndelag.
 - [ToA] Brazilian focus "Expand Fordlandia" correctly grants its effects.
+- [ToA] Fixed the portrait of Rafael Franco
+- [ToA] Fixed Higinio Morinigo not taking power after Rafael Franco
+- [ToE] Fixed Nimio de Anquin political role
+- [LaR] Fixed a bug where puppeting communist aligned Republican Spain before the "war of independence" would lead to a war against the SOV tag later
 
 **GFX**
 - Added many Pre-GD Focus Icons for Germany.
+- Better GFX and interface positioning for YUG decisions
+- Added a few dynamic news images for SAF and AST
+- Commonwealth mechanized infantry gfx will use the Bren carrier, Ram carrier and Kangaroo for their level 1 to 3.
+- [BBA] Added a generic version of Ho 226 flying wing. It will be used for the German jet CAS and be an optional GFX for everybody else.
+- [BBA] Improved the use of YUG 2d plane GFX
 
 **Localization**
 - Fixed numerous typos.
