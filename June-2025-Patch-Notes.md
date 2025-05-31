@@ -1,12 +1,12 @@
 **Highlights**
 - The Rt56 and AAT Finnish tree have been combined into one with the old Rt56 alternate history branches available to non-DLC owners.
+- [GoE] Added the "Saadabad Pact" branch from vanilla.
+- [GoE] Added the option to switch between Afghanistan trees.
 
 **Additions**
 - Added the "Strengthen Warlord Activity" branch for Warlords from vanilla.
 - Added dozens of advisors.
 - [BftB] Focus auto-hiding and recent war effort adjustments for the Greek tree have been integrated into the mod.
-- [GoE] Added the "Saadabad Pact" branch from vanilla.
-- [GoE] Added the option to switch between Afghanistan trees.
 
 **Adjustments**
 - Rebalanced several focuses on the Dutch East Indies.
