@@ -19,7 +19,7 @@
 - Chinese "Request German Intervention" will now be available if the Tripartite Pact has been created.
 - Several war goal focuses that previously didn't will now provide warnings for players; AI will also be much less likely to begin war goal focuses if they are not ready to declare them.
 - Imported several vanilla Intelligence Agencies.
-- Around a dozen advisors have different traits.
+- Around a dozen advisors have improved traits.
 - The USA will not do warplan focuses against countries it's allied with.
 - [NSB] Alberts Kviesis is the starting country leader for Latvia.
 - [GOT, GoE] More tags can use some some monuments: the Papal States benefit from the Colosseum, Prussia the Reichtag, Greece Hagia Sophia.
@@ -44,6 +44,7 @@
 - Better GFX and interface positioning for YUG decisions
 - Added a few dynamic news images for SAF and AST
 - Commonwealth mechanized infantry gfx will use the Bren carrier, Ram carrier and Kangaroo for their level 1 to 3.
+- Updated Semaun's leader portrait
 - [BBA] Added a generic version of Ho 226 flying wing. It will be used for the German jet CAS and be an optional GFX for everybody else.
 - [BBA] Improved the use of YUG 2d plane GFX
 
