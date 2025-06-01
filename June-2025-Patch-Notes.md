@@ -1,6 +1,7 @@
 **Highlights**
 - The Rt56 and AAT Finnish tree have been combined into one with the old Rt56 alternate history branches available to non-DLC owners.
 - Improvements for Australia: the Labor party path is now available, all the leader have traits and some focus rewards have been improved.
+- Portugal has received new options to cooperate with Spain, as well as a large overhaul to many of its focuses and decisions.
 - [GoE] Added the "Saadabad Pact" branch from vanilla.
 - [GoE] Added the option to switch between Afghanistan trees.
 
