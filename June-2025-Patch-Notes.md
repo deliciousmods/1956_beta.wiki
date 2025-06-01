@@ -7,6 +7,7 @@
 **Additions**
 - Added the "Strengthen Warlord Activity" branch for Warlords from vanilla.
 - Added dozens of advisors.
+- Added dozens of MIOs.
 - [BftB] Focus auto-hiding and recent war effort adjustments for the Greek tree have been integrated into the mod.
 - [AAT] added special forces doctrine cost reduction in special force focuses instead of granting special forces training tech boosts (as those are not used with the dlc)
 
