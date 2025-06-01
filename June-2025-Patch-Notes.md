@@ -22,8 +22,8 @@
 - Around a dozen advisors have improved traits.
 - The USA will not do warplan focuses against countries it's allied with.
 - [NSB] Alberts Kviesis is the starting country leader for Latvia.
-- [GOT, GoE] More tags can use some some monuments: the Papal States benefit from the Colosseum, Prussia the Reichtag, Greece Hagia Sophia.
 - [AAT] Removed some redundant generic MIOs
+- [GOT, GoE] More tags can use some some monuments: the Papal States benefit from the Colosseum, Prussia the Reichtag, Greece Hagia Sophia.
 
 **Bugfixes**
 - Fixed a few traits.
@@ -31,13 +31,13 @@
 - The German event to switch to Economy of Conquest will now fire as intended.
 - German focus "Claim Old Colonies in the East" is not covered by "Ally Chiang Kai-Shek" focus.
 - [MtG] Finnish decision "Mining the Sea" doesn't lay mines in Northern Brazil.
+- [LaR] Fixed a bug where puppeting communist aligned Republican Spain before the "war of independence" would lead to a war against the SOV tag later
 - [BftB] Greek focus "Realign Ourselves with the Central Powers" now works for nations using Götterdämmerung focus trees.
 - [NSB] Estonian focus "Unite the Finnic Identity" now gives core on Trøndelag.
 - [ToA] Brazilian focus "Expand Fordlandia" correctly grants its effects.
 - [ToA] Fixed the portrait of Rafael Franco
 - [ToA] Fixed Higinio Morinigo not taking power after Rafael Franco
-- [ToE] Fixed Nimio de Anquin political role
-- [LaR] Fixed a bug where puppeting communist aligned Republican Spain before the "war of independence" would lead to a war against the SOV tag later
+- [ToA] Fixed Nimio de Anquin political role
 
 **GFX**
 - Added many Pre-GD Focus Icons for Germany.
