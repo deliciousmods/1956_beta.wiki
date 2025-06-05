@@ -11,6 +11,7 @@
 - Added dozens of MIOs.
 - [BftB] Focus auto-hiding and recent war effort adjustments for the Greek tree have been integrated into the mod.
 - [AAT] added special forces doctrine cost reduction in special force focuses instead of granting special forces training tech boosts (as those are not used with the dlc)
+- Added an option to disable the Austrian civil war minigame in the initial event.
 
 **Adjustments**
 - Rebalanced several focuses on the Dutch East Indies.
