@@ -9,9 +9,9 @@
 - Added the "Strengthen Warlord Activity" branch for Warlords from vanilla.
 - Added dozens of advisors.
 - Added dozens of MIOs.
+- Added an option to disable the Austrian civil war minigame in the initial event.
 - [BftB] Focus auto-hiding and recent war effort adjustments for the Greek tree have been integrated into the mod.
 - [AAT] added special forces doctrine cost reduction in special force focuses instead of granting special forces training tech boosts (as those are not used with the dlc)
-- Added an option to disable the Austrian civil war minigame in the initial event.
 
 **Adjustments**
 - Rebalanced several focuses on the Dutch East Indies.
@@ -24,9 +24,10 @@
 - Imported several vanilla Intelligence Agencies.
 - Around a dozen advisors have improved traits.
 - The USA will not do warplan focuses against countries it's allied with.
+- [BBA] When player control over peace conferences is enabled by gamerule, navy actions will now also consume just 1 point.
 - [NSB] Alberts Kviesis is the starting country leader for Latvia.
 - [AAT] Removed some redundant generic MIOs
-- [GOT, GoE] More tags can use some some monuments: the Papal States benefit from the Colosseum, Prussia the Reichtag, Greece Hagia Sophia.
+- [GD/GoE] More tags can use some some monuments: the Papal States benefit from the Colosseum, Prussia the Reichtag, Greece Hagia Sophia.
 
 **Bugfixes**
 - Fixed a few traits.
