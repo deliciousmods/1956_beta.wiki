@@ -18,7 +18,7 @@
 - Made several adjustments for Egypt to make it easier to handle Sudanese separatism. 
 - Adjusted fascist Romania so less focuses are mutually exclusive.
 - Romanian attack-USSR branch will now function if Soviets break Molotov-Ribbentrop.
-- Soviet focus "Improve Railway Network" grants improvements to the Trans Siberian Railway
+- Soviet focus "Improve Railway Network" now makes the entire Trans-Siberian Railway level 2.
 - Chinese "Request German Intervention" will now be available if the Tripartite Pact has been created.
 - Several war goal focuses that previously didn't will now provide warnings for players; AI will also be much less likely to begin war goal focuses if they are not ready to declare them.
 - Imported several vanilla Intelligence Agencies.
