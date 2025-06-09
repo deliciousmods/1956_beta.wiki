@@ -10,6 +10,7 @@
 
 **Bugfixes**
 - 
+- [GOE] Fixed Iraq and Iran's focuses to nationalize their oil not working correctly.
 
 **GFX**
 - 
