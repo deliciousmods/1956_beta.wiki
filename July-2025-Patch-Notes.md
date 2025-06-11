@@ -6,20 +6,20 @@
 - New countries added: Sudetenland `SDT`, Zaolzie `ZAO`
 
 **Adjustments**
-- 
+- null
 
 **Bugfixes**
 - [GOE] Fixed Iraq and Iran's focuses to nationalize their oil not working correctly.
 - [GOE] If the Standard Afghanistan tree is loaded, they will no longer start with the Balance of Power from the Road to 56 tree.
 
 **Historical**
-- 
+- null
 
 **GFX**
-- 
+- null
 
 **Localization**
-- 
+- null
 
 **Credits**
 - Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
