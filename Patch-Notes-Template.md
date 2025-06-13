@@ -10,7 +10,8 @@
 * [GoE] - Graveyard of Empires
 
 ## COPY PASTE TEMPLATE
-```**Highlights**
+```
+**Highlights**
 - null
 
 **Additions**
