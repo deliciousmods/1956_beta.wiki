@@ -6,7 +6,7 @@
 - New countries added: Sudetenland `SDT`, Zaolzie `ZAO`
 
 **Adjustments**
-- All German focuses that require ideology support will no longer stop if your ideology support falls below 40%.
+- [WuW] All German focuses that require 40% ideology support will no longer stop if your ideology support falls below 40%.
 
 **Bugfixes**
 - [WuW] Germany's democratic AI should no longer fail to get rid of August von Mackensen as country leader.
