@@ -1,3 +1,13 @@
+[MtG] - Man The Guns
+[LaR] - La Resistance
+[BftB] - Battle for the Bosporus
+[NSB] - No Step Back
+[BBA] - By Blood Alone
+[AAT] - Arms Against Tyranny
+[ToA] - Trial of Allegiance
+[GD] - Götterdämmerung
+[GoE] - Graveyard of Empires
+
 ```**Highlights**
 - null
 
