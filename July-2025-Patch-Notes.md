@@ -6,10 +6,11 @@
 - New countries added: Sudetenland `SDT`, Zaolzie `ZAO`
 
 **Adjustments**
-- [WuW] All German focuses that require 40% ideology support will no longer stop if your ideology support falls below 40%.
+- [GD] All German focuses that require 40% ideology support will no longer stop if your ideology support falls below 40%.
 
 **Bugfixes**
-- [WuW] Germany's democratic AI should no longer fail to get rid of August von Mackensen as country leader.
+- [GD] Germany's democratic AI should no longer fail to get rid of August von Mackensen as country leader.
+- [GoE] Shared Saadabad Pact focuses no longer overlap other foci, if hiding obsolete branches is diabled.
 - [GoE] Fixed Iraq and Iran's focuses to nationalize their oil not working correctly.
 - [GoE] If the Standard Afghanistan tree is loaded, they will no longer start with the Balance of Power from the Road to 56 tree.
 
