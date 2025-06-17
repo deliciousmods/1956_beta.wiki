@@ -1,11 +1,12 @@
 **Highlights**
-- New focus tree for Czechoslovakia
-- Revamped focus tree for Slovakia
+- New focus tree for Czechoslovakia.
+- Revamped focus tree for Slovakia.
 
 **Additions**
-- New countries added: Sudetenland `SDT`, Zaolzie `ZAO`
+- New countries added: Sudetenland `SDT`, Zaolzie `ZAO`.
 
 **Adjustments**
+- When Czechoslovak player accepts Fate of Czechoslovakia, they will switch to Slovakia.
 - [WuW] All German focuses that require 40% ideology support will no longer stop if your ideology support falls below 40%.
 
 **Bugfixes**
