@@ -11,6 +11,7 @@
 
 **Bugfixes**
 - Germany can use Industrial Requisition decisions if they have Totaler Krieg economy law.
+- [AAT] "Kungliga Vattenfallstyrelsen" industrial concern correctly upgrades when infrastructure is built in Northern Sweden.
 - [GD] German democratic AI should no longer fail to get rid of August von Mackensen as country leader.
 - [GoE] Shared Saadabad Pact focuses no longer overlap other foci, if hiding obsolete branches is diabled.
 - [GoE] Fixed Iraqi and Iranian focuses to nationalize their oil not working correctly.
