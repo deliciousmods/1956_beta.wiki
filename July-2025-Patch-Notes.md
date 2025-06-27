@@ -1,16 +1,21 @@
 **Highlights**
 - New focus tree for Czechoslovakia.
 - Revamped focus tree for Slovakia.
+- Revamped the communist path for Honduras.
 
 **Additions**
 - New countries added: Sudetenland `SDT`, Zaolzie `ZAO`.
+- Reworked the phosphate trade mechanic for Nauru.
 
 **Adjustments**
-- When Czechoslovak player accepts Fate of Czechoslovakia, they will switch to Slovakia.
+- Added infrastructure to all Ethiopian states.
+- When the Czechoslovak player accepts Fate of Czechoslovakia, they will switch to Slovakia.
 - [GD] All German focuses that require 40% ideology support will no longer stop if your ideology support falls below 40%.
 
 **Bugfixes**
 - Germany can use Industrial Requisition decisions if they have Totaler Krieg economy law.
+- Liberia AI should no longer form and disband its own faction on historical.
+- Syria shouldn't annex the entirety of France once the latter capitulates and is at war with Syria.
 - [AAT] "Kungliga Vattenfallstyrelsen" industrial concern correctly upgrades when infrastructure is built in Northern Sweden.
 - [GD] German democratic AI should no longer fail to get rid of August von Mackensen as country leader.
 - [GoE] Shared Saadabad Pact focuses no longer overlap other foci, if hiding obsolete branches is diabled.
@@ -24,7 +29,7 @@
 - null
 
 **Localization**
-- null
+- Fixed many typos.
 
 **Credits**
 - Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
