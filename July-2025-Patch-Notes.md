@@ -5,6 +5,7 @@
 
 **Additions**
 - New countries added: Sudetenland `SDT`, Zaolzie `ZAO`.
+- Added a small Niuean economy tree for balancing reasons.
 - Reworked the phosphate trade mechanic for Nauru.
 
 **Adjustments**
