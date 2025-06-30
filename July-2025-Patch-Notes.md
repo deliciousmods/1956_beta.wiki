@@ -1,16 +1,12 @@
 **Highlights**
-- New focus tree for Czechoslovakia.
-- Revamped focus tree for Slovakia.
 - Revamped the communist path for Honduras.
 
 **Additions**
-- New countries added: Sudetenland `SDT`, Zaolzie `ZAO`.
 - Added a small Niuean economy tree for balancing reasons.
 - Reworked the phosphate trade mechanic for Nauru.
 
 **Adjustments**
 - Added infrastructure to all Ethiopian states.
-- When the Czechoslovak player accepts Fate of Czechoslovakia, they will switch to Slovakia.
 - Blocked VP renaming button in multiplayer so people can't spam it to lag the game.
 - Honduras's decision "Take the Spanish Throne" has been reworked to no longer release you as Spain.
 - Nuking the Panama and Suez canals blocks them.
