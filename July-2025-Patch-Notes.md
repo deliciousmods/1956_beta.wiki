@@ -3,8 +3,11 @@
 
 **Additions**
 - Added a small Niuean economy tree for balancing reasons.
-- Reworked the phosphate trade mechanic for Nauru.
 - Added dozens of advisors for countries all around the world.
+- Added Embargo China branch for the UK.
+- Readded "Expand Katowice Resources" focus for Poland.
+- Reworked the phosphate trade mechanic for Nauru.
+- [LaR] Added "Institute Price Controls" focus for Spain.
 
 **Adjustments**
 - Added infrastructure to all Ethiopian states.
@@ -12,6 +15,11 @@
 - Honduras's decision "Take the Spanish Throne" has been reworked to no longer release you as Spain.
 - Nuking the Panama and Suez canals blocks them.
 - [GD] All German focuses that require 40% ideology support will no longer stop if your ideology support falls below 40%.
+- Added "super-historical" branches (prior only available to the AI) for a few countries.
+- Adjusted effects of Soviet focuses "Soviet Artillery" and "Superior War Machines".
+- Rearranged the RT56 British fascist tree.
+- Added flavor to a few British industrial focuses.
+- Reduced amount of resources in Katowice.
 
 **Bugfixes**
 - Germany's focus "Crossing the Atlantic" no longer has missing tooltip conditions.
@@ -20,6 +28,7 @@
 - Syria shouldn't annex the entirety of France once the latter capitulates and is at war with Syria.
 - Yugoslavia's focus "Form the Balkan Federation" will now grant certain military commanders from annexed nations.
 - Portugal's focus "Modernize the Rural Regions" will now longer downgrade Guarda's state to Developed-Rural (from Town).
+- Fixed focus tree offsets for Romania, Poland.
 - [AAT] "Kungliga Vattenfallstyrelsen" industrial concern correctly upgrades when infrastructure is built in Northern Sweden.
 - [GD] German democratic AI should no longer fail to get rid of August von Mackensen as country leader.
 - [GoE] Shared Saadabad Pact focuses no longer overlap other foci, if hiding obsolete branches is disabled.
@@ -29,12 +38,14 @@
 - [GoE] If the Standard Afghanistan tree is loaded, they will no longer start with the Balance of Power from the Road to 56 tree.
 
 **Historical**
-- null
+- Finland won't join the allies during the Winter War.
 
 **GFX**
-- null
+- Added small Winter Logistics icon.
+- Improved Yigael Yadin's portrait.
 
 **Localization**
+- Focus localization is up to date with vanilla.
 - Fixed many typos.
 
 **Credits**
