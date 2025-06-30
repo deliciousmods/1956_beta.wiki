@@ -1,5 +1,6 @@
 **Highlights**
 - Revamped the communist path for Honduras.
+- [GoE] Added the option to switch between Indian trees.
 
 **Additions**
 - Added a small Niuean economy tree for balancing reasons.
