@@ -14,12 +14,12 @@
 - Blocked VP renaming button in multiplayer so people can't spam it to lag the game.
 - Honduras's decision "Take the Spanish Throne" has been reworked to no longer release you as Spain.
 - Nuking the Panama and Suez canals blocks them.
-- [GD] All German focuses that require 40% ideology support will no longer stop if your ideology support falls below 40%.
 - Added "super-historical" branches (prior only available to the AI) for a few countries.
 - Adjusted effects of Soviet focuses "Soviet Artillery" and "Superior War Machines".
 - Rearranged the RT56 British fascist tree.
 - Added flavor to a few British industrial focuses.
 - Reduced amount of resources in Katowice.
+- [GD] All German focuses that require 40% ideology support will no longer stop if your ideology support falls below 40%.
 
 **Bugfixes**
 - Germany's focus "Crossing the Atlantic" no longer has missing tooltip conditions.
