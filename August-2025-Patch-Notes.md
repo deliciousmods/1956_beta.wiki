@@ -1,8 +1,11 @@
 **Highlights**
 - New focus tree for Czechoslovakia.
-- Revamped focus tree for Slovakia.
+- New focus tree for Nationalist China.
+- New focus tree for Chinese Warlords.
 
 **Additions**
+- Reworked focus tree Manchukuo.
+- Revamped focus tree for Slovakia.
 - New countries added: Sudetenland `SDT`, Zaolzie `ZAO`.
 
 **Adjustments**
