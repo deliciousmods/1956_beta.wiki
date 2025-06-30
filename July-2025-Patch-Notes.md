@@ -13,6 +13,7 @@
 - When the Czechoslovak player accepts Fate of Czechoslovakia, they will switch to Slovakia.
 - Blocked VP renaming button in multiplayer so people can't spam it to lag the game.
 - Honduras's decision "Take the Spanish Throne" has been reworked to no longer release you as Spain.
+- Nuking the Panama and Suez canals blocks them.
 - [GD] All German focuses that require 40% ideology support will no longer stop if your ideology support falls below 40%.
 
 **Bugfixes**
