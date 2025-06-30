@@ -4,6 +4,7 @@
 **Additions**
 - Added a small Niuean economy tree for balancing reasons.
 - Reworked the phosphate trade mechanic for Nauru.
+- Added dozens of advisors for countries all around the world.
 
 **Adjustments**
 - Added infrastructure to all Ethiopian states.
