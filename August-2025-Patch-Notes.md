@@ -4,12 +4,14 @@
 - New focus tree for Chinese Warlords.
 
 **Additions**
-- Reworked focus tree Manchukuo.
+- Revamped focus tree for Korea.
+- Reworked focus tree for Manchukuo.
 - Revamped focus tree for Slovakia.
 - New countries added: Sudetenland `SDT`, Zaolzie `ZAO`.
 
 **Adjustments**
 - When the Czechoslovak player accepts Fate of Czechoslovakia, they will switch to Slovakia.
+- Made the previously Niue-exclusive economic tree available for all Pacific nations.
 
 **Bugfixes**
 - null
