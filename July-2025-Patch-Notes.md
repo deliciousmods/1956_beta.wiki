@@ -40,7 +40,6 @@
 - [GoE] Fixed Iraqi and Iranian focuses to nationalize their oil not working correctly.
 - [GoE] Fixed Afghanistan with the vanilla tree loading in with the RT56 balance of power.
 
-
 **GFX**
 - Added a new small Winter Logistics icon.
 
