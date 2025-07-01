@@ -14,7 +14,7 @@
 
 **Adjustments**
 - Added infrastructure to all Ethiopian states.
-- Blocked VP renaming button in multiplayer so people can't spam it to lag the game.
+- Blocked the VP renaming button in multiplayer so people can't spam it to lag the game.
 - Honduras's decision "Take the Spanish Throne" has been reworked to no longer release you as Spain.
 - Nuking the Panama or Suez canals now blocks them.
 - Added "super-historical" branches (prior only available to the AI) for a few countries.
