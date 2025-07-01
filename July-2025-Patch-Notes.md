@@ -26,7 +26,7 @@
 - Added flavour to a few British industrial focuses.
 - Reduced amount of resources in Katowice and replaced part of the steel production with steel mills.
 - Soviet focus "Eradicate Western Fascism" now has a bypass in order to not be locked out of "The Iron Curtain" focus in some situations.
-- Enhanced the Tannu Tuvan experience.
+- Enhanced Tuvan gameplay.
 - [GD] All German focuses that require 40% ideology support will no longer stop if ideology support falls below 40%.
 
 **Bugfixes**
