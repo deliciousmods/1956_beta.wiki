@@ -6,6 +6,7 @@
 - Added a small Niuean economy tree.
 - Added new advisors for various countries, mainly the Americas.
 - Added new companies for various countries.
+- Added new country leaders for various minor countries.
 - Added an Embargo China branch for the UK.
 - Readded the "Expand Katowice Resources" focus for Poland from vanilla.
 - Reworked the phosphate trade mechanic for Nauru.
@@ -25,6 +26,7 @@
 - Added flavour to a few British industrial focuses.
 - Reduced amount of resources in Katowice and replaced part of the steel production with steel mills.
 - Soviet focus "Eradicate Western Fascism" now has a bypass in order to not be locked out of "The Iron Curtain" focus in some situations.
+- Enhanced the Tannu Tuvan experience.
 - [GD] All German focuses that require 40% ideology support will no longer stop if ideology support falls below 40%.
 
 **Bugfixes**
