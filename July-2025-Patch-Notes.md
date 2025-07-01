@@ -27,6 +27,7 @@
 **Bugfixes**
 - German focus "Crossing the Atlantic" no longer has a missing tooltip condition.
 - Germany can use Industrial Requisition decisions if they have Totaler Krieg economy law.
+- German fortification decisions have assigned correct states.
 - Liberia AI should no longer form and disband its own faction on historical.
 - Syria shouldn't annex the entirety of France once the latter capitulates and is at war with Syria.
 - Yugoslav focus "Form the Balkan Federation" will now grant certain military commanders from annexed nations.
