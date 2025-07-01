@@ -14,14 +14,13 @@
 - Added infrastructure to all Ethiopian states.
 - Blocked VP renaming button in multiplayer so people can't spam it to lag the game.
 - Honduras's decision "Take the Spanish Throne" has been reworked to no longer release you as Spain.
-- Nuking the Panama and Suez canals blocks them.
+- Nuking the Panama and Suez canals now blocks them.
 - Added "super-historical" branches (prior only available to the AI) for a few countries.
 - Adjusted effects of Soviet focuses "Soviet Artillery" and "Superior War Machines".
 - Rearranged the RT56 British fascist tree.
 - Added flavor to a few British industrial focuses.
 - Reduced amount of resources in Katowice and replaced part of the steel production with steel mills.
 - Soviet focus "Eradicate Western Fascism" now has a bypass in order to not be locked out of "The Iron Curtain" focus in some situations.
-- Disabled the VP renaming button for Multiplayer.
 - [GD] All German focuses that require 40% ideology support will no longer stop if your ideology support falls below 40%.
 
 **Bugfixes**
