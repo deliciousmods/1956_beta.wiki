@@ -19,7 +19,8 @@
 - Adjusted effects of Soviet focuses "Soviet Artillery" and "Superior War Machines".
 - Rearranged the RT56 British fascist tree.
 - Added flavor to a few British industrial focuses.
-- Reduced amount of resources in Katowice.
+- Reduced amount of resources in Katowice and replaced part of the steel production with steel mills.
+- Soviet focus "Eradicate Western Fascism" now has a bypass in order to not be locked out of "The Iron Curtain" focus in some situations.
 - [GD] All German focuses that require 40% ideology support will no longer stop if your ideology support falls below 40%.
 
 **Bugfixes**
