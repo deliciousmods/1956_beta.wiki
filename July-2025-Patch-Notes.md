@@ -29,7 +29,7 @@
 - Liberia AI should no longer form and disband its own faction on historical.
 - Syria shouldn't annex the entirety of France once the latter capitulates and is at war with Syria.
 - Yugoslav focus "Form the Balkan Federation" will now grant certain military commanders from annexed nations.
-- Portuguese focus "Modernize the Rural Regions" will now longer downgrade Guarda's state to Developed-Rural (from Town).
+- Portuguese focus "Modernize the Rural Regions" will no longer downgrade Guarda state to Developed Rural (from Town).
 - Fixed focus tree offsets for Romania and Poland.
 - [AAT] "Kungliga Vattenfallstyrelsen" industrial concern correctly upgrades when infrastructure is built in Northern Sweden.
 - [GD] German democratic AI should no longer fail to get rid of August von Mackensen as country leader.
