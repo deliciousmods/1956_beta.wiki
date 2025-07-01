@@ -23,9 +23,6 @@
 **Bugfixes**
 - null
 
-**Historical**
-- null
-
 **GFX**
 - null
 
