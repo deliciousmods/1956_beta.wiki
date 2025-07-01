@@ -6,7 +6,7 @@
 - Added a small Niuean economy tree for balancing reasons.
 - Added dozens of advisors for countries all around the world.
 - Added Embargo China branch for the UK.
-- Readded "Expand Katowice Resources" focus for Poland.
+- Re-added "Expand Katowice Resources" focus for Poland.
 - Reworked the phosphate trade mechanic for Nauru.
 - [LaR] Added "Institute Price Controls" focus for Spain.
 
@@ -18,7 +18,7 @@
 - Added "super-historical" branches (prior only available to the AI) for a few countries.
 - Adjusted effects of Soviet focuses "Soviet Artillery" and "Superior War Machines".
 - Rearranged the RT56 British fascist tree.
-- Added flavor to a few British industrial focuses.
+- Added flavour to a few British industrial focuses.
 - Reduced amount of resources in Katowice and replaced part of the steel production with steel mills.
 - Soviet focus "Eradicate Western Fascism" now has a bypass in order to not be locked out of "The Iron Curtain" focus in some situations.
 - [GD] All German focuses that require 40% ideology support will no longer stop if your ideology support falls below 40%.
