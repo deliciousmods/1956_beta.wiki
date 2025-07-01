@@ -25,7 +25,7 @@
 - [GD] All German focuses that require 40% ideology support will no longer stop if your ideology support falls below 40%.
 
 **Bugfixes**
-- German focus "Crossing the Atlantic" no longer has missing tooltip conditions.
+- German focus "Crossing the Atlantic" no longer has a missing tooltip condition.
 - Germany can use Industrial Requisition decisions if they have Totaler Krieg economy law.
 - Liberia AI should no longer form and disband its own faction on historical.
 - Syria shouldn't annex the entirety of France once the latter capitulates and is at war with Syria.
