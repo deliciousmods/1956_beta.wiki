@@ -4,7 +4,8 @@
 
 **Additions**
 - Added a small Niuean economy tree.
-- Added new advisors for various countries.
+- Added new advisors for various countries, mainly the Americas.
+- Added new companies for various countries.
 - Added an Embargo China branch for the UK.
 - Readded the "Expand Katowice Resources" focus for Poland from vanilla.
 - Reworked the phosphate trade mechanic for Nauru.
