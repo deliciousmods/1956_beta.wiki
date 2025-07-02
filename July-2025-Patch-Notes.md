@@ -32,6 +32,7 @@
 
 **Bugfixes**
 - Fixed Finland joining the Allies on historical.
+- Alfie no longer appears at the bottom of an operative slot.
 - Fixed a missing tooltip in the German focus "Crossing the Atlantic".
 - Fixed German fortification focuses assigning to the wrong states.
 - Fixed Liberia forming its own faction on historical.
