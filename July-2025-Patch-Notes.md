@@ -31,7 +31,7 @@
 - [GD] All German focuses that require 40% ideology support will no longer stop if ideology support falls below 40%.
 
 **Bugfixes**
-- Fixed Finland joining the Allies on historical.
+- Fixed a variety of issues with the Finnish AI.
 - Alfie no longer appears at the bottom of an operative slot.
 - Fixed a missing tooltip in the German focus "Crossing the Atlantic".
 - Fixed German fortification focuses assigning to the wrong states.
