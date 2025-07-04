@@ -11,6 +11,7 @@
 - Added an Embargo China branch for the UK.
 - Readded the "Expand Katowice Resources" focus for Poland from vanilla.
 - Reworked the phosphate trade mechanic for Nauru.
+- Enhanced Tuvan gameplay.
 - [LaR] Added the "Institute Price Controls" focus for Spain from vanilla.
 - [GoE] A few Iraqi events from the latest War Effort patch have been incorporated into the mod.
 
@@ -27,7 +28,6 @@
 - Added flavour to a few British industrial focuses.
 - Reduced amount of resources in Katowice and replaced part of the steel production with steel mills.
 - Soviet focus "Eradicate Western Fascism" now has a bypass in order to not be locked out of "The Iron Curtain" focus in some situations.
-- Enhanced Tuvan gameplay.
 - [GD] All German focuses that require 40% ideology support will no longer stop if ideology support falls below 40%.
 
 **Bugfixes**
@@ -38,7 +38,7 @@
 - Fixed Liberia forming its own faction on historical.
 - Fixed Syria annexing France if the latter capitulates with the two at war.
 - Fixed the Portuguese focus "Modernize the Rural Regions" downgrading the Guarda state to developed rural (from town).
-- Fixed focus tree offsets for Romania and Poland.
+- Fixed focus tree offsets for RT56 Afghanistan, Romania and Poland.
 - [AAT] "Kungliga Vattenfallstyrelsen" industrial concern correctly upgrades when infrastructure is built in Northern Sweden.
 - [GD] German democratic AI should no longer fail to get rid of August von Mackensen as country leader.
 - [GoE] Fixed the Saadabad Pact shared branch overlapping with other focuses if branch hiding is disabled.
