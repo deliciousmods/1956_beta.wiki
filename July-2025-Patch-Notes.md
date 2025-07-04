@@ -1,6 +1,6 @@
 **Highlights**
 - Revamped the communist path for Honduras.
-- [GoE] Both the rt56 and vanilla Indian trees are available via game rule.
+- [GoE] Both Indian trees are available via game rules.
 - [GoE] The Afghanistan changes from the latest War Effort patch have been incorporated into the mod, alongside the addition of several advisors previously restricted to the rt56 tree and many fixes.
 
 **Additions**
