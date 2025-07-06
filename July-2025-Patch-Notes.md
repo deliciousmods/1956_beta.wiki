@@ -39,6 +39,8 @@
 - Fixed Syria annexing France if the latter capitulates with the two at war.
 - Fixed the Portuguese focus "Modernize the Rural Regions" downgrading the Guarda state to developed rural (from town).
 - Fixed focus tree offsets for RT56 Afghanistan, Romania and Poland.
+- Fixed the victory point for Syktyvkar being missing.
+- Imported Khakas namelist and copied that of Seychelles to Mauritius.
 - [AAT] "Kungliga Vattenfallstyrelsen" industrial concern correctly upgrades when infrastructure is built in Northern Sweden.
 - [GD] German democratic AI should no longer fail to get rid of August von Mackensen as country leader.
 - [GoE] Fixed the Saadabad Pact shared branch overlapping with other focuses if branch hiding is disabled.
