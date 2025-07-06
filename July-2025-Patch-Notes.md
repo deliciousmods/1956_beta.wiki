@@ -50,6 +50,7 @@
 **GFX**
 - Added a new small Winter Logistics icon.
 - Improved a few Siamese portraits.
+- Altered the stretching of the Bhutanese historical and communist flags.
 
 **Localization**
 - Focus localization is up to date with vanilla (note for submodders: we moved most vanilla localization into a replace file to improve maintenance from our side).
