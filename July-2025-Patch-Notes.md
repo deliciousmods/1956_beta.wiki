@@ -42,6 +42,7 @@
 - Fixed the victory point for Syktyvkar being missing.
 - Imported Khakas namelist from vanilla and copied that of Seychelles to Mauritius.
 - Fixed the Indonesian decision 'Expand the Bandoeng Arms Factory' giving air research facilities.
+- Fixed decision 'Nationalize Artillerie Inrichtingen Bandoeng' requiring a Burmese state
 - [AAT] "Kungliga Vattenfallstyrelsen" industrial concern correctly upgrades when infrastructure is built in Northern Sweden.
 - [GD] German democratic AI should no longer fail to get rid of August von Mackensen as country leader.
 - [GoE] Fixed the Saadabad Pact shared branch overlapping with other focuses if branch hiding is disabled.
