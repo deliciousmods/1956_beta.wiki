@@ -11,7 +11,6 @@
 - Added an Embargo China branch for the UK.
 - Readded the "Expand Katowice Resources" focus for Poland from vanilla.
 - Reworked the phosphate trade mechanic for Nauru.
-- Enhanced Tuvan gameplay.
 - [LaR] Added the "Institute Price Controls" focus for Spain from vanilla.
 - [GoE] A few Iraqi events from the latest War Effort patch have been incorporated into the mod.
 
@@ -43,7 +42,7 @@
 - Imported Khakas namelist from vanilla and copied that of Seychelles to Mauritius.
 - Fixed the Indonesian decision 'Expand the Bandoeng Arms Factory' giving air research facilities.
 - Fixed decision 'Nationalize Artillerie Inrichtingen Bandoeng' requiring a Burmese state
-- Dardanelles and Bosporus Straits are now synchronized.
+- Dardanelles and Bosporus straits are now synchronized.
 - [AAT] "Kungliga Vattenfallstyrelsen" industrial concern correctly upgrades when infrastructure is built in Northern Sweden.
 - [GD] German democratic AI should no longer fail to get rid of August von Mackensen as country leader.
 - [GoE] Fixed the Saadabad Pact shared branch overlapping with other focuses if branch hiding is disabled.
@@ -51,8 +50,9 @@
 - [GoE] Fixed Afghanistan with the vanilla tree loading in with the RT56 balance of power.
 
 **GFX**
-- Added a new small Winter Logistics icon.
+- Added a new small winter logistics icon.
 - Improved a few Siamese portraits.
+- Improved several Tannu Tuvan portraits.
 - Improved and revised many Peruvian portraits.
 - Altered the stretching of the Bhutanese historical and communist flags.
 
