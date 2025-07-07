@@ -53,6 +53,7 @@
 **GFX**
 - Added a new small Winter Logistics icon.
 - Improved a few Siamese portraits.
+- Improved and revised many Peruvian portraits.
 - Altered the stretching of the Bhutanese historical and communist flags.
 
 **Localization**
