@@ -11,7 +11,8 @@
 
 **Adjustments**
 - When the Czechoslovak player accepts Fate of Czechoslovakia, they will switch to Slovakia.
-- Made the previously Niue-exclusive economic tree available for all Pacific nations.
+- Made the previously Niue-exclusive economic tree available for all Pacific nations (Except Samoa and Hawaii).
+- Slight adjustments to the Cuban focus tree.
 - Slight adjustments to the Egyptian focus tree.
 
 **Bugfixes**
