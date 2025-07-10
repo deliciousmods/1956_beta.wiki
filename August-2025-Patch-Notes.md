@@ -15,7 +15,9 @@
 - Slight adjustments to the Egyptian focus tree.
 
 **Bugfixes**
-- null
+- Fixed the Argentine/Brazilian/Chilean AI's being broken while historical AI focuses were turned off.
+- [AAT] Fixed a few broken Danish tooltips.
+- [GoE] Fixed a few Afghan advisors always being unavailable
 
 **Historical**
 - null
