@@ -14,7 +14,7 @@
 - Made the previously Niue-exclusive economic tree available for all Pacific nations (Except Samoa and Hawaii).
 - Slight adjustments to the Cuban focus tree.
 - Slight adjustments to the Egyptian focus tree.
-- The Rt56 Portuguese fascist tree has seen adjustments and improvements.
+- The Rt56 Portuguese fascist tree has seen design improvements
 
 **Bugfixes**
 - Fixed the Argentine/Brazilian/Chilean AI's being broken while historical AI focuses were turned off.
