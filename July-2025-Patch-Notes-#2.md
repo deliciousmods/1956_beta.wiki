@@ -1,22 +1,15 @@
 **Highlights**
-- null
-
-**Additions**
-- null
+- Fixed the game-breaking "Performance Test Event" firing unintentionally.
 
 **Adjustments**
-- null
+- Brought over many vanilla changes to Chile.
 
 **Bugfixes**
+- Added missing war goal warnings to many Argentine/Brazilian/Chilean focuses that were missing them.
 - Fixed the Argentine/Brazilian/Chilean AI's being broken while historical AI focuses were turned off.
+- [MtG] Fixed a few broken Mexican tooltips.
 - [AAT] Fixed a few broken Danish tooltips.
-- [GoE] Fixed a few Afghan advisors always being unavailable
-
-**GFX**
-- null
-
-**Localization**
-- null
+- [GoE] Fixed a few Afghan advisors always being unavailable.
 
 **Credits**
 - Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
