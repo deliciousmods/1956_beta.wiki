@@ -17,9 +17,7 @@
 - The Rt56 Portuguese fascist tree has seen design improvements
 
 **Bugfixes**
-- Fixed the Argentine/Brazilian/Chilean AI's being broken while historical AI focuses were turned off.
-- [AAT] Fixed a few broken Danish tooltips.
-- [GoE] Fixed a few Afghan advisors always being unavailable
+- null
 
 **Historical**
 - null
