@@ -5,7 +5,7 @@
 - Brought over many vanilla changes to Chile.
 
 **Bugfixes**
-- Added missing war goal warnings to many Argentine/Brazilian/Chilean focuses that were missing them.
+- Added war goal warnings to many Argentine/Brazilian/Chilean focuses that were missing them.
 - Fixed the Argentine/Brazilian/Chilean AI's being broken while historical AI focuses were turned off.
 - [MtG] Fixed a few broken Mexican tooltips.
 - [AAT] Fixed a few broken Danish tooltips.
