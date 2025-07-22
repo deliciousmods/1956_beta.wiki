@@ -5,7 +5,6 @@
 - Reworked focus tree for Manchukuo.
 
 **Additions**
-- Revamped focus tree for Korea.
 - Revamped focus tree for Slovakia.
 - New countries added: Sudetenland `SDT`, Zaolzie `ZAO`.
 
