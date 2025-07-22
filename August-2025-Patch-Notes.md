@@ -17,7 +17,7 @@
 - The Rt56 Portuguese fascist tree has seen design improvements
 
 **Bugfixes**
-- null
+- Fixed the Portuguese-triggered civil war in Brazil giving fewer units to the Portuguese-controlled side than intended under some circumstances.
 
 **Historical**
 - null
