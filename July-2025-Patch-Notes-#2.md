@@ -7,6 +7,7 @@
 **Bugfixes**
 - Added war goal warnings to many Argentine/Brazilian/Chilean focuses that were missing them.
 - Fixed the Argentine/Brazilian/Chilean AI's being broken while historical AI focuses were turned off.
+- Many references to BfB Turkish focuses across the code will now look for R56 equivalents if that tree is loaded.
 - [MtG] Fixed a few broken Mexican tooltips.
 - [AAT] Fixed a few broken Danish tooltips.
 - [GoE] Fixed a few Afghan advisors always being unavailable.
