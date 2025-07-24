@@ -14,6 +14,7 @@
 - Slight adjustments to the Cuban focus tree.
 - Slight adjustments to the Egyptian focus tree.
 - The Rt56 Portuguese fascist tree has seen design improvements
+- [GD] Incorporated many vanilla changes and fixes made to Belgium since the DLC's launch.
 
 **Bugfixes**
 - Fixed the Portuguese-triggered civil war in Brazil giving fewer units to the Portuguese-controlled side than intended under some circumstances.
