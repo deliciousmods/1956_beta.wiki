@@ -2,14 +2,14 @@
 - Fixed the game-breaking "Performance Test Event" firing unintentionally.
 
 **Adjustments**
-- Brought over many vanilla changes to Chile.
+- [ToA] Brought over many vanilla changes to Chile.
 
 **Bugfixes**
-- Added war goal warnings to many Argentine/Brazilian/Chilean focuses that were missing them.
-- Fixed the Argentine/Brazilian/Chilean AI's being broken while historical AI focuses were turned off.
-- Many references to BfB Turkish focuses across the code will now look for R56 equivalents if the BfB tree is not loaded.
+- Many requirements for Turkey completing focuses in the vanilla tree will now use Road to 56 equivalents when its tree is loaded.
 - [MtG] Fixed a few broken Mexican tooltips.
 - [AAT] Fixed a few broken Danish tooltips.
+- [ToA] Added war goal warnings to many Argentine/Brazilian/Chilean focuses that were missing them.
+- [ToA] Fixed the Argentine/Brazilian/Chilean AI's being broken while historical AI focuses were turned off.
 - [GoE] Fixed a few Afghan advisors always being unavailable.
 
 **Credits**
