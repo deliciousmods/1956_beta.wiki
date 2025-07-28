@@ -10,10 +10,12 @@
 
 **Adjustments**
 - When the Czechoslovak player accepts Fate of Czechoslovakia, they will switch to Slovakia.
-- Made the previously Niue-exclusive economic tree available for all Pacific nations (Except Samoa and Hawaii).
+- Added Niue economic tree to all Pacific nations (except Samoa and Hawaii).
 - Slight adjustments to the Cuban focus tree.
 - Slight adjustments to the Egyptian focus tree.
-- The Rt56 Portuguese fascist tree has seen design improvements
+- The Rt56 Portuguese fascist and communist trees have seen a few improvements.
+- Incorporated many vanilla changes made to Italy since By Blood Alone's launch.
+- [BfB] Incorporated many vanilla changes made to Bulgaria since the DLC's launch.
 - [GD] Incorporated many vanilla changes and fixes made to Belgium since the DLC's launch.
 
 **Bugfixes**
