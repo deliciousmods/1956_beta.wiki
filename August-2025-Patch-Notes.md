@@ -23,6 +23,7 @@
 **Bugfixes**
 - Many requirements for Turkey completing focuses in the vanilla tree will now use Road to 56 equivalents when its tree is loaded.
 - Fixed the Portuguese-triggered civil war in Brazil giving fewer units to the Portuguese-controlled side than intended under some circumstances.
+- Indonesian Army Chief "Mangkoenegara VII" has the correct trait.
 - [MtG] Fixed a few broken Mexican tooltips.
 - [AAT] Fixed a few broken Danish tooltips.
 - [ToA] Added war goal warnings to many Argentine/Brazilian/Chilean focuses that were missing them.
