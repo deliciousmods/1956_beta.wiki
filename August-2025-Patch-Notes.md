@@ -30,9 +30,6 @@
 - [ToA] Fixed the Argentine/Brazilian/Chilean AI's being broken while historical AI focuses were turned off.
 - [GoE] Fixed a few Afghan advisors always being unavailable.
 
-**Historical**
-- null
-
 **GFX**
 - null
 
