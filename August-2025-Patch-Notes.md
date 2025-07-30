@@ -1,12 +1,10 @@
 **Highlights**
 - Fixed the game-breaking "Performance Test Event" firing unintentionally.
-- New focus tree for Czechoslovakia.
-- New focus tree for Nationalist China.
-- New focus tree for Chinese Warlords.
-- Reworked focus tree for Manchukuo.
+
+**Additions**
+- null
 
 **Adjustments**
-- When the Czechoslovak player accepts Fate of Czechoslovakia, they will switch to Slovakia.
 - Added Niue economic tree to all Pacific nations (except Samoa and Hawaii).
 - Slight adjustments to the Cuban focus tree.
 - Slight adjustments to the Egyptian focus tree.
@@ -15,10 +13,6 @@
 - [BfB] Incorporated many vanilla changes made to Bulgaria since the DLC's launch.
 - [ToA] Brought over many vanilla changes to Chile.
 - [GD] Incorporated many vanilla changes and fixes made to Belgium since the DLC's launch.
-
-**Additions**
-- Revamped focus tree for Slovakia.
-- New countries added: Sudetenland `SDT`, Zaolzie `ZAO`.
 
 **Bugfixes**
 - Many requirements for Turkey completing focuses in the vanilla tree will now use Road to 56 equivalents when its tree is loaded.
