@@ -2,14 +2,15 @@
 - Fixed the game-breaking "Performance Test Event" firing unintentionally.
 
 **Additions**
-- null
+- All Polynesian Countries have been given a shared tree.
 
 **Adjustments**
-- Added Niue economic tree to all Pacific nations (except Samoa and Hawaii).
-- Slight adjustments to the Cuban focus tree.
-- Slight adjustments to the Egyptian focus tree.
+- Slight adjustments to the Cuban, Egyptian, and Cuban focus trees.
+- Changed Costa Rica's flag to it's official national flag.
 - Incorporated many vanilla changes made to Italy since By Blood Alone's launch.
 - RT56 Portugal has seen a large overall to the Fascist branch, as well as smaller changes elsewhere.
+- Campesino Honduras should now be able to core Panama and Yucatan from decisions that were previously exclusive to Central America.
+- Slightly Reworked the Polynesian Formable.
 - [BfB] Incorporated many vanilla changes made to Bulgaria since the DLC's launch.
 - [ToA] Brought over many vanilla changes to Chile.
 - [GD] Incorporated many vanilla changes and fixes made to Belgium since the DLC's launch.
@@ -17,15 +18,25 @@
 **Bugfixes**
 - Many requirements for Turkey completing focuses in the vanilla tree will now use Road to 56 equivalents when its tree is loaded.
 - Fixed the Portuguese-triggered civil war in Brazil giving fewer units to the Portuguese-controlled side than intended under some circumstances.
+- Fixed a bug which prevented the player from forming Reichskommissariat Hindustan.
+- Fixed not being able to escalate the Mysore/Goa border war as India.
+- Trotsky's Permanent Revolutionary trait should now be replaced with Triumphant Revolutionary once completing the Permanent Revolution focus.
 - Indonesian Army Chief "Mangkoenegara VII" has the correct trait.
+- The Banana Republic national spirit for Honduras should now be removed once completing the Five Year Plan focus.
 - [MtG] Fixed a few broken Mexican tooltips.
 - [AAT] Fixed a few broken Danish tooltips.
+- [AAT] Fixed Fascist Iceland demanding Kedah.
 - [ToA] Added war goal warnings to many Argentine/Brazilian/Chilean focuses that were missing them.
+- [ToA] Fixed having to be at war with Germany/Italy in the Argentine Fascist path.
 - [ToA] Fixed the Argentine/Brazilian/Chilean AI's being broken while historical AI focuses were turned off.
+- [GD] Kaiser Wilhem II now has Imperial Connections.
 - [GoE] Fixed a few Afghan advisors always being unavailable.
 
 **GFX**
 - null
+
+**Localization**
+- Fixed Sikkim being called Ashgabat.
 
 **Credits**
 - Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
