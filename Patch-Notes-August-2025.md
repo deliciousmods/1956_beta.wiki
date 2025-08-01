@@ -15,6 +15,7 @@
 - [ToA] Brought over many vanilla changes to Chile.
 - [GD] Incorporated many vanilla changes and fixes made to Belgium since the DLC's launch.
 - Fixed a typo in a generic name
+- Gave free political power to Vietnam upon independence.
 
 **Bugfixes**
 - Removed a "Performance Test Event" which allegedly fired for people and broke the game in 1938.
