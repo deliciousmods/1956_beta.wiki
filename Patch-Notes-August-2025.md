@@ -30,6 +30,7 @@
 - Told the game to load the historical leader of Cambodian communists.
 - Fixed the Flemish name of the Congolese intelligence agency appearing elsewhere due to a broken condition.
 - [MtG] Fixed a few broken Mexican tooltips.
+- [BBA] Fixed Haile Selassie Gugsa being a "secret" Italian fascist leader
 - [AAT] Fixed a few broken Danish tooltips.
 - [AAT] Fixed Fascist Iceland demanding Kedah.
 - [ToA] Added war goal warnings to many Argentine/Brazilian/Chilean focuses that were missing them.
@@ -37,7 +38,6 @@
 - [ToA] Fixed the Argentine/Brazilian/Chilean AI's being broken while historical AI focuses were turned off.
 - [GD] Kaiser Wilhelm II now has Imperial Connections.
 - [GoE] Fixed a few Afghan advisors always being unavailable.
-- [BBA] Fixed Haile Selassie Gugsa being a "secret" Italian fascist leader
 
 **Localization**
 - Fixed Sikkim being called Ashgabat.
