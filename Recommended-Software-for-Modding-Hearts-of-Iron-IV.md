@@ -6,7 +6,7 @@
   - [Paradox Syntax](https://marketplace.visualstudio.com/items?itemName=adamprzybylski.paradox-syntax) changes the coloring system for text to be a bit easier to read, while also helping with writing certain code that you may not know off the top of your head.
   - [GitLens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens) is useful for displaying when a line of code was last modified, who authored it, and what commit it was part of. This can make troubleshooting branch updates faster, while also allowing you to directly ask a fellow coder about something without guessing who did what.
   - [Spell Right](https://marketplace.visualstudio.com/items?itemName=ban.spellright), or any other spelling-checker should always be used when creating or modifying localization to avoid typos and misspellings, and keeping English consistent.
-  - [Discord Presence](https://marketplace.visualstudio.com/items?itemName=icrawl.discord-vscode) is a niche extension that shows what files are you editing at that moment via a Discord activity.
+  - [Discord Presence](https://marketplace.visualstudio.com/items?itemName=LeonardSSH.vscord) is a niche extension that shows what files are you editing at that moment via a Discord activity.
 
 * [WinMerge](https://winmerge.org/?lang=en) is a dedicated file comparison software, and our main tool for incorporating changes Paradox makes to files that we share. It is relatively simple to use, and offers a side-by-side comparison of **every** line of text that is different between two files. It is fast for trying to find/fix differences between files in Github, and is a must-have for anyone working on vanilla file maintenance.
 
