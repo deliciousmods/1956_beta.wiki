@@ -7,11 +7,10 @@
 - Changed Costa Rica's flag to it's official national flag.
 - RT56 Portugal has seen a large overhaul to the Fascist branch, as well as smaller changes elsewhere.
 - Campesino Honduras should now be able to core Panama and Yucatan from decisions that were previously exclusive to Central America.
-- Slightly Reworked the Polynesian Formable.
-- Gave the Philippine mining company a mining trait resulting in a minor buff
+- Slightly Reworked the Polynesian formable.
+- Gave the Philippine mining company a mining-orientated trait.
 - The focus to get dockyards in Nha Trang will build them there in priority and give you a naval base.
 - Gave free political power to Vietnam upon independence.
-
 - [BftB] Adjusted the Damascus Diktat focus for Turkey to be more flexible in case of a disunited Syria.
 - [ToA] Brought over many vanilla changes to Chile.
 - [GD] Incorporated many vanilla changes and fixes made to Belgium since the DLC's launch.
@@ -30,7 +29,7 @@
 - Told the game to load the historical leader of Cambodian communists.
 - Fixed the Flemish name of the Congolese intelligence agency appearing elsewhere due to a broken condition.
 - [MtG] Fixed a few broken Mexican tooltips.
-- [BBA] Fixed Haile Selassie Gugsa being a "secret" Italian fascist leader
+- [BBA] Fixed Haile Selassie Gugsa being a "secret" Italian fascist leader.
 - [AAT] Fixed a few broken Danish tooltips.
 - [AAT] Fixed Fascist Iceland demanding Kedah.
 - [ToA] Added war goal warnings to many Argentine/Brazilian/Chilean focuses that were missing them.
