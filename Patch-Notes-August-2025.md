@@ -1,6 +1,7 @@
 **Additions**
 - All Polynesian Countries have been given a shared tree.
 - New companies and an aeronautical scientist for Portugal
+- Added resources in French Indochina, a tiny bit being controlled by Japanese interests.
 
 **Adjustments**
 - Changed Costa Rica's flag to it's official national flag.
