@@ -8,11 +8,10 @@
 - RT56 Portugal has seen a large overhaul to the Fascist branch, as well as smaller changes elsewhere.
 - Campesino Honduras should now be able to core Panama and Yucatan from decisions that were previously exclusive to Central America.
 - Slightly Reworked the Polynesian Formable.
-- Incorporated many vanilla changes made to Italy since the launch of By Blood Alone.
 - Gave the Philippine mining company a mining trait resulting in a minor buff
 - The focus to get dockyards in Nha Trang will build them there in priority and give you a naval base.
 - Gave free political power to Vietnam upon independence.
-- [BftB] Incorporated many vanilla changes made to Bulgaria since the DLC's launch.
+
 - [BftB] Adjusted the Damascus Diktat focus for Turkey to be more flexible in case of a disunited Syria.
 - [ToA] Brought over many vanilla changes to Chile.
 - [GD] Incorporated many vanilla changes and fixes made to Belgium since the DLC's launch.
