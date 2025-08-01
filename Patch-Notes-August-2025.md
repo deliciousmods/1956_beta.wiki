@@ -1,13 +1,9 @@
 **Additions**
-- All Polynesian Countries have been given a shared tree.
 - New companies and an aeronautical scientist for Portugal.
 - Added resources in French Indochina, a tiny bit being controlled by Japanese interests.
 
 **Adjustments**
-- Changed Costa Rica's flag to it's official national flag.
 - RT56 Portugal has seen a large overhaul to the Fascist branch, as well as smaller changes elsewhere.
-- Campesino Honduras should now be able to core Panama and Yucatan from decisions that were previously exclusive to Central America.
-- Slightly Reworked the Polynesian formable.
 - Gave the Philippine mining company a mining-orientated trait.
 - The focus to get dockyards in Nha Trang will build them there in priority and give you a naval base.
 - Gave free political power to Vietnam upon independence.
@@ -19,11 +15,7 @@
 - Removed a "Performance Test" event which allegedly fired for people and broke the game in 1938.
 - Many requirements for Turkey completing focuses in the vanilla tree will now use Road to 56 equivalents when its tree is loaded.
 - Fixed the Portuguese-triggered civil war in Brazil giving fewer units to the Portuguese-controlled side than intended under some circumstances.
-- Fixed a bug which prevented the player from forming Reichskommissariat Hindustan.
-- Fixed not being able to escalate the Mysore/Goa border war as India.
-- Trotsky's Permanent Revolutionary trait should now be replaced with Triumphant Revolutionary once completing the Permanent Revolution focus.
 - Indonesian Army Chief "Mangkoenegara VII" has the correct trait.
-- The Banana Republic national spirit for Honduras should now be removed once completing the Five Year Plan focus.
 - Fixed a few small and large portrait bugs in Portugal.
 - The Polish focus to develop Gdynia won't indicate the construction of dockyards in foreign lands and the related forts won't be built if Gdynia is not controlled.
 - Told the game to load the historical leader of Cambodian communists.
@@ -31,15 +23,12 @@
 - [MtG] Fixed a few broken Mexican tooltips.
 - [BBA] Fixed Haile Selassie Gugsa being a "secret" Italian fascist leader.
 - [AAT] Fixed a few broken Danish tooltips.
-- [AAT] Fixed Fascist Iceland demanding Kedah.
 - [ToA] Added war goal warnings to many Argentine/Brazilian/Chilean focuses that were missing them.
 - [ToA] Fixed having to be at war with Germany/Italy in the Argentine Fascist path.
 - [ToA] Fixed the Argentine/Brazilian/Chilean AI's being broken while historical AI focuses were turned off.
-- [GD] Kaiser Wilhelm II now has Imperial Connections.
 - [GoE] Fixed a few Afghan advisors always being unavailable.
 
 **Localization**
-- Fixed Sikkim being called Ashgabat.
 - Fixed a typo in a generic name.
 
 **Credits**
