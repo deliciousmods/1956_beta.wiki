@@ -1,6 +1,6 @@
 **Additions**
 - All Polynesian Countries have been given a shared tree.
-- New companies for Portugal
+- New companies and an aeronautical scientist for Portugal
 
 **Adjustments**
 - Changed Costa Rica's flag to it's official national flag.
