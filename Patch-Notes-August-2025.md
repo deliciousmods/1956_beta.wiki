@@ -1,6 +1,3 @@
-**Highlights**
-- Fixed the game-breaking "Performance Test Event" firing unintentionally.
-
 **Additions**
 - All Polynesian Countries have been given a shared tree.
 
@@ -16,6 +13,7 @@
 - [GD] Incorporated many vanilla changes and fixes made to Belgium since the DLC's launch.
 
 **Bugfixes**
+- Removed a "Performance Test Event" which allegedly fired for people and broke the game in 1938.
 - Many requirements for Turkey completing focuses in the vanilla tree will now use Road to 56 equivalents when its tree is loaded.
 - Fixed the Portuguese-triggered civil war in Brazil giving fewer units to the Portuguese-controlled side than intended under some circumstances.
 - Fixed a bug which prevented the player from forming Reichskommissariat Hindustan.
