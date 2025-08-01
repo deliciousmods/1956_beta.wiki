@@ -26,6 +26,7 @@
 - The Banana Republic national spirit for Honduras should now be removed once completing the Five Year Plan focus.
 - Fixed a few small and large portrait bugs in Portugal
 - The Polish focus to develop Gdynia won't indicate the construction of dockyards in foreign lands and the related forts won't be built if Gdynia is not controlled.
+- Told the game to load the historical leader of Cambodian communists.
 - Fixed the Flemish name of the Congolese intelligence agency appearing elsewhere due to a broken condition
 - [MtG] Fixed a few broken Mexican tooltips.
 - [AAT] Fixed a few broken Danish tooltips.
