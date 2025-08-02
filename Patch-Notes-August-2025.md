@@ -26,6 +26,7 @@
 - [ToA] Added war goal warnings to many Argentine/Brazilian/Chilean focuses that were missing them.
 - [ToA] Fixed having to be at war with Germany/Italy in the Argentine Fascist path.
 - [ToA] Fixed the Argentine/Brazilian/Chilean AI's being broken while historical AI focuses were turned off.
+- [ToA] Roberto Maria Ortiz now becomes country leader after completing a focus with the same name.
 - [GoE] Fixed a few Afghan advisors always being unavailable.
 - [not MtG] Fixed German naval focuses only available with MtG 
 
