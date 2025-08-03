@@ -20,6 +20,7 @@
 - The Polish focus to develop Gdynia won't indicate the construction of dockyards in foreign lands and the related forts won't be built if Gdynia is not controlled.
 - Told the game to load the historical leader of Cambodian communists.
 - Fixed the Flemish name of the Congolese intelligence agency appearing elsewhere due to a broken condition.
+- Fixed German naval focuses being compatible only with MtG.
 - [MtG] Fixed a few broken Mexican tooltips.
 - [BBA] Fixed Haile Selassie Gugsa being a "secret" Italian fascist leader.
 - [AAT] Fixed a few broken Danish tooltips.
@@ -28,7 +29,6 @@
 - [ToA] Fixed the Argentine/Brazilian/Chilean AI's being broken while historical AI focuses were turned off.
 - [ToA] Roberto Maria Ortiz now becomes country leader after completing a focus with the same name.
 - [GoE] Fixed a few Afghan advisors always being unavailable.
-- [not MtG] Fixed German naval focuses only available with MtG 
 
 **Localization**
 - Fixed a typo in a generic name.
