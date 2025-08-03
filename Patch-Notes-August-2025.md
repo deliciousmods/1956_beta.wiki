@@ -7,6 +7,7 @@
 - Gave the Philippine mining company a mining-orientated trait.
 - The focus to get dockyards in Nha Trang will build them there in priority and give you a naval base.
 - Gave free political power to Vietnam upon independence.
+- Some Czechoslovak focuses can't be done if the target countries are controlled by a player.
 - [BftB] Adjusted the Damascus Diktat focus for Turkey to be more flexible in case of a disunited Syria.
 - [ToA] Brought over many vanilla changes to Chile.
 - [GD] Incorporated many vanilla changes and fixes made to Belgium since the DLC's launch.
