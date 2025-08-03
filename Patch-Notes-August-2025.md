@@ -21,6 +21,7 @@
 - Told the game to load the historical leader of Cambodian communists.
 - Fixed the Flemish name of the Congolese intelligence agency appearing elsewhere due to a broken condition.
 - Fixed German naval focuses being compatible only with MtG.
+- Palestinian focus "Dealing With The Husseinis" correctly grants the "Forced Secularization" national spirit.
 - [MtG] Fixed a few broken Mexican tooltips.
 - [BBA] Fixed Haile Selassie Gugsa being a "secret" Italian fascist leader.
 - [AAT] Fixed a few broken Danish tooltips.
