@@ -8,6 +8,7 @@
 - The focus to get dockyards in Nha Trang will build them there in priority and give you a naval base.
 - Gave free political power to Vietnam upon independence.
 - Some Czechoslovak focuses can't be done if the target countries are controlled by a player.
+- [MtG] When historical AI focuses are off, democratic/communist UK/USA will no longer declare war on Mexico when they nationalize their oil fields.
 - [BftB] Adjusted the Damascus Diktat focus for Turkey to be more flexible in case of a disunited Syria.
 - [ToA] Brought over many vanilla changes to Chile.
 - [GD] Incorporated many vanilla changes and fixes made to Belgium since the DLC's launch.
@@ -18,6 +19,7 @@
 - Fixed the Portuguese-triggered civil war in Brazil giving fewer units to the Portuguese-controlled side than intended under some circumstances.
 - Indonesian Army Chief "Mangkoenegara VII" has the correct trait.
 - Fixed a few small and large portrait bugs in Portugal.
+- Fixed the Polish non-historical AI frequently not doing political focuses and failing to stop the peasant revolt.
 - The Polish focus to develop Gdynia won't indicate the construction of dockyards in foreign lands and the related forts won't be built if Gdynia is not controlled.
 - Told the game to load the historical leader of Cambodian communists.
 - Fixed the Flemish name of the Congolese intelligence agency appearing elsewhere due to a broken condition.
