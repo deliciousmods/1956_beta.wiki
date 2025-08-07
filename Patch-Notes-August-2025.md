@@ -1,6 +1,6 @@
 **Additions**
 - New companies and an aeronautical scientist for Portugal.
-- Added resources in French Indochina, a tiny bit being controlled by Japanese interests.
+- Added resources in French Indochina with a tiny bit being controlled by Japan.
 
 **Adjustments**
 - RT56 Portugal has seen a large overhaul to the Fascist branch, as well as smaller changes elsewhere.
