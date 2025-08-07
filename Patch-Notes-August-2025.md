@@ -8,6 +8,7 @@
 - The focus to get dockyards in Nha Trang will build them there in priority and give you a naval base.
 - Gave free political power to Vietnam upon independence.
 - Some Czechoslovak focuses can't be done if the target countries are controlled by a player.
+- Adjusted Khotan Clique AI to not do their military factory focus on historical, to hopefully avoid the Xinjiang war going on for eternity.
 - [MtG] When historical AI focuses are off, democratic/communist UK/USA will no longer declare war on Mexico when they nationalize their oil fields.
 - [BftB] Adjusted the Damascus Diktat focus for Turkey to be more flexible in case of a disunited Syria.
 - [ToA] Brought over many vanilla changes to Chile.
@@ -23,8 +24,8 @@
 - The Polish focus to develop Gdynia won't indicate the construction of dockyards in foreign lands and the related forts won't be built if Gdynia is not controlled.
 - Told the game to load the historical leader of Cambodian communists.
 - Fixed the Flemish name of the Congolese intelligence agency appearing elsewhere due to a broken condition.
-- Fixed German naval focuses being compatible only with MtG.
 - Palestinian focus "Dealing With The Husseinis" correctly grants the "Forced Secularization" national spirit.
+- [Non-MtG] Fixed German naval focuses being compatible only with MtG.
 - [MtG] Fixed a few broken Mexican tooltips.
 - [BBA] Fixed Haile Selassie Gugsa being a "secret" Italian fascist leader.
 - [AAT] Fixed a few broken Danish tooltips.
@@ -33,9 +34,6 @@
 - [ToA] Fixed the Argentine/Brazilian/Chilean AI's being broken while historical AI focuses were turned off.
 - [ToA] Roberto Maria Ortiz now becomes country leader after completing a focus with the same name.
 - [GoE] Fixed a few Afghan advisors always being unavailable.
-
-**Localization**
-- Fixed a typo in a generic name.
 
 **Credits**
 - Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
