@@ -9,8 +9,10 @@
 - Gave free political power to Vietnam upon independence.
 - Some Czechoslovak focuses can't be done if the target countries are controlled by a player.
 - Adjusted Khotan Clique AI to not do their military factory focus on historical, to hopefully avoid the Xinjiang war going on for eternity.
+- On Portugal's Road to 56 focus tree, the Communist/Democratic coup may now be performed peacefully if there is less than 30% authoritarian support in the country.
 - [MtG] When historical AI focuses are off, democratic/communist UK/USA will no longer declare war on Mexico when they nationalize their oil fields.
 - [BftB] Adjusted the Damascus Diktat focus for Turkey to be more flexible in case of a disunited Syria.
+- [BftB] Incorporated many vanilla changes made to Bulgaria since the DLC's launch.
 - [ToA] Brought over many vanilla changes to Chile.
 - [GD] Incorporated many vanilla changes and fixes made to Belgium since the DLC's launch.
 
@@ -23,6 +25,7 @@
 - Fixed the Polish non-historical AI frequently not doing political focuses and failing to stop the peasant revolt.
 - The Polish focus to develop Gdynia won't indicate the construction of dockyards in foreign lands and the related forts won't be built if Gdynia is not controlled.
 - Told the game to load the historical leader of Cambodian communists.
+- Fixed decision "Take Control of the Japanese Mining Companies" never appearing on Vietnam.
 - Fixed the Flemish name of the Congolese intelligence agency appearing elsewhere due to a broken condition.
 - Palestinian focus "Dealing With The Husseinis" correctly grants the "Forced Secularization" national spirit.
 - Re-enabled Finnish decisions to surrender to the USSR that had been wrongly assumed duplicate.
