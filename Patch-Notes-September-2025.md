@@ -7,6 +7,9 @@
 **Additions**
 - Revamped focus tree for Slovakia.
 - New countries added: Sudetenland `SDT`, Zaolzie `ZAO`.
+- New Mechanics for Japan to prevent Manchurian Independence.
+- Various MIOs and/or advisors for all Chinese Nations.
+- Shared 'Chinese United Front' Mechanic for all Chinese Nations.
 
 **Adjustments**
 - Egypt's focus tree has received support for focus branch auto-hiding.
