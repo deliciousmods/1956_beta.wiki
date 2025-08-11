@@ -9,6 +9,8 @@
 - New countries added: Sudetenland `SDT`, Zaolzie `ZAO`.
 
 **Adjustments**
+- Egypt's focus tree has received support for focus branch auto-hiding.
+- Hatay is no longer required to form Mamluks/Arabia.
 - When the Czechoslovak player accepts Fate of Czechoslovakia, they will switch to Slovakia.
 
 **Bugfixes**
