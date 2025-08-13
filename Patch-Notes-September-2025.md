@@ -1,29 +1,20 @@
 **Highlights**
+- The Republic of China, Manchuria, and all Chinese Warlords have received new focus trees, with changes and additions made elsewhere to accompany them.
 - New focus tree for Czechoslovakia.
-- New focus tree for Nationalist China.
-- New focus tree for Chinese Warlords.
-- Reworked focus tree for Manchukuo.
 
 **Additions**
 - Revamped focus tree for Slovakia.
 - New countries added: Sudetenland `SDT`, Zaolzie `ZAO`.
-- New Mechanics for Japan to prevent Manchurian Independence.
-- Various MIOs and/or advisors for all Chinese Nations.
-- Shared 'Chinese United Front' Mechanic for all Chinese Nations.
+- New mechanics have been added for Japan to deal with Manchurian separatism.
+- [MtG] The Netherlands focus tree has received new focuses in the military branches, alongside added support for focus branch auto-hiding, and an incorporation of many recent additions made by Paradox.
 
 **Adjustments**
 - Egypt's focus tree has received support for focus branch auto-hiding.
-- Hatay is no longer required to form Mamluks/Arabia.
-- When the Czechoslovak player accepts Fate of Czechoslovakia, they will switch to Slovakia.
+- Hatay is no longer required to form Mamluk's/Arabia.
+- When the Czechoslovak player accepts Fate of Czechoslovakia, they will automatically be switched to Slovakia.
 
 **Bugfixes**
-- null
-
-**GFX**
-- null
-
-**Localization**
-- null
+- 
 
 **Credits**
 - Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
