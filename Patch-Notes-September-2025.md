@@ -14,7 +14,7 @@
 - When the Czechoslovak player accepts Fate of Czechoslovakia, they will automatically be switched to Slovakia.
 
 **Bugfixes**
-- 
+- Hungary's focus "Intervene in Czechoslovakia" will now, as intended, transfer claimed border provinces in exchange for a guarantee.
 
 **Credits**
 - Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
