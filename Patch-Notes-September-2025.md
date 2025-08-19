@@ -15,6 +15,7 @@
 
 **Bugfixes**
 - Hungary's focus "Intervene in Czechoslovakia" will now, as intended, transfer claimed border provinces in exchange for a guarantee.
+- Develop Tungsten in Paraiba no longer gives tungsten in Rio Grande do Sul.
 
 **Credits**
 - Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
