@@ -16,6 +16,8 @@
 **Bugfixes**
 - Hungary's focus "Intervene in Czechoslovakia" will now, as intended, transfer claimed border provinces in exchange for a guarantee.
 - Develop Tungsten in Paraiba no longer gives tungsten in Rio Grande do Sul.
+- [GD] Fixed Belgium having no available chief's of air.
+- [GD] Fixed Belgium's Flemish-socialist path failing to give them their correct leader.
 
 **GFX**
 - Improved the portraits on many Siamese characters.
