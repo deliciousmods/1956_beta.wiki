@@ -18,6 +18,7 @@
 - Develop Tungsten in Paraiba no longer gives tungsten in Rio Grande do Sul.
 - [GD] Fixed Belgium having no available chief's of air.
 - [GD] Fixed Belgium's Flemish-socialist path failing to give them their correct leader.
+- [GD] Fixed Belgium being unable to use the Benelux formable with the DLC-tree enabled.
 
 **GFX**
 - Improved the portraits on many Siamese characters.
