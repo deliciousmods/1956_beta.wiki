@@ -11,7 +11,7 @@
 **Adjustments**
 - Egypt's focus tree has received support for focus branch auto-hiding.
 - Hatay is no longer required to form Mamluk's/Arabia.
-- When the Czechoslovak player accepts Fate of Czechoslovakia, they will automatically be switched to Slovakia.
+- When the Czechoslovak player accepts Fate of Czechoslovakia, they will automatically switch to Slovakia.
 
 **Bugfixes**
 - Hungary's focus "Intervene in Czechoslovakia" will now, as intended, transfer claimed border provinces in exchange for a guarantee.
