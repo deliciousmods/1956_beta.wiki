@@ -15,3 +15,4 @@ This guide is created for use with [Github Desktop](https://desktop.github.com/d
 
 * If everything here was done correctly, you should have a bootable local copy of the mod that is linked to the Github branch you currently have loaded.
 * You can check for updates on a branch manually by clicking the **Fetch Origin** button, but Github Desktop will also do it for you.
+* During some parts of the month, Github Desktop will be more up-to-date with development compared to other platforms, which can cause you to have a different checksum compared to players using other platforms.
