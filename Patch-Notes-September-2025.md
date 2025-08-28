@@ -15,9 +15,8 @@
 - Changed Costa Rica's flag to its official national flag at the time.
 - Changed Raj's flag to be more inline with the rest of the Dominions.
 - Slight modifications to the Croatian, Egyptian, and Cuban focus trees.
-- Converted _most_ of the `create_country_leaders` in history files into actual characters.
-- Campesino Honduras should now be able to core Panama and Yucatan from decisions previously exclusive to Central America.
 - Slightly Reworked the Polynesian Formable.
+- Campesino Honduras should now be able to core Panama and Yucatan from decisions previously exclusive to Central America.
 
 **Bugfixes**
 - Hungary's focus "Intervene in Czechoslovakia" will now, as intended, transfer claimed border provinces in exchange for a guarantee.
