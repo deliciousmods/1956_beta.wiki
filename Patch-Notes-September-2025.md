@@ -12,16 +12,35 @@
 - Egypt's focus tree has received support for focus branch auto-hiding.
 - Hatay is no longer required to form Mamluk's/Arabia.
 - When the Czechoslovak player accepts Fate of Czechoslovakia, they will automatically switch to Slovakia.
+- Changed Costa Rica's flag to its official national flag at the time.
+- Changed Raj's flag to be more inline with the rest of the Dominions.
+- Slight modifications to the Croatian, Egyptian, and Cuban focus trees.
+- Converted _most_ of the `create_country_leaders` in history files into actual characters.
+- Campesino Honduras should now be able to core Panama and Yucatan from decisions previously exclusive to Central America.
+- Slightly Reworked the Polynesian Formable.
 
 **Bugfixes**
 - Hungary's focus "Intervene in Czechoslovakia" will now, as intended, transfer claimed border provinces in exchange for a guarantee.
 - Develop Tungsten in Paraiba no longer gives tungsten in Rio Grande do Sul.
+- Fixed a bug which prevented the player from forming Reichskommissariat Hindustan.
+- Fixed not being able to escalate Mysore/Goa border war as Raj.
+- Trotsky's Permanent Revolutionary trait should now properly be replaced with Triumphant Revolutionary.
+- The Banana Republic national spirit for Honduras should now be removed once completing the Five Year Plan focus.
+- Fixed Sikkim being called Ashgabat.
+- Ported new Victory Points from the recent war patches and Graveyard of Empires update.
+- [AAT] Fixed Fascist Iceland demanding Kedah, amongst other similar references in the Nordics.
+- [ToA] Fixed having to be at war with Germany/Italy in the Fascist Argentine branch.
+- [GD] Kaiser Wilhem II now gains Imperial Connections.
 - [GD] Fixed Belgium having no available chief's of air.
 - [GD] Fixed Belgium's Flemish-socialist path failing to give them their correct leader.
 - [GD] Fixed Belgium being unable to use the Benelux formable with the DLC-tree enabled.
+- [GoE] Corrected a tooltip in the Consutrct the Dukan Dam focus.
 
 **GFX**
 - Improved the portraits on many Siamese characters.
+
+**Localization**
+- Fixed various typos.
 
 **Credits**
 - Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
