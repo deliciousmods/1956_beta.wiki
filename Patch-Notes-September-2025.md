@@ -19,8 +19,8 @@
 - Campesino Honduras should now be able to core Panama and Yucatan from decisions previously exclusive to Central America.
 - Reworked the Federated States of Micronesia's name list.
 - Updated code for RT56 Brazil tree - **EXCLUDES DIPLO BRANCH** (backend only, note for submodders).
-- Construction Contracting has been removed for Brazilian industry focuses.
-- Industry, Politics and Industry branches have been separated.
+- Construction Contracting has been removed for Brazilian RT56 industry focuses.
+- RT56 Brazilian Industry, Politics and Industry branches have been separated.
 
 **Bugfixes**
 - Hungary's focus "Intervene in Czechoslovakia" will now, as intended, transfer claimed border provinces in exchange for a guarantee.
