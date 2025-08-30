@@ -45,6 +45,7 @@
 - Changed some flags of various minor nations.
 - Changed the Confederate non-aligned and fascist flags to be the battle flag, with a decision to switch to the Stars and Bars or Blood-Stained Banner.
 - [NSB] Added news photos for the Russian releasable formables.
+- Improved Brazilian national spirit icons.
 
 **Localization**
 - Fixed various typos.
