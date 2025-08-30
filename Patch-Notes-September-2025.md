@@ -36,7 +36,7 @@
 - [ToA] Fixed having to be at war with Germany/Italy in the Fascist Argentine branch.
 - [GD] Kaiser Wilhem II now gains Imperial Connections.
 - [GD] Fixed Belgium having no available chief's of air.
-- [GD] Fixed Belgiab Flemish-socialist path failing to give them their correct leader.
+- [GD] Fixed Belgian Flemish-socialist path failing to give them their correct leader.
 - [GD] Fixed Belgium being unable to use the Benelux formable with the DLC-tree enabled.
 - [GoE] Corrected a tooltip in the Consutrct the Dukan Dam focus.
 
