@@ -6,17 +6,18 @@
 - Revamped focus tree for Slovakia.
 - New countries added: Sudetenland `SDT`, Zaolzie `ZAO`.
 - New mechanics have been added for Japan to deal with Manchurian separatism.
+- Added Circassia as a formable for fascist and non-aligned Kabardino-Balkaria.
+- Added Confederate claims on the states that they claimed in the 1860s.
 - [MtG] The Netherlands focus tree has received new focuses in the military branches, alongside added support for focus branch auto-hiding, and an incorporation of many recent additions made by Paradox.
 
 **Adjustments**
 - Egypt's focus tree has received support for focus branch auto-hiding.
 - Hatay is no longer required to form Mamluk's/Arabia.
 - When the Czechoslovak player accepts Fate of Czechoslovakia, they will automatically switch to Slovakia.
-- Changed Costa Rica's flag to its official national flag at the time.
-- Changed Raj's flag to be more inline with the rest of the Dominions.
 - Slight modifications to the Croatian, Egyptian, and Cuban focus trees.
 - Slightly Reworked the Polynesian Formable.
 - Campesino Honduras should now be able to core Panama and Yucatan from decisions previously exclusive to Central America.
+- Reworked the Federated States of Micronesia's name list.
 
 **Bugfixes**
 - Hungary's focus "Intervene in Czechoslovakia" will now, as intended, transfer claimed border provinces in exchange for a guarantee.
@@ -27,6 +28,7 @@
 - The Banana Republic national spirit for Honduras should now be removed once completing the Five Year Plan focus.
 - Fixed Sikkim being called Ashgabat.
 - Ported new Victory Points from the recent war patches and Graveyard of Empires update.
+- Fixed incorrect categories for Asymmetrical Warfare land doctrines.
 - [AAT] Fixed Fascist Iceland demanding Kedah, amongst other similar references in the Nordics.
 - [ToA] Fixed having to be at war with Germany/Italy in the Fascist Argentine branch.
 - [GD] Kaiser Wilhem II now gains Imperial Connections.
@@ -37,9 +39,14 @@
 
 **GFX**
 - Improved the portraits on many Siamese characters.
+- Changed some flags of various minor nations.
+- Changed the Confederate non-aligned and fascist flags to be the battle flag, with a decision to switch to the Stars and Bars or Blood-Stained Banner.
+- [NSB] Added news photos for the Russian releasable formables.
 
 **Localization**
 - Fixed various typos.
+- Fixed some anachronistic victory point names, changed Monaco City to French and added an Italian name.
+- [NSB] Improved the text of Russian releasable formable news events.
 
 **Credits**
 - Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
