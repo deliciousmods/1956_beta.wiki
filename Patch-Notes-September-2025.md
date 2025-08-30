@@ -11,7 +11,7 @@
 - [MtG] The Netherlands focus tree has received new focuses in the military branches, alongside added support for focus branch auto-hiding, and an incorporation of many recent additions made by Paradox.
 
 **Adjustments**
-- Egypt's focus tree has received support for focus branch auto-hiding.
+- Egyptian focus tree has received support for focus branch auto-hiding.
 - Hatay is no longer required to form Mamluk's/Arabia.
 - When the Czechoslovak player accepts Fate of Czechoslovakia, they will automatically switch to Slovakia.
 - Slight modifications to the Croatian, Egyptian, and Cuban focus trees.
@@ -23,7 +23,7 @@
 - RT56 Brazilian Industry, Politics and Industry branches have been separated.
 
 **Bugfixes**
-- Hungary's focus "Intervene in Czechoslovakia" will now, as intended, transfer claimed border provinces in exchange for a guarantee.
+- Hungarian focus "Intervene in Czechoslovakia" will now, as intended, transfer claimed border provinces in exchange for a guarantee.
 - Develop Tungsten in Paraiba no longer gives tungsten in Rio Grande do Sul.
 - Fixed a bug which prevented the player from forming Reichskommissariat Hindustan.
 - Fixed not being able to escalate Mysore/Goa border war as Raj.
@@ -36,7 +36,7 @@
 - [ToA] Fixed having to be at war with Germany/Italy in the Fascist Argentine branch.
 - [GD] Kaiser Wilhem II now gains Imperial Connections.
 - [GD] Fixed Belgium having no available chief's of air.
-- [GD] Fixed Belgium's Flemish-socialist path failing to give them their correct leader.
+- [GD] Fixed Belgiab Flemish-socialist path failing to give them their correct leader.
 - [GD] Fixed Belgium being unable to use the Benelux formable with the DLC-tree enabled.
 - [GoE] Corrected a tooltip in the Consutrct the Dukan Dam focus.
 
@@ -44,8 +44,8 @@
 - Improved the portraits on many Siamese characters.
 - Changed some flags of various minor nations.
 - Changed the Confederate non-aligned and fascist flags to be the battle flag, with a decision to switch to the Stars and Bars or Blood-Stained Banner.
-- [NSB] Added news photos for the Russian releasable formables.
 - Improved Brazilian national spirit icons.
+- [NSB] Added news photos for the Russian releasable formables.
 
 **Localization**
 - Fixed various typos.
