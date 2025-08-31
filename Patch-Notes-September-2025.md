@@ -29,7 +29,7 @@
 - Fixed not being able to escalate Mysore/Goa border war as Raj.
 - Trotsky's Permanent Revolutionary trait should now properly be replaced with Triumphant Revolutionary.
 - The Banana Republic national spirit for Honduras should now be removed once completing the Five Year Plan focus.
-- Fixed Sikkim being called Ashgabat.
+- Fixed Sikkim State being called Ashgabat.
 - Ported new Victory Points from the recent war patches and Graveyard of Empires update.
 - Fixed incorrect categories for Asymmetrical Warfare land doctrines.
 - [AAT] Fixed Fascist Iceland demanding Kedah, amongst other similar references in the Nordics.
