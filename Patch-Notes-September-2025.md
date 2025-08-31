@@ -8,6 +8,7 @@
 - New mechanics have been added for Japan to deal with Manchurian separatism.
 - Added Circassia as a formable for fascist and non-aligned Kabardino-Balkaria.
 - Added Confederate claims on the states that they claimed in the 1860s.
+- [MtG] Added workers brigades focus for communist Britain
 - [MtG] The Netherlands focus tree has received new focuses in the military branches, alongside added support for focus branch auto-hiding, and an incorporation of many recent additions made by Paradox.
 
 **Adjustments**
@@ -32,6 +33,9 @@
 - Fixed Sikkim State being called Ashgabat.
 - Ported new Victory Points from the recent war patches and Graveyard of Empires update.
 - Fixed incorrect categories for Asymmetrical Warfare land doctrines.
+- Fixed a resource decision in Canada drilling in the wrong state.
+- Fixed bad national spirit icon for workers brigades
+- Fixed wrong central american core when using the game rule strating with a unified central america.
 - [AAT] Fixed Fascist Iceland demanding Kedah, amongst other similar references in the Nordics.
 - [ToA] Fixed having to be at war with Germany/Italy in the Fascist Argentine branch.
 - [GD] Kaiser Wilhem II now gains Imperial Connections.
@@ -45,6 +49,7 @@
 - Changed some flags of various minor nations.
 - Changed the Confederate non-aligned and fascist flags to be the battle flag, with a decision to switch to the Stars and Bars or Blood-Stained Banner.
 - Improved Brazilian national spirit icons.
+- Added a few news event pictures
 - [NSB] Added news photos for the Russian releasable formables.
 
 **Localization**
