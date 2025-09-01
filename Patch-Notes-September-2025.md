@@ -1,5 +1,5 @@
 **Highlights**
-- The Republic of China, and all Chinese Warlords have received new focus trees, with changes and additions made elsewhere to accompany them.
+- The Republic of China, and all Chinese Warlords have received new focus trees, complete with a reworked system for the Chinese United Front.
 - Manchukuo has received a new focus tree, complete with new mechanics for Japan to combat Manchurian separatism.
 
 **Additions**
