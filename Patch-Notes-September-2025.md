@@ -9,7 +9,7 @@
 - [MtG] The Netherlands focus tree has received new focuses in the military branches, alongside added support for focus branch auto-hiding, and an incorporation of many recent additions made by Paradox.
 
 **Adjustments**
-- Egyptian focus tree has received support for focus branch auto-hiding.
+- Egypt's focus tree has received support for focus branch auto-hiding.
 - Hatay is no longer required to form Mamluk's/Arabia.
 - Slight modifications to the Croatian, Egyptian, and Cuban focus trees.
 - Slightly Reworked the Polynesian formable.
@@ -31,7 +31,7 @@
 - Fixed bad national spirit icon for workers brigades
 - Fixed Central-America's cores when it is formed at launch via the game rule.
 - [AAT] Fixed Fascist Iceland demanding Kedah, amongst other similar references in the Nordics.
-- [ToA] Fixed having to be at war with Germany/Italy to progress in the Fascist Argentine branch.
+- [ToA] Fixed having to be at war with Germany/Italy to progress down the Fascist Argentine branch.
 - [GD] Kaiser Wilhelm II now gains Imperial Connections.
 - [GD] Fixed Belgium having no available chief's of air.
 - [GD] Fixed Belgian Flemish-socialist path failing to give them their correct leader.
@@ -44,12 +44,11 @@
 - Changed the Confederate non-aligned and fascist flags to be the battle flag, with a decision to switch to the Stars and Bars or Blood-Stained Banner.
 - Improved Brazilian national spirit icons.
 - Added a few news event pictures
-- [NSB] Added news photos for the Russian releasable formables.
+- [NSB] Added unique event pictures for formables on the Soviet's releasable tags.
 
 **Localization**
-- Fixed various typos.
 - Fixed some anachronistic victory point names, changed Monaco City to French and added an Italian name.
-- [NSB] Improved the text of Russian releasable formable news events.
+- [NSB] Improved the text of several formable news events.
 
 **Credits**
 - Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
