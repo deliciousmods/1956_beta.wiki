@@ -5,14 +5,14 @@
 **Additions**
 - Added Circassia as a formable for fascist and non-aligned Kabardino-Balkaria.
 - Added Confederate claims on the states that they claimed in the 1860s.
-- [MtG] Added workers brigades focus for communist Britain
+- [MtG] Added workers brigades focus for communist Britain.
 - [MtG] The Netherlands focus tree has received new focuses in the military branches, alongside added support for focus branch auto-hiding, and an incorporation of many recent additions made by Paradox.
 
 **Adjustments**
 - Egypt's focus tree has received support for focus branch auto-hiding.
 - Hatay is no longer required to form Mamluk's/Arabia.
-- Slight modifications to the Croatian, Egyptian, and Cuban focus trees.
-- Slightly Reworked the Polynesian formable.
+- Slight modifications to the Croatian, Cuban, and Egyptian focus trees.
+- Made minor tweaks to the Polynesian formable.
 - Campesino Honduras should now be able to core Panama and Yucatan from decisions previously exclusive to Central America.
 - Reworked the Federated States of Micronesia's name list.
 - [Non-TOA] Brazil's focus tree has received small changes to improve the flow of the tree.
@@ -20,17 +20,16 @@
 **Bugfixes**
 - Hungarian focus "Intervene in Czechoslovakia" will now, as intended, transfer claimed border provinces in exchange for a guarantee.
 - Develop Tungsten in Paraiba no longer gives tungsten in Rio Grande do Sul.
-- Fixed a bug which prevented the player from forming Reichskommissariat Hindustan.
-- Fixed not being able to escalate Mysore/Goa border war as Raj.
+- Fixed a bug which prevented Germany from forming Reichskommissariat Hindustan.
+- Fixed not being able to escalate the Mysore/Goa border war as Raj.
 - Trotsky's Permanent Revolutionary trait should now properly be replaced with Triumphant Revolutionary.
 - The Banana Republic national spirit for Honduras should now be removed once completing the Five Year Plan focus.
-- Fixed Sikkim State being called Ashgabat.
 - Ported new Victory Points from the recent war patches and Graveyard of Empires update.
 - Fixed incorrect categories for Asymmetrical Warfare land doctrines.
 - Fixed a resource decision in Canada drilling in the wrong state.
-- Fixed bad national spirit icon for workers brigades
+- Fixed bad national spirit icon for workers brigades.
 - Fixed Central-America's cores when it is formed at launch via the game rule.
-- [AAT] Fixed Fascist Iceland demanding Kedah, amongst other similar references in the Nordics.
+- [AAT] Fixed Fascist Iceland and other Nordic countries demanding Malaysian states in their focus trees.
 - [ToA] Fixed having to be at war with Germany/Italy to progress down the Fascist Argentine branch.
 - [GD] Kaiser Wilhelm II now gains Imperial Connections.
 - [GD] Fixed Belgium having no available chief's of air.
@@ -43,10 +42,11 @@
 - Changed some flags of various minor nations.
 - Changed the Confederate non-aligned and fascist flags to be the battle flag, with a decision to switch to the Stars and Bars or Blood-Stained Banner.
 - Improved Brazilian national spirit icons.
-- Added a few news event pictures
+- Added a few news event pictures.
 - [NSB] Added unique event pictures for formables on the Soviet's releasable tags.
 
 **Localization**
+- Fixed the state of Sikkim being called Ashgabat.
 - Fixed some anachronistic victory point names, changed Monaco City to French and added an Italian name.
 - [NSB] Improved the text of several formable news events.
 
