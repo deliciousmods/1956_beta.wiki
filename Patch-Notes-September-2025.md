@@ -29,6 +29,7 @@
 - Fixed a resource decision in Canada drilling in the wrong state.
 - Fixed bad national spirit icon for workers brigades.
 - Fixed Central-America's cores when it is formed at launch via the game rule.
+- Readded civil war decisions for Road to 56 communist Germany that had been lost in the Gotterdammerung update.
 - [AAT] Fixed Fascist Iceland and other Nordic countries demanding Malaysian states in their focus trees.
 - [ToA] Fixed having to be at war with Germany/Italy to progress down the Fascist Argentine branch.
 - [GD] Kaiser Wilhelm II now gains Imperial Connections.
