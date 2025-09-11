@@ -33,7 +33,7 @@
 - Fix puppeted Finland trying to declare war on the USSR under certain circumstances.
 - [AAT] Fixed Fascist Iceland and other Nordic countries demanding Malaysian states in their focus trees.
 - [ToA] Fixed having to be at war with Germany/Italy to progress down the Fascist Argentine branch.
-- [Not ToA] Fixed a number of small bugs in Chile (no naval MIO, a blue commander portrait...)
+- [Non-ToA] Fixed a number of small bugs in Chile (no naval MIO, a blue commander portrait...)
 - [GD] Kaiser Wilhelm II now gains Imperial Connections.
 - [GD] Fixed Belgium having no available chief's of air.
 - [GD] Fixed Belgian Flemish-socialist path failing to give them their correct leader.
