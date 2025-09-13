@@ -17,6 +17,10 @@
 - Reworked the Federated States of Micronesia's name list.
 - [Non-TOA] Brazil's focus tree has received small changes to improve the flow of the tree.
 
+**Historical**
+- Disabled Iraq joining the Axis if the Allies are slow with fighting back their realignment.
+- Fixed Colombia joining the Allies far too early.
+
 **Bugfixes**
 - Hungarian focus "Intervene in Czechoslovakia" will now, as intended, transfer claimed border provinces in exchange for a guarantee.
 - Develop Tungsten in Paraiba no longer gives tungsten in Rio Grande do Sul.
@@ -48,10 +52,6 @@
 - Improved Brazilian national spirit icons.
 - Added a few news event pictures.
 - [NSB] Added unique event pictures for formables on the Soviet's releasable tags.
-
-**Historical**
-- Disabled Iraq joining the Axis if the Allies are slow with fighting back their realignment.
-- Fixed Colombia joining the Allies far too early.
 
 **Localization**
 - Fixed the state of Sikkim being called Ashgabat.
