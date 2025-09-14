@@ -17,9 +17,6 @@
 - Reworked the Federated States of Micronesia's name list.
 - [Non-TOA] Brazil's focus tree has received small changes to improve the flow of the tree.
 
-**Historical**
-- Disabled Iraq joining the Axis if the Allies are slow with fighting back their realignment.
-- Fixed Colombia joining the Allies far too early.
 
 **Bugfixes**
 - Hungarian focus "Intervene in Czechoslovakia" will now, as intended, transfer claimed border provinces in exchange for a guarantee.
@@ -34,8 +31,6 @@
 - Fixed bad national spirit icon for workers brigades.
 - Fixed Central-America's cores when it is formed at launch via the game rule.
 - Readded civil war decisions for Road to 56 communist Germany that had been lost in the Gotterdammerung update.
-- Fix puppeted Finland trying to declare war on the USSR under certain circumstances.
-- Restore political power gain for Old Guard army/navy/air chiefs, which was accidentally removed.
 - [AAT] Fixed Fascist Iceland and other Nordic countries demanding Malaysian states in their focus trees.
 - [ToA] Fixed having to be at war with Germany/Italy to progress down the Fascist Argentine branch.
 - [Non-ToA] Fixed a number of small bugs in Chile (no naval MIO, a blue commander portrait...)
