@@ -5,10 +5,15 @@
 - Ernest James Renaud will transfer to Quebec after its independence.
 
 **Adjustments**
-- Removed the duplicate Quebec tag – `QBC`.
+- null
+
+**Historical**
+- Disabled Iraq joining the Axis if the Allies are slow with fighting back their realignment.
+- Fixed Colombia joining the Allies far too early.
 
 **Bugfixes**
-- null
+- Fix puppeted Finland trying to declare war on the USSR under certain circumstances.
+- Restore political power gain for Old Guard army/navy/air chiefs, which was accidentally removed.
 
 **GFX**
 - null
