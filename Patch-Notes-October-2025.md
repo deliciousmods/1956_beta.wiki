@@ -5,7 +5,7 @@
 - Ernest James Renaud will transfer to Quebec after its independence.
 
 **Adjustments**
-- null
+- Most industrial national spirits will no longer be removed from Finland if they enter a civil war.
 
 **Historical**
 - Disabled Iraq joining the Axis if the Allies are slow with fighting back their realignment.
