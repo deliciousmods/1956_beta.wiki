@@ -6,20 +6,24 @@
 
 **Adjustments**
 - Most industrial national spirits will no longer be removed from Finland if they enter a civil war.
+- [LaR & GD] Communist and anarchist Spain AI will always refuse a carlist restoration, therefore preventing the rise of anarcho-monarchism.
 
 **Historical**
 - Disabled Iraq joining the Axis if the Allies are slow with fighting back their realignment.
 - Fixed Colombia joining the Allies far too early.
+- Added more historical characters in the horn of Africa (Somalia, Ethiopia, Ethiopian releasables)
 
 **Bugfixes**
 - Fix puppeted Finland trying to declare war on the USSR under certain circumstances.
 - Restore political power gain for Old Guard army/navy/air chiefs, which was accidentally removed.
+- [MtG & AAT] fixed small details with the amphibious tank MIO
+- [AAT] Fixed Danish r56 content causing problems to the AAT content. 
 
 **GFX**
-- null
+- added more unique news event pictures
 
 **Localization**
-- null
+- Change the name of the country tag BEG to the kingdom of Gojjam as it fits better.
 
 **Credits**
 - Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
