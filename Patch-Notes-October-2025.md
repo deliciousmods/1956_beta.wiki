@@ -8,7 +8,6 @@
 
 **Adjustments**
 - Most industrial national spirits will no longer be removed from Finland if they enter a civil war.
-- Removed the duplicate Quebec tag – `QBC`, Sikkim tag – `SKM`, Guyana tag – `GBR`, Don Cossack tag – `DOC` & Greenland tag – `GRL`.
 - [LaR & GD] Communist and anarchist Spain AI will always refuse a carlist restoration, therefore preventing the rise of anarcho-monarchism.
 
 **Historical**
@@ -21,6 +20,7 @@
 - Restore political power gain for Old Guard army/navy/air chiefs, which was accidentally removed.
 - Fixed the Polish exile branch having illogical requirements.
 - Belgian AI should behave more intelligently when random AI is selected/historical is off, removed a non-functional gamerule.
+- Polish AI should behave much more intelligently when historical is off and no gamerule is selected.
 - [MtG & AAT] fixed small details with the amphibious tank MIO
 - [AAT] Fixed Danish r56 content causing problems to the AAT content. 
 
