@@ -16,14 +16,16 @@
 **Bugfixes**
 - Fix puppeted Finland trying to declare war on the USSR under certain circumstances.
 - Restore political power gain for Old Guard army/navy/air chiefs, which was accidentally removed.
+- Fixed the Polish exile branch having illogical requirements.
 - [MtG & AAT] fixed small details with the amphibious tank MIO
 - [AAT] Fixed Danish r56 content causing problems to the AAT content. 
 
 **GFX**
-- added more unique news event pictures
+- Added more unique news event pictures
 
 **Localization**
 - Change the name of the country tag BEG to the kingdom of Gojjam as it fits better.
+- Remove inaccurate descriptions for the AI behavior gamerules of fascist Poland and monarchist Brazil.
 
 **Credits**
 - Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
