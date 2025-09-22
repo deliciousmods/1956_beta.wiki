@@ -17,6 +17,7 @@
 - Fix puppeted Finland trying to declare war on the USSR under certain circumstances.
 - Restore political power gain for Old Guard army/navy/air chiefs, which was accidentally removed.
 - Fixed the Polish exile branch having illogical requirements.
+- Belgian AI should behave more intelligently when random AI is selected/historical is off, removed a non-functional gamerule.
 - [MtG & AAT] fixed small details with the amphibious tank MIO
 - [AAT] Fixed Danish r56 content causing problems to the AAT content. 
 
