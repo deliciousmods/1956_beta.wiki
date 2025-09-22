@@ -5,22 +5,22 @@
 - Ernest James Renaud will transfer to Quebec after its independence.
 - Walloon and Flemish trees are now based of the RT56 generic tree.
 - Added Sweden-Hungary and the Inuit Union as formables.
+- Added more historical characters in the horn of Africa (Somalia, Ethiopia, Ethiopian releasables).
 
 **Adjustments**
 - Most industrial national spirits will no longer be removed from Finland if they enter a civil war.
 - [LaR & GD] Communist and anarchist Spain AI will always refuse a carlist restoration, therefore preventing the rise of anarcho-monarchism.
 
-**Historical**
-- Disabled Iraq joining the Axis if the Allies are slow with fighting back their realignment.
-- Fixed Colombia joining the Allies far too early.
-- Added more historical characters in the horn of Africa (Somalia, Ethiopia, Ethiopian releasables).
+**AI**
+- Disabled Iraq joining the Axis on historical if the Allies are slow with fighting back their realignment.
+- Fixed Colombia joining the Allies far too early on historical.
+- Belgian AI should behave more intelligently when random AI is selected/historical is off, removed a non-functional AI gamerule.
+- Polish AI should behave much more intelligently when historical is off and no gamerule is selected.
 
 **Bugfixes**
 - Fix puppeted Finland trying to declare war on the USSR under certain circumstances.
 - Restore political power gain for Old Guard army/navy/air chiefs, which was accidentally removed.
 - Fixed the Polish exile branch having illogical requirements.
-- Belgian AI should behave more intelligently when random AI is selected/historical is off, removed a non-functional gamerule.
-- Polish AI should behave much more intelligently when historical is off and no gamerule is selected.
 - [MtG & AAT] fixed small details with the amphibious tank MIO
 - [AAT] Fixed Danish r56 content causing problems to the AAT content. 
 
