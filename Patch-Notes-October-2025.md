@@ -35,3 +35,6 @@
 
 **Credits**
 - Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
+
+**Contact Us!**
+Questions? Comments? Let us know on [Discord](https://discord.gg/sp6ZZrM) and feel free to check us out on X! We'd love to hear from you!
