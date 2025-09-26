@@ -1,5 +1,5 @@
 **Highlights**
-- null
+- Hourly ticks optimized and roughly 5% faster on average.
 
 **Additions**
 - Ernest James Renaud will transfer to Quebec after its independence.
