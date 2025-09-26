@@ -25,6 +25,7 @@
 - Fixed lootbox decisions not being entirely random and having the exact same outcome for all people in multiplayer games for example.
 - [MtG & AAT] fixed small details with the amphibious tank MIO
 - [AAT] Fixed Danish r56 content causing problems to the AAT content. 
+- [GD] Fixed the US focus to recruit the Martians... The Tender Loving Empire denied any involvement.
 
 **GFX**
 - Added more unique news event pictures.
