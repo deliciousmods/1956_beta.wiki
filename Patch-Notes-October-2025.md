@@ -21,7 +21,7 @@
 - Fix puppeted Finland trying to declare war on the USSR under certain circumstances.
 - Restore political power gain for Old Guard army/navy/air chiefs, which was accidentally removed.
 - Fixed the Polish exile branch having illogical requirements.
-- Just like in vanilla, Denmark will no longer become part of the Axis after capitulation, keeping them from actively helping the Axis.
+- Just like in vanilla, Denmark will no longer become part of the Axis after capitulation, keeping them from actively helping them.
 - Fixed lootbox decisions not being entirely random and having the exact same outcome for all people in multiplayer games for example.
 - [MtG & AAT] fixed small details with the amphibious tank MIO
 - [AAT] Fixed Danish r56 content causing problems to the AAT content. 
