@@ -6,6 +6,7 @@
 - Walloon and Flemish trees are now based of the RT56 generic tree.
 - Added Sweden-Hungary and the Inuit Union as formables.
 - Added more historical characters in the horn of Africa (Somalia, Ethiopia, Ethiopian releasables).
+- Added communist Filipino politicians.
 
 **Adjustments**
 - Most industrial national spirits will no longer be removed from Finland if they enter a civil war.
