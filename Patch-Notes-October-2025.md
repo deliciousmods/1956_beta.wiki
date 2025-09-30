@@ -5,12 +5,12 @@
 - Ernest James Renaud will transfer to Quebec after its independence.
 - Walloon and Flemish trees are now based of the RT56 generic tree.
 - Added Sweden-Hungary and the Inuit Union as formables.
-- Added more historical characters in the horn of Africa (Somalia, Ethiopia, Ethiopian releasables).
+- Added more historical characters in the Horn of Africa (Somalia, Ethiopia, Ethiopian releasables).
 - Added communist Filipino politicians.
 
 **Adjustments**
 - Most industrial national spirits will no longer be removed from Finland if they enter a civil war.
-- [LaR & GD] Communist and anarchist Spain AI will always refuse a carlist restoration, therefore preventing the rise of anarcho-monarchism.
+- [LaR & GD] Communist and anarchist Spain AI will always refuse a Carlist restoration, therefore preventing the rise of anarcho-monarchism.
 
 **AI**
 - Disabled Iraq joining the Axis on historical if the Allies are slow with fighting back their realignment.
@@ -34,7 +34,7 @@
 - Improved a few Polish portraits.
 
 **Localization**
-- Change the name of the country tag BEG to the kingdom of Gojjam as it fits better.
+- Change the name of the country tag BEG to the Kingdom of Gojjam.
 - Remove inaccurate descriptions for the AI behavior gamerules of fascist Poland and monarchist Brazil.
 
 **Credits**
