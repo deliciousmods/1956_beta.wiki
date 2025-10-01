@@ -1,5 +1,5 @@
 **Highlights**
-- Many optimizations have been made that makes the game speed about 6% faster.
+- Optimized hourly ticks, which are now around 6% faster.
 - Added a partial focus tree for Cyprus.
 
 **Additions**
