@@ -1,5 +1,6 @@
 **Highlights**
 - Many optimizations have been made that makes the game speed about 6% faster.
+- Added a partial focus tree for Cyprus.
 
 **Additions**
 - Ernest James Renaud will transfer to Quebec after its independence.
@@ -8,8 +9,6 @@
 - Added more historical characters in the Horn of Africa (Somalia, Ethiopia, Ethiopian releasables).
 - Added communist Filipino politicians.
 - Added decisions for the Chinese warlords to choose a new capital in conquered territories.
-- Added an industry and army branch to Cyprus.
-- Added advisors and leaders for Cyprus.
 
 **Adjustments**
 - Most industrial national spirits will no longer be removed from Finland if they enter a civil war.
