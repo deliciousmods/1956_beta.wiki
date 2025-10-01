@@ -25,11 +25,11 @@
 - Fix puppeted Finland trying to declare war on the USSR under certain circumstances.
 - Restore political power gain for Old Guard army/navy/air chiefs, which was accidentally removed.
 - Fixed the Polish exile branch having illogical requirements.
-- Fixed many Afghan national spirits immediately canceling upon receiving them.
+- Fixed many Afghan national spirits immediately cancelling upon receiving them.
 - Several bug fixes have been made to the various Chinese nations who received focus trees last update.
 - Just like in vanilla, Denmark will no longer become part of the Axis after capitulation, keeping Denmark from actively helping the Axis.
 - Fixed lootbox decisions not being entirely random and having the exact same outcome for all people in multiplayer games for example.
-- [MtG & AAT] fixed small details with the amphibious tank MIO
+- [MtG & AAT] fixed small details with the amphibious tank MIO.
 - [AAT] Fixed Danish r56 content causing problems to the AAT content. 
 - [GD] Fixed the US focus to recruit the Martians... The Tender Loving Empire denied any involvement.
 - [GoE] Fixed Afghanistan never getting the decision 'Purchase Foreign Aircraft'
