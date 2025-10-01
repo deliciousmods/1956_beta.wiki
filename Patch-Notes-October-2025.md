@@ -1,5 +1,5 @@
 **Highlights**
-- Hourly ticks optimized and roughly 6% faster on average.
+- Many optimizations have been made that makes the game speed ~6%~ faster on average.
 
 **Additions**
 - Ernest James Renaud will transfer to Quebec after its independence.
@@ -7,9 +7,11 @@
 - Added Sweden-Hungary and the Inuit Union as formables.
 - Added more historical characters in the Horn of Africa (Somalia, Ethiopia, Ethiopian releasables).
 - Added communist Filipino politicians.
+- Added decisions for the Chinese warlords to choose a new capital in conquered territories.
 
 **Adjustments**
 - Most industrial national spirits will no longer be removed from Finland if they enter a civil war.
+- The vanilla nerf removing political power gain from Army/Air/Navy Old Guard Chiefs has been restored.
 - [LaR & GD] Communist and anarchist Spain AI will always refuse a Carlist restoration, therefore preventing the rise of anarcho-monarchism.
 
 **AI**
@@ -23,6 +25,7 @@
 - Restore political power gain for Old Guard army/navy/air chiefs, which was accidentally removed.
 - Fixed the Polish exile branch having illogical requirements.
 - Fixed many Afghan national spirits immediately canceling upon receiving them.
+- Several bug fixes have been made to the various Chinese nations who received focus trees last update.
 - Just like in vanilla, Denmark will no longer become part of the Axis after capitulation, keeping Denmark from actively helping the Axis.
 - Fixed lootbox decisions not being entirely random and having the exact same outcome for all people in multiplayer games for example.
 - [MtG & AAT] fixed small details with the amphibious tank MIO
