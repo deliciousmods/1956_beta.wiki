@@ -1,5 +1,5 @@
 **Highlights**
-- Many optimizations have been made that makes the game speed ~6%~ faster on average.
+- Many optimizations have been made that makes the game speed about 6% faster.
 
 **Additions**
 - Ernest James Renaud will transfer to Quebec after its independence.
