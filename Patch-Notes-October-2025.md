@@ -4,7 +4,7 @@
 **Additions**
 - Ernest James Renaud will transfer to Quebec after its independence.
 - Walloon and Flemish trees are now based of the RT56 generic tree.
-- Added Sweden-Hungary and the Inuit Union as formables.
+- Added Inuit Union as formable.
 - Added more historical characters in the Horn of Africa (Somalia, Ethiopia, Ethiopian releasables).
 - Added communist Filipino politicians.
 - Added decisions for the Chinese warlords to choose a new capital in conquered territories.
