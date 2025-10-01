@@ -1,5 +1,5 @@
 ## DLC
-* [MtG] - Man The Guns
+* [MtG] - Man the Guns
 * [LaR] - La Resistance
 * [BftB] - Battle for the Bosporus
 * [NSB] - No Step Back
@@ -8,6 +8,8 @@
 * [ToA] - Trial of Allegiance
 * [GD] - Götterdämmerung
 * [GoE] - Graveyard of Empires
+
+* [MtG Integration] - Man the Guns Integration changes (Oct 2025-XYZ 2025/6)
 
 ## CATEGORY EXPLANATION
 * Highlights - The most important stuff from an update.
