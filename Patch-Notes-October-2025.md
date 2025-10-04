@@ -27,6 +27,7 @@
 - Fixed the Polish exile branch having illogical requirements.
 - Fixed many Afghan national spirits immediately cancelling upon receiving them.
 - Several bug fixes have been made to the various Chinese nations who received focus trees last update.
+- Restored two Norwegian victory points that were referenced in its Rt56 tree.
 - Just like in vanilla, Denmark will no longer become part of the Axis after capitulation, keeping Denmark from actively helping the Axis.
 - Fixed lootbox decisions not being entirely random and having the exact same outcome for all people in multiplayer games for example.
 - [MtG & AAT] fixed small details with the amphibious tank MIO.
