@@ -30,6 +30,7 @@
 - Restored two Norwegian victory points that were referenced in its Rt56 tree.
 - Just like in vanilla, Denmark will no longer become part of the Axis after capitulation, keeping Denmark from actively helping the Axis.
 - Fixed lootbox decisions not being entirely random and having the exact same outcome for all people in multiplayer games for example.
+- Fixed Silesia not receiving cores in its uprising if the 'Remove Some Releasables' game rule is enabled.
 - [MtG & AAT] fixed small details with the amphibious tank MIO.
 - [AAT] Fixed Danish r56 content causing problems to the AAT content. 
 - [GD] Fixed the US focus to recruit the Martians... The Tender Loving Empire denied any involvement.
