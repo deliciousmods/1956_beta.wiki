@@ -12,7 +12,6 @@
 - Most industrial national spirits will no longer be removed from Finland if they enter a civil war.
 - The vanilla nerf removing political power gain from Army/Air/Navy Old Guard Chiefs has been restored.
 - [LaR & GD] Communist and anarchist Spain AI will always refuse a Carlist restoration, therefore preventing the rise of anarcho-monarchism.
-- Improved the Canadian air content. Better air focuses, linked NSB independent air force spirit with their reform focus, changed some characters.
 
 **AI**
 - Disabled Iraq joining the Axis on historical if the Allies are slow with fighting back their realignment.
