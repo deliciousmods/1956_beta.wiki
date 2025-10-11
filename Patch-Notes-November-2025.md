@@ -5,7 +5,7 @@
 - null
 
 **Adjustments**
-- null
+- Adjusted the borders of the Khotan clique to be more accurate, this has the added bonus of nerfing them, which should lead to a historical outcome more often.
 
 **Bugfixes**
 - null
