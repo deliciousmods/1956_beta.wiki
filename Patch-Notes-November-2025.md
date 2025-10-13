@@ -11,7 +11,7 @@
 - null
 
 **GFX**
-- null
+- [GoE] Communist Kurdistan leader Qazi Muhammad will now use his DLC portrait when available.
 
 **Localization**
 - Renamed "Germany Decentralized" and "Germany Fragmented" which only affect Bavaria.
