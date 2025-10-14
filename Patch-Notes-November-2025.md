@@ -9,11 +9,14 @@
 - Poland Fragmentation Status game rule has been improved.
 - Improved integration with new content to Canada.
 - [BBA] Supersonic small airframe is now available, its project previously gave jet engine III which has been split off into a new special project.
+- [Non-GoE] Added the condition to remove Religious Schism in order to get the two Shiite clerics as advisors.
 
 **Bugfixes**
 - Greenlandic event "The Hull-Kauffmann agreement" now triggers properly.
 - Trotsky-puppeted Armenia will no longer be able to purge Trotskyists.
 - Fixed Rome formable requiring states in Bosnia that were not displayed in the preview and tooltip as requirements.
+- Fixed an Iraqi CTD.
+- [Non-GoE] Adjusted numerous Iraqi characters to match pre-GoE.
 
 **GFX**
 - Improved art for jet engine special projects.
