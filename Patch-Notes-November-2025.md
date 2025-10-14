@@ -9,6 +9,8 @@
 
 **Bugfixes**
 - Greenlandic event "The Hull-Kauffmann agreement" now triggers properly.
+- Trotsky-puppeted Armenia will no longer be able to purge Trotskyists.
+- Fixed Rome formable requiring states in Bosnia that were not displayed in the preview and tooltip as requirements.
 
 **GFX**
 - [GoE] Communist Kurdistan leader Qazi Muhammad will now use his DLC portrait when available.
