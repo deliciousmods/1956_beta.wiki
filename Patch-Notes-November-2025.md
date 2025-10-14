@@ -2,10 +2,11 @@
 - null
 
 **Additions**
-- null
+- Added voicelines for Silesia.
 
 **Adjustments**
 - Adjusted the borders of the Khotan clique to be more accurate, this has the added bonus of nerfing them, which should lead to a historical outcome more often.
+- Poland Fragmentation Status game rule has been improved.
 - [BBA] Supersonic small airframe is now available, its project previously gave jet engine III which has been split off into a new special project.
 
 **Bugfixes**
