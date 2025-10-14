@@ -6,6 +6,7 @@
 
 **Adjustments**
 - Adjusted the borders of the Khotan clique to be more accurate, this has the added bonus of nerfing them, which should lead to a historical outcome more often.
+- [BBA] Supersonic small airframe is now available, its project previously gave jet engine III which has been split off into a new special project.
 
 **Bugfixes**
 - Greenlandic event "The Hull-Kauffmann agreement" now triggers properly.
@@ -13,6 +14,7 @@
 - Fixed Rome formable requiring states in Bosnia that were not displayed in the preview and tooltip as requirements.
 
 **GFX**
+- Improved art for jet engine special projects.
 - [GoE] Communist Kurdistan leader Qazi Muhammad will now use his DLC portrait when available.
 
 **Localization**
