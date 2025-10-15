@@ -16,6 +16,7 @@
 * Additions - New content.
 * Adjustments - Balance changes.
 * Bugfixes - Broken content fixes.
+* AI - AI changes (ONLY APPLY WHEN LARGER AMOUNT OF AI CHANGES HAPPEN!)
 * GFX - Graphics (Icons, Portraits etc.)
 * Localization - In-game text changes.
 
@@ -31,6 +32,9 @@
 - null
 
 **Bugfixes**
+- null
+
+**AI**
 - null
 
 **GFX**
