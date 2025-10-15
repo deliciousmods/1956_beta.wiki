@@ -15,6 +15,7 @@
 - Greenlandic event "The Hull-Kauffmann agreement" now triggers properly.
 - Trotsky-puppeted Armenia will no longer be able to purge Trotskyists.
 - Fixed Rome formable requiring states in Bosnia that were not displayed in the preview and tooltip as requirements.
+- Kyösti Kallio now has the "Backed by Political Coalition" country leader trait.
 - [Non-GoE] Adjusted numerous Iraqi characters to match pre-GoE.
 - [GoE] Fixed a CTD when going fascist in the R56 Iraq tree.
 
