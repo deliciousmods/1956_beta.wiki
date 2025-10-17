@@ -9,6 +9,7 @@
 - Poland Fragmentation Status game rule has been improved.
 - Improved integration with new content to Canada.
 - The German Historical AI is now able to complete "Autarky Achieved" focus under normal circumstances.
+- The Indonesian colonialists will have the Indonesian focus tree if the Revolution is done.
 - [BBA] Supersonic small airframe is now available, its project previously gave jet engine III which has been split off into a new special project.
 - [Non-GoE] Added the condition to remove Religious Schism in order to get the two Shiite clerics as advisors.
 
@@ -18,6 +19,8 @@
 - Fixed Rome formable requiring states in Bosnia that were not displayed in the preview and tooltip as requirements.
 - Kyösti Kallio now has the "Backed by Political Coalition" country leader trait.
 - Added a bypass for the "Revive the Basmachi Movement" focus in the RT56 Afghan tree.
+- When completing the Indonesin focus "Replace the Party's Leadership" focus, you will get Sukarno with the Revolution.
+- The Indonesian colonialists in the Revolution are now non-aligned.
 - [BftB] The decision "Honor the Legacy of the Argeads" now needs Northern Epirus instead of Bucovina to be completed.
 - [Non-GoE] Adjusted numerous Iraqi characters to match pre-GoE.
 - [GoE] Fixed a CTD when going fascist in the R56 Iraq tree.
