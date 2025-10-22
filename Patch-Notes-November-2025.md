@@ -24,6 +24,7 @@
 - [BftB] The decision "Honor the Legacy of the Argeads" now needs Northern Epirus instead of Bucovina to be completed.
 - [Non-GoE] Adjusted numerous Iraqi characters to match pre-GoE.
 - [GoE] Fixed a CTD when going fascist in the R56 Iraq tree.
+- [GoE] British Raj now has a much better random and specific path selection.
 
 **GFX**
 - Improved art for jet engine special projects.
@@ -31,6 +32,7 @@
 
 **Localization**
 - Renamed "Germany Decentralized" and "Germany Fragmented" which only affect Bavaria.
+- Fixed many cases of focus descriptions not having descriptions.
 
 **Credits**
 - Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
