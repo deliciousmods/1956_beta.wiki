@@ -21,6 +21,7 @@
 - Added a bypass for the "Revive the Basmachi Movement" focus in the RT56 Afghan tree.
 - When completing the Indonesin focus "Replace the Party's Leadership" focus, you will get Sukarno with the Revolution.
 - The Indonesian colonialists in the Revolution are now non-aligned.
+- Undid the fix for lootboxes not being random in multiplayer, as it broke them in singleplayer.
 - [BftB] The decision "Honor the Legacy of the Argeads" now needs Northern Epirus instead of Bucovina to be completed.
 - [Non-GoE] Adjusted numerous Iraqi characters to match pre-GoE.
 - [GoE] Fixed a CTD when going fascist in the R56 Iraq tree.
