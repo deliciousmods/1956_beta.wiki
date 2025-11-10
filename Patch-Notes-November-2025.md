@@ -1,5 +1,5 @@
 **Highlights**
-- null
+- Compatibility for No Compromise, No Surrender
 
 **Additions**
 - Added voicelines for Silesia.
@@ -22,7 +22,8 @@
 - When completing the Indonesin focus "Replace the Party's Leadership" focus, you will get Sukarno with the Revolution.
 - The Indonesian colonialists in the Revolution are now non-aligned.
 - Fix Hitler suicide event popping up multiple times.
-- Undid the fix for lootboxes not being random in multiplayer, as it broke them in singleplayer.
+- Undid the fix for lootboxes not being random in multiplayer, as it broke the RNG in different ways.
+- Polish BoP unrest no longer gives drift in the opposite way, as it made it too likely for a civil war to happen.
 - [BftB] The decision "Honor the Legacy of the Argeads" now needs Northern Epirus instead of Bucovina to be completed.
 - [Non-GoE] Adjusted numerous Iraqi characters to match pre-GoE.
 - [GoE] Fixed a CTD when going fascist in the R56 Iraq tree.
