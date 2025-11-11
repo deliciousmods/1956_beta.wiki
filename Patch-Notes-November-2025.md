@@ -25,6 +25,7 @@
 - Undid the fix for lootboxes not being random in multiplayer, as it broke the RNG in different ways.
 - Polish BoP unrest no longer gives drift in the opposite way, as it made it too likely for a civil war to happen.
 - [BftB] The decision "Honor the Legacy of the Argeads" now needs Northern Epirus instead of Bucovina to be completed.
+- [NSB] Polish decision "Armor Training Focus" now checks for improved light tank chassis.
 - [Non-GoE] Adjusted numerous Iraqi characters to match pre-GoE.
 - [GoE] Fixed a CTD when going fascist in the R56 Iraq tree.
 - [GoE] British Raj now has a much better random and specific path selection.
