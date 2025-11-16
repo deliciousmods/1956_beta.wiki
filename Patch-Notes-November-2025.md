@@ -28,6 +28,7 @@
 - Polish border war for Danzig now works correctly.
 - [BftB] The decision "Honor the Legacy of the Argeads" now needs Northern Epirus instead of Bucovina to be completed.
 - [NSB] Polish decision "Armor Training Focus" now checks for improved light tank chassis.
+- [AAT] Liberal Politican trait no longer has a dev note in the tooltip.
 - [Non-GoE] Adjusted numerous Iraqi characters to match pre-GoE.
 - [GoE] Fixed a CTD when going fascist in the R56 Iraq tree.
 - [GoE] British Raj now has a much better random and specific path selection.
