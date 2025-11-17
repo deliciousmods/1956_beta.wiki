@@ -11,6 +11,7 @@
 - The German Historical AI is now able to complete "Autarky Achieved" focus under normal circumstances.
 - The Indonesian colonialists will have the Indonesian focus tree if the Revolution is done.
 - Restructured some Polish branches to fix there being two pairs of nearly identical focuses.
+- Tuvan Naval Preparatory Committee advisor now checks for completion of the Naval Dockyard Effort focus instead of owning a coastal state
 - [BBA] Supersonic small airframe is now available, its project previously gave jet engine III which has been split off into a new special project.
 - [Non-GoE] Added the condition to remove Religious Schism in order to get the two Shiite clerics as advisors.
 
@@ -26,6 +27,7 @@
 - Undid the fix for lootboxes not being random in multiplayer, as it broke the RNG in different ways.
 - Polish BoP unrest no longer gives drift in the opposite way, as it made it too likely for a civil war to happen.
 - Polish border war for Danzig now works correctly.
+- Added a missing victory point for Salekhard.
 - [BftB] The decision "Honor the Legacy of the Argeads" now needs Northern Epirus instead of Bucovina to be completed.
 - [NSB] Polish decision "Armor Training Focus" now checks for improved light tank chassis.
 - [Non-GoE] Adjusted numerous Iraqi characters to match pre-GoE.
