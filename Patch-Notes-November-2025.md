@@ -3,6 +3,9 @@
 
 **Additions**
 - Added voicelines for Silesia.
+- Sichuan Clique has been added as a starting nation, with full support for the Road to 56 warlord focus tree.
+- [SEA] When "No Compromise, No Surrender" is enabled, the DLC-expansion to vanilla's warlord focus tree will work with the Road to 56 warlord focus tree.
+- [SEA] When "No Compromise, No Surrender" is enabled, the DLC-branches unique to Sinkiang, Ma-Clique and Khotan-Clique will be supported on the Road to 56 warlord focus tree.
 
 **Adjustments**
 - Adjusted the borders of the Khotan clique to be more accurate, this has the added bonus of nerfing them, which should lead to a historical outcome more often.
