@@ -44,6 +44,7 @@
 **Localization**
 - Renamed "Germany Decentralized" and "Germany Fragmented" which only affect Bavaria.
 - Fixed many cases of focus descriptions not having descriptions.
+- When the Road to 56 Portugal tree is enabled, many of their decisions now have a tooltip explaining what they do.
 - [AAT] Liberal Politican trait no longer has a dev note in the tooltip.
 
 **Credits**
