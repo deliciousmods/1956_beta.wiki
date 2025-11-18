@@ -1,5 +1,5 @@
 **Highlights**
-- Compatibility for No Compromise, No Surrender
+- Compatibility for the DLC "No Compromise, No Surrender" and its accompanying vanilla patch. Expect more bugs than usual, and we'd appreciate if you'd report any that you find.
 
 **Additions**
 - Added voicelines for Silesia.
@@ -45,7 +45,7 @@
 **Localization**
 - Renamed "Germany Decentralized" and "Germany Fragmented" which only affect Bavaria.
 - Fixed many cases of focus descriptions not having descriptions.
-- When the Road to 56 Portugal tree is enabled, many of their decisions now have a tooltip explaining what they do.
+- When the Road to 56 Portugal tree is enabled, many focuses that unlock decisions now have a tooltip explaining what they do.
 - [AAT] Liberal Politican trait no longer has a dev note in the tooltip.
 
 **Credits**
