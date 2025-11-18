@@ -8,7 +8,7 @@
 - [SEA] When "No Compromise, No Surrender" is enabled, the DLC-branches unique to Sinkiang, Ma-Clique and Khotan-Clique will be supported on the Road to 56 warlord focus tree.
 
 **Adjustments**
-- Sinkiang may now complete the branches "Coalition with the KMT" and "A Religion of Peace".
+- Sinkiang may now complete the branches "Coalition with the KMT" and "A Religion of Peace" regardless of ideology if Sheng Shicai is the country's leader.
 - Adjusted the borders of the Khotan clique to be more accurate, this has the added bonus of nerfing them, which should lead to a historical outcome more often.
 - Poland Fragmentation Status game rule has been improved.
 - Canadian content is more compatible with new base game features.
