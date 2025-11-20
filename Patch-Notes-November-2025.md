@@ -4,6 +4,7 @@
 **Additions**
 - Added voicelines for Silesia.
 - Sichuan Clique has been added as a starting nation, with full support for the Road to 56 warlord focus tree.
+- Added the base game Warsaw Pact focus for the USSR.
 - [NCNS] When "No Compromise, No Surrender" is enabled, the DLC-expansion to vanilla's warlord focus tree will work with the Road to 56 warlord focus tree.
 - [NCNS] When "No Compromise, No Surrender" is enabled, the DLC-branches unique to Sinkiang, Ma-Clique and Khotan-Clique will be supported on the Road to 56 warlord focus tree.
 
