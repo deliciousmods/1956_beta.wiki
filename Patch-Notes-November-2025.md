@@ -10,6 +10,7 @@
 - Added a Decision to Annex Capitulated Warlords in the Chinese United front as the Recognized Government of China
 
 **Adjustments**
+- The Xian Incident will not occur through the Northeast Army's Tree for DLC owners, rather than through the RoC's
 - Sinkiang may now complete the branches "Coalition with the KMT" and "A Religion of Peace" regardless of ideology if Sheng Shicai is the country's leader.
 - Adjusted the borders of the Khotan clique to be more accurate, this has the added bonus of nerfing them, which should lead to a historical outcome more often.
 - Poland Fragmentation Status game rule has been improved.
