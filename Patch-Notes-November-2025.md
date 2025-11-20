@@ -7,6 +7,7 @@
 - Added the base game Warsaw Pact focus for the USSR.
 - [NCNS] When "No Compromise, No Surrender" is enabled, the DLC-expansion to vanilla's warlord focus tree will work with the Road to 56 warlord focus tree.
 - [NCNS] When "No Compromise, No Surrender" is enabled, the DLC-branches unique to Sinkiang, Ma-Clique and Khotan-Clique will be supported on the Road to 56 warlord focus tree.
+- Added a Decision to Annex Capitulated Warlords in the Chinese United front as the Recognized Government of China
 
 **Adjustments**
 - Sinkiang may now complete the branches "Coalition with the KMT" and "A Religion of Peace" regardless of ideology if Sheng Shicai is the country's leader.
