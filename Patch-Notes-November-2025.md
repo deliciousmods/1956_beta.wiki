@@ -17,6 +17,7 @@
 - The Indonesian colonialists will have the Indonesian focus tree if the Revolution is done.
 - Restructured some Polish branches to fix there being two pairs of nearly identical focuses.
 - Tuvan Naval Preparatory Committee advisor now checks for completion of the Naval Dockyard Effort focus instead of owning a coastal state
+- Polished Poland's border war events to annex Danzig, and restructured the historical path to remove two pairs of very similar focuses.
 - [BBA] Supersonic small airframe is now available, its project previously gave jet engine III which has been split off into a new special project.
 - [Non-GoE] Added the condition to remove Religious Schism in order to get the two Shiite clerics as advisors.
 
