@@ -12,6 +12,7 @@
 
 **Bugfixes**
 - Fixed Anschluss event chain.
+- Fix multiple issues with the Sino-Japanese war.
 - Fix Japan's name being outdated with their new starting ideology.
 - Fix Albania having focus overlap when Austria Hungary spawns.
 - [Non-NCNS] Fixed PRC starting leader and laws.
