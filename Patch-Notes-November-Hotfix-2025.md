@@ -5,6 +5,7 @@
 - null
 
 **Adjustments**
+- Updated the Warlord Alignment GUI for the new warlords.
 - [BftB] Ported two new Greek events the base game added with NCNS.
 - [NCNS] Added combability for the faction system on many occasions.
 
