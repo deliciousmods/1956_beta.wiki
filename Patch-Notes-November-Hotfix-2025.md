@@ -6,6 +6,7 @@
 
 **Adjustments**
 - Updated the Warlord Alignment GUI for the new warlords.
+- Temporarily disabled Mengukuo's border war since it was causing issues.
 - [BftB] Ported two new Greek events the base game added with NCNS.
 - [NCNS] Added combability for the faction system on many occasions.
 
