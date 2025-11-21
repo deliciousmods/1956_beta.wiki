@@ -6,9 +6,11 @@
 
 **Adjustments**
 - [NCNS] Added combability for the faction system on many occasions.
+- [BftB] Ported two new Greek events the base game added with NCNS.
 
 **Bugfixes**
-- [BftB] Added two missing Greek events from base game.
+- Fixed Anschluss event chain.
+- Fixed PRC getting land in Norway.
 
 **GFX**
 - null
