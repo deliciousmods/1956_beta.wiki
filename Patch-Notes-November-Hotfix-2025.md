@@ -13,7 +13,8 @@
 **Bugfixes**
 - Fixed Anschluss event chain.
 - Fix Japan's name being outdated with their new starting ideology.
-- [Non-NCNS] Fixed PRC starting leader.
+- Fix Albania having focus overlap when Austria Hungary spawns.
+- [Non-NCNS] Fixed PRC starting leader and laws.
 - [NCNS] Fixed PRC getting land in Norway.
 
 **GFX**
