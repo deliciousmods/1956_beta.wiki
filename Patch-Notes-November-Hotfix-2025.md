@@ -5,14 +5,14 @@
 - null
 
 **Adjustments**
-- [NCNS] Added combability for the faction system on many occasions.
 - [BftB] Ported two new Greek events the base game added with NCNS.
+- [NCNS] Added combability for the faction system on many occasions.
 
 **Bugfixes**
 - Fixed Anschluss event chain.
 - Fix Japan's name being outdated with their new starting ideology.
-- [NCNS] Fixed PRC getting land in Norway.
 - [Non-NCNS] Fixed PRC starting leader.
+- [NCNS] Fixed PRC getting land in Norway.
 
 **GFX**
 - null
