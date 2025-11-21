@@ -10,7 +10,9 @@
 
 **Bugfixes**
 - Fixed Anschluss event chain.
-- Fixed PRC getting land in Norway.
+- Fix Japan's name being outdated with their new starting ideology.
+- [NCNS] Fixed PRC getting land in Norway.
+- [Non-NCNS] Fixed PRC starting leader.
 
 **GFX**
 - null
