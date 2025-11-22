@@ -9,6 +9,7 @@
 
 **Bugfixes**
 - Fixed naval invasion techs giving stats that are deprecated.
+- [Non-NCNS] Fix focus overlap when going democratic as Japan.
 - [NCNS] Gave the Philippines access to American MIOs like in vanilla.
 - [NCNS] Fixed a CTD when the Philippine focus Align Japan was completed.
 
