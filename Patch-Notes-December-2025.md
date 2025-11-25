@@ -1,17 +1,17 @@
 **Highlights**
--
+- null
 
 **Additions**
--
+- null
 
 **Adjustments**
 - Portugal's Road to 56 focus tree has received full support for the new doctrine mastery system.
 
 **Bugfixes**
--
+- null
 
 **GFX**
--
+- null
 
 **Localization**
 - Portugal's focus "Address the New Spain" now has a tooltip explaining what the event does.
