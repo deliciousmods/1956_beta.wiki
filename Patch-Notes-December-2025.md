@@ -8,6 +8,7 @@
 - null
 
 **Bugfixes**
+- Added coal consumption modifiers to economy laws.
 - Fixed multiple instances of missing GFX.
 - Portugal's Road to 56 focus tree has received full support for the new doctrine mastery system.
 
