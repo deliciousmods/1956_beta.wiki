@@ -5,10 +5,10 @@
 - null
 
 **Adjustments**
-- Portugal's Road to 56 focus tree has received full support for the new doctrine mastery system.
 
 **Bugfixes**
-- null
+- Fixed multiple instances of missing GFX.
+- Portugal's Road to 56 focus tree has received full support for the new doctrine mastery system.
 
 **GFX**
 - null
