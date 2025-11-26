@@ -2,15 +2,17 @@
 - null
 
 **Additions**
-- null
+- added Petainist advisors for France, tweaked condition for a couple others
 
 **Adjustments**
-- null
+- Allowed the USSR Shocktroops focus to unlock the extra special forces specialization. 
 
 **Bugfixes**
 - Added coal consumption modifiers to economy laws.
 - Fixed multiple instances of missing GFX.
 - Portugal's Road to 56 focus tree has received full support for the new doctrine mastery system.
+- Fixing the text of a late game news event
+- [AAT] Fix the trieste Shipyard MIO for Austria
 
 **GFX**
 - null
