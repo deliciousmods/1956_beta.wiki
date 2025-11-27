@@ -13,12 +13,13 @@
 - Portugal's Road to 56 focus tree has received full support for the new doctrine mastery system.
 - Fixing the text of a late game news event
 - [AAT] Fix the trieste Shipyard MIO for Austria
+- [Non-SEA] Restored Japan's election event for completing focus "The Showa Constitution"
 
 **GFX**
 - null
 
 **Localization**
-- Portugal's focus "Address the New Spain" now has a tooltip explaining what the event does.
+- Portugal's Road to 56 focus "Address the New Spain" now has a tooltip explaining what the event does.
 
 **Credits**
 - Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
