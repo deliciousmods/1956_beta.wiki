@@ -2,17 +2,25 @@
 - null
 
 **Additions**
-- added Petainist advisors for France, tweaked condition for a couple others
+- Added Petainist advisors for France, tweaked condition for a couple others
+- Shanghai now has the Shanghai International Settlement state modifier from vanilla.
 
 **Adjustments**
 - Allowed the USSR Shocktroops focus to unlock the extra special forces specialization. 
+- Adjusted the populations of both South and North Tohoku to more accurate ones.
+- [NCNS] Added checks to many Filipino focuses.
 
 **Bugfixes**
 - Added coal consumption modifiers to economy laws.
 - Fixed multiple instances of missing GFX.
 - Portugal's Road to 56 focus tree has received full support for the new doctrine mastery system.
+- Updated the Nusantara formable to include the new Filipino states.
+- Added the new occupation laws that came with the No Compromise, No Surrender.
+- Fixed Mannerheim giving negative effects as a theorist.
+- Fixed Khotan Clique having its capital in Ruoqiang. Now it is back to being in Khotan.
 - Fixing the text of a late game news event
 - [AAT] Fix the trieste Shipyard MIO for Austria
+- [NCNS] Ported most of the Strategic Locations from vanilla.
 - [Non-SEA] Restored Japan's election event for completing focus "The Showa Constitution"
 
 **GFX**
