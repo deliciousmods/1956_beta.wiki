@@ -11,7 +11,7 @@
 - Adjusted the populations of both South and North Tohoku to more accurate ones.
 - Japan's AI should now attempt to counter the Emperor's Conspiracy.
 - The PRC will no longer create the People's Front on historical.
-- [GoE] Made a few Iranian focuses adapt better to decolonization of Syria and the Mandate.
+- [GoE] Made a few Iranian focuses adapt better to decolonization of Pakistan, Syria and the Mandate.
 - [NCNS] Added checks to many Filipino focuses.
 - [NCNS] Japan and the Warlords should now have correct OOB's
 - [NCNS] Wang Jingwei's Branch on the RT56 tree has been updated to delay the Marco Polo Bridge Incident.
