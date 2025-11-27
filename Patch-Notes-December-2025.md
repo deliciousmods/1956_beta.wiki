@@ -2,17 +2,23 @@
 - null
 
 **Additions**
+- The National Catastrophe has been tweaked to be more broadly applicable (no ideology locks) and now all Chinese Governments have access to it.
 - Added Petainist advisors for France, tweaked condition for a couple others
 - Shanghai now has the Shanghai International Settlement state modifier from vanilla.
 
 **Adjustments**
 - Allowed the USSR Shocktroops focus to unlock the extra special forces specialization. 
 - Adjusted the populations of both South and North Tohoku to more accurate ones.
+- Japan's AI should now attempt to counter the Emperor's Conspiracy.
+- The PRC will no longer create the People's Front on historical.
 - [GoE] Made a few Iranian focuses adapt better to decolonization of Syria and the Mandate.
 - [NCNS] Added checks to many Filipino focuses.
+- [NCNS] Japan and the Warlords should now have correct OOB's
+- [NCNS] Wang Jingwei's Branch on the RT56 tree has been updated to delay the Marco Polo Bridge Incident.
 
 **Bugfixes**
 - Added coal consumption modifiers to economy laws.
+- The Sichuan Famine will now end (the last event will remove the national spirit).
 - Fixed multiple instances of missing GFX.
 - Portugal's Road to 56 focus tree has received full support for the new doctrine mastery system.
 - Updated the Nusantara formable to include the new Filipino states.
@@ -22,6 +28,10 @@
 - Fixing the text of a late game news event
 - [AAT] Fix the trieste Shipyard MIO for Austria
 - [NCNS] Ported most of the Strategic Locations from vanilla.
+- [NCNS] RT56 Tree specific decisions will no longer show up on DLC tree RoC.
+- [NCNS] The Marco Polo Bridge Incident will now happen at the right time.
+- [NCNS] China is now able to annex the Northeast Army after the Xian incident.
+- [NCNS] Fix state number conflict in goals: Control the Chinese capitals and in the goals regarding the mines in Northern Sweden
 - [Non-SEA] Restored Japan's election event for completing focus "The Showa Constitution"
 
 **GFX**
