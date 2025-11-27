@@ -8,6 +8,7 @@
 **Adjustments**
 - Allowed the USSR Shocktroops focus to unlock the extra special forces specialization. 
 - Adjusted the populations of both South and North Tohoku to more accurate ones.
+- [GoE] Made a few Iranian focuses adapt better to decolonization of Syria and the Mandate.
 - [NCNS] Added checks to many Filipino focuses.
 
 **Bugfixes**
