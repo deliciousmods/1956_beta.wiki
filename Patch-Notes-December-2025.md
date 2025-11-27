@@ -33,6 +33,7 @@
 - [NCNS] China is now able to annex the Northeast Army after the Xian incident.
 - [NCNS] Fix state number conflict in goals: Control the Chinese capitals and in the goals regarding the mines in Northern Sweden
 - [Non-SEA] Restored Japan's election event for completing focus "The Showa Constitution"
+- [GoE] Fix Iran's "Memphis Initiative" having far stricter requirements for its coring decisions than in vanilla.
 
 **GFX**
 - null
