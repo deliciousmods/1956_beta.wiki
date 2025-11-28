@@ -1,5 +1,5 @@
 **Highlights**
-- null
+- Completely Overhauled the Nationalism Branch for the RoC.
 
 **Additions**
 - The National Catastrophe has been tweaked to be more broadly applicable (no ideology locks) and now all Chinese Governments have access to it.
@@ -11,6 +11,9 @@
 - Adjusted the populations of both South and North Tohoku to more accurate ones.
 - Japan's AI should now attempt to counter the Emperor's Conspiracy.
 - The PRC will no longer create the People's Front on historical.
+- The Military Planning Corps decisions now are available again when the first selected target no longer exists.
+- The RoC Tree has been reorganized
+- The Big Rear Plan Branch and the old Nationalism Branch have been split between the National Defense Council and the new Nationalism Branches.
 - [GoE] Made a few Iranian focuses adapt better to decolonization of Pakistan, Syria and the Mandate.
 - [NCNS] Added checks to many Filipino focuses.
 - [NCNS] Japan and the Warlords should now have correct OOB's
@@ -36,7 +39,7 @@
 - [GoE] Fix Iran's "Memphis Initiative" having far stricter requirements for its coring decisions than in vanilla.
 
 **GFX**
-- null
+- Various Focus Icons for the RoC have been improved.
 
 **Localization**
 - Portugal's Road to 56 focus "Address the New Spain" now has a tooltip explaining what the event does.
