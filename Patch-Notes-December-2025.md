@@ -3,7 +3,7 @@
 
 **Additions**
 - The National Catastrophe has been tweaked to be more broadly applicable (no ideology locks) and now all Chinese Governments have access to it.
-- Added Petainist advisors for France, tweaked condition for a couple others
+- Added Petainist advisors for France, tweaked condition for a couple others.
 - Shanghai now has the Shanghai International Settlement state modifier from vanilla.
 
 **Adjustments**
@@ -12,12 +12,12 @@
 - Japan's AI should now attempt to counter the Emperor's Conspiracy.
 - The PRC will no longer create the People's Front on historical.
 - The Military Planning Corps decisions now are available again when the first selected target no longer exists.
-- The RoC Tree has been reorganized
+- The RoC Tree has been reorganized.
 - The Big Rear Plan Branch and the old Nationalism Branch have been split between the National Defense Council and the new Nationalism Branches.
 - Romanian focuses Alliance with the Germans and Italians now have a bypass condition.
 - [GoE] Made a few Iranian focuses adapt better to decolonization of Pakistan, Syria and the Mandate.
 - [NCNS] Added checks to many Filipino focuses.
-- [NCNS] Japan and the Warlords should now have correct OOB's
+- [NCNS] Japan and the Warlords should now have correct OOBs.
 - [NCNS] Wang Jingwei's Branch on the RT56 tree has been updated to delay the Marco Polo Bridge Incident.
 
 **Bugfixes**
@@ -29,15 +29,15 @@
 - Added the new occupation laws that came with the No Compromise, No Surrender.
 - Fixed Mannerheim giving negative effects as a theorist.
 - Fixed Khotan Clique having its capital in Ruoqiang. Now it is back to being in Khotan.
-- Fixing the text of a late game news event
-- [AAT] Fix the trieste Shipyard MIO for Austria
+- Fixing the text of a late game news event.
+- [AAT] Fix the trieste Shipyard MIO for Austria.
+- [GoE] Fix Iran's "Memphis Initiative" having far stricter requirements for its coring decisions than in vanilla.
 - [NCNS] Ported most of the Strategic Locations from vanilla.
 - [NCNS] RT56 Tree specific decisions will no longer show up on DLC tree RoC.
 - [NCNS] The Marco Polo Bridge Incident will now happen at the right time.
 - [NCNS] China is now able to annex the Northeast Army after the Xian incident.
 - [NCNS] Fix state number conflict in goals: Control the Chinese capitals and in the goals regarding the mines in Northern Sweden
-- [Non-SEA] Restored Japan's election event for completing focus "The Showa Constitution"
-- [GoE] Fix Iran's "Memphis Initiative" having far stricter requirements for its coring decisions than in vanilla.
+- [Non-NCNS] Restored Japan's election event for completing focus "The Showa Constitution".
 
 **GFX**
 - Various Focus Icons for the RoC have been improved.
