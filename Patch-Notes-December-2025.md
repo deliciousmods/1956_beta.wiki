@@ -5,6 +5,8 @@
 - The National Catastrophe has been tweaked to be more broadly applicable (no ideology locks) and now all Chinese Governments have access to it.
 - Added Petainist advisors for France, tweaked condition for a couple others.
 - Shanghai now has the Shanghai International Settlement state modifier from vanilla.
+- Added coal and coal decisions in relevant regions of Africa.
+- Added a few mining focuses in the Katanga focus tree.
 
 **Adjustments**
 - Allowed the USSR Shocktroops focus to unlock the extra special forces specialization. 
