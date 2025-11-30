@@ -17,6 +17,7 @@
 - The RoC Tree has been reorganized.
 - The Big Rear Plan Branch and the old Nationalism Branch have been split between the National Defense Council and the new Nationalism Branches.
 - Romanian focuses Alliance with the Germans and Italians now have a bypass condition.
+- Added coal to a relevant Tuvan focus.
 - [GoE] Made a few Iranian focuses adapt better to decolonization of Pakistan, Syria and the Mandate.
 - [NCNS] Added checks to many Filipino focuses.
 - [NCNS] Japan and the Warlords should now have correct OOBs.
