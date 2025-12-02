@@ -39,7 +39,8 @@
 - [NCNS] RT56 Tree specific decisions will no longer show up on DLC tree RoC.
 - [NCNS] The Marco Polo Bridge Incident will now happen at the right time.
 - [NCNS] China is now able to annex the Northeast Army after the Xian incident.
-- [NCNS] Fix state number conflict in goals: Control the Chinese capitals and in the goals regarding the mines in Northern Sweden
+- [NCNS] Fix state number conflict in goals: Control the Chinese capitals and in the goals regarding the mines in Northern Sweden.
+- [NCNS] Japan completing "Revoke the Peace Preservation Law" will now block the civil war from losing Chinese lands.
 - [Non-NCNS] Restored Japan's election event for completing focus "The Showa Constitution".
 
 **GFX**
