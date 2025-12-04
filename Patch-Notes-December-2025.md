@@ -18,6 +18,7 @@
 - The Big Rear Plan Branch and the old Nationalism Branch have been split between the National Defense Council and the new Nationalism Branches.
 - Romanian focuses Alliance with the Germans and Italians now have a bypass condition.
 - Added coal to a relevant Tuvan focus.
+- Portugal's Road to 56 focus tree has received balance changes to incorporate the doctrine mastery system.
 - [GoE] Made a few Iranian focuses adapt better to decolonization of Pakistan, Syria and the Mandate.
 - [NCNS] Added checks to many Filipino focuses.
 - [NCNS] Japan and the Warlords should now have correct OOBs.
@@ -26,8 +27,7 @@
 **Bugfixes**
 - Added coal consumption modifiers to economy laws.
 - The Sichuan Famine will now end (the last event will remove the national spirit).
-- Fixed multiple instances of missing GFX.
-- Portugal's Road to 56 focus tree has received full support for the new doctrine mastery system.
+- Fixed multiple instances of missing GFX.\
 - Updated the Nusantara formable to include the new Filipino states.
 - Added the new occupation laws that came with the No Compromise, No Surrender.
 - Fixed Mannerheim giving negative effects as a theorist.
