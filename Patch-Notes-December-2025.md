@@ -19,8 +19,9 @@
 - Romanian focuses Alliance with the Germans and Italians now have a bypass condition.
 - Added coal to a relevant Tuvan focus.
 - Portugal's Road to 56 focus tree has received balance changes to incorporate the doctrine mastery system.
+- Ported vanilla's coal-related buildings and tech-based energy gain buffs.
 - [GoE] Made a few Iranian focuses adapt better to decolonization of Pakistan, Syria and the Mandate.
-- [NCNS] Added checks to many Filipino focuses.
+- [NCNS] Added sanity checks to many Filipino focuses.
 - [NCNS] Japan and the Warlords should now have correct OOBs.
 - [NCNS] Wang Jingwei's Branch on the RT56 tree has been updated to delay the Marco Polo Bridge Incident.
 
