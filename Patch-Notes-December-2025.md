@@ -21,7 +21,7 @@
 - Portugal's Road to 56 focus tree has received balance changes to incorporate the doctrine mastery system.
 - Ported vanilla's coal-related buildings and tech-based energy gain buffs.
 - [GoE] Made a few Iranian focuses adapt better to decolonization of Pakistan, Syria and the Mandate.
-- [NCNS] Added sanity checks to many Filipino focuses.
+- [NCNS] Added many sanity checks and two new bypass conditions to Filipino focuses.
 - [NCNS] Japan and the Warlords should now have correct OOBs.
 - [NCNS] Wang Jingwei's Branch on the RT56 tree has been updated to delay the Marco Polo Bridge Incident.
 
@@ -43,6 +43,7 @@
 - [NCNS] China is now able to annex the Northeast Army after the Xian incident.
 - [NCNS] Fix state number conflict in goals: Control the Chinese capitals and in the goals regarding the mines in Northern Sweden.
 - [NCNS] Japan completing "Revoke the Peace Preservation Law" will now block the civil war from losing Chinese lands.
+- [NCNS] The Philippines no longer lose their monarchist path unique flags/names when doing Treaty of Manila while at war.
 - [Non-NCNS] Restored Japan's election event for completing focus "The Showa Constitution".
 
 **GFX**
