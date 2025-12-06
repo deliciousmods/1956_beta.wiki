@@ -20,6 +20,7 @@
 - Added coal to a relevant Tuvan focus.
 - Portugal's Road to 56 focus tree has received balance changes to incorporate the doctrine mastery system.
 - Ported vanilla's coal-related buildings and tech-based energy gain buffs.
+- Disabled vanilla's slight peacescore distribution based on faction influence, as faction influence's value seems rather arbitrary.
 - [GoE] Made a few Iranian focuses adapt better to decolonization of Pakistan, Syria and the Mandate.
 - [NCNS] Added many sanity checks and two new bypass conditions to Filipino focuses.
 - [NCNS] Japan and the Warlords should now have correct OOBs.
