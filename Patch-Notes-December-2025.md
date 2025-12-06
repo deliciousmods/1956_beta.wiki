@@ -34,6 +34,7 @@
 - Fixed Mannerheim giving negative effects as a theorist.
 - Fixed Khotan Clique having its capital in Ruoqiang. Now it is back to being in Khotan.
 - Fixing the text of a late game news event.
+- Polish focus Expand Katowice Resources now gives steel as resource if the building cap is reached for steel mills.
 - [AAT] Fix the trieste Shipyard MIO for Austria.
 - [GoE] Fix Iran's "Memphis Initiative" having far stricter requirements for its coring decisions than in vanilla.
 - [NCNS] Ported most of the Strategic Locations from vanilla.
