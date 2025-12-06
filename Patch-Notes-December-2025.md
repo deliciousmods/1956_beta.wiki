@@ -1,5 +1,5 @@
 **Highlights**
-- Completely Overhauled the Nationalism Branch for the RoC.
+- Completely overhauled the Nationalism branch for RoC's Road to 56 tree.
 
 **Additions**
 - The National Catastrophe has been tweaked to be more broadly applicable (no ideology locks) and now all Chinese Governments have access to it.
