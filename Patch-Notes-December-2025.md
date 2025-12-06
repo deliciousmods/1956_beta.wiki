@@ -29,7 +29,7 @@
 **Bugfixes**
 - Added coal consumption modifiers to economy laws.
 - The Sichuan Famine will now end (the last event will remove the national spirit).
-- Fixed multiple instances of missing GFX.\
+- Fixed multiple instances of missing GFX.
 - Updated the Nusantara formable to include the new Filipino states.
 - Added the new occupation laws that came with the No Compromise, No Surrender.
 - Fixed Mannerheim giving negative effects as a theorist.
