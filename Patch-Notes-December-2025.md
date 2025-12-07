@@ -7,6 +7,7 @@
 - Shanghai now has the Shanghai International Settlement state modifier from vanilla.
 - Added coal and coal decisions in relevant regions of Africa.
 - Added a few mining focuses in the Katanga focus tree.
+- Restored the toggleable building speed modifier overlay in the construction tab.
 
 **Adjustments**
 - Allowed the USSR Shocktroops focus to unlock the extra special forces specialization. 
