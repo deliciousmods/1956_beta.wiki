@@ -8,6 +8,7 @@
 - Added coal and coal decisions in relevant regions of Africa.
 - Added a few mining focuses in the Katanga focus tree.
 - Restored the toggleable building speed modifier overlay in the construction tab.
+- Added a dam in the town of Saguenay, Québec
 
 **Adjustments**
 - Allowed the USSR Shocktroops focus to unlock the extra special forces specialization. 
@@ -24,12 +25,14 @@
 - Portugal's Road to 56 focus tree has received balance changes to incorporate the doctrine mastery system.
 - Ported vanilla's coal-related buildings and tech-based energy gain buffs.
 - Disabled vanilla's slight peacescore redistribution based on faction influence, as faction influence's value seems rather arbitrary.
+- Changed the names of the states in Québec.
 - [GoE] Made a few Iranian focuses adapt better to decolonization of Pakistan, Syria and the Mandate.
 - [NCNS] Added many sanity checks and two new bypass conditions to Filipino focuses.
 - [NCNS] Japan and the Warlords should now have correct OOBs.
 - [NCNS] Wang Jingwei's Branch on the RT56 tree has been updated to delay the Marco Polo Bridge Incident.
 
 **Bugfixes**
+- Fixed German effects regarding the "Atlantic coast" (mostly the Atlantikwall) to take into account rt56 states.
 - Added coal consumption modifiers to economy laws.
 - The Sichuan Famine will now end (the last event will remove the national spirit).
 - Fixed multiple instances of missing GFX.
