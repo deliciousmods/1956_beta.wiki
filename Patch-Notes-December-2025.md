@@ -20,6 +20,7 @@
 - Romanian focuses Alliance with the Germans and Italians now have a bypass condition.
 - Adapted industry technologies to the new coal productions and energy bonuses (some have been put in the regular industry techs).
 - Added coal to a relevant Tuvan focus.
+- Moved a part of the rubber production of Sarawak to North Borneo.
 - Portugal's Road to 56 focus tree has received balance changes to incorporate the doctrine mastery system.
 - Ported vanilla's coal-related buildings and tech-based energy gain buffs.
 - Disabled vanilla's slight peacescore redistribution based on faction influence, as faction influence's value seems rather arbitrary.
@@ -44,7 +45,7 @@
 - [NCNS] RT56 Tree specific decisions will no longer show up on DLC tree RoC.
 - [NCNS] The Marco Polo Bridge Incident will now happen at the right time.
 - [NCNS] China is now able to annex the Northeast Army after the Xian incident.
-- [NCNS] Fix state number conflict in goals: Control the Chinese capitals and in the goals regarding the mines in Northern Sweden.
+- [NCNS] Fix state number conflict in faction goals.
 - [NCNS] Japan completing "Revoke the Peace Preservation Law" will now block the civil war from losing Chinese lands.
 - [NCNS] The Philippines no longer lose their monarchist path unique flags/names when doing Treaty of Manila while at war.
 - [Non-NCNS] Restored Japan's election event for completing focus "The Showa Constitution".
