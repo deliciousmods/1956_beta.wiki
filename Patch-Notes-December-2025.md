@@ -18,6 +18,7 @@
 - The RoC Tree has been reorganized.
 - The Big Rear Plan Branch and the old Nationalism Branch have been split between the National Defense Council and the new Nationalism Branches.
 - Romanian focuses Alliance with the Germans and Italians now have a bypass condition.
+- Adapted industry technologies to the new coal productions and energy bonuses (some have been put in the regular industry techs).
 - Added coal to a relevant Tuvan focus.
 - Portugal's Road to 56 focus tree has received balance changes to incorporate the doctrine mastery system.
 - Ported vanilla's coal-related buildings and tech-based energy gain buffs.
@@ -49,6 +50,7 @@
 - [Non-NCNS] Restored Japan's election event for completing focus "The Showa Constitution".
 
 **GFX**
+- Made use of the new British Raj militia model as standard infantry for a number of tags of the subcontinent 
 - Various Focus Icons for the RoC have been improved.
 
 **Localization**
