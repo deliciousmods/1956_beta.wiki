@@ -5,6 +5,8 @@
 - null
 
 **Adjustments**
+- Taiwan will now be transferred to the Recognized Government of China upon the start of the Japanese Civil war.
+- The Japanese Exiles Returning to Japan will remove Manchuria's Communist Cells
 - Japan's AI focus has been updated to match with vanilla's on historical, thus the MCBI should happen historically again.
 - The Stability Malus for the RoC's focus "The Power of Confucius" has been removed.
 - The Stability Malus for the RoC's focus "Confucian Fascism" has been reduced to 2.5%.
@@ -12,7 +14,8 @@
 - One Level of Warlord Integration has been skipped for the RoC's "Deepen Integration" focuses, allowing for cheaper and faster integration of warlords.
 
 **Bugfixes**
-- null
+- Warlords will no longer spawn factories in impassible states through their focus tree.
+- [NCNS] The Kumul Khanate will gain a core on Dabancheng when spawning.
 
 **AI**
 - null
