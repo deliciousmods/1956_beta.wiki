@@ -11,6 +11,7 @@
 - Japan's AI focus has been updated to match with vanilla's on historical, thus the MCBI should happen historically again.
 - The Stability Malus for the RoC's focus "The Power of Confucius" has been removed.
 - The Stability Malus for the RoC's focus "Confucian Fascism" has been reduced to 2.5%.
+- The RoC's border wars will be repeatable after a duration of 150 days has passed.
 - The United Front's starting state has been improved as well as tweaks on all the Nationalism branch's effects on the state of the United Front.
 - One Level of Warlord Integration has been skipped for the RoC's "Deepen Integration" focuses, allowing for cheaper and faster integration of warlords.
 
