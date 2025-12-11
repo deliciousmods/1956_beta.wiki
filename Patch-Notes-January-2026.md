@@ -18,13 +18,13 @@
 **Bugfixes**
 - Warlords will no longer be puppetted by the RoC upon completing "The National Regeneration League Victory".
 - Warlords will no longer spawn factories in impassible states through their focus tree.
-- [NCNS] The Kumul Khanate will gain a core on Dabancheng when spawning.
 - Should the fascists vacate the home islands, Manchuria will not annex states there.
 - Various Japanese Events should be updated to match vanilla.
 - The Qing Dynasty will gain adequate party popularity if restored via event.
+- [NCNS] The Kumul Khanate will gain a core on Dabancheng when spawning.
 
 **AI**
-- null
+- Fixed a rare bug where Manchuria doesn't follow its AI plans with the No Compromise, No Surrender DLC.
 
 **GFX**
 - null
