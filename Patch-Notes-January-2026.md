@@ -30,7 +30,7 @@
 - null
 
 **Localization**
-- null
+- In the Event, "The Kuomintang Reaches out to us", the first event option will now display correctly.
 
 **Credits**
 - Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
