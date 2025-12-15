@@ -5,6 +5,7 @@
 - null
 
 **Adjustments**
+- Partly reversed vanilla's 1.17 rebalance of peace deal world tension, which was largely bad.
 - Manchuria will now Seize Dalian along with East Hebei during the JCW. 
 - Taiwan will now be transferred to the Recognized Government of China upon the start of the Japanese Civil war.
 - The Japanese Exiles Returning to Japan will remove Manchuria's Communist Cells
@@ -21,6 +22,7 @@
 - Should the fascists vacate the home islands, Manchuria will not annex states there.
 - Various Japanese Events should be updated to match vanilla.
 - The Qing Dynasty will gain adequate party popularity if restored via event.
+- Japanese army chiefs now have the correct requirements.
 - [NCNS] The Kumul Khanate will gain a core on Dabancheng when spawning.
 
 **AI**
