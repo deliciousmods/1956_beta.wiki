@@ -15,6 +15,7 @@
 - The RoC's border wars will be repeatable after a duration of 150 days has passed.
 - The United Front's starting state has been improved as well as tweaks on all the Nationalism branch's effects on the state of the United Front.
 - One Level of Warlord Integration has been skipped for the RoC's "Deepen Integration" focuses, allowing for cheaper and faster integration of warlords.
+- Mongolia can no longer do border wars as a Dominion as 1.17 made puppets use their overlord's troops in border wars.
 
 **Bugfixes**
 - Warlords will no longer be puppetted by the RoC upon completing "The National Regeneration League Victory".
