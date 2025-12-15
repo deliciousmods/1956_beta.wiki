@@ -23,6 +23,7 @@
 - Various Japanese Events should be updated to match vanilla.
 - The Qing Dynasty will gain adequate party popularity if restored via event.
 - Japanese army chiefs now have the correct requirements.
+- [Non-NSB] Random AI for the Soviet Union will no longer break when they are trying to go Tsarist or Fascist.
 - [NCNS] The Kumul Khanate will gain a core on Dabancheng when spawning.
 
 **AI**
