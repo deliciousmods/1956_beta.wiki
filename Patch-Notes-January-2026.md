@@ -27,6 +27,7 @@
 - Molotov Ribbentrop no longer continues when conditions are no longer met to avoid a situation where the USSR gets the event while at war with Germany.
 - [Non-NSB] Random AI for the Soviet Union will no longer break when they are trying to go Tsarist or Fascist.
 - [NCNS] The Kumul Khanate will gain a core on Dabancheng when spawning.
+- [NCNS] Fix Philippines Hispanic decisions not being able to target Chile and a few other countries.
 
 **AI**
 - Fixed a rare bug where Manchuria doesn't follow its AI plans with the No Compromise, No Surrender DLC.
