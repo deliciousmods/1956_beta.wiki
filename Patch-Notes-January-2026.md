@@ -16,6 +16,11 @@
 - The United Front's starting state has been improved as well as tweaks on all the Nationalism branch's effects on the state of the United Front.
 - One Level of Warlord Integration has been skipped for the RoC's "Deepen Integration" focuses, allowing for cheaper and faster integration of warlords.
 - Mongolia can no longer do border wars as a Dominion as 1.17 made puppets use their overlord's troops in border wars.
+- Romanian focus Strei River Hydroelectric now grants a dam.
+- US admiral Willis Augustus Lee now has the Ironside trait.
+- Tibetan focus Cult of Personality now removes political power, adds less communist support and adds a Cult of Personality country leader trait.
+- Bagmati state now has 2 steel.
+- RT56 Lithuanian focus Exile Voldemaras can be completed with less world tension or being at war.
 
 **Bugfixes**
 - Warlords will no longer be puppetted by the RoC upon completing "The National Regeneration League Victory".
@@ -31,7 +36,13 @@
 - Armenian event to disband the volunteers now fires properly.
 - German Ersatzheer divisions now disband themselves if Germany capitulates.
 - The Second Chinese Civil War event doesn't fire if the United Front exists.
+- Removed a deprecated and hidden focus for Sudan.
+- Unified the cosmetic tag for Vichy France.
+- Mongolian focuses mentioning the Chinese focus trees have been updated.
+- References to the pre-GD German tree have been removed.
+- If the Soviet Union is a puppet with the old Soviet tree Nikolay Yezhov gets removed as advisor.
 - [Non-NSB] Random AI for the Soviet Union will no longer break when they are trying to go Tsarist or Fascist.
+- [GoE] Added a missing event to the Fighter Funds event chain.
 - [NCNS] The Kumul Khanate will gain a core on Dabancheng when spawning.
 - [NCNS] Fix Philippines Hispanic decisions not being able to target Chile and a few other countries.
 - [NCNS] Fixed a variety of interactions with Chinese characters not working as intended due to new DLC traits being missing.
@@ -39,12 +50,16 @@
 **AI**
 - Fixed a rare bug where Manchuria doesn't follow its AI plans with the No Compromise, No Surrender DLC.
 - Chinese AI will be more aggressive the United Front exists.
+- The Pre-NSB AI to assign the Algerian advisor Ahmed Ben Bella has been restored.
 
 **GFX**
-- null
+- Removed legacy Dutch GFX.
 
 **Localization**
 - In the Event, "The Kuomintang Reaches out to us", the first event option will now display correctly.
+- Fixed "PAL_already_doing" trigger for a dozen of Palestinian decisions.
+- Fixed the name for Tibetan event "Stalemate At Lhoyü".
+- German event "Hitler Killed by Hitman at the Obersalzberg!" no longer has a typo.
 
 **Credits**
 - Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
