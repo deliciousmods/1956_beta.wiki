@@ -36,7 +36,6 @@
 - Armenian event to disband the volunteers now fires properly.
 - German Ersatzheer divisions now disband themselves if Germany capitulates.
 - The Second Chinese Civil War event doesn't fire if the United Front exists.
-- Removed a deprecated and hidden focus for Sudan.
 - Unified the cosmetic tag for Vichy France.
 - Mongolian focuses mentioning the Chinese focus trees have been updated.
 - References to the pre-GD German tree have been removed.
