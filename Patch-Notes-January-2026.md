@@ -46,6 +46,7 @@
 - [NCNS] The Kumul Khanate will gain a core on Dabancheng when spawning.
 - [NCNS] Fix Philippines Hispanic decisions not being able to target Chile and a few other countries.
 - [NCNS] Fixed a variety of interactions with Chinese characters not working as intended due to new DLC traits being missing.
+- [NCNS] "Align KMT Remnants" focus no longer requires a non-existing focus and thus can be completed with NCNS tree enabled.
 
 **AI**
 - Fixed a rare bug where Manchuria doesn't follow its AI plans with the No Compromise, No Surrender DLC.
