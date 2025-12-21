@@ -6,9 +6,9 @@
 
 **Adjustments**
 - Partly reversed vanilla's 1.17 rebalance of world tension, which was largely bad (war declaration causes less tension but aggressive peace deals cause more, as was the case before 1.17).
-- Manchuria will now Seize Dalian along with East Hebei during the JCW. 
+- Manchuria will now seize Dalian along with East Hebei during the JCW. 
 - Taiwan will now be transferred to the Recognized Government of China upon the start of the Japanese Civil war.
-- The Japanese Exiles Returning to Japan will remove Manchuria's Communist Cells
+- The Japanese Exiles Returning to Japan will remove Manchuria's Communist Cells.
 - Japan's AI focus has been updated to match with vanilla's on historical, thus the MCBI should happen historically again.
 - The Stability Malus for the RoC's focus "The Power of Confucius" has been removed.
 - The Stability Malus for the RoC's focus "Confucian Fascism" has been reduced to 2.5%.
