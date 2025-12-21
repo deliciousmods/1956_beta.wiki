@@ -21,6 +21,7 @@
 - Tibetan focus "Cult of Personality now removes political power, adds less communist support and adds a Cult of Personality country leader trait.
 - Bagmati state now has 2 steel.
 - RT56 Lithuanian focus "Exile Voldemaras" can be completed with less world tension or being at war.
+- [Non-LaR] RT56 Indian focus "Central Bureau of Investigation" has Non DLC effects instead of being bypassed.
 
 **Bugfixes**
 - Warlords will no longer be puppetted by the RoC upon completing "The National Regeneration League Victory".
