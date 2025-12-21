@@ -54,6 +54,7 @@
 
 **GFX**
 - Removed legacy Dutch GFX.
+- Added new portraits to Venezuela.
 
 **Localization**
 - In the Event, "The Kuomintang Reaches out to us", the first event option will now display correctly.
