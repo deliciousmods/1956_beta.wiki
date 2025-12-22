@@ -2,7 +2,7 @@
 - null
 
 **Additions**
-- null
+- Revamped the Polish economy, historical politics and exile trees.
 
 **Adjustments**
 - Partly reversed vanilla's 1.17 rebalance of world tension, which was largely bad (war declaration causes less tension but aggressive peace deals cause more, as was the case before 1.17).
