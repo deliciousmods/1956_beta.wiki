@@ -3,12 +3,13 @@
 
 **Additions**
 - Revamped the Polish economy, historical politics and exile trees.
+- Added a couple of advisors to the United Kingdom.
 
 **Adjustments**
-- Partly reversed vanilla's 1.17 rebalance of world tension, which was largely bad (war declaration causes less tension but aggressive peace deals cause more, as was the case before 1.17).
+- Partly reversed vanilla's 1.17 rebalance of world tension.
 - Manchuria will now seize Dalian along with East Hebei during the JCW. 
 - Taiwan will now be transferred to the Recognized Government of China upon the start of the Japanese Civil war.
-- The Japanese Exiles Returning to Japan will remove Manchuria's Communist Cells.
+- The Japanese exiles returning to Japan will remove Manchuria's Communist Cells.
 - Japan's AI focus has been updated to match with vanilla's on historical, thus the MCBI should happen historically again.
 - The Stability Malus for the RoC's focus "The Power of Confucius" has been removed.
 - The Stability Malus for the RoC's focus "Confucian Fascism" has been reduced to 2.5%.
@@ -25,9 +26,10 @@
 
 **Bugfixes**
 - Warlords will no longer be puppetted by the RoC upon completing "The National Regeneration League Victory".
-- Warlords will no longer spawn factories in impassible states through their focus tree.
+- Warlords will no longer spawn factories in impassable states through their focus tree.
 - Should the fascists vacate the home islands, Manchuria will not annex states there.
-- Various Japanese Events should be updated to match vanilla.
+- Updated various Japanese events to match vanilla.
+- Fixed parts of the British home fleet starting in Zanzibar instead of Scapa Flow.
 - The Qing Dynasty will gain adequate party popularity if restored via event.
 - Japanese army chiefs now have the correct requirements.
 - Japanese generals and admirals should now switch sides appropriately during the civil war.
@@ -61,7 +63,7 @@
 - In the Event, "The Kuomintang Reaches out to us", the first event option will now display correctly.
 - Fixed "PAL_already_doing" trigger for a dozen of Palestinian decisions.
 - Fixed the name for Tibetan event "Stalemate At Lhoyü".
-- German event "Hitler Killed by Hitman at the Obersalzberg!" no longer has a typo.
+- Fixed a typo in German event "Hitler Killed by Hitman at the Obersalzberg!".
 
 **Credits**
 - Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
