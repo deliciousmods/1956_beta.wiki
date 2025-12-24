@@ -57,7 +57,6 @@
 - The Pre-NSB AI to assign the Algerian advisor Ahmed Ben Bella has been restored.
 
 **GFX**
-- Removed legacy Dutch GFX.
 - Added new portraits to Venezuela.
 
 **Localization**
