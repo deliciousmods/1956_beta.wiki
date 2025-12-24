@@ -2,7 +2,6 @@
 - null
 
 **Additions**
-- Revamped the Polish economy, historical politics and exile trees.
 - Added a couple of advisors to the United Kingdom.
 - [NCNS] Added a focus for the Philippines to get a 6th research slot without allying with the USA.
 
@@ -12,18 +11,17 @@
 - Taiwan will now be transferred to the Recognized Government of China upon the start of the Japanese Civil war.
 - The Japanese exiles returning to Japan will remove Manchuria's Communist Cells.
 - Japan's AI focus has been updated to match with vanilla's on historical, thus the MCBI should happen historically again.
-- The Stability Malus for the RoC's focus "The Power of Confucius" has been removed.
-- The Stability Malus for the RoC's focus "Confucian Fascism" has been reduced to 2.5%.
-- The RoC's border wars will be repeatable after a duration of 150 days has passed.
+- The stability maluses in the RoC's tree were reduced.
+- The RoC's border wars will be repeatable after 150 days has passed.
 - The United Front's starting state has been improved as well as tweaks on all the Nationalism branch's effects on the state of the United Front.
 - One Level of Warlord Integration has been skipped for the RoC's "Deepen Integration" focuses, allowing for cheaper and faster integration of warlords.
 - Mongolia can no longer do border wars as a Dominion as 1.17 made puppets use their overlord's troops in border wars.
 - Romanian focus "Strei River Hydroelectric" now grants a dam.
 - US admiral "Willis Augustus Lee" now has the Ironside trait.
 - Tibetan focus "Cult of Personality now removes political power, adds less communist support and adds a Cult of Personality country leader trait.
-- Bagmati state now has 2 steel.
-- RT56 Lithuanian focus "Exile Voldemaras" can be completed with less world tension or being at war.
-- [Non-LaR] RT56 Indian focus "Central Bureau of Investigation" has Non DLC effects instead of being bypassed.
+- Rt56 Lithuanian focus "Exile Voldemaras" can be completed with less world tension or being at war.
+- Revamped the Polish economy, historical politics and exile trees.
+- [Non-LaR] Rt56 Indian focus "Central Bureau of Investigation" has non-DLC effects instead of being bypassed.
 
 **Bugfixes**
 - Warlords will no longer be puppetted by the RoC upon completing "The National Regeneration League Victory".
