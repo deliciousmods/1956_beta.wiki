@@ -42,19 +42,14 @@
 - The Second Chinese Civil War event doesn't fire if the United Front exists.
 - Unified the cosmetic tag for Vichy France.
 - Mongolian focuses mentioning the Chinese focus trees have been updated.
-- References to the pre-GD German tree have been removed.
 - If the Soviet Union is a puppet with the old Soviet tree Nikolay Yezhov gets removed as advisor.
 - [Non-NSB] Random AI for the Soviet Union will no longer break when they are trying to go Tsarist or Fascist.
+- [NCNS] Fixed a rare bug where Manchuria doesn't follow its AI plans.
 - [GoE] Added a missing event to the Fighter Funds event chain.
 - [NCNS] The Kumul Khanate will gain a core on Dabancheng when spawning.
 - [NCNS] Fix Philippines Hispanic decisions not being able to target Chile and a few other countries.
 - [NCNS] Fixed a variety of interactions with Chinese characters not working as intended due to new DLC traits being missing.
 - [NCNS] "Align KMT Remnants" focus no longer requires a non-existing focus and thus can be completed with NCNS tree enabled.
-
-**AI**
-- Fixed a rare bug where Manchuria doesn't follow its AI plans with the No Compromise, No Surrender DLC.
-- Chinese AI will be more aggressive the United Front exists.
-- The Pre-NSB AI to assign the Algerian advisor Ahmed Ben Bella has been restored.
 
 **GFX**
 - Added new portraits to Venezuela.
