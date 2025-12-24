@@ -4,9 +4,10 @@
 **Additions**
 - Revamped the Polish economy, historical politics and exile trees.
 - Added a couple of advisors to the United Kingdom.
+- [NCNS] Added a focus for the Philippines to get a 6th research slot without allying with the USA.
 
 **Adjustments**
-- Partly reversed vanilla's 1.17 rebalance of world tension.
+- Partly reversed vanilla's 1.17 rebalance of world tension, aggressive peace deals will cause more tension again while wars cause slightly less.
 - Manchuria will now seize Dalian along with East Hebei during the JCW. 
 - Taiwan will now be transferred to the Recognized Government of China upon the start of the Japanese Civil war.
 - The Japanese exiles returning to Japan will remove Manchuria's Communist Cells.
