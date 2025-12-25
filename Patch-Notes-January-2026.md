@@ -2,13 +2,13 @@
 - null
 
 **Additions**
-- Added a couple of advisors to the United Kingdom.
+- Added a couple of new advisors to the United Kingdom.
 - [NCNS] Added a focus for the Philippines to get a 6th research slot without allying with the USA.
 
 **Adjustments**
 - Partly reversed vanilla's 1.17 rebalance of world tension, aggressive peace deals will cause more tension again while wars cause slightly less.
-- Manchuria will now seize Dalian along with East Hebei during the JCW. 
-- Taiwan will now be transferred to the Recognized Government of China upon the start of the Japanese Civil war.
+- Manchuria will now seize Dalian along with East Hebei during the JCW.
+- Taiwan will now be transferred to the Recognized Government of China upon the start of the JCW.
 - The Japanese exiles returning to Japan will remove Manchuria's Communist Cells.
 - Japan's AI focus has been updated to match with vanilla's on historical, thus the MCBI should happen historically again.
 - The stability maluses in the RoC's tree were reduced.
@@ -19,9 +19,9 @@
 - Romanian focus "Strei River Hydroelectric" now grants a dam.
 - US admiral "Willis Augustus Lee" now has the Ironside trait.
 - Tibetan focus "Cult of Personality now removes political power, adds less communist support and adds a Cult of Personality country leader trait.
-- Rt56 Lithuanian focus "Exile Voldemaras" can be completed with less world tension or being at war.
 - Revamped the Polish economy, historical politics and exile trees.
 - [Non-LaR] Rt56 Indian focus "Central Bureau of Investigation" has non-DLC effects instead of being bypassed.
+- [Non-NSB] Lithuanian focus "Exile Voldemaras" can be completed with less world tension or by being at war.
 
 **Bugfixes**
 - Warlords will no longer be puppetted by the RoC upon completing "The National Regeneration League Victory".
@@ -34,11 +34,10 @@
 - Japanese generals and admirals should now switch sides appropriately during the civil war.
 - Fixed some Japanese decisions that interact with other Asian nations not working correctly.
 - German Molotov Ribbentrop focus no longer continues when conditions are no longer met to avoid a situation where the USSR gets the event while at war with Germany.
-- Fixed the Algerian event A Bloody Takeover not transferring the non-communist unit leader.
+- Fixed the Algerian event "A Bloody Takeover" not transferring the non-communist unit leader.
 - Armenian event to disband the volunteers now fires properly.
 - German Ersatzheer divisions now disband themselves if Germany capitulates.
 - The Second Chinese Civil War event doesn't fire if the United Front exists.
-- Unified the cosmetic tag for Vichy France.
 - Mongolian focuses mentioning the Chinese focus trees have been updated.
 - If the Soviet Union is a puppet with the old Soviet tree Nikolay Yezhov gets removed as advisor.
 - [Non-NSB] Random AI for the Soviet Union will no longer break when they are trying to go Tsarist or Fascist.
@@ -50,10 +49,10 @@
 - [NCNS] "Align KMT Remnants" focus no longer requires a non-existing focus and thus can be completed with NCNS tree enabled.
 
 **GFX**
-- Added new portraits to Venezuela.
+- Revamped some portraits for Venezuela.
 
 **Localization**
-- In the Event, "The Kuomintang Reaches out to us", the first event option will now display correctly.
+- In the Event "The Kuomintang Reaches out to us", the first event option will now display correctly.
 - Fixed "PAL_already_doing" trigger for a dozen of Palestinian decisions.
 - Fixed the name for Tibetan event "Stalemate At Lhoyü".
 - Fixed a typo in German event "Hitler Killed by Hitman at the Obersalzberg!".
