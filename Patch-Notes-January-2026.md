@@ -21,6 +21,7 @@
 - Tibetan focus "Cult of Personality now removes political power, adds less communist support and adds a Cult of Personality country leader trait.
 - Revamped the Polish economy, historical politics and exile trees.
 - The Honduran communist path now removes the Monroe doctrine from its first enemies so limited expansion becomes possible.
+- Added sanity checks to the lategame UN security council decisions, self-detrimental options no longer appear in the already long list of options.
 - [Non-LaR] Rt56 Indian focus "Central Bureau of Investigation" has non-DLC effects instead of being bypassed.
 - [Non-NSB] Lithuanian focus "Exile Voldemaras" can be completed with less world tension or by being at war.
 
@@ -42,6 +43,7 @@
 - The Second Chinese Civil War event doesn't fire if the United Front exists.
 - Mongolian focuses mentioning the Chinese focus trees have been updated.
 - If the Soviet Union is a puppet with the old Soviet tree Nikolay Yezhov gets removed as advisor.
+- Partially fixed the vanilla issue where Poland will reappear in Soviet lands when the USSR whitepeaces Romania/Iran.
 - [Non-NSB] Random AI for the Soviet Union will no longer break when they are trying to go Tsarist or Fascist.
 - [NCNS] Fixed a rare bug where Manchuria doesn't follow its AI plans.
 - [GoE] Added a missing event to the Fighter Funds event chain.
