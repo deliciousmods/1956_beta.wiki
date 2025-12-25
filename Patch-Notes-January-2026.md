@@ -27,7 +27,8 @@
 **Bugfixes**
 - Warlords will no longer be puppetted by the RoC upon completing "The National Regeneration League Victory".
 - Warlords will no longer spawn factories in impassable states through their focus tree.
-- Should the fascists vacate the home islands, Manchuria will not annex states there.
+- Fixed half of the National Catastrophe still being visible for the RoC while using their Exile in Taiwan tree.
+- Should the fascist Japanese vacate the home islands, Manchuria will not annex states there.
 - Updated various Japanese events to match vanilla.
 - Fixed parts of the British home fleet starting in Zanzibar instead of Scapa Flow.
 - The Qing Dynasty will gain adequate party popularity if restored via event.
