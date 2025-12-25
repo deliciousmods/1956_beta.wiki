@@ -20,6 +20,7 @@
 - US admiral "Willis Augustus Lee" now has the Ironside trait.
 - Tibetan focus "Cult of Personality now removes political power, adds less communist support and adds a Cult of Personality country leader trait.
 - Revamped the Polish economy, historical politics and exile trees.
+- The Honduran communist path now removes the Monroe doctrine from its first enemies so limited expansion becomes possible.
 - [Non-LaR] Rt56 Indian focus "Central Bureau of Investigation" has non-DLC effects instead of being bypassed.
 - [Non-NSB] Lithuanian focus "Exile Voldemaras" can be completed with less world tension or by being at war.
 
