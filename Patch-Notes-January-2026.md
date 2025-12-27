@@ -24,6 +24,7 @@
 - Polished the lategame UN security council decisions, for example condensing their list removing irrelevant decisions.
 - Reichskommissariat states will now automatically return to their original owner if Germany on the defeated side of a peacedeal.
 - The USSR can no longer start the Preemptive Invasion of Iran focus while having a non-aggression pact with them, as if they refuse the demands, the war mission would automatically cancel from the non-aggression pact.
+- The historical Japanese puppets of Laos, Vietnam and Cambodia will now use the correct leaders, and will use their new portraits as well.
 - [Non-LaR] Rt56 Indian focus "Central Bureau of Investigation" has non-DLC effects instead of being bypassed.
 - [Non-NSB] Lithuanian focus "Exile Voldemaras" can be completed with less world tension or by being at war.
 
