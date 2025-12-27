@@ -26,6 +26,7 @@
 - The USSR can no longer start the Preemptive Invasion of Iran focus while having a non-aggression pact with them, as if they refuse the demands, the war mission would automatically cancel from the non-aggression pact.
 - The historical Japanese puppets of Laos, Vietnam and Cambodia will now use the correct leaders, and will use their new portraits as well.
 - Ukrainian Hetman selection has been improved.
+- Replaced country leader trait from Undecided to Indecisive to Scotland's fascist leader William Weir Gilmour.
 - [Non-LaR] Rt56 Indian focus "Central Bureau of Investigation" has non-DLC effects instead of being bypassed.
 - [Non-NSB] Lithuanian focus "Exile Voldemaras" can be completed with less world tension or by being at war.
 
