@@ -21,7 +21,7 @@
 - Tibetan focus "Cult of Personality now removes political power, adds less communist support and adds a Cult of Personality country leader trait.
 - Revamped the Polish economy, historical politics and exile trees.
 - The Honduran communist path now removes the Monroe doctrine from its first enemies so limited expansion becomes possible.
-- Added sanity checks to the lategame UN security council decisions, self-detrimental options no longer appear in the already long list of options.
+- Polished the lategame UN security council decisions, for example condensing their list removing irrelevant decisions.
 - Reichskommissariat states will now automatically return to their original owner if Germany on the defeated side of a peacedeal.
 - [Non-LaR] Rt56 Indian focus "Central Bureau of Investigation" has non-DLC effects instead of being bypassed.
 - [Non-NSB] Lithuanian focus "Exile Voldemaras" can be completed with less world tension or by being at war.
