@@ -50,6 +50,7 @@
 - Partially fixed the vanilla issue where Poland will reappear in Soviet lands when the USSR whitepeaces Romania/Iran.
 - Fixed the required states for RK Ostasien and Australasien.
 - [Non-NSB] Random AI for the Soviet Union will no longer break when they are trying to go Tsarist or Fascist.
+- [AAT/GoE] RT56 Afghanistan no longer has base game MIOs.
 - [GD] Hungarian demand to restore the Habsburgs in Spain will always be refused if Spain is anarchist or communist.
 - [GoE] Added a missing event to the Fighter Funds event chain.
 - [NCNS] Fixed a rare bug where Manchuria doesn't follow its AI plans.
