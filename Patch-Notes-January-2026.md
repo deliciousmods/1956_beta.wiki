@@ -50,8 +50,9 @@
 - Partially fixed the vanilla issue where Poland will reappear in Soviet lands when the USSR whitepeaces Romania/Iran.
 - Fixed the required states for RK Ostasien and Australasien.
 - [Non-NSB] Random AI for the Soviet Union will no longer break when they are trying to go Tsarist or Fascist.
-- [NCNS] Fixed a rare bug where Manchuria doesn't follow its AI plans.
+- [GD] Hungarian demand to restore the Habsburgs in Spain will always be refused if Spain is anarchist or communist.
 - [GoE] Added a missing event to the Fighter Funds event chain.
+- [NCNS] Fixed a rare bug where Manchuria doesn't follow its AI plans.
 - [NCNS] The Kumul Khanate will gain a core on Dabancheng when spawning.
 - [NCNS] Fix Philippines Hispanic decisions not being able to target Chile and a few other countries.
 - [NCNS] Fixed a variety of interactions with Chinese characters not working as intended due to new DLC traits being missing.
@@ -65,6 +66,7 @@
 - Fixed "PAL_already_doing" trigger for a dozen of Palestinian decisions.
 - Fixed the name for Tibetan event "Stalemate At Lhoyü".
 - Fixed a typo in German event "Hitler Killed by Hitman at the Obersalzberg!".
+- Fixed the effect tooltip for RT56 Portuguese focus "Clamp Down on Anti-Revolutionary Dissent"
 
 **Credits**
 - Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
