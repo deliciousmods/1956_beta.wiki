@@ -48,6 +48,7 @@
 - Mongolian focuses mentioning the Chinese focus trees have been updated.
 - If the Soviet Union is a puppet with the old Soviet tree Nikolay Yezhov gets removed as advisor.
 - Partially fixed the vanilla issue where Poland will reappear in Soviet lands when the USSR whitepeaces Romania/Iran.
+- Fixed the required states for RK Ostasien and Australasien.
 - [Non-NSB] Random AI for the Soviet Union will no longer break when they are trying to go Tsarist or Fascist.
 - [NCNS] Fixed a rare bug where Manchuria doesn't follow its AI plans.
 - [GoE] Added a missing event to the Fighter Funds event chain.
