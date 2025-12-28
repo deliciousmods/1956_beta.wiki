@@ -21,7 +21,7 @@
 - Tibetan focus "Cult of Personality now removes political power, adds less communist support and adds a Cult of Personality country leader trait.
 - Revamped the Polish economy, historical politics and exile trees.
 - The Honduran communist path now removes the Monroe doctrine from its first enemies so limited expansion becomes possible.
-- Polished the lategame UN security council decisions, for example condensing their list removing irrelevant decisions.
+- Polished the lategame UN security council decisions, for example condensing their list by removing irrelevant decisions.
 - Reichskommissariat states will now automatically return to their original owner if Germany on the defeated side of a peacedeal.
 - The USSR can no longer start the Preemptive Invasion of Iran focus while having a non-aggression pact with them, as if they refuse the demands, the war mission would automatically cancel from the non-aggression pact.
 - Ukrainian Hetman selection has been improved.
