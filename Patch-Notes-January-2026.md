@@ -66,12 +66,11 @@
 - A Vietnamese and a Laotian monarch now use better portraits that were freely introduced in NCNS.
 
 **Localization**
-- In the Event "The Kuomintang Reaches out to us", the first event option will now display correctly.
+- Fixed a missing option name in the "The Kuomintang Reaches out to us" event.
 - Fixed "PAL_already_doing" trigger for a dozen of Palestinian decisions.
-- Fixed the name for Tibetan event "Stalemate At Lhoyü".
-- Fixed a typo in German event "Hitler Killed by Hitman at the Obersalzberg!".
+- Fixed a missing title for the Tibetan event "Stalemate At Lhoyü".
 - Fixed the effect tooltip for RT56 Portuguese focus "Clamp Down on Anti-Revolutionary Dissent"
-- Peruvian focus "Revive the Bolivarian Dream" now has its description.
+- Fixed the description of Peruvian focus "Revive the Bolivarian Dream".
 
 **Credits**
 - Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
