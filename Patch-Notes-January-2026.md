@@ -24,9 +24,9 @@
 - Polished the lategame UN security council decisions, for example condensing their list removing irrelevant decisions.
 - Reichskommissariat states will now automatically return to their original owner if Germany on the defeated side of a peacedeal.
 - The USSR can no longer start the Preemptive Invasion of Iran focus while having a non-aggression pact with them, as if they refuse the demands, the war mission would automatically cancel from the non-aggression pact.
-- The historical Japanese puppets of Laos, Vietnam and Cambodia will now use the correct leaders, and will use their new portraits as well.
 - Ukrainian Hetman selection has been improved.
 - Replaced country leader trait from Undecided to Indecisive to Scotland's fascist leader William Weir Gilmour.
+- [NCNS] The historical Japanese puppets of Laos, Vietnam and Cambodia will now use the correct leaders.
 - [Non-LaR] Rt56 Indian focus "Central Bureau of Investigation" has non-DLC effects instead of being bypassed.
 - [Non-NSB] Lithuanian focus "Exile Voldemaras" can be completed with less world tension or by being at war.
 
@@ -50,6 +50,7 @@
 - If the Soviet Union is a puppet with the old Soviet tree Nikolay Yezhov gets removed as advisor.
 - Partially fixed the vanilla issue where Poland will reappear in Soviet lands when the USSR whitepeaces Romania/Iran.
 - Fixed the required states for RK Ostasien and Australasien.
+- Fixed lategame German occupation zone decisions not saving variables correctly, leading to other nations stealing your land.
 - [Non-NSB] Random AI for the Soviet Union will no longer break when they are trying to go Tsarist or Fascist.
 - [AAT/GoE] RT56 Afghanistan no longer has base game MIOs.
 - [GD] Hungarian demand to restore the Habsburgs in Spain will always be refused if Spain is anarchist or communist.
@@ -62,6 +63,7 @@
 
 **GFX**
 - Revamped some portraits for Venezuela.
+- A Vietnamese and a Laotian monarch now use better portraits that were freely introduced in NCNS.
 
 **Localization**
 - In the Event "The Kuomintang Reaches out to us", the first event option will now display correctly.
