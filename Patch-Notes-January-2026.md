@@ -69,6 +69,7 @@
 - Fixed the name for Tibetan event "Stalemate At Lhoyü".
 - Fixed a typo in German event "Hitler Killed by Hitman at the Obersalzberg!".
 - Fixed the effect tooltip for RT56 Portuguese focus "Clamp Down on Anti-Revolutionary Dissent"
+- Peruvian focus "Revive the Bolivarian Dream" now has its description.
 
 **Credits**
 - Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
