@@ -3,6 +3,9 @@
 
 **Additions**
 - Added a couple of new advisors to the United Kingdom.
+- Added Cambodian characters
+- Added Chinese warlord characters
+- Added a king for Katanga (non-aligned and fascist)
 - [NCNS] Added a focus for the Philippines to get a 6th research slot without allying with the USA.
 
 **Adjustments**
@@ -51,6 +54,8 @@
 - Partially fixed the vanilla issue where Poland will reappear in Soviet lands when the USSR whitepeaces Romania/Iran.
 - Fixed the required states for RK Ostasien and Australasien.
 - Fixed lategame German occupation zone decisions not saving variables correctly, leading to other nations stealing your land.
+- Removed duplicated generic MIOs in Korea
+- Removed incorrect trait for a Pakistani general
 - [Non-NSB] Random AI for the Soviet Union will no longer break when they are trying to go Tsarist or Fascist.
 - [AAT/GoE] RT56 Afghanistan no longer has base game MIOs.
 - [GD] Hungarian demand to restore the Habsburgs in Spain will always be refused if Spain is anarchist or communist.
@@ -64,6 +69,9 @@
 **GFX**
 - Revamped some portraits for Venezuela.
 - A Vietnamese and a Laotian monarch now use better portraits that were freely introduced in NCNS.
+- Made better use of generic portraits especially those of Man the Guns
+- Used better pictures for the "Fall of Athens"
+- Added an African themed picture for the "Fall of Istanbul"
 
 **Localization**
 - Fixed a missing option name in the "The Kuomintang Reaches out to us" event.
