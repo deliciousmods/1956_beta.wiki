@@ -30,6 +30,7 @@
 - Ukrainian Hetman selection has been improved.
 - Replaced country leader trait from Undecided to Indecisive to Scotland's fascist leader William Weir Gilmour.
 - [NCNS] The historical Japanese puppets of Laos, Vietnam and Cambodia will now use the correct leaders.
+- [NCNS] Sichuan will always accept integration if China sent them aid during the famine.
 - [Non-LaR] Rt56 Indian focus "Central Bureau of Investigation" has non-DLC effects instead of being bypassed.
 - [Non-NSB] Lithuanian focus "Exile Voldemaras" can be completed with less world tension or by being at war.
 
@@ -37,6 +38,7 @@
 - Warlords will no longer be puppetted by the RoC upon completing "The National Regeneration League Victory".
 - Warlords will no longer spawn factories in impassable states through their focus tree.
 - Fixed half of the National Catastrophe still being visible for the RoC while using their Exile in Taiwan tree.
+- Fixed overlap between the facist three and the land reform tree after the Beijing Coup has taken place.
 - Should the fascist Japanese vacate the home islands, Manchuria will not annex states there.
 - Updated various Japanese events to match vanilla.
 - Fixed parts of the British home fleet starting in Zanzibar instead of Scapa Flow.
