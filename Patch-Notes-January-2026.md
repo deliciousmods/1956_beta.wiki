@@ -7,6 +7,9 @@
 - Added Chinese warlord characters.
 - Added kings as country leaders for Katanga (non-aligned and fascist).
 - Added all of the strategic locations, naval HQ's, and naval supply hubs from vanilla.
+- Added a Soviet event regarding the transpolar flight of Valery Chkalov.
+- Added decisions for Catalonia allowing them to get more cores.
+- Added 4 new Columbian generals.
 - [NCNS] Added a focus for the Philippines to get a 6th research slot without allying with the USA.
 
 **Adjustments**
