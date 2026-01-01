@@ -6,6 +6,7 @@
 - Added Cambodian characters.
 - Added Chinese warlord characters.
 - Added kings as country leaders for Katanga (non-aligned and fascist).
+- Added all of the strategic locations, naval HQ's, and naval supply hubs from vanilla.
 - [NCNS] Added a focus for the Philippines to get a 6th research slot without allying with the USA.
 
 **Adjustments**
