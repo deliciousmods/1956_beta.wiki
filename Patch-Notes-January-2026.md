@@ -31,6 +31,7 @@
 - Ukrainian Hetman selection has been improved.
 - Replaced country leader trait from Undecided to Indecisive to Scotland's fascist leader William Weir Gilmour.
 - [NCNS] The historical Japanese puppets of Laos, Vietnam and Cambodia will now use the correct leaders.
+- [NCNS] Chiang should now have his DLC traits if the DLC tree is enabled.
 - [NCNS] Sichuan will always accept integration if China sent them aid during the famine.
 - [Non-LaR] Rt56 Indian focus "Central Bureau of Investigation" has non-DLC effects instead of being bypassed.
 - [Non-NSB] Lithuanian focus "Exile Voldemaras" can be completed with less world tension or by being at war.
@@ -46,6 +47,7 @@
 - The Qing Dynasty will gain adequate party popularity if restored via event.
 - Japanese army chiefs now have the correct requirements.
 - Japanese generals and admirals should now switch sides appropriately during the civil war.
+- Fixed Nanjing Wireless Electronics Plant requiring Finnmark.
 - Fixed some Japanese decisions that interact with other Asian nations not working correctly.
 - German Molotov Ribbentrop focus no longer continues when conditions are no longer met to avoid a situation where the USSR gets the event while at war with Germany.
 - Fixed the Algerian event "A Bloody Takeover" not transferring the non-communist unit leader.
@@ -65,16 +67,19 @@
 - [GoE] Added a missing event to the Fighter Funds event chain.
 - [NCNS] Fixed a rare bug where Manchuria doesn't follow its AI plans.
 - [NCNS] The Kumul Khanate will gain a core on Dabancheng when spawning.
+- [NCNS] Updated Chinese unification gamerules to account for NCNS Warlords.
 - [NCNS] Fix Philippines Hispanic decisions not being able to target Chile and a few other countries.
 - [NCNS] Fixed a variety of interactions with Chinese characters not working as intended due to new DLC traits being missing.
 - [NCNS] "Align KMT Remnants" focus no longer requires a non-existing focus and thus can be completed with NCNS tree enabled.
 
 **GFX**
 - Revamped some portraits for Venezuela.
+- Replaced New Zealand's Joseph Savage R56 portrait with Vanilla's.
 - A Vietnamese and a Laotian monarch now use better portraits that were freely introduced in NCNS.
 - Made better use of generic portraits, especially those of Man the Guns.
 - Used better pictures for the "Fall of Athens".
 - Added an African themed picture for the "Fall of Istanbul".
+- [NCNS] Ma Hushan's vanilla portrait has been prioritized for DLC owners.
 
 **Localization**
 - Fixed a missing option name in the "The Kuomintang Reaches out to us" event.
