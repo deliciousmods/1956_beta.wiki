@@ -1,5 +1,5 @@
 **Highlights**
-- null
+- Major polishing efforts to NCNS content.
 
 **Additions**
 - Added a couple of new advisors to the United Kingdom.
