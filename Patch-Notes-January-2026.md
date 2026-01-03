@@ -33,6 +33,7 @@
 - The USSR can no longer start the Preemptive Invasion of Iran focus while having a non-aggression pact with them, as if they refuse the demands, the war mission would automatically cancel from the non-aggression pact.
 - Ukrainian Hetman selection has been improved.
 - Replaced country leader trait from Undecided to Indecisive to Scotland's fascist leader William Weir Gilmour.
+- Slightly moved railway gun techs so it doesn't give the impression that some only unlock in 1939.
 - [NCNS] The historical Japanese puppets of Laos, Vietnam and Cambodia will now use the correct leaders.
 - [NCNS] Chiang should now have his DLC traits if the DLC tree is enabled.
 - [NCNS] Sichuan will always accept integration if China sent them aid during the famine.
