@@ -34,6 +34,7 @@
 - Ukrainian Hetman selection has been improved.
 - Replaced country leader trait from Undecided to Indecisive to Scotland's fascist leader William Weir Gilmour.
 - Slightly moved railway gun techs so it doesn't give the impression that some only unlock in 1939.
+- Warlords may now subjugate themselves to Japan in 1938 on the relevant path if the Sino-Japanese War has not begun.
 - [NCNS] The historical Japanese puppets of Laos, Vietnam and Cambodia will now use the correct leaders.
 - [NCNS] Chiang should now have his DLC traits if the DLC tree is enabled.
 - [NCNS] Sichuan will always accept integration if China sent them aid during the famine.
@@ -43,6 +44,8 @@
 **Bugfixes**
 - Warlords will no longer be puppetted by the RoC upon completing "The National Regeneration League Victory".
 - Warlords will no longer spawn factories in impassable states through their focus tree.
+- Warlords will no longer incorrectly get the decision category "Seek Japanese Support" on the new tree.
+- Lingering KMT Opposition will be removed upon Japan accepting the Warlord joining them.
 - Fixed half of the National Catastrophe still being visible for the RoC while using their Exile in Taiwan tree.
 - Fixed overlap between the facist three and the land reform tree after the Beijing Coup has taken place.
 - Should the fascist Japanese vacate the home islands, Manchuria will not annex states there.
