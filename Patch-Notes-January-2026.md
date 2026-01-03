@@ -34,6 +34,7 @@
 - Ukrainian Hetman selection has been improved.
 - Replaced country leader trait from Undecided to Indecisive to Scotland's fascist leader William Weir Gilmour.
 - Slightly moved railway gun techs so it doesn't give the impression that some only unlock in 1939.
+- [AAT] halved the focus time of "Expand the Jiangnan Shipyard Group" and made it give the appropriate MIO 3000 funds.
 - Warlords may now subjugate themselves to Japan in 1938 on the relevant path if the Sino-Japanese War has not begun.
 - [NCNS] The historical Japanese puppets of Laos, Vietnam and Cambodia will now use the correct leaders.
 - [NCNS] Chiang should now have his DLC traits if the DLC tree is enabled.
@@ -73,6 +74,7 @@
 - Manchuria will no longer turn non-Aligned upon completing Our Place in the Empire, avoiding a game-over upon the Conspiracy's Launch.
 - [Non-NSB] Random AI for the Soviet Union will no longer break when they are trying to go Tsarist or Fascist.
 - [AAT/GoE] RT56 Afghanistan no longer has base game MIOs.
+- [AAT] The Focus "Expand the Jiangnan Shipyard Group" will no longer show an invalid pre-AAT tooltip.
 - [GD] Hungarian demand to restore the Habsburgs in Spain will always be refused if Spain is anarchist or communist.
 - [GoE] Added a missing event to the Fighter Funds event chain.
 - [NCNS] Fixed a rare bug where Manchuria doesn't follow its AI plans.
