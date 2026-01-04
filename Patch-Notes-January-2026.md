@@ -36,6 +36,8 @@
 - Slightly moved railway gun techs so it doesn't give the impression that some only unlock in 1939.
 - Warlords may now subjugate themselves to Japan in 1938 on the relevant path if the Sino-Japanese War has not begun.
 - [AAT] halved the focus time of "Expand the Jiangnan Shipyard Group" and made it give the appropriate MIO 3000 funds.
+- [AAT] Focus locked Chinese MIOs will now always start with at least 750 Funds.
+- [AAT-NCNS] Focus locked Chinese MIOs will now be available with the DLC tree with a new focus prerequisite.
 - [NCNS] The historical Japanese puppets of Laos, Vietnam and Cambodia will now use the correct leaders.
 - [NCNS] Chiang should now have his DLC traits if the DLC tree is enabled.
 - [NCNS] Sichuan will always accept integration if China sent them aid during the famine.
@@ -83,6 +85,7 @@
 - [NCNS] Fix Philippines Hispanic decisions not being able to target Chile and a few other countries.
 - [NCNS] Fixed a variety of interactions with Chinese characters not working as intended due to new DLC traits being missing.
 - [NCNS] "Align KMT Remnants" focus no longer requires a non-existing focus and thus can be completed with NCNS tree enabled.
+- [NCNS] DLC Tree China will no longer Start with the "Broken Military Industry" National Spirit.
 
 **GFX**
 - Revamped some portraits for Venezuela.
