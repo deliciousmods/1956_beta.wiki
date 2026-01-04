@@ -1,5 +1,7 @@
 **Highlights**
 - Major polishing efforts to NCNS content.
+- Removed the pesky 'Object to Attaché' decision
+- Northeastern Army, Guandong, Shandong and Hebei-Chahar now have access to RT56's warlord tree and exist on the map for non-NCNS owners.
 
 **Additions**
 - Added a couple of new advisors to the United Kingdom.
@@ -81,6 +83,8 @@
 - [GoE] Added a missing event to the Fighter Funds event chain.
 - [NCNS] Fixed a rare bug where Manchuria doesn't follow its AI plans.
 - [NCNS] The Kumul Khanate will gain a core on Dabancheng when spawning.
+- [NCNS] Fixed Kumul Khanate being unable to form Greater Mongolia and Turkestan.
+- [NCNS] Fixed Kumul Khanate's starting ideas and unique focuses being missing.
 - [NCNS] Updated Chinese unification gamerules to account for NCNS Warlords.
 - [NCNS] Fix Philippines Hispanic decisions not being able to target Chile and a few other countries.
 - [NCNS] Fixed a variety of interactions with Chinese characters not working as intended due to new DLC traits being missing.
