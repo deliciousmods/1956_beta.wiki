@@ -38,9 +38,10 @@
 - Replaced country leader trait from Undecided to Indecisive to Scotland's fascist leader William Weir Gilmour.
 - Slightly moved railway gun techs so it doesn't give the impression that some only unlock in 1939.
 - Warlords may now subjugate themselves to Japan in 1938 on the relevant path if the Sino-Japanese War has not begun.
+- Guided anti-ship missile is available once again.
 - [AAT] halved the focus time of "Expand the Jiangnan Shipyard Group" and made it give the appropriate MIO 3000 funds.
 - [AAT] Focus locked Chinese MIOs will now always start with at least 750 Funds.
-- [AAT-NCNS] Focus locked Chinese MIOs will now be available with the DLC tree with a new focus prerequisite.
+- [AAT/NCNS] Focus locked Chinese MIOs will now be available with the DLC tree with a new focus prerequisite.
 - [NCNS] The historical Japanese puppets of Laos, Vietnam and Cambodia will now use the correct leaders.
 - [NCNS] Chiang should now have his DLC traits if the DLC tree is enabled.
 - [NCNS] Sichuan will always accept integration if China sent them aid during the famine.
