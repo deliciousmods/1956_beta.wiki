@@ -78,6 +78,7 @@
 - Fixed an Anglo-Egyptian Conference decision being unavailable at all times due to some changes elsewhere.
 - Venezuelan Oil economic laws now have base consumer goods instead of consumer goods factor.
 - Manchuria will no longer turn non-Aligned upon completing Our Place in the Empire, avoiding a game-over upon the Conspiracy's Launch.
+- Restored Mengukuo's Suiyan Campaign as a limited war since puppets can't field their own troops in border wars since NCNS.
 - [Non-NSB] Random AI for the Soviet Union will no longer break when they are trying to go Tsarist or Fascist.
 - [AAT/GoE] RT56 Afghanistan no longer has base game MIOs.
 - [AAT] The Focus "Expand the Jiangnan Shipyard Group" will no longer show an invalid pre-AAT tooltip.
