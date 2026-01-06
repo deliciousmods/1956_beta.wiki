@@ -76,7 +76,7 @@
 - Removed duplicated generic MIOs in Korea.
 - Removed an incorrect trait for a Pakistani general.
 - Fixed an Anglo-Egyptian Conference decision being unavailable at all times due to some changes elsewhere.
-- Venezuelan Oil economic laws now has base consumer goods instead of consumer goods factor.
+- Venezuelan Oil economic laws now have base consumer goods instead of consumer goods factor.
 - Manchuria will no longer turn non-Aligned upon completing Our Place in the Empire, avoiding a game-over upon the Conspiracy's Launch.
 - [Non-NSB] Random AI for the Soviet Union will no longer break when they are trying to go Tsarist or Fascist.
 - [AAT/GoE] RT56 Afghanistan no longer has base game MIOs.
