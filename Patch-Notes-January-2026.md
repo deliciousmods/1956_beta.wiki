@@ -39,6 +39,7 @@
 - Slightly moved railway gun techs so it doesn't give the impression that some only unlock in 1939.
 - Warlords may now subjugate themselves to Japan in 1938 on the relevant path if the Sino-Japanese War has not begun.
 - Guided anti-ship missile is available once again.
+- Rt56 Lithuanian focus "Exile Voldemaras" can be completed with less world tension or by being at war.
 - [AAT] halved the focus time of "Expand the Jiangnan Shipyard Group" and made it give the appropriate MIO 3000 funds.
 - [AAT] Focus locked Chinese MIOs will now always start with at least 750 Funds.
 - [AAT/NCNS] Focus locked Chinese MIOs will now be available with the DLC tree with a new focus prerequisite.
@@ -46,7 +47,6 @@
 - [NCNS] Chiang should now have his DLC traits if the DLC tree is enabled.
 - [NCNS] Sichuan will always accept integration if China sent them aid during the famine.
 - [Non-LaR] Rt56 Indian focus "Central Bureau of Investigation" has non-DLC effects instead of being bypassed.
-- [Non-NSB] Lithuanian focus "Exile Voldemaras" can be completed with less world tension or by being at war.
 
 **Bugfixes**
 - Warlords will no longer be puppetted by the RoC upon completing "The National Regeneration League Victory".
