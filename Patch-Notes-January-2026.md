@@ -67,7 +67,7 @@
 - Fixed overlap between the facist three and the land reform tree after the Beijing Coup has taken place.
 - Should the fascist Japanese vacate the home islands, Manchuria will not annex states there.
 - Updated various Japanese events to match vanilla.
-- Fixed parts of the British home fleet starting in Zanzibar instead of Scapa Flow.
+- Fixed parts of the British home fleet starting in Zanzibar instead of Scapa Flow and made Scapa Flow a natural harbor.
 - The Qing Dynasty will gain adequate party popularity if restored via event.
 - Japanese army chiefs now have the correct requirements.
 - Japanese generals and admirals should now switch sides appropriately during the civil war.
