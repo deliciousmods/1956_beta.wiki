@@ -93,6 +93,7 @@
 - [AAT/GoE] RT56 Afghanistan no longer has base game MIOs.
 - [AAT] The Focus "Expand the Jiangnan Shipyard Group" will no longer show an invalid pre-AAT tooltip.
 - [GD] Hungarian demand to restore the Habsburgs in Spain will always be refused if Spain is anarchist or communist.
+- [GD] Fixed Congan state names breaking sometimes.
 - [GoE] Added a missing event to the Fighter Funds event chain.
 - [NCNS] Fixed a rare bug where Manchuria doesn't follow its AI plans.
 - [NCNS] Fix missing cores and broken content for the Kumul Khanate.
