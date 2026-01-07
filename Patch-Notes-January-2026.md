@@ -2,6 +2,7 @@
 - Major polishing efforts to NCNS content.
 - Removed the pesky 'Object to Attaché' decision
 - Northeastern Army, Guandong, Shandong and Hebei-Chahar now have access to RT56's warlord tree and exist on the map for non-NCNS owners.
+- Expanded Focus tree for Australia, new military ideas, and MIO for CAS.
 
 **Additions**
 - Added a couple of new advisors to the United Kingdom.
@@ -13,6 +14,8 @@
 - Added decisions for Catalonia allowing them to get more cores.
 - Added 4 new Columbian generals.
 - Added the port and airbase restrictions for island and small islands.
+- Added 15 new focuses across army, navy, airforce, and ecomomic branches of Australian focus tree.
+- Added new army and navy ideas for Australia.
 - [Non-NCNS] Added a focus for Chinese Soviet Republic to conquer Northeastern Army.
 - [NCNS] Added a focus for the Philippines to get a 6th research slot without allying with the USA.
 
@@ -40,6 +43,11 @@
 - Slightly moved railway gun techs so it doesn't give the impression that some only unlock in 1939.
 - Warlords may now subjugate themselves to Japan in 1938 on the relevant path if the Sino-Japanese War has not begun.
 - Guided anti-ship missile is available once again.
+- 20 economic ideas for Australia have been merged into 1 dynamic modifier.
+- Several Australian focuses have been shortened to 50 or 35 days or had their rewards slightly increased.
+- Australian steel production has been moved to historical location.
+- 'Control ABC' focus for Australia moved to shared Communist-Fascist branch and now boosts ideology based on branch taken.
+
 - Rt56 Lithuanian focus "Exile Voldemaras" can be completed with less world tension or by being at war.
 - [AAT] halved the focus time of "Expand the Jiangnan Shipyard Group" and made it give the appropriate MIO 3000 funds.
 - [AAT] Focus locked Chinese MIOs will now always start with at least 750 Funds.
@@ -100,6 +108,7 @@
 - Made better use of generic portraits, especially those of Man the Guns.
 - Used better pictures for the "Fall of Athens".
 - Added an African themed picture for the "Fall of Istanbul".
+- Many focus icons for Australia have been updated to newer existing icons.
 - [NCNS] Ma Hushan's vanilla portrait has been prioritized for DLC owners.
 
 **Localization**
