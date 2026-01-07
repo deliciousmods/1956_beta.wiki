@@ -48,8 +48,8 @@
 - Australian steel production has been moved to historical location.
 - 'Control ABC' focus for Australia moved to shared Communist-Fascist branch and now boosts ideology based on branch taken.
 - Commonwealth Aircraft Corporation MIO for Australia can now also produce CAS.
-
 - Rt56 Lithuanian focus "Exile Voldemaras" can be completed with less world tension or by being at war.
+- Disabled and hid faction joining for faction leaders that vanilla had made available under certain circumstances, meant for the US to join the Allies.
 - [AAT] halved the focus time of "Expand the Jiangnan Shipyard Group" and made it give the appropriate MIO 3000 funds.
 - [AAT] Focus locked Chinese MIOs will now always start with at least 750 Funds.
 - [AAT/NCNS] Focus locked Chinese MIOs will now be available with the DLC tree with a new focus prerequisite.
