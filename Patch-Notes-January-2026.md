@@ -47,6 +47,7 @@
 - Several Australian focuses have been shortened to 50 or 35 days or had their rewards slightly increased.
 - Australian steel production has been moved to historical location.
 - 'Control ABC' focus for Australia moved to shared Communist-Fascist branch and now boosts ideology based on branch taken.
+- Commonwealth Aircraft Corporation MIO for Australia can now also produce CAS.
 
 - Rt56 Lithuanian focus "Exile Voldemaras" can be completed with less world tension or by being at war.
 - [AAT] halved the focus time of "Expand the Jiangnan Shipyard Group" and made it give the appropriate MIO 3000 funds.
