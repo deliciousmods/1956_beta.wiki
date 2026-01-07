@@ -12,6 +12,7 @@
 - Added a Soviet event regarding the transpolar flight of Valery Chkalov.
 - Added decisions for Catalonia allowing them to get more cores.
 - Added 4 new Columbian generals.
+- Added the port and airbase restrictions for island and small islands.
 - [Non-NCNS] Added a focus for Chinese Soviet Republic to conquer Northeastern Army.
 - [NCNS] Added a focus for the Philippines to get a 6th research slot without allying with the USA.
 
