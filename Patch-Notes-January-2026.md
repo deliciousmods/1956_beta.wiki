@@ -13,8 +13,7 @@
 - Added a Soviet event regarding the transpolar flight of Valery Chkalov.
 - Added decisions for Catalonia allowing them to get more cores.
 - Added 4 new Columbian generals.
-- Added the port and airbase restrictions for island and small islands.
-- Added 15 new focuses across army, navy, airforce, and ecomomic branches of Australian focus tree.
+- Added 15 new focuses across army, navy, airforce, and economic branches of Australian focus tree.
 - Added new army and navy ideas for Australia.
 - [Non-NCNS] Added a focus for Chinese Soviet Republic to conquer Northeastern Army.
 - [NCNS] Added a focus for the Philippines to get a 6th research slot without allying with the USA.
@@ -50,6 +49,7 @@
 - Commonwealth Aircraft Corporation MIO for Australia can now also produce CAS.
 - Rt56 Lithuanian focus "Exile Voldemaras" can be completed with less world tension or by being at war.
 - Disabled and hid faction joining for faction leaders that vanilla had made available under certain circumstances, meant for the US to join the Allies.
+- Adopted vanilla's port and airbase restrictions for island and small islands, made Scapa Flow a natural harbor to compensate.
 - [AAT] halved the focus time of "Expand the Jiangnan Shipyard Group" and made it give the appropriate MIO 3000 funds.
 - [AAT] Focus locked Chinese MIOs will now always start with at least 750 Funds.
 - [AAT/NCNS] Focus locked Chinese MIOs will now be available with the DLC tree with a new focus prerequisite.
