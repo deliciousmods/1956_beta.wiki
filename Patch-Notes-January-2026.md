@@ -64,7 +64,7 @@
 - Warlords will no longer incorrectly get the decision category "Seek Japanese Support" on the new tree.
 - Lingering KMT Opposition will be removed upon Japan accepting the Warlord joining them.
 - Fixed half of the National Catastrophe still being visible for the RoC while using their Exile in Taiwan tree.
-- Fixed overlap between the facist three and the land reform tree after the Beijing Coup has taken place.
+- Fixed overlap between the fascist three and the land reform tree after the Beijing Coup has taken place.
 - Should the fascist Japanese vacate the home islands, Manchuria will not annex states there.
 - Updated various Japanese events to match vanilla.
 - Fixed parts of the British home fleet starting in Zanzibar instead of Scapa Flow and made Scapa Flow a natural harbor.
