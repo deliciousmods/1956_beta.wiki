@@ -15,6 +15,7 @@
 - Added 4 new Columbian generals.
 - Added 15 new focuses across army, navy, airforce, and economic branches of Australian focus tree.
 - Added new army and navy ideas for Australia.
+- In the absence of any chief of army or any chief of navy, the first recruited general/admiral will automatically become chief of army/navy.
 - [Non-NCNS] Added a focus for Chinese Soviet Republic to conquer Northeastern Army.
 - [NCNS] Added a focus for the Philippines to get a 6th research slot without allying with the USA.
 
