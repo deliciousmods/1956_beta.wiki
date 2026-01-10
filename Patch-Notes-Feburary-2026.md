@@ -8,7 +8,7 @@
 - null
 
 **Bugfixes**
-- null
+- RT56 Portuguese decisions "Proclaim Porto-Brazilian Reunification" and "Restore the Iberian Union" won't show up if Portugal unifies with Brazil.
 
 **GFX**
 - null
