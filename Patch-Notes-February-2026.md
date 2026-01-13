@@ -16,7 +16,7 @@
 - Told American AI to do Operation Torch again when Vichy is their enemy since it was practically never happening anymore.
 
 **GFX**
-- null
+- Vichy French flags have been reverted to their pre-January 2026 Update variants.
 
 **Localization**
 - Rewards for the Chinese "Factionalism in the Young China Party" BoP decisions have been fixed.
