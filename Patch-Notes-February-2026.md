@@ -8,6 +8,7 @@
 - null
 
 **Bugfixes**
+- Fix fascist leader for Iraq being a generic instead of Rashid Ali Algaylani.
 - RT56 Portuguese decisions "Proclaim Porto-Brazilian Reunification" and "Restore the Iberian Union" won't show up if Portugal unifies with Brazil.
 
 **AI**
