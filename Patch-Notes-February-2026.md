@@ -10,6 +10,11 @@
 **Bugfixes**
 - RT56 Portuguese decisions "Proclaim Porto-Brazilian Reunification" and "Restore the Iberian Union" won't show up if Portugal unifies with Brazil.
 
+**AI**
+- Told Irish democratic AI to hire an advisor that will keep them democratic to avoid them slowly drifting fascist.
+- Told British AI to put its troops around Iraq when they threaten to suspend the British-Iraqi treaty.
+- Told American AI to do Operation Torch again since it was practically never happening anymore.
+
 **GFX**
 - null
 
