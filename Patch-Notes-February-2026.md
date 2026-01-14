@@ -14,7 +14,6 @@
 **AI**
 - Told Irish democratic AI to hire an advisor that will keep them democratic to avoid them slowly drifting fascist.
 - Told British AI to put its troops around Iraq when they threaten to suspend the British-Iraqi treaty.
-- Told American AI to do Operation Torch again when Vichy is their enemy since it was practically never happening anymore.
 - Fixed multiple issues with the historical Argentinian AI that we inherited from vanilla.
 
 **GFX**
