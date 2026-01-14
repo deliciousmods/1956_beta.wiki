@@ -5,11 +5,14 @@
 - null
 
 **Adjustments**
-- null
+- Several of Northeastern Army's focuses now have unique bypass conditions so that there's ways to fire the Xi'an Incident and move through the Sixth Encirclement Campaign branches if you subjugate yourself to China via focus.
+- Northeastern Army's focuses that set you down the "Opposition" warlord path will now set you independent if you are a subject of China.
+- [NCNS] Northeastern Army's focus "Revive the Beiyang Government" will now put you down the "Opposition" warlord path.
 
 **Bugfixes**
 - Fix fascist leader for Iraq being a generic instead of Rashid Ali Algaylani.
 - RT56 Portuguese decision "Restore the Iberian Union" won't show up if Portugal unifies with Brazil and then flips communist/democratic.
+- [NCNS] Fixed a wargoal from the focus "March on the Clique's" not correctly targeting Gansu-Ma.
 
 **AI**
 - Told Irish democratic AI to hire an advisor that will keep them democratic to avoid them slowly drifting fascist.
