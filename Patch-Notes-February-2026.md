@@ -9,7 +9,7 @@
 
 **Bugfixes**
 - Fix fascist leader for Iraq being a generic instead of Rashid Ali Algaylani.
-- RT56 Portuguese decisions "Proclaim Porto-Brazilian Reunification" and "Restore the Iberian Union" won't show up if Portugal unifies with Brazil.
+- RT56 Portuguese decision "Restore the Iberian Union" won't show up if Portugal unifies with Brazil and then flips communist/democratic.
 
 **AI**
 - Told Irish democratic AI to hire an advisor that will keep them democratic to avoid them slowly drifting fascist.
