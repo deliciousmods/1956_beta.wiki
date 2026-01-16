@@ -7,6 +7,7 @@
 **Adjustments**
 - Several of Northeastern Army's focuses now have unique bypass conditions so that there's ways to fire the Xi'an Incident and move through the Sixth Encirclement Campaign branches if you subjugate yourself to China via focus.
 - Northeastern Army's focuses that set you down the "Opposition" warlord path will now set you independent if you are a subject of China.
+- [AAT] "Ebba Palmstiernas war against inequality" Swedish decisions hide after one of them is done.
 - [NCNS] Northeastern Army's focus "Revive the Beiyang Government" will now put you down the "Opposition" warlord path.
 
 **Bugfixes**
