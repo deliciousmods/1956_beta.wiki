@@ -15,6 +15,7 @@
 - Fix fascist leader for Iraq being a generic instead of Rashid Ali Algaylani.
 - RT56 Portuguese decision "Restore the Iberian Union" won't show up if Portugal unifies with Brazil and then flips communist/democratic.
 - Added several cancel conditions to one of Poland's border war missions to avoid unfair penalties such as when the German civil war had ended.
+- Fix about 20 advisors from all over the world unintentionally disappearing once other advisors were hired because of coding mistakes.
 - [NCNS] Fixed a wargoal from the focus "March on the Clique's" not correctly targeting Gansu-Ma.
 
 **AI**
