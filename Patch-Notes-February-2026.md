@@ -7,7 +7,7 @@
 **Adjustments**
 - Several of Northeastern Army's focuses now have unique bypass conditions so that there's ways to fire the Xi'an Incident and move through the Sixth Encirclement Campaign branches if you subjugate yourself to China via focus.
 - Northeastern Army's focuses that set you down the "Opposition" warlord path will now set you independent if you are a subject of China.
-- Shortened Poland's focus to start a border war against Germany during their civil war as even when AI played it, it was unusable due to it being over already.
+- Shortened one of Poland's focuses to start a border war against Germany during their civil war as even when AI played it, it was unusable due to it being over already.
 - [AAT] "Ebba Palmstiernas war against inequality" Swedish decisions hide after one of them is done.
 - [NCNS] Northeastern Army's focus "Revive the Beiyang Government" will now put you down the "Opposition" warlord path.
 
