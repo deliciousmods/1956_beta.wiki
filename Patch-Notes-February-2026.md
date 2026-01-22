@@ -5,6 +5,7 @@
 - null
 
 **Adjustments**
+- Further reverted vanilla's horrible world tension changes by removing the tension reduction from annexing cores.
 - Several of Northeastern Army's focuses now have unique bypass conditions so that there's ways to fire the Xi'an Incident and move through the Sixth Encirclement Campaign branches if you subjugate yourself to China via focus.
 - Northeastern Army's focuses that set you down the "Opposition" warlord path will now set you independent if you are a subject of China.
 - Shortened one of Poland's focuses to start a border war against Germany during their civil war as even when AI played it, it was unusable due to it being over already.
