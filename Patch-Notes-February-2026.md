@@ -2,7 +2,7 @@
 - null
 
 **Additions**
-- Added Reggiane MIO for Italy.
+- Added Reggiane agile fighter MIO for Italy.
 
 **Adjustments**
 - Further reverted vanilla's horrible world tension changes by removing the tension reduction from annexing cores.
