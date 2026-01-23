@@ -3,14 +3,18 @@
 
 **Additions**
 - Added Reggiane agile fighter MIO for Italy.
+- Various limited surrender decisions have been added for the leader of the Chinese United Front after 2.5 years of war with Japan.
 
 **Adjustments**
 - Further reverted vanilla's horrible world tension changes by removing the tension reduction from annexing cores.
 - Several of Northeastern Army's focuses now have unique bypass conditions so that there's ways to fire the Xi'an Incident and move through the Sixth Encirclement Campaign branches if you subjugate yourself to China via focus.
+- The Northeastern Army will bypass all Xian incident focuses if Chiang Kai-Shek no longer leads China.
 - Northeastern Army's focuses that set you down the "Opposition" warlord path will now set you independent if you are a subject of China.
 - Shortened one of Poland's focuses to start a border war against Germany during their civil war as even when AI played it, it was unusable due to it being over already. This may still sometimes be the case, but the fascist anti-German path (which actually turns democratic) has even faster access.
 - Nikita Khrushchev will be unassigned with the "Trotskyist Coup" event in the old tree.
 - The Polish State cosmetic tag no longer overrides the Polish-Lithuanian Commonwealth one.
+- Manchurian advisors locked to being a subject of Japan's will be available for independent Manchuria if it is monarchist/fascist and Japan has gone democratic/communist.
+- The RoC's focus to deal with XIC has been tweaked if the PRC does not exist and bypasses if the RoC has allowed relocation for the XIC.
 - [AAT] "Ebba Palmstiernas war against inequality" Swedish decisions hide after one of them is done.
 - [NCNS] Northeastern Army's focus "Revive the Beiyang Government" will now put you down the "Opposition" warlord path.
 
@@ -19,14 +23,19 @@
 - RT56 Portuguese decision "Restore the Iberian Union" won't show up if Portugal unifies with Brazil and then flips communist/democratic.
 - Added several cancel conditions to one of Poland's border war missions to avoid unfair penalties such as when the German civil war had ended.
 - Fix about 20 advisors from all over the world unintentionally disappearing once other advisors were hired because of coding mistakes.
+- The KMT's national treasure system will work correctly again.
 - [NCNS] Fixed a wargoal from the focus "March on the Clique's" not correctly targeting Gansu-Ma.
+- [NON-NCNS] Fixed the nationalism branch from firing the Xian Incident an extra time due to overlapping mechanics.
 
 **AI**
+- The Various Japanese Subject Chinas have been streamlined to prevent double formation.
+- The RoC will no longer start border wars while in the process of losing a war or while at war with a major.
 - Told Irish democratic AI to hire an advisor that will keep them democratic to avoid them slowly drifting fascist.
 - Fixed multiple issues with the historical Argentinian AI that we inherited from vanilla.
 
 **GFX**
 - Vichy French flags have been reverted to their pre-January 2026 Update variants.
+- Various placeholder event GFX for the RoC have been replaced.
 
 **Localization**
 - Rewards for the Chinese "Factionalism in the Young China Party" BoP decisions have been fixed.
