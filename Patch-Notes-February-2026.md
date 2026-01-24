@@ -7,6 +7,7 @@
 
 **Adjustments**
 - Further reverted vanilla's horrible world tension changes by removing the tension reduction from annexing cores.
+- The Qinghai Ma Clique will gain wargoals on the minor Ma Warlords upon the Islamic civil war's launch.
 - Several of Northeastern Army's focuses now have unique bypass conditions so that there's ways to fire the Xi'an Incident and move through the Sixth Encirclement Campaign branches if you subjugate yourself to China via focus.
 - The Northeastern Army will bypass all Xian incident focuses if Chiang Kai-Shek no longer leads China.
 - Northeastern Army's focuses that set you down the "Opposition" warlord path will now set you independent if you are a subject of China.
