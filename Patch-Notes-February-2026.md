@@ -7,6 +7,7 @@
 
 **Adjustments**
 - Further reverted vanilla's horrible world tension changes by removing the tension reduction from annexing cores.
+- Disabled faction inviting of faction leaders that vanilla had set to be allowed under certain circumstances.
 - The Qinghai Ma Clique will gain wargoals on the minor Ma Warlords upon the Islamic civil war's launch.
 - Upon the Islamic civil war, various spawn ins have been added.
 - Various focus times in both islamic warlord paths have been reduced.
@@ -27,6 +28,7 @@
 - Added several cancel conditions to one of Poland's border war missions to avoid unfair penalties such as when the German civil war had ended.
 - Fix about 20 advisors from all over the world unintentionally disappearing once other advisors were hired because of coding mistakes.
 - The KMT's national treasure system will work correctly again.
+- Fix faction goal "Control the Danish Belts" requiring Suez.
 - [NCNS] Fixed a wargoal from the focus "March on the Clique's" not correctly targeting Gansu-Ma.
 - [NON-NCNS] Fixed the nationalism branch from firing the Xian Incident an extra time due to overlapping mechanics.
 
