@@ -17,5 +17,5 @@ Common code errors visible in the diff may include:
 Additionally, small errors like unnecessary OR and AND blocks could be commented on to make sure the PR maker doesn't confuse the logic of triggers in the future (OR is default within NOT scopes, everywhere else AND is default).
 
 **In-game**
-* Complete focus trees should always be playtested, ideally play at least one path and potentially ask playtesters to play the others if necessary. The point is to judge the content quality and to visually, and using the error log, check for mistakes.
+* Major content reworks like trees should always be playtested at least partially, ideally play at least one path and potentially ask playtesters to play the others if necessary. The point is to judge the content quality and to visually, and using the error log, check for mistakes.
 * When significant art is removed/replaced it may be nice to do a before/after comparison.
