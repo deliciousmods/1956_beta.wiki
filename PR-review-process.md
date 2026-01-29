@@ -18,4 +18,4 @@ Additionally, small errors like unnecessary OR and AND blocks could be commented
 
 **In-game**
 * Complete focus trees should always be playtested, ideally play at least one path and potentially ask playtesters to play the others if necessary. The point is to judge the content quality and to visually, and using the error log, check for mistakes.
-When significant art is removed/replaced it may be nice to do a before/after comparison.
+* When significant art is removed/replaced it may be nice to do a before/after comparison.
