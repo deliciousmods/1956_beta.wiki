@@ -6,6 +6,7 @@ Assumed setup: -debug argument active
 3. Results: On code PRs, error log only confirms no surface level mistakes have been made, when only new GFX is implemented, it and the list of changed files together are often enough to confirm this was correctly done, except for the occasional misconfigured portrait that leads to smurfs.
 
 **Diff**
+
 Checking the files changed tab mainly serves to check for common code errors, though if you see weird/illogical content rewards/triggers, you could leave notes on those too.
 Common code errors visible in the diff may include:
 * A new focus icon being defined, but a shine equivalent missing.
