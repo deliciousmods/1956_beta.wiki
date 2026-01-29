@@ -30,6 +30,7 @@
 - Fix about 20 advisors from all over the world unintentionally disappearing once other advisors were hired because of coding mistakes.
 - The KMT's national treasure system will work correctly again.
 - Fix faction goal "Control the Danish Belts" requiring Suez.
+- Fix Austria's Eisenstadt conference sometimes leading to negative trade cost with Hungary, blocking trade altogether.
 - [NCNS] Fixed a wargoal from the focus "March on the Clique's" not correctly targeting Gansu-Ma.
 - [NON-NCNS] Fixed the nationalism branch from firing the Xian Incident an extra time due to overlapping mechanics.
 
