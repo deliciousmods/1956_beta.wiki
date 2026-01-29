@@ -24,6 +24,7 @@
 
 **Bugfixes**
 - Fix fascist leader for Iraq being a generic instead of Rashid Ali Algaylani.
+- Fix Loatian puppet leader that had been fixed in two conflicting ways in the previous update.
 - RT56 Portuguese decision "Restore the Iberian Union" won't show up if Portugal unifies with Brazil and then flips communist/democratic.
 - Added several cancel conditions to one of Poland's border war missions to avoid unfair penalties such as when the German civil war had ended.
 - Fix about 20 advisors from all over the world unintentionally disappearing once other advisors were hired because of coding mistakes.
