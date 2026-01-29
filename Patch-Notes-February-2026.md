@@ -19,6 +19,7 @@
 - The Polish State cosmetic tag no longer overrides the Polish-Lithuanian Commonwealth one.
 - Manchurian advisors locked to being a subject of Japan's will be available for independent Manchuria if it is monarchist/fascist and Japan has gone democratic/communist.
 - The RoC's focus to deal with XIC has been tweaked if the PRC does not exist and bypasses if the RoC has allowed relocation for the XIC.
+- The PRC's penalties for their troops being attacked by the RoC during the Chinese United Front have been drastically reduced and the event relocalized to be more immersive.
 - [AAT] "Ebba Palmstiernas war against inequality" Swedish decisions hide after one of them is done.
 - [NCNS] Northeastern Army's focus "Revive the Beiyang Government" will now put you down the "Opposition" warlord path.
 
