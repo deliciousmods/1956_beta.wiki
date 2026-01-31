@@ -32,6 +32,7 @@
 - The KMT's national treasure system will work correctly again.
 - Fix faction goal "Control the Danish Belts" requiring Suez.
 - Fix Austria's Eisenstadt conference sometimes leading to negative trade cost with Hungary, blocking trade altogether.
+- Fixed Germany's penalty for reaching 100% cgff while on MEFO bills having no effect.
 - [NCNS] Fixed a wargoal from the focus "March on the Clique's" not correctly targeting Gansu-Ma.
 - [NON-NCNS] Fixed the nationalism branch from firing the Xian Incident an extra time due to overlapping mechanics.
 
