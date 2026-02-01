@@ -33,8 +33,8 @@
 - Fix faction goal "Control the Danish Belts" requiring Suez.
 - Fix Austria's Eisenstadt conference sometimes leading to negative trade cost with Hungary, blocking trade altogether.
 - Fixed Germany's penalty for reaching 100% cgff while on MEFO bills having no effect.
-- [NCNS] Fixed a wargoal from the focus "March on the Clique's" not correctly targeting Gansu-Ma.
 - [NON-NCNS] Fixed the nationalism branch from firing the Xian Incident an extra time due to overlapping mechanics.
+- [NCNS] Fixed a wargoal from the focus "March on the Clique's" not correctly targeting Gansu-Ma.
 
 **AI**
 - The Various Japanese Subject Chinas have been streamlined to prevent double formation.
@@ -45,6 +45,7 @@
 **GFX**
 - Vichy French flags have been reverted to their pre-January 2026 Update variants.
 - Various placeholder event GFX for the RoC have been replaced.
+- Improved several of Siam's leader and advisor portraits.
 
 **Localization**
 - Rewards for the Chinese "Factionalism in the Young China Party" BoP decisions have been fixed.
