@@ -1,5 +1,5 @@
 **Highlights**
-- null
+- The Siamese focus tree and all of its other national content has been completely rebuilt from the ground-up. Please report any bugs or other oddities you encounter!
 
 **Additions**
 - Added Reggiane agile fighter MIO for Italy.
