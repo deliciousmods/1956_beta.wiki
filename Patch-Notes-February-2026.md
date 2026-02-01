@@ -1,11 +1,30 @@
+
+
+
+
+
+
+
+
+
+    
+
+
+
+   
 **Highlights**
 - The Siamese focus tree and all of its other national content has been completely rebuilt from the ground-up. Please report any bugs or other oddities you encounter!
 
 **Additions**
+- Added unique focus tree branches for Kalmykia
 - Added Reggiane agile fighter MIO for Italy.
 - Various limited surrender decisions have been added for the leader of the Chinese United Front after 2.5 years of war with Japan.
+- Added a few warlord commanders
+- Added late game Rangers techs
+
 
 **Adjustments**
+- Replaced some doctrine cost reduction bonuses with doctrine mastery bonuses
 - Further reverted vanilla's horrible world tension changes by removing the tension reduction from annexing cores.
 - Disabled faction inviting of faction leaders that vanilla had set to be allowed under certain circumstances.
 - The Qinghai Ma Clique will gain wargoals on the minor Ma Warlords upon the Islamic civil war's launch.
@@ -20,8 +39,12 @@
 - Manchurian advisors locked to being a subject of Japan's will be available for independent Manchuria if it is monarchist/fascist and Japan has gone democratic/communist.
 - The RoC's focus to deal with XIC has been tweaked if the PRC does not exist and bypasses if the RoC has allowed relocation for the XIC.
 - The PRC's penalties for their troops being attacked by the RoC during the Chinese United Front have been drastically reduced and the event relocalized to be more immersive.
+- Tweaked warlord events to take some defections into account.
 - [AAT] "Ebba Palmstiernas war against inequality" Swedish decisions hide after one of them is done.
 - [NCNS] Northeastern Army's focus "Revive the Beiyang Government" will now put you down the "Opposition" warlord path.
+- [LaR] Germany giving Northern France back to Vichy France will immediately move the capital back to Paris.
+- [LaR] On historical Spain will finish its focus tree in the very late game or if it's at war or in a faction
+
 
 **Bugfixes**
 - Fix fascist leader for Iraq being a generic instead of Rashid Ali Algaylani.
@@ -33,8 +56,11 @@
 - Fix faction goal "Control the Danish Belts" requiring Suez.
 - Fix Austria's Eisenstadt conference sometimes leading to negative trade cost with Hungary, blocking trade altogether.
 - Fixed Germany's penalty for reaching 100% cgff while on MEFO bills having no effect.
+- Eliminated Chinese clones of warlord characters (or added conditions to avoid ubiquity)
+- Added missing plane localization
 - [NON-NCNS] Fixed the nationalism branch from firing the Xian Incident an extra time due to overlapping mechanics.
 - [NCNS] Fixed a wargoal from the focus "March on the Clique's" not correctly targeting Gansu-Ma.
+- [NCNS] Fixed medium faction objectives to conquer Suez and Singapore
 
 **AI**
 - The Various Japanese Subject Chinas have been streamlined to prevent double formation.
@@ -42,10 +68,15 @@
 - Told Irish democratic AI to hire an advisor that will keep them democratic to avoid them slowly drifting fascist.
 - Fixed multiple issues with the historical Argentinian AI that we inherited from vanilla.
 
+  
+
+
 **GFX**
+- Improved the use of portraits for Kalmykia
 - Vichy French flags have been reverted to their pre-January 2026 Update variants.
 - Various placeholder event GFX for the RoC have been replaced.
 - Improved several of Siam's leader and advisor portraits.
+- [BBA] Improved the use of Chinese plane models for the warlords.
 
 **Localization**
 - Rewards for the Chinese "Factionalism in the Young China Party" BoP decisions have been fixed.
