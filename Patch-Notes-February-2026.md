@@ -28,6 +28,7 @@
 - The RoC's focus to deal with XIC has been tweaked if the PRC does not exist and bypasses if the RoC has allowed relocation for the XIC.
 - The PRC's penalties for their troops being attacked by the RoC during the Chinese United Front have been drastically reduced and the event relocalized to be more immersive.
 - Tweaked warlord events to take some defections into account.
+- Ported a vanilla change allowing the USSR to release countries that don't start out as one of its republics.
 - [LaR] Germany giving Northern France back to Vichy France will immediately move the capital back to Paris.
 - [LaR] On historical Spain will finish its focus tree in the very late game or if it's at war or in a faction
 - [AAT] "Ebba Palmstiernas war against inequality" Swedish decisions hide after one of them is done.
@@ -45,7 +46,7 @@
 - Fixed Germany's penalty for reaching 100% cgff while on MEFO bills having no effect.
 - Eliminated Chinese clones of warlord characters (or added conditions to avoid ubiquity)
 - Added missing plane localization
-- Fixed elements of the framgmented USSR gamerule
+- Fixed elements of the fragmented USSR gamerule
 - [NON-NCNS] Fixed the nationalism branch from firing the Xian Incident an extra time due to overlapping mechanics.
 - [NCNS] Fixed a wargoal from the focus "March on the Clique's" not correctly targeting Gansu-Ma.
 - [NCNS] Fixed medium faction objectives to conquer Suez and Singapore
