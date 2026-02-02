@@ -27,10 +27,10 @@
 - The RoC's focus to deal with XIC has been tweaked if the PRC does not exist and bypasses if the RoC has allowed relocation for the XIC.
 - The PRC's penalties for their troops being attacked by the RoC during the Chinese United Front have been drastically reduced and the event relocalized to be more immersive.
 - Tweaked warlord events to take some defections into account.
-- [AAT] "Ebba Palmstiernas war against inequality" Swedish decisions hide after one of them is done.
-- [NCNS] Northeastern Army's focus "Revive the Beiyang Government" will now put you down the "Opposition" warlord path.
 - [LaR] Germany giving Northern France back to Vichy France will immediately move the capital back to Paris.
 - [LaR] On historical Spain will finish its focus tree in the very late game or if it's at war or in a faction
+- [AAT] "Ebba Palmstiernas war against inequality" Swedish decisions hide after one of them is done.
+- [NCNS] Northeastern Army's focus "Revive the Beiyang Government" will now put you down the "Opposition" warlord path.
 
 **Bugfixes**
 - Fix fascist leader for Iraq being a generic instead of Rashid Ali Algaylani.
@@ -44,13 +44,13 @@
 - Fixed Germany's penalty for reaching 100% cgff while on MEFO bills having no effect.
 - Eliminated Chinese clones of warlord characters (or added conditions to avoid ubiquity)
 - Added missing plane localization
-- fixed elements of the framgmented USSR gamerule
+- Fixed elements of the framgmented USSR gamerule
 - [NON-NCNS] Fixed the nationalism branch from firing the Xian Incident an extra time due to overlapping mechanics.
 - [NCNS] Fixed a wargoal from the focus "March on the Clique's" not correctly targeting Gansu-Ma.
 - [NCNS] Fixed medium faction objectives to conquer Suez and Singapore
 
 **AI**
-- The Various Japanese Subject Chinas have been streamlined to prevent double formation.
+- The Various Japanese Subject China's have been streamlined to prevent double formation.
 - The RoC will no longer start border wars while in the process of losing a war or while at war with a major.
 - Told Irish democratic AI to hire an advisor that will keep them democratic to avoid them slowly drifting fascist.
 - Fixed multiple issues with the historical Argentinian AI that we inherited from vanilla.
