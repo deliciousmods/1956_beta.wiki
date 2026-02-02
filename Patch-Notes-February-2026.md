@@ -48,7 +48,7 @@
 
 **Bugfixes**
 - Fix fascist leader for Iraq being a generic instead of Rashid Ali Algaylani.
-- Fix Loatian puppet leader that had been fixed in two conflicting ways in the previous update.
+- Fix Laotian puppet leader that had been fixed in two conflicting ways in the previous update.
 - RT56 Portuguese decision "Restore the Iberian Union" won't show up if Portugal unifies with Brazil and then flips communist/democratic.
 - Added several cancel conditions to one of Poland's border war missions to avoid unfair penalties such as when the German civil war had ended.
 - Fix about 20 advisors from all over the world unintentionally disappearing once other advisors were hired because of coding mistakes.
@@ -58,6 +58,7 @@
 - Fixed Germany's penalty for reaching 100% cgff while on MEFO bills having no effect.
 - Eliminated Chinese clones of warlord characters (or added conditions to avoid ubiquity)
 - Added missing plane localization
+- fixed elements of the framgmented USSR gamerule
 - [NON-NCNS] Fixed the nationalism branch from firing the Xian Incident an extra time due to overlapping mechanics.
 - [NCNS] Fixed a wargoal from the focus "March on the Clique's" not correctly targeting Gansu-Ma.
 - [NCNS] Fixed medium faction objectives to conquer Suez and Singapore
