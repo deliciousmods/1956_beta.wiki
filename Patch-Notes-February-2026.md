@@ -8,6 +8,7 @@
 - Various limited surrender decisions have been added for the leader of the Chinese United Front after 2.5 years of war with Japan.
 - Added a few warlord commanders
 - Added late game Rangers techs
+- [NCNS] The Yunnan and some of the Ma-Clique additions from the 1.17.4 Open Beta have been incorporated into the Road to 56 tree
 
 **Adjustments**
 - Replaced some doctrine cost reduction bonuses with doctrine mastery bonuses
