@@ -1,19 +1,6 @@
-
-
-
-
-
-
-
-
-
-    
-
-
-
-   
 **Highlights**
-- The Siamese focus tree and all of its other national content has been completely rebuilt from the ground-up. Please report any bugs or other oddities you encounter!
+- Incorporated many of the changes from the 1.17.4 Open Beta. Make sure to play with this version of the game for the best experience and to avoid any issues.
+- The Siamese focus tree and all of its other national content has been completely rebuilt from the ground-up. Please report any issuess you encounter, show us what you can accomplish with the new focus tree and most of all have fun!
 
 **Additions**
 - Added unique focus tree branches for Kalmykia
@@ -22,11 +9,11 @@
 - Added a few warlord commanders
 - Added late game Rangers techs
 
-
 **Adjustments**
 - Replaced some doctrine cost reduction bonuses with doctrine mastery bonuses
 - Further reverted vanilla's horrible world tension changes by removing the tension reduction from annexing cores.
 - Disabled faction inviting of faction leaders that vanilla had set to be allowed under certain circumstances.
+- Portugal's fascist-only decision "Integrate the Brazilian Administration" now grants several advisors and commanders to match vanilla behavior.
 - The Qinghai Ma Clique will gain wargoals on the minor Ma Warlords upon the Islamic civil war's launch.
 - Upon the Islamic civil war, various spawn ins have been added.
 - Various focus times in both islamic warlord paths have been reduced.
@@ -44,7 +31,6 @@
 - [NCNS] Northeastern Army's focus "Revive the Beiyang Government" will now put you down the "Opposition" warlord path.
 - [LaR] Germany giving Northern France back to Vichy France will immediately move the capital back to Paris.
 - [LaR] On historical Spain will finish its focus tree in the very late game or if it's at war or in a faction
-
 
 **Bugfixes**
 - Fix fascist leader for Iraq being a generic instead of Rashid Ali Algaylani.
@@ -68,9 +54,6 @@
 - The RoC will no longer start border wars while in the process of losing a war or while at war with a major.
 - Told Irish democratic AI to hire an advisor that will keep them democratic to avoid them slowly drifting fascist.
 - Fixed multiple issues with the historical Argentinian AI that we inherited from vanilla.
-
-  
-
 
 **GFX**
 - Improved the use of portraits for Kalmykia
