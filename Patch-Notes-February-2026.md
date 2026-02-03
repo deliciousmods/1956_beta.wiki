@@ -1,6 +1,7 @@
 **Highlights**
 - Incorporated many of the changes from the 1.17.4 Open Beta. Make sure to play with this version of the game for the best experience and to avoid any issues.
-- The Siamese focus tree and all of its other national content has been completely rebuilt from the ground-up. Please report any issuess you encounter, show us what you can accomplish with the new focus tree and most of all have fun!
+- Both Indian focus trees have received many fixes to long-standing bugs and other issues.
+- The Siamese focus tree and all of its other national content has been completely rebuilt from the ground-up. Please report any issues you encounter, show us what you can accomplish with the new focus tree!
 
 **Additions**
 - Added unique focus tree branches for Kalmykia
@@ -15,9 +16,9 @@
 - Further reverted vanilla's horrible world tension changes by removing the tension reduction from annexing cores.
 - Disabled faction inviting of faction leaders that vanilla had set to be allowed under certain circumstances.
 - Portugal's fascist-only decision "Integrate the Brazilian Administration" now grants several advisors and commanders to match vanilla behavior.
-- The Qinghai Ma Clique will gain wargoals on the minor Ma Warlords upon the Islamic civil war's launch.
+- The Qinghai Ma Clique will gain wargoal's on the minor Ma Warlords upon the Islamic civil war's launch.
 - Upon the Islamic civil war, various spawn ins have been added.
-- Various focus times in both islamic warlord paths have been reduced.
+- Various focus times in both Islamic warlord paths have been reduced.
 - Several of Northeastern Army's focuses now have unique bypass conditions so that there's ways to fire the Xi'an Incident and move through the Sixth Encirclement Campaign branches if you subjugate yourself to China via focus.
 - The Northeastern Army will bypass all Xian incident focuses if Chiang Kai-Shek no longer leads China.
 - Northeastern Army's focuses that set you down the "Opposition" warlord path will now set you independent if you are a subject of China.
@@ -25,8 +26,8 @@
 - Nikita Khrushchev will be unassigned with the "Trotskyist Coup" event in the old tree.
 - The Polish State cosmetic tag no longer overrides the Polish-Lithuanian Commonwealth one.
 - Manchurian advisors locked to being a subject of Japan's will be available for independent Manchuria if it is monarchist/fascist and Japan has gone democratic/communist.
-- The RoC's focus to deal with XIC has been tweaked if the PRC does not exist and bypasses if the RoC has allowed relocation for the XIC.
-- The PRC's penalties for their troops being attacked by the RoC during the Chinese United Front have been drastically reduced and the event relocalized to be more immersive.
+- China's focus to deal with the Northeastern Army has been tweaked in case PRC does not exist and bypasses if China has allowed their relocation via focus.
+- The PRC's penalties for their troops being attacked by China during the Chinese United Front have been drastically reduced and the event relocalized to be more immersive.
 - Tweaked warlord events to take some defections into account.
 - Ported a vanilla change allowing the USSR to release countries that don't start out as one of its republics.
 - [LaR] Germany giving Northern France back to Vichy France will immediately move the capital back to Paris.
