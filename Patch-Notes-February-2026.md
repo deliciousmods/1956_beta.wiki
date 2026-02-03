@@ -1,6 +1,6 @@
 **Highlights**
 - Incorporated many of the changes from the 1.17.4 Open Beta. Make sure to play with this version of the game for the best experience and to avoid any issues.
-- Both Indian focus trees have received many fixes to long-standing bugs and other issues.
+- Both Indian focus trees have received many fixes to long-standing bugs and other issues. If you wish to give the tree a try, please report any issues you encounter!
 - The Siamese focus tree and all of its other national content has been completely rebuilt from the ground-up. Please report any issues you encounter, show us what you can accomplish with the new focus tree!
 
 **Additions**
