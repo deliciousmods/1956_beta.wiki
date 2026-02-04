@@ -4,12 +4,12 @@
 - The Siamese focus tree and all of its other national content has been completely rebuilt from the ground-up. Please report any issues you encounter, show us what you can accomplish with the new focus tree!
 
 **Additions**
-- Added unique focus tree branches for Kalmykia
+- Added unique focus tree branches for Kalmykia.
 - Added Reggiane agile fighter MIO for Italy.
 - Various limited surrender decisions have been added for the leader of the Chinese United Front after 2.5 years of war with Japan.
-- Added a few warlord commanders
-- Added late game Rangers techs
-- [NCNS] The Yunnan and some of the Ma-Clique additions from the 1.17.4 Open Beta have been incorporated into the Road to 56 tree
+- Added a few warlord commanders.
+- Added late game Rangers techs.
+- [NCNS] The Yunnan and some of the Ma-Clique additions from the 1.17.4 Open Beta have been incorporated into the Road to 56 tree.
 
 **Adjustments**
 - Replaced some doctrine cost reduction bonuses with doctrine mastery bonuses
@@ -46,11 +46,12 @@
 - Fix Austria's Eisenstadt conference sometimes leading to negative trade cost with Hungary, blocking trade altogether.
 - Fixed Germany's penalty for reaching 100% cgff while on MEFO bills having no effect.
 - Eliminated Chinese clones of warlord characters (or added conditions to avoid ubiquity)
-- Added missing plane localization
-- Fixed elements of the fragmented USSR gamerule
+- Added missing plane localization.
+- Fixed elements of the fragmented USSR gamerule.
+- Fixed a few Caribbean countries not having the shared unification branch.
 - [NON-NCNS] Fixed the nationalism branch from firing the Xian Incident an extra time due to overlapping mechanics.
 - [NCNS] Fixed a wargoal from the focus "March on the Clique's" not correctly targeting Gansu-Ma.
-- [NCNS] Fixed medium faction objectives to conquer Suez and Singapore
+- [NCNS] Fixed medium faction objectives to conquer Suez and Singapore.
 
 **AI**
 - The Various Japanese Subject China's have been streamlined to prevent double formation.
@@ -59,7 +60,7 @@
 - Fixed multiple issues with the historical Argentinian AI that we inherited from vanilla.
 
 **GFX**
-- Improved the use of portraits for Kalmykia
+- Improved the use of portraits for Kalmykia.
 - Vichy French flags have been reverted to their pre-January 2026 Update variants.
 - Various placeholder event GFX for the RoC have been replaced.
 - Improved several of Siam's leader and advisor portraits.
