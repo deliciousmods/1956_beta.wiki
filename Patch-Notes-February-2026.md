@@ -28,7 +28,6 @@
 - Manchurian advisors locked to being a subject of Japan's will be available for independent Manchuria if it is monarchist/fascist and Japan has gone democratic/communist.
 - Manchuria: The Emperor's Conspiracy may have 95% of the Army, rather than 90%
 - China's focus to deal with the Northeastern Army has been tweaked in case PRC does not exist and bypasses if China has allowed their relocation via focus.
-- Chinese AI will not start wars with warlords/Manchuria/PRC if they are at war with a neighbor, as such the AI will no longer get itself into endless slog wars.
 - The PRC's penalties for their troops being attacked by China during the Chinese United Front have been drastically reduced and the event relocalized to be more immersive.
 - Tweaked warlord events to take some defections into account.
 - Ported a vanilla change allowing the USSR to release countries that don't start out as one of its republics.
@@ -60,6 +59,7 @@
 **AI**
 - The Various Japanese Subject China's have been streamlined to prevent double formation.
 - The RoC will no longer start border wars while in the process of losing a war or while at war with a major.
+- The RoC will not start wars with warlords/Manchuria/PRC if they are at war with a neighbor, preventing endless slog wars.
 - Told Irish democratic AI to hire an advisor that will keep them democratic to avoid them slowly drifting fascist.
 - Fixed multiple issues with the historical Argentinian AI that we inherited from vanilla.
 
