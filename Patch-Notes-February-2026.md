@@ -26,7 +26,9 @@
 - Nikita Khrushchev will be unassigned with the "Trotskyist Coup" event in the old tree.
 - The Polish State cosmetic tag no longer overrides the Polish-Lithuanian Commonwealth one.
 - Manchurian advisors locked to being a subject of Japan's will be available for independent Manchuria if it is monarchist/fascist and Japan has gone democratic/communist.
+- Manchuria: The Emperor's Conspiracy may have 95% of the Army, rather than 90%
 - China's focus to deal with the Northeastern Army has been tweaked in case PRC does not exist and bypasses if China has allowed their relocation via focus.
+- Chinese AI will not start wars with warlords/Manchuria/PRC if they are at war with a neighbor, as such the AI will no longer get itself into endless slog wars.
 - The PRC's penalties for their troops being attacked by China during the Chinese United Front have been drastically reduced and the event relocalized to be more immersive.
 - Tweaked warlord events to take some defections into account.
 - Ported a vanilla change allowing the USSR to release countries that don't start out as one of its republics.
@@ -36,6 +38,7 @@
 - [NCNS] Northeastern Army's focus "Revive the Beiyang Government" will now put you down the "Opposition" warlord path.
 
 **Bugfixes**
+- Manchuria: The Emperors Conspiracy loc has been tweaked to inform the player of the 95% troop limit and will now never display more than it.
 - Fix fascist leader for Iraq being a generic instead of Rashid Ali Algaylani.
 - Fix Laotian puppet leader that had been fixed in two conflicting ways in the previous update.
 - RT56 Portuguese decision "Restore the Iberian Union" won't show up if Portugal unifies with Brazil and then flips communist/democratic.
