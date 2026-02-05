@@ -11,8 +11,11 @@ This guide is created for use with [Github Desktop](https://desktop.github.com/d
 * For **URL or username/repository**, copy-paste https://github.com/deliciousmods/1956_beta into it.
 * For **Local path**, click **Choose**. Navigate to **Documents**, then **Paradox Interactive**, then **Hearts of Iron IV**, and then, **Mod**.
 * Click **Clone**, and then Github Desktop will download the entire repository onto your desktop, which may take some time.
-* For the final step, right-click **Current Repository** in Github Desktop, then **Show in Explorer**. Open **descriptor.mod**. With that still open, go back one folder to **Mod**, and open **1956_beta.mod**. Then copy paste the first line from **descriptor.mod** to overwrite **1956_beta.mod**'s.
-
+* For the final step, right-click **Current Repository** in Github Desktop, then **Show in Explorer**. Open **descriptor.mod**. With that still open, go back one folder to **Mod**, and open **1956_beta.mod**. Then, inside **1956_beta.mod**, change the numbers inside the **version = ""** and **supported_version = ""** lines to be identical to the **version = ""** line in **descriptor.mod**.
 * If everything here was done correctly, you should have a bootable local copy of the mod that is linked to the Github branch you currently have loaded.
-* You can check for updates on a branch manually by clicking the **Fetch Origin** button, but Github Desktop will also do it for you.
+
+**Other things to know:**
+* The Github Desktop version may or may not update automatically. You can check for updates from us manually by clicking the **Fetch Origin** near the top-right and then **Pull Origin** if the option appears.
 * During some parts of the month, Github Desktop will be more up-to-date with development compared to other platforms. When this happens, you can only play with others using this method until we next update the Steam version.
+* If you wish to try some of our work-in-progress content, you can do so by clicking **Current branch** and searching through them for whatever interests you. Note that many of these branches aren't designed to be playable just yet.
+* If you wish to contribute to Road to 56, everyone is welcome to do so by clicking on **Current branch** and then **New branch**. Once you are done with your changes, Github Desktop will prompt you to **Create Pull Request**. Once you publish one, we will review it through [the following process](https://github.com/deliciousmods/1956_beta/wiki/PR-review-process). Keep in mind that we will likely request changes in one way or another to match our vanilla-like style, so please be patient while we work through things with you.
