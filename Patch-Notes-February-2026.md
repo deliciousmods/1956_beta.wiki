@@ -13,6 +13,7 @@
 - [NCNS] The Yunnan and some of the Ma-Clique additions from the 1.17.4 Open Beta have been incorporated into the Road to 56 tree.
 
 **Adjustments**
+- Streamlined & Simplified the Disbandment Process for the Chinese United Front
 - Replaced some doctrine cost reduction bonuses with doctrine mastery bonuses
 - Further reverted vanilla's horrible world tension changes by removing the tension reduction from annexing cores.
 - Disabled faction inviting of faction leaders that vanilla had set to be allowed under certain circumstances.
