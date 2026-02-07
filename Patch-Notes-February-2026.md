@@ -55,6 +55,7 @@
 - Fixed a few Caribbean countries not having the shared unification branch.
 - If Tonkin is owned by a subject, Japan's event to demand them will now go to their master.
 - Fixed a bug where Puyi would cease to be the non aligned leader of Manchuria upon completing "Our Place in the Empire".
+- [NCNS] Fixed marine corps faction goal and added base game paratroopers and mountaineers ones. 
 - [Non-NCNS] Fixed the nationalism branch from firing the Xian Incident an extra time due to overlapping mechanics.
 - [NCNS] Fixed a wargoal from the focus "March on the Clique's" not correctly targeting Gansu-Ma.
 - [NCNS] Fixed medium faction objectives to conquer Suez and Singapore.
