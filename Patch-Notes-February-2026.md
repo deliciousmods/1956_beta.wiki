@@ -68,10 +68,11 @@
 - Fixed multiple issues with the historical Argentinian AI that we inherited from vanilla.
 
 **GFX**
-- Improved the use of portraits for Kalmykia.
+- Improved portraits for Kalmykia.
 - Vichy French flags have been reverted to their pre-January 2026 Update variants.
 - Various placeholder event GFX for the RoC have been replaced.
 - Improved several of Siam's leader and advisor portraits.
+- Added new GFX for a Lithuanian politician and a general.
 - [BBA] Improved the use of Chinese plane models for the warlords.
 
 **Localization**
