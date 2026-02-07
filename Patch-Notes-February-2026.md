@@ -53,8 +53,9 @@
 - Added missing plane localization.
 - Fixed elements of the fragmented USSR gamerule.
 - Fixed a few Caribbean countries not having the shared unification branch.
+- If Tonkin is owned by a subject, Japan's event to demand them will now go to their master.
 - Fixed a bug where Puyi would cease to be the non aligned leader of Manchuria upon completing "Our Place in the Empire".
-- [NON-NCNS] Fixed the nationalism branch from firing the Xian Incident an extra time due to overlapping mechanics.
+- [Non-NCNS] Fixed the nationalism branch from firing the Xian Incident an extra time due to overlapping mechanics.
 - [NCNS] Fixed a wargoal from the focus "March on the Clique's" not correctly targeting Gansu-Ma.
 - [NCNS] Fixed medium faction objectives to conquer Suez and Singapore.
 
@@ -62,7 +63,7 @@
 - The Various Japanese Subject China's have been streamlined to prevent double formation.
 - The RoC will no longer start border wars while in the process of losing a war or while at war with a major.
 - The RoC will not start wars with warlords/Manchuria/PRC if they are at war with a neighbor, preventing endless slog wars.
-- Told Irish democratic AI to hire an advisor that will keep them democratic to avoid them slowly drifting fascist.
+- Ireland's historical/democratic AI will hire a Democratic Reformer so that they stop drifting fascist.
 - Fixed multiple issues with the historical Argentinian AI that we inherited from vanilla.
 
 **GFX**
