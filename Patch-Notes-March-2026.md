@@ -12,7 +12,8 @@
 - Gave traits to some leaders of the Arab world
 
 **Bugfixes**
-- null
+- Heavy 1948 Hull now creates the correct amount of naval dominance.
+- [NCNS] The forbidden city 3D model now shows on the map.
 
 **AI**
 - null
