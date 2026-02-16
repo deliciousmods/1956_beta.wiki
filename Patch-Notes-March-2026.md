@@ -1,17 +1,18 @@
 **Highlights**
-- null
+- All German alternative-history paths have received a full overhaul to their content.
 
 **Additions**
 - Added base game Chinese warlord advisors
 - [NCNS] Adapted prescripted factions. Sometimes adding unique rule combinations
 
 **Adjustments**
-- Ported HOI4 (lots of) beta balance adjustments
-- Added AI logical checks to avoid picking useless continuous focuses
-- Xp conversion into research decisions demand to have all doctrine tracks in that category
-- Adjusted AI doctrine track picks
-- Gave traits to some leaders of the Arab world
-- Adjusted torpedo technologies
+- Ported HOI4 (lots of) beta balance adjustments.
+- Added AI logical checks to avoid picking useless continuous focuses.
+- Xp conversion into research decisions demand to have all doctrine tracks in that category.
+- Adjusted AI doctrine track picks.
+- Gave traits to some leaders of the Arab world.
+- Adjusted torpedo technologies.
+- Buffed the effects of multiple focuses inside Siam's "Continue Sending Cadets Abroad" branch.
 
 **Bugfixes**
 - Heavy 1948 Hull now creates the correct amount of naval dominance.
@@ -21,10 +22,11 @@
 - null
 
 **GFX**
-- null
+- Fixed a few overly large pictures inside of Siam's events
 
 **Localization**
-- null
+- Fixed a few typo's throughout the new Siamese content.
+- Added a new tooltip explaining what Siam's event option to "offer help" in France's war effort does.
 
 **Credits**
 - Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
