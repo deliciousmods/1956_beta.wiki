@@ -3,6 +3,7 @@
 
 **Additions**
 - Added base game Chinese warlord advisors
+- [NCNS] Adapted prescripted factions. Sometimes adding unique rule combinations
 
 **Adjustments**
 - Ported HOI4 (lots of) beta balance adjustments
@@ -10,6 +11,7 @@
 - Xp conversion into research decisions demand to have all doctrine tracks in that category
 - Adjusted AI doctrine track picks
 - Gave traits to some leaders of the Arab world
+- Adjusted torpedo technologies
 
 **Bugfixes**
 - Heavy 1948 Hull now creates the correct amount of naval dominance.
