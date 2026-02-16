@@ -16,6 +16,9 @@
 
 **Bugfixes**
 - Heavy 1948 Hull now creates the correct amount of naval dominance.
+- [GoE] Fixed several broken references to states throughout India's content.
+- [GoE] Gandhi is now correctly hireable with the DLC India tree, and has his correct trait.
+- [GoE] India's state modifiers from its RT56 tree will now be correctly removed when the DLC tree is loaded.
 - [NCNS] The forbidden city 3D model now shows on the map.
 
 **AI**
