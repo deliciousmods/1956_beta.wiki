@@ -6,6 +6,7 @@
 - [NCNS] Adapted prescripted factions. Sometimes adding unique rule combinations
 
 **Adjustments**
+- Promoted John Vereker - Lord Gort to field marshal, anticipating his war position hence solving a problem with the British AI not having enough field marshals
 - Ported HOI4 (lots of) beta balance adjustments.
 - Added AI logical checks to avoid picking useless continuous focuses.
 - Xp conversion into research decisions demand to have all doctrine tracks in that category.
