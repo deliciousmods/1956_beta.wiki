@@ -13,6 +13,7 @@
 - Adjusted AI doctrine track picks.
 - Gave traits to some leaders of the Arab world.
 - Adjusted torpedo technologies.
+- Siam's Chief of Army's will no longer be blocked if that character is the nation's leader.
 - Buffed the effects of multiple focuses inside Siam's "Continue Sending Cadets Abroad" branch.
 
 **Bugfixes**
