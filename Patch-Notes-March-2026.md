@@ -15,6 +15,7 @@
 - Buffed the effects of multiple focuses inside Siam's "Continue Sending Cadets Abroad" branch.
 
 **Bugfixes**
+- Fixing errors and inconsistencies in ai area file which should help the AI in some decisions
 - Heavy 1948 Hull now creates the correct amount of naval dominance.
 - [GoE] Fixed several broken references to states throughout India's content.
 - [GoE] Gandhi is now correctly hireable with the DLC India tree, and has his correct trait.
