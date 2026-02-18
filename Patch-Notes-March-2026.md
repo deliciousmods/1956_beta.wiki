@@ -22,7 +22,7 @@
 - [GoE] Fixed several broken references to states throughout India's content.
 - [GoE] Gandhi is now correctly hireable with the DLC India tree, and has his correct trait.
 - [GoE] India's state modifiers from its RT56 tree will now be correctly removed when the DLC tree is loaded.
-- [NCNS] The forbidden city 3D model now shows on the map.
+- [NCNS] The forbidden city and Chinese Great Wall 3D models now show on the map.
 
 **AI**
 - null
