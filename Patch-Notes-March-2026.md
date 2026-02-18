@@ -25,9 +25,6 @@
 - [NCNS] The forbidden city and Chinese Great Wall 3D models now show on the map.
 - [Non-LaR] Fixed a CTD when clicking motorized technology as Spain.
 
-**AI**
-- null
-
 **GFX**
 - Fixed a few overly large pictures inside of Siam's events
 
