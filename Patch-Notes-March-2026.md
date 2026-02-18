@@ -23,6 +23,7 @@
 - [GoE] Gandhi is now correctly hireable with the DLC India tree, and has his correct trait.
 - [GoE] India's state modifiers from its RT56 tree will now be correctly removed when the DLC tree is loaded.
 - [NCNS] The forbidden city and Chinese Great Wall 3D models now show on the map.
+- [Non-LaR] Fixed a CTD when clicking motorized technology as Spain.
 
 **AI**
 - null
