@@ -7,7 +7,7 @@
 
 **Adjustments**
 - Promoted John Vereker - Lord Gort to field marshal, anticipating his war position hence solving a problem with the British AI not having enough field marshals
-- Ported HOI4 (lots of) beta balance adjustments.
+- Ported many of the changes from the latest HOI4 update.
 - Added AI logical checks to avoid picking useless continuous focuses.
 - Xp conversion into research decisions demand to have all doctrine tracks in that category.
 - Adjusted AI doctrine track picks.
@@ -19,11 +19,12 @@
 **Bugfixes**
 - Fixing errors and inconsistencies in ai area file which should help the AI in some decisions
 - Heavy 1948 Hull now creates the correct amount of naval dominance.
+- [Non-LaR] Fixed a CTD when clicking motorized technology as Spain.
 - [GoE] Fixed several broken references to states throughout India's content.
 - [GoE] Gandhi is now correctly hireable with the DLC India tree, and has his correct trait.
 - [GoE] India's state modifiers from its RT56 tree will now be correctly removed when the DLC tree is loaded.
 - [NCNS] The forbidden city and Chinese Great Wall 3D models now show on the map.
-- [Non-LaR] Fixed a CTD when clicking motorized technology as Spain.
+
 
 **GFX**
 - Fixed a few overly large pictures inside of Siam's events
