@@ -1,5 +1,5 @@
 **Highlights**
-- All German alternative-history paths have received a full overhaul to their content.
+- All German alternative-history paths have been rebuilt from the ground up, with the ability to switch to the older version in our custom game rules if you wish. Please report any issues you encounter and show us what you can accomplish with the nation!
 
 **Additions**
 - Added base game Chinese warlord advisors
