@@ -21,6 +21,7 @@
 - Heavy 1948 Hull now creates the correct amount of naval dominance.
 - Missiles on submarines are no longer unusable.
 - [Non-LaR] Fixed a CTD when clicking motorized technology as Spain.
+- [Non-NCNS] Reimplemented the Road to 56 portrait for Kim Il-Sung.
 - [GoE] Fixed several broken references to states throughout India's content.
 - [GoE] Gandhi is now correctly hireable with the DLC India tree, and has his correct trait.
 - [GoE] India's state modifiers from its RT56 tree will now be correctly removed when the DLC tree is loaded.
