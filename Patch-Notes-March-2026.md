@@ -19,6 +19,7 @@
 **Bugfixes**
 - Fixing errors and inconsistencies in ai area file which should help the AI in some decisions
 - Heavy 1948 Hull now creates the correct amount of naval dominance.
+- Fixed that the response event for Balkan nations refusing Italian or Soviet demands didn't show that a wargoal would be granted.
 - [GD] Missiles on submarines are no longer unusable.
 - [Non-LaR] Fixed a CTD when clicking motorized technology as Spain.
 - [Non-NCNS] Reimplemented the Road to 56 portrait for Kim Il-Sung.
