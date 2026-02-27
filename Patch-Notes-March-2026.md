@@ -1,11 +1,12 @@
 **Highlights**
-- All German alternative-history paths have been rebuilt from the ground up, with the ability to switch to the older version in our custom game rules if you wish. Please report any issues you encounter and show us what you can accomplish with the nation!
+- All German alternative-history paths have been rebuilt from the ground up, with the ability to switch to the older version in our custom game rules if you wish. Furthermore German Content has been appropriately altered/tweaked in countless ways. Please report any issues you encounter and show us what you can accomplish with the nation!
 
 **Additions**
 - Added base game Chinese warlord advisors
 - [NCNS] Adapted prescripted factions. Sometimes adding unique rule combinations
 
 **Adjustments**
+- Japan will no longer be able to start another war with China after signing a scripted white peace through the RNG related decisions.
 - Promoted John Vereker - Lord Gort to field marshal, anticipating his war position hence solving a problem with the British AI not having enough field marshals
 - Ported many of the changes from the latest HOI4 update.
 - Added AI logical checks to avoid picking useless continuous focuses.
