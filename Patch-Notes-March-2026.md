@@ -20,6 +20,7 @@
 **Bugfixes**
 - Fixed a bug where China's focus to attack XIC would not bypass upon allowing their relocation.
 - Fixed a bug where anti-KMT propaganda would instantly cancel for Islamic Warlords.
+- Fixed a bug where Manchuria would turn non aligned when going down "the Kwantung Connection".
 - Fixing errors and inconsistencies in ai area file which should help the AI in some decisions
 - Heavy 1948 Hull now creates the correct amount of naval dominance.
 - Fixed that the response event for Balkan nations refusing Italian or Soviet demands didn't show that a wargoal would be granted.
