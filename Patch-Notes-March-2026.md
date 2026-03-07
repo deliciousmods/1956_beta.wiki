@@ -15,8 +15,11 @@
 - Adjusted AI doctrine track picks.
 - Gave traits to some leaders of the Arab world.
 - Adjusted torpedo technologies.
+- Siam's AI will make smarter and, when applicable, more historical choices of advisors, focuses and event options.
 - Siam's Chief of Army's will no longer be blocked if that character is the nation's leader.
 - Buffed the effects of multiple focuses inside Siam's "Continue Sending Cadets Abroad" branch.
+- Vichy France's AI will no longer rush to join the Axis after Thailand historically attacks them.
+
 
 **Bugfixes**
 - Fixed a bug where China's focus to attack XIC would not bypass upon allowing their relocation.
