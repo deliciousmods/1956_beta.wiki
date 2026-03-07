@@ -1,8 +1,9 @@
 **Highlights**
-- All German alternative-history paths have been rebuilt from the ground up, with the ability to switch to the older version in our custom game rules if you wish. Furthermore German Content has been appropriately altered/tweaked in countless ways. Please report any issues you encounter and show us what you can accomplish with the nation!
+- All German alternative-history paths have been rebuilt from the ground up, with the ability to switch to the older version in our custom game rules if you wish. Other German content has also been appropriately altered/tweaked in countless ways. Please report any issues you encounter and show us what you can accomplish with the nation!
 
 **Additions**
-- Added base game Chinese warlord advisors
+- Added base game Chinese warlord advisors.
+- Added a new tooltip explaining what Siam's event option to "offer help" in France's war effort does.
 - [NCNS] Adapted prescripted factions. Sometimes adding unique rule combinations
 
 **Adjustments**
@@ -24,6 +25,9 @@
 - Fixing errors and inconsistencies in ai area file which should help the AI in some decisions
 - Heavy 1948 Hull now creates the correct amount of naval dominance.
 - Fixed that the response event for Balkan nations refusing Italian or Soviet demands didn't show that a wargoal would be granted.
+- Fixed a few broken portraits for Cagoule fascist France.
+- Fixed a few overly large pictures inside of Siam's events
+- Fixed a few typo's throughout the new Siamese content.
 - [GD] Missiles on submarines are no longer unusable.
 - [Non-LaR] Fixed a CTD when clicking motorized technology as Spain.
 - [Non-NCNS] Reimplemented the Road to 56 portrait for Kim Il-Sung.
@@ -31,14 +35,6 @@
 - [GoE] Gandhi is now correctly hireable with the DLC India tree, and has his correct trait.
 - [GoE] India's state modifiers from its RT56 tree will now be correctly removed when the DLC tree is loaded.
 - [NCNS] The forbidden city and Chinese Great Wall 3D models now show on the map.
-
-
-**GFX**
-- Fixed a few overly large pictures inside of Siam's events
-
-**Localization**
-- Fixed a few typo's throughout the new Siamese content.
-- Added a new tooltip explaining what Siam's event option to "offer help" in France's war effort does.
 
 **Credits**
 - Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
