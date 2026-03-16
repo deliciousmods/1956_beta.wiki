@@ -9,6 +9,7 @@
 
 **Bugfixes**
 - Fixed multiple bugs and issues with USA's "Secure Asia".
+- Fixed a bug where Portugal can be locked out of parts of their communist path if they peacefully flip.
 - [No-LAR] Fixed a crash related to the mechanized technology on Spain
 - [AAT] Fixed many bad state references throughout the DLC's content.
 
