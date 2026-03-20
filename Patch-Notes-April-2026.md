@@ -6,13 +6,13 @@
 
 **Adjustments**
 
-
 **Bugfixes**
 - Fixed multiple bugs and issues with USA's "Secure Asia".
 - Fixed a bug where Portugal can be locked out of parts of their communist path if they peacefully flip.
 - [No-LAR] Fixed a crash related to the mechanized technology on Spain
 - [AAT] Fixed many bad state references throughout the DLC's content.
-- [GoE] Fixed the focus "Protectorate of Aden" being completely broken.
+- [GoE] Fixed the focus "Protectorate of Aden" developing Rhode Island.
+- [GoE] Fixed situations where DLC focus tree India could receive civil-war and famine events from the Road to 56 focus tree.
 
 **Credits**
 - Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
