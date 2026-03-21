@@ -5,7 +5,7 @@
 - [AAT] Britain and Portugal have both gained a Submarine Builders MIO.
 
 **Adjustments**
-- UK now has a NAP with Yemen to represent the Treaty of Sanaa that was signed in 1934.
+- UK now starts with a non-aggression pact with Yemen to represent the Treaty of Sanaa that was signed in 1934.
 
 **Bugfixes**
 - Fixed multiple bugs and issues with USA's "Secure Asia".
