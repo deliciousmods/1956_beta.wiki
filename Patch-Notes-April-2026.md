@@ -1,13 +1,43 @@
 **Highlights**
 
 **Additions**
+- August von Mackensen has received an advisor role.
+- Added various focus to the German Economy Tree for Fascist Germany.
+- Added buttons to the Election GUI giving a brief summary of who the party is and who they may work with.
 - [AAT] Portugal has gained a Battle Line Shipbuilders MIO.
 - [AAT] Britain and Portugal have both gained a Submarine Builders MIO.
 
 **Adjustments**
 - UK now starts with a non-aggression pact with Yemen to represent the Treaty of Sanaa that was signed in 1934.
+- The Rise of x Ideology decisions will no longer be available for RT 56 Germany.
+- Values all throughout the "The Enemies of Democracy" category have been adjusted to be less damaging.
+- The decision to invade Belgium has been made visible (though not available) earlier in the focus tree to alert players of its existence.
+- LVP factionalism will no longer be as damaging.
+- "Enshrine the Tenet of Socialism" now requires Strasser to be country leader.
+- "Take a Stance on the Communists" now requires the NRAF to have a leader.
+- Decreased Focus times across the board.
+- Tightened the Requirements for a heavy handed foreign policy.
+- Reduced the Production Efficiency Base debuff for the German planned economy.
+- Wilhelm Canaris will remove "Lack of Civilian Government" faster.
+- Going to war with Austria will no longer trigger Economy of Conquest.
+- [Non-NCNS] Faction Template checks have been removed for the German secret path.
 
 **Bugfixes**
+- Fixed various fonts not working properly.
+- Wilhelm II's event option will be available at 0% and 15% BoP and not just 1-14%.
+- Beck will no longer be able to install a republic if a Kaiser is an advisor.
+- Thalmann may select "Towards a Party State" if having gone communist democratically.
+- Fixed a bug where Hugenberg would challenge Goerdeler each election cycle where the CVU helped form a government.
+- Remove a tooltip displaying Ludwig Ehrhardt to be available earlier than he actually is.
+- The decisions to transfer land to Hungary/Bulgaria from your subjects are no longer available if said lands are already controlled by a subjugated Hungary/Bulgaria.
+- The decision to demand Elsass Lothringen will cancel if unavailable.
+- In order to pass the act against fascism or to select one of the focuses about the KPD destroying democracy, the KPD must now lead government.
+- The "Cleanse & Expand the Kaiser Wilhelm Inst." branch will now always be available when having completed "The Rebirth of the Kaiserreich"
+- Fixed a bug where the decision to enact the national security law could be fired more than once.
+- Fixed a bug where selecting the decision to ban the KPD would not ban the KPD.
+- Fixed a bug where undoing Economy Focus decisions would not correctly remove economic buffs allowing for infinite economic buff stacking.
+- Fixed a bug where Zentrum propaganda would give 10x the intended non aligned support.
+- RK Turkestan has had a missing state added.
 - The state/victory point auto-renaming toggle button's code was rewritten so that it no longer breaks the names of provinces without victory points.
 - Fixed multiple bugs and issues with USA's "Secure Asia".
 - Fixed a bug where Portugal can be locked out of parts of their communist path if they peacefully flip.
@@ -19,9 +49,20 @@
 - [GoE] Fixed the focus "Protectorate of Aden" developing Rhode Island.
 - [GoE] Fixed situations where India with the DLC tree enabled could receive civil-war and famine events from the Road to 56 focus tree.
 - [GoE] Fixed the shared Saadabad branch in the Iranian focus tree overlapping with the rest of the tree.
+- [GD] Various Monarchist generals are now available for the DLC tree.
+- [GD] Ludwig Erhardt will once more be available for the DLC tree.
 - [NCNS] Fixed the faction goals "Fortify Okinawa" and "Fortify Iojima" not properly working.
 
 **Localization**
+- Fixed various Germany related typos.
+- Updated the localization on the German ai game rules.
+- Hid tooltips for certain Slovenia related decisions to prevent confusion.
+- Improved tooltips on Germany's Election system.
+- Improved the tooltip on invading Austria.
+- Greatly improved Wilhelm II related tooltips.
+- Tooltips have been added on how to get Louis Ferdinand.
+- Tooltips have been added for decisions undoing German focus branches.
+- Tooltips have been added on how to remove certain German Advisors.
 - Fixed Poland having "POL_hohenzollern_sigmaringen_long" instead of a proper party name in some instances.
 
 **Credits**
