@@ -8,7 +8,7 @@
 - UK now starts with a non-aggression pact with Yemen to represent the Treaty of Sanaa that was signed in 1934.
 
 **Bugfixes**
-- The victory/state auto-renaming toggle button's code was rewritten so that it no longer breaks the names of provinces without victory points.
+- The state/victory point auto-renaming toggle button's code was rewritten so that it no longer breaks the names of provinces without victory points.
 - Fixed multiple bugs and issues with USA's "Secure Asia".
 - Fixed a bug where Portugal can be locked out of parts of their communist path if they peacefully flip.
 - Moved Tibet's claim on Qinghai to the correct state.
