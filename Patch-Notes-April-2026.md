@@ -42,8 +42,8 @@
 - Fixed multiple bugs and issues with USA's "Secure Asia".
 - Fixed a bug where Portugal can be locked out of parts of their communist path if they peacefully flip.
 - Moved Tibet's claim on Qinghai to the correct state.
-- The rest of the Polynesia formable should be accessible to New Zealand, allowing them to core many other minor outlying islands.
-- Fixed "Shadow of Mussolini" still being present if Mussolini is your country leader.
+- The rest of the Polynesia formable should now be accessible to New Zealand, allowing them to core many other minor outlying islands.
+- Fixed "Shadow of Mussolini" still being present if Mussolini is Italy's country leader country leader.
 - [No-LAR] Fixed a crash related to the mechanized technology on Spain.
 - [AAT] Fixed many bad state references throughout the DLC's content.
 - [GoE] Fixed the focus "Protectorate of Aden" developing Rhode Island.
