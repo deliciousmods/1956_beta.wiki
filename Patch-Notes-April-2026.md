@@ -15,10 +15,10 @@
 - The Rise of x Ideology decisions will no longer be available for RT 56 Germany.
 - Values all throughout the "The Enemies of Democracy" category have been adjusted to be less damaging.
 - The new German decision to invade Belgium has been made visible (though not available) earlier in the focus tree to alert players of its existence.
-- LVP factionalism will no longer be as damaging.
+- The debuffs in LVP factionalism and Rift in the CVU have been drastically cut down.
 - "Enshrine the Tenet of Socialism" now requires Strasser to be country leader.
 - "Take a Stance on the Communists" now requires the NRAF to have a leader.
-- Decreased Focus times across the board.
+- Decreased German Focus times across the board.
 - Tightened the Requirements for a heavy handed foreign policy.
 - Reduced the Production Efficiency Base debuff for the German planned economy.
 - Wilhelm Canaris will remove "Lack of Civilian Government" faster.
