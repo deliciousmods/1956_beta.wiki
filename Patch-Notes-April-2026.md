@@ -1,4 +1,5 @@
 **Highlights**
+- April Fools have arrived!
 
 **Additions**
 - Added 3 navy related focuses for Wilhelm Canaris and 2 subbranches for a Wilhelm IV-Ludwig Beck monarchy.
@@ -6,10 +7,10 @@
 - Added various focus to the German Economy Tree for Fascist Germany.
 - Added buttons to the Election GUI giving a brief summary of who the party is and who they may work with.
 - Added a decision for Siam to temporarily trade political power and a civilian factory for two dockyards, so the starting fleet can always be repaired if it's damaged.
+- Added prospecting resources on Dutch East Indies, both normal and Japanese versions
+- Added a city renaming decision for independent Indonesia
 - [AAT] Portugal has gained a Battle Line Shipbuilders MIO.
 - [AAT] Britain and Portugal have both gained a Submarine Builders MIO.
-- Added prospecting resources on Dutch East Indies, both normal and Japanese versions
-- Added a "cities renaming" decision for independent Indonesia
 
 **Adjustments**
 - The Internationalist German Faction will no longer get disbanded without allies.
