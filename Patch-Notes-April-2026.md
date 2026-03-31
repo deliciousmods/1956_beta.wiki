@@ -50,7 +50,8 @@
 - Moved Tibet's claim on Qinghai to the correct state.
 - The rest of the Polynesia formable should now be accessible to New Zealand, allowing them to core many other minor outlying islands.
 - Fixed "Shadow of Mussolini" still being present if Mussolini is Italy's country leader country leader.
-- [No-LAR] Fixed a crash related to the mechanized technology on Spain.
+- Fixed Queen Juliana of the Netherlands lacking a name.
+- [Non-LaR] Fixed a crash related to the mechanized technology on Spain.
 - [AAT] Fixed many bad state references throughout the DLC's content.
 - [GoE] Fixed the focus "Protectorate of Aden" developing Rhode Island.
 - [GoE] Fixed situations where India with the DLC tree enabled could receive civil-war and famine events from the Road to 56 focus tree.
