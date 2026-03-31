@@ -12,6 +12,7 @@
 - Added a "cities renaming" decision for independent Indonesia
 
 **Adjustments**
+- The Internationalist German Faction will no longer get disbanded without allies.
 - The German Decision to create Slovakia will no longer show if you guaranteed Czech territorial integrity.
 - Uplifting the SA/Black front will now be available with the DNVP in coalition.
 - Added 8 factories to the new German Economic paths.
