@@ -5,6 +5,7 @@
 - August von Mackensen has received an advisor role.
 - Added various focus to the German Economy Tree for Fascist Germany.
 - Added buttons to the Election GUI giving a brief summary of who the party is and who they may work with.
+- Added a decision for Siam to temporarily trade political power and a civilian factory for two dockyards, so the starting fleet can always be repaired if it's damaged.
 - [AAT] Portugal has gained a Battle Line Shipbuilders MIO.
 - [AAT] Britain and Portugal have both gained a Submarine Builders MIO.
 
@@ -27,6 +28,7 @@
 
 **Bugfixes**
 - Fixed various fonts not working properly.
+- Fixed Siam's focus "Master's of our Terrain" giving the wrong technology bonuses.
 - Wilhelm II's event option will be available at 0% and 15% BoP and not just 1-14%.
 - Beck will no longer be able to install a republic if a Kaiser is an advisor.
 - Thalmann may select "Towards a Party State" if having gone communist democratically.
