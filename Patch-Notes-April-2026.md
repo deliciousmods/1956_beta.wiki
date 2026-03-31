@@ -8,6 +8,8 @@
 - Added a decision for Siam to temporarily trade political power and a civilian factory for two dockyards, so the starting fleet can always be repaired if it's damaged.
 - [AAT] Portugal has gained a Battle Line Shipbuilders MIO.
 - [AAT] Britain and Portugal have both gained a Submarine Builders MIO.
+- Added prospecting resources on Dutch East Indies, both normal and Japanese versions
+- Added a "cities renaming" decision for independent Indonesia
 
 **Adjustments**
 - Added 8 factories to the new German Economic paths.
@@ -25,6 +27,7 @@
 - Wilhelm Canaris will remove "Lack of Civilian Government" faster.
 - Going to war with Austria will no longer trigger Economy of Conquest.
 - [Non-NCNS] Faction Template checks have been removed for the German secret path.
+- VP, local supply, and resources adjustments at Java, Sumatra, and Kalimantan
 
 **Bugfixes**
 - Fixed various fonts not working properly.
