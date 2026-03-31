@@ -12,6 +12,7 @@
 - Added a "cities renaming" decision for independent Indonesia
 
 **Adjustments**
+- Uplifting the SA/Black front will now be available with the DNVP in coalition.
 - Added 8 factories to the new German Economic paths.
 - Slightly increased the buff duration of Wilhelm III's aristocracy related decisions.
 - UK now starts with a non-aggression pact with Yemen to represent the Treaty of Sanaa that was signed in 1934.
