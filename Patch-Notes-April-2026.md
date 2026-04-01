@@ -1,5 +1,6 @@
 **Highlights**
 - April Fools have arrived!
+- Czechoslovakia industrial and military branches reworked.
 
 **Additions**
 - Added 3 navy related focuses for Wilhelm Canaris and 2 subbranches for a Wilhelm IV-Ludwig Beck monarchy.
