@@ -37,6 +37,8 @@
 - When having the "Annex Micronations" game rule enabled, focuses relating to the micronations will be removed.
 - VP, local supply, and resources adjustments at Java, Sumatra, and Kalimantan
 - Added the Turkestani formable branch to Tuva.
+- Made it so that Bhutan will now almost never join the UK's wars against the Axis, Iceland, etc (Havent tested, but in theory should work). More info on my channel, katsura-kat-sanktuary.
+- Removed Japan's focus "Occupy East Timor" in favour of a decision that gets unlocked when Japan begins South East Asian expansion. Alongside that, added an event chain between it and Portugal for more flavour, and added an option to transfer the territory to an Indonesia who is Japanese-aligned.
 - [Non-NCNS] Faction Template checks have been removed for the German secret path.
 
 **Bugfixes**
@@ -84,6 +86,8 @@
 - Updated some Mongolian focus icons, changed SOV's Annex Tannu Tuva focus icon to TAN's Sovietization and replaced the icon of the first Turkestani formable focus.
 - Added a dynamic focus icon for the Siberian formable branch.
 - Replaced the Tuvan fascist flag, made the Chinese warlord flags consistent and gave Barbados unique ideology flags.
+- Gave a previously faceless Portugese admiral a portrait.
+- Updated the portraits for Henri Orleans and Jean dOrleans of France
 
 **Localization**
 - Fixed various Germany related typos.
