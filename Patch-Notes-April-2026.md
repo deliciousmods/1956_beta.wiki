@@ -66,7 +66,7 @@
 - [GD] Various Monarchist generals are now available for the DLC tree.
 - [GD] Ludwig Erhardt will once more be available for the DLC tree.
 - [GD] Fixed Germany's "Rally the Nation" branch being unavailable with the Standard Tree loaded.
-- [NCNS] Fixed the faction goals "Fortify Okinawa" and "Fortify Iojima" not properly working.
+- [NCNS] Fixed the faction goals "Fortify Okinawa" and "Fortify Iwo Jima" not properly working.
 
 **Localization**
 - Fixed various Germany related typos.
