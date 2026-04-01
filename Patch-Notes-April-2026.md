@@ -1,6 +1,7 @@
 **Highlights**
 - April Fools have arrived!
 - Czechoslovakia industrial and military branches reworked.
+- Added more focuses to Tuva's political branch including a new alternative communist path for the ruling party's conservative right wing.
 
 **Additions**
 - Added 3 navy related focuses for Wilhelm Canaris and 2 subbranches for a Wilhelm IV-Ludwig Beck monarchy.
@@ -11,6 +12,7 @@
 - Added prospecting resources on Dutch East Indies, both normal and Japanese versions
 - Added a city renaming decision for independent Indonesia
 - More states utilize the new strategic locations. States such as Bermuda, Gibraltar, Malta, Vladivostok, and Guantanamo Bay have received them.
+- Added name lists for The Marianas, Marshall Islands, Nauru and Kiribati.
 - [AAT] Portugal has gained a Battle Line Shipbuilders MIO.
 - [AAT] Britain and Portugal have both gained a Submarine Builders MIO.
 
@@ -34,6 +36,7 @@
 - Going to war with Austria will no longer trigger Economy of Conquest.
 - When having the "Annex Micronations" game rule enabled, focuses relating to the micronations will be removed.
 - VP, local supply, and resources adjustments at Java, Sumatra, and Kalimantan
+- Added the Turkestani formable branch to Tuva.
 - [Non-NCNS] Faction Template checks have been removed for the German secret path.
 
 **Bugfixes**
@@ -77,6 +80,11 @@
 - [GD] Fixed Germany's "Rally the Nation" branch being unavailable with the Standard Tree loaded.
 - [NCNS] Fixed the faction goals "Fortify Okinawa" and "Fortify Iwo Jima" not properly working.
 
+**GFX**
+- Updated some Mongolian focus icons, changed SOV's Annex Tannu Tuva focus icon to TAN's Sovietization and replaced the icon of the first Turkestani formable focus.
+- Added a dynamic focus icon for the Siberian formable branch.
+- Replaced the Tuvan fascist flag, made the Chinese warlord flags consistent and gave Barbados unique ideology flags.
+
 **Localization**
 - Fixed various Germany related typos.
 - Updated the localization on the German ai game rules.
@@ -90,6 +98,13 @@
 - Tooltips have been added on how to remove certain German Advisors.
 - Tooltips have been added warning the player of permanent consumer goods costs.
 - Fixed Poland having "POL_hohenzollern_sigmaringen_long" instead of a proper party name in some instances.
+- Added descriptions for some Tuvan characters.
+- Renamed the state of Hebei-Chahar to Chanan.
+- Updated the new Chinese warlord cliques' names for consistency, and renamed the Gansu Ma Clique to Hexi Ma Clique.
+- Changed Tuva's non-aligned name to Uryankhay.
+- Renamed Beijing to Beiping.
+- Added a missing localisation string for Sápmi's communist leader trait.
+- Renamed the Soviets' Annex Tannu Tuva focus to Annex the Tuvan People's Republic.
 
 **Credits**
 - Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
