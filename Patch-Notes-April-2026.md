@@ -10,6 +10,7 @@
 - Added a decision for Siam to temporarily trade political power and a civilian factory for two dockyards, so the starting fleet can always be repaired if it's damaged.
 - Added prospecting resources on Dutch East Indies, both normal and Japanese versions
 - Added a city renaming decision for independent Indonesia
+- More states utilize the new strategic locations. States such as Bermuda, Gibraltar, Malta, Vladivostok, and Guantanamo Bay have received them.
 - [AAT] Portugal has gained a Battle Line Shipbuilders MIO.
 - [AAT] Britain and Portugal have both gained a Submarine Builders MIO.
 
@@ -31,8 +32,9 @@
 - Reduced the Production Efficiency Base debuff for the German planned economy.
 - Wilhelm Canaris will remove "Lack of Civilian Government" faster.
 - Going to war with Austria will no longer trigger Economy of Conquest.
-- [Non-NCNS] Faction Template checks have been removed for the German secret path.
+- When having the "Annex Micronations" game rule enabled, focuses relating to the micronations will be removed.
 - VP, local supply, and resources adjustments at Java, Sumatra, and Kalimantan
+- [Non-NCNS] Faction Template checks have been removed for the German secret path.
 
 **Bugfixes**
 - Fixed various fonts not working properly.
@@ -59,6 +61,12 @@
 - The rest of the Polynesia formable should now be accessible to New Zealand, allowing them to core many other minor outlying islands.
 - Fixed "Shadow of Mussolini" still being present if Mussolini is Italy's country leader country leader.
 - Fixed Queen Juliana of the Netherlands lacking a name.
+- Fixed Honduras being able to join Allies when its already in a faction.
+- Fixed being able to buy weapons from the UK, USA, and CZE when at war with them.
+- [ToA] Fixed incorrect state id's in Brazil's Cangaceiro decisions tab.
+- [GoE] Fixed India not being able to do the Burma Road focus.
+- [GoE] Fixed Iraq not going down its historical path.
+- [GoE] Fixed many incorrect state references in Afghanistan's focus tree.
 - [Non-LaR] Fixed a crash related to the mechanized technology on Spain.
 - [AAT] Fixed many bad state references throughout the DLC's content.
 - [GoE] Fixed the focus "Protectorate of Aden" developing Rhode Island.
