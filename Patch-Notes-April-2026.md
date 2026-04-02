@@ -1,6 +1,7 @@
 **Highlights**
 - April Fools have arrived!
 - Czechoslovakia industrial and military branches reworked.
+- Removed the R56 Mexican tree, and subsequently merged some of it's focuses into the MtG tree.
 - Added more focuses to Tuva's political branch including a new alternative communist path for the ruling party's conservative right wing.
 
 **Additions**
