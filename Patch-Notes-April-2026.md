@@ -24,6 +24,7 @@
 - Added 8 factories to the new German Economic paths.
 - Slightly increased the buff duration of Wilhelm III's aristocracy related decisions.
 - UK now starts with a non-aggression pact with Yemen to represent the Treaty of Sanaa that was signed in 1934.
+- Removed Falangism as a sub-ideology for generated country leaders to avoid situations where countries like Bhutan can have falangist leaders.
 - The Rise of x Ideology decisions will no longer be available for RT 56 Germany.
 - Values all throughout the "The Enemies of Democracy" category have been adjusted to be less damaging.
 - The new German decision to invade Belgium has been made visible (though not available) earlier in the focus tree to alert players of its existence.
