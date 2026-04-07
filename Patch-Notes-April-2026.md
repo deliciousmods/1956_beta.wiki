@@ -14,6 +14,12 @@
 - Added a city renaming decision for independent Indonesia.
 - More states utilize the new strategic locations. States such as Bermuda, Gibraltar, Malta, Vladivostok, and Guantanamo Bay have received them.
 - Added name lists for The Marianas, Marshall Islands, Nauru and Kiribati.
+- Changed a number of doctrine reduction boost with mastery boosts.
+- Turkish and Romanian Balkan entente research cooperation will now boost Balkan entente scientists.
+- [AAT] French equipment production have MIO assigned.
+- [NCNS] Added warlord commanders missing compared to vanilla and added some missing portraits.
+- [NCNS] The Communist Philippines will seek a partner instead of forming a new communist faction if a non Soviet one is available.
+- [NCNS] Added an event so fascist UK will change its faction with an ideologically fitting mandate.
 - [AAT] Portugal has gained a Battle Line Shipbuilders MIO.
 - [AAT] Britain and Portugal have both gained a Submarine Builders MIO.
 
