@@ -1,6 +1,6 @@
 **Highlights**
 - April Fools have arrived!
-- Czechoslovakia industrial and military branches reworked.
+- Czechoslovakia’s industrial and military branches reworked.
 - Removed the R56 Mexican tree, and subsequently merged some of it's focuses into the MtG tree.
 - Added more focuses to Tuva's political branch including a new alternative communist path for the ruling party's conservative right wing.
 
@@ -11,7 +11,7 @@
 - Added buttons to the Election GUI giving a brief summary of who the party is and who they may work with.
 - Added a decision for Siam to temporarily trade political power and a civilian factory for two dockyards, so the starting fleet can always be repaired if it's damaged.
 - Added prospecting resources on Dutch East Indies, both normal and Japanese versions
-- Added a city renaming decision for independent Indonesia
+- Added a city renaming decision for independent Indonesia.
 - More states utilize the new strategic locations. States such as Bermuda, Gibraltar, Malta, Vladivostok, and Guantanamo Bay have received them.
 - Added name lists for The Marianas, Marshall Islands, Nauru and Kiribati.
 - [AAT] Portugal has gained a Battle Line Shipbuilders MIO.
@@ -39,7 +39,7 @@
 - When having the "Annex Micronations" game rule enabled, focuses relating to the micronations will be removed.
 - VP, local supply, and resources adjustments at Java, Sumatra, and Kalimantan
 - Added the Turkestani formable branch to Tuva.
-- Made it so that Bhutan will now almost never join the UK's wars against the Axis, Iceland, etc (Havent tested, but in theory should work). More info on my channel, katsura-kat-sanktuary.
+- Made it so that Bhutan will now almost never join the UK's wars against the Axis unless it goes down its military branch.
 - Removed Japan's focus "Occupy East Timor" in favour of a decision that gets unlocked when Japan begins South East Asian expansion. Alongside that, added an event chain between it and Portugal for more flavour, and added an option to transfer the territory to an Indonesia who is Japanese-aligned.
 - [Non-NCNS] Faction Template checks have been removed for the German secret path.
 
