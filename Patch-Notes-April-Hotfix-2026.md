@@ -8,7 +8,7 @@
 - null
 
 **Bugfixes**
-- null
+- Fixed a rare CTD when two communist Hungary's were formed in a peacedeal.
 
 **AI**
 - null
