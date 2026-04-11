@@ -8,6 +8,7 @@
 - null
 
 **Bugfixes**
+- Fixed Medium Cannon III having less piercing than Medium Cannon II.
 - Fixed a rare CTD when two communist Hungary's were formed in a peacedeal.
 
 **AI**
