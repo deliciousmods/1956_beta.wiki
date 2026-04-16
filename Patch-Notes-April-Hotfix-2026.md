@@ -2,14 +2,16 @@
 - April Fools put back in the freezer.
 
 **Additions**
-- null
+- Siam's diplomatic branch has gained decisions to join the region's factions, and invite them to Siam's faction.
 
 **Adjustments**
-- null
+- [Non-PfoT] Moved the Czechoslovakia Legion focus so it can be accessible early in the game.
+- [Non-PfoT] Reordered the focuses in Czechoslovakia's "Static Defense" branch to account for the above change and increase player flexibility.
 
 **Bugfixes**
 - Fixed Medium Cannon III having less piercing than Medium Cannon II.
 - Fixed a rare CTD when two communist Hungary's were formed in a peacedeal.
+- [Non-PfoT] Fixed a missing tooltip in the Czechoslovakia navy branch.
 
 **AI**
 - null
