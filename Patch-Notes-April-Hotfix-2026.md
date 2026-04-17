@@ -3,26 +3,37 @@
 - India's army, navy and air force branches have been fully rebuilt from the ground up, with other improvements made elsewhere in the focus tree.
 
 **Additions**
+- Communist Germany has received an expansion with various new focuses, decisions and landmarks.
 - New focuses have been added to the Dutch focus tree.
 - Siam's diplomatic branch has gained decisions to join the region's factions, and invite them to Siam's faction.
 
 **Adjustments**
+- Freikorps no longer grant armored car recon, allowing for German AI to produce units normally.
+- Germany will have access to RK's instead of Brest-Litovsk on the von Neurath path.
+- Wilhelm II's trait, "Aged Monarch" has had it's pp political power gain set to -0.15 (from -0.25).
 - [Non-PfoT] Moved the Czechoslovakia Legion focus so it can be accessible early in the game.
 - [Non-PfoT] Reordered the focuses in Czechoslovakia's "Static Defense" branch to account for the above change and increase player flexibility.
 
 **Bugfixes**
+- Wilhelm II's event option will now trigger as intended.
+- The "Deal with the Conciliators" branch has been tweaked and has received new icons to better represent both event options and be available while in coalition with the SPD.
 - Fixed Medium Cannon III having less piercing than Medium Cannon II.
 - Fixed a rare CTD when two communist Hungary's were formed in a peacedeal.
+- A more appropriate event about the death of Mackensen will fire for the RT56 tree.
 - [Non-PfoT] Fixed a missing tooltip in the Czechoslovakia navy branch.
 
 **AI**
 - null
 
 **GFX**
-- null
+- Wilhelm Canaris has an improved portrait.
 
 **Localization**
-- null
+- The "Consolidate the North" mission has been re-tooltipped to improve visibility.
+- Some hints at the German secret path's existance have been added.
+- The German Economy tree now explains where focus time reductions may be found.
+- German party tooltips have been slightly improved.
+- The typo in "Entrench the Gilded Cage" has been fixed.
 
 **Credits**
 - Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
