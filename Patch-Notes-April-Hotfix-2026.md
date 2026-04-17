@@ -2,6 +2,7 @@
 - April Fools put back in the freezer.
 
 **Additions**
+- New focuses have been added to the Dutch focus tree.
 - Siam's diplomatic branch has gained decisions to join the region's factions, and invite them to Siam's faction.
 
 **Adjustments**
