@@ -1,5 +1,6 @@
 **Highlights**
 - April Fools put back in the freezer.
+- India's army, navy and air force branches have been fully rebuilt from the ground up, with other improvements made elsewhere in the focus tree.
 
 **Additions**
 - New focuses have been added to the Dutch focus tree.
