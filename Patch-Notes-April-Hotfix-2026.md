@@ -1,6 +1,8 @@
 **Highlights**
 - April Fools put back in the freezer.
 - India's army, navy and air force branches have been fully rebuilt from the ground up, with other improvements made elsewhere in the focus tree.
+- China's Army and Economy trees have been rebuilt from the ground up, with other improvements made elsewhere in the focus tree.
+- All Chinese Nations have access to a new system to relocate MIO's in the "Chinese Warlordism" GUI.
 
 **Additions**
 - Communist Germany has received an expansion with various new focuses, decisions and landmarks.
