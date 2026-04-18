@@ -3,6 +3,7 @@
 - India's army, navy and air force branches have been fully rebuilt from the ground up, with other improvements made elsewhere in the focus tree.
 - China's Army and Economy trees have been rebuilt from the ground up, with other improvements made elsewhere in the focus tree.
 - All Chinese Nations have access to a new system to relocate MIO's in the "Chinese Warlordism" GUI.
+- [PFOT] Significant progress in adding full support for the new Czechoslovakia tree.
 
 **Additions**
 - Communist Germany has received an expansion with various new focuses, decisions and landmarks.
@@ -13,8 +14,8 @@
 - Freikorps no longer grant armored car recon, allowing for German AI to produce units normally.
 - Germany will have access to RK's instead of Brest-Litovsk on the von Neurath path.
 - Wilhelm II's trait, "Aged Monarch" has had it's pp political power gain set to -0.15 (from -0.25).
-- [Non-PfoT] Moved the Czechoslovakia Legion focus so it can be accessible early in the game.
-- [Non-PfoT] Reordered the focuses in Czechoslovakia's "Static Defense" branch to account for the above change and increase player flexibility.
+- [Non-PFOT] Moved the Czechoslovakia Legion focus so it can be accessible early in the game.
+- [Non-PFOT] Reordered the focuses in Czechoslovakia's "Static Defense" branch to account for the above change and increase player flexibility.
 
 **Bugfixes**
 - Wilhelm II's event option will now trigger as intended.
