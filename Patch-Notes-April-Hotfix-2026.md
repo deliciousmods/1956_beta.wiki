@@ -9,11 +9,14 @@
 - Communist Germany has received an expansion with various new focuses, decisions and landmarks.
 - New focuses have been added to the Dutch focus tree.
 - Siam's diplomatic branch has gained decisions to join the region's factions, and invite them to Siam's faction.
+- Added a news event for when Indonesia revolts.
 
 **Adjustments**
 - Freikorps no longer grant armored car recon, allowing for German AI to produce units normally.
 - Germany will have access to RK's instead of Brest-Litovsk on the von Neurath path.
 - Wilhelm II's trait, "Aged Monarch" has had it's pp political power gain set to -0.15 (from -0.25).
+- Added branch hiding to the Palestine tree.
+- Made it so that Indonesia starts out with a national spirit that restricts it from joining factions during its national revolution after WW2 to avoid WW3. In addition, the Netherlands will not call their allies into this war in order to give Indonesia a fighting chance.
 - [Non-PFOT] Moved the Czechoslovakia Legion focus so it can be accessible early in the game.
 - [Non-PFOT] Reordered the focuses in Czechoslovakia's "Static Defense" branch to account for the above change and increase player flexibility.
 
@@ -23,6 +26,10 @@
 - Fixed Medium Cannon III having less piercing than Medium Cannon II.
 - Fixed a rare CTD when two communist Hungary's were formed in a peacedeal.
 - A more appropriate event about the death of Mackensen will fire for the RT56 tree.
+- Quebec's dockyard related focuses will no longer spawn dockyards in landlocked states.
+- Malaysia will now go down it's historical path unless historical ai focuses are turned off.
+- Fixed "Through the Tundras and Forests" focus giving buffs to USSR instead of the rebels during the RCW.
+- Fixed the "Move the Capital" decisions for Chinese nations. Now they will properly move the capital to Nanjing and not a random state.
 - [Non-PfoT] Fixed a missing tooltip in the Czechoslovakia navy branch.
 
 **AI**
@@ -30,6 +37,7 @@
 
 **GFX**
 - Wilhelm Canaris has an improved portrait.
+- Imported Vanilla's new occupation law icons.
 
 **Localization**
 - The "Consolidate the North" mission has been re-tooltipped to improve visibility.
