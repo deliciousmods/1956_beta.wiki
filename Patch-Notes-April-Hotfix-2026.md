@@ -32,9 +32,6 @@
 - Fixed the "Move the Capital" decisions for Chinese nations. Now they will properly move the capital to Nanjing and not a random state.
 - [Non-PfoT] Fixed a missing tooltip in the Czechoslovakia navy branch.
 
-**AI**
-- null
-
 **GFX**
 - Wilhelm Canaris has an improved portrait.
 - Imported Vanilla's new occupation law icons.
