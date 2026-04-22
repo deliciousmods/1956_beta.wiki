@@ -12,7 +12,7 @@
 - Added a news event for when Indonesia revolts.
 
 **Adjustments**
-- Freikorps no longer grant armored car recon, allowing for German AI to produce units normally.
+- Freikorps no longer grants armored car recon, allowing for German AI to produce units normally.
 - Germany will have access to RK's instead of Brest-Litovsk on the von Neurath path.
 - Wilhelm II's trait, "Aged Monarch" has had it's pp political power gain set to -0.15 (from -0.25).
 - Added branch hiding to the Palestine tree.
