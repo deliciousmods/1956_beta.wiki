@@ -7,7 +7,7 @@
 **Bugfixes**
 * Austria's "Intervention in Liechtenstein" focuses will no longer be floating out of place.
 * Fixed Siam's focus "Phibun Steps Down" not correctly giving the "Traditionalist Opposition" spirit.
-* [GoE] Integrated a few India we didn't correctly carry over.
+* [GoE] Integrated a few India changes made in updates, that we didn't correctly carry over.
 * [PFOT] Fixed a few Czechoslovak tech-sharing focuses not working.
 * [PFOT] Fixed the Danubian-Federation joint focus tree overlapping with Czechoslovakia's content.
 * [PFOT] Fixed Czechoslovakia receiving an old mobilization event designed for the Road to 56 tree.
