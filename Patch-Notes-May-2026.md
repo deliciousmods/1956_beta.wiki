@@ -1,6 +1,7 @@
 **Highlights**
 
 **Additions**
+* Added Kurt von Hammerstein - Equord and Rupprecht I as advisors
 
 **Adjustments**
 * NRAF content has been overhauled and polished to better represent the ideologies involved
@@ -11,6 +12,7 @@
 * Delayed SIK and KHM joining the Chinese United Front if at war with each other.
 
 **Bugfixes**
+* The cancel MEFO bills exploit has been removed.
 * Austria's "Intervention in Liechtenstein" focuses will no longer be floating out of place.
 * Fixed Siam's focus "Phibun Steps Down" not correctly giving the "Traditionalist Opposition" spirit.
 * Germany can no longer demand land from its allies.
