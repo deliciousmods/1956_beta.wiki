@@ -1,4 +1,6 @@
 **Highlights**
+* Further fixes to Czechoslovak content for both DLC and non-DLC players.
+* Expanded content for Slovakia.
 
 **Additions**
 * Added Kurt von Hammerstein - Equord and Rupprecht I as advisors
