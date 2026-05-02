@@ -13,6 +13,12 @@
 * Adjusted Wilhelm II's dealing with democratic resistance.
 * Moved the Japanese Subject branch to the right side of the warlord focus tree.
 * Delayed SIK and KHM joining the Chinese United Front if at war with each other.
+* Varied a few effects to the warlord-KMT cooperation decisions.
+* Many of the Special R&D technologies now give progress to facility specializations.
+* Localized some news events to their respective continents.
+* [BBA] Reaching first and second war escalation levels now provides slight bonuses to Ethiopia.
+* [BBA] Italian AI will deploy less troops to their Ethiopian theater in the first months of the war.
+* [WUW] Added a small barrier to Congo AI to not rush into a unprepared civil war.
 
 **Bugfixes**
 * The cancel MEFO bills exploit has been removed.
@@ -25,17 +31,29 @@
 * Fixed a bug where Germany with Wilhelm IV could not complete certain focuses.
 * Fixed a bug where Germany could attack Austria if the two nations are subjects of the same nation.
 * Fixed a bug where Adenauer would not become country leader when forming a government as the CVU.
+* Corrected the roles of some of the Mexican chiefs to grant proper amount of xp.
+* Removed Mexican ability to butcher stability for no benefit in particular which AI loved so much.
+* Removed PEMEX clone.
+* Bracero program for Mexico now correctly grants democracy support.
+* Mexican pro-Cardenas rebels will not be able to blow railroads in Norway.
+* French fascist AI will be more reluctant to start an unwinnable civil war.
+* [LaR] Alfonso XIII should no longer close himself to lead Spanish rebels, Spain and France simultaneously.
+* [WUW] Hungary can't claim to core North Sulawesi while integrating Burgenland.
 * [GoE] Integrated a few India changes made in updates, that we didn't correctly carry over.
+* [NCNS] Fixed a rare issue where Japanese-aligned countries could fight KMT and PRC partisans on the other side of the globe.
 * [PFOT] Fixed a few Czechoslovak tech-sharing focuses not working.
 * [PFOT] Fixed the Danubian-Federation joint focus tree overlapping with Czechoslovakia's content.
 * [PFOT] Fixed Czechoslovakia receiving several old events designed for the Road to 56 tree.
 
 **GFX**
 * Fixed state modifier GFX on warlords
+* Inviting Alphonso XIII to lead legitimist France will no longer turn him into the general Alphonse Juin.
+* Fevzi Cakmak will correctly use Road to 56 portrait.
 
 **Localization**
 * Adjusted Siam's "Phahon Steps Down" mission to be less long so it can fit in the decision menu correctly.
-* Fixed several typos for Germany
+* Added missing name and description for Mexican decision to invite republican generals.
+* Fixed several typos for Germany.
 
 **Credits**
 - Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
