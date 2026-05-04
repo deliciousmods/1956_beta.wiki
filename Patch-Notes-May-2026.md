@@ -16,6 +16,7 @@
 * Varied a few effects to the warlord-KMT cooperation decisions.
 * Many of the Special R&D technologies now give progress to facility specializations.
 * Localized some news events to their respective continents.
+* Tweaked a few ports and victory point names in Greece.
 * [BBA] Reaching first and second war escalation levels now provides slight bonuses to Ethiopia.
 * [BBA] Italian AI will deploy less troops to their Ethiopian theater in the first months of the war.
 * [WUW] Added a small barrier to Congo AI to not rush into a unprepared civil war.
@@ -37,6 +38,7 @@
 * Bracero program for Mexico now correctly grants democracy support.
 * Mexican pro-Cardenas rebels will not be able to blow railroads in Norway.
 * French fascist AI will be more reluctant to start an unwinnable civil war.
+* Italy can no longer spam events relating to Naval Cooperation.
 * [LaR] Alfonso XIII should no longer close himself to lead Spanish rebels, Spain and France simultaneously.
 * [WUW] Hungary can't claim to core North Sulawesi while integrating Burgenland.
 * [GoE] Integrated a few India changes made in updates, that we didn't correctly carry over.
