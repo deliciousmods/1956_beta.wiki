@@ -44,6 +44,7 @@
 * [LaR] Alfonso XIII should no longer close himself to lead Spanish rebels, Spain and France simultaneously.
 * [WUW] Hungary can't claim to core North Sulawesi while integrating Burgenland.
 * [GoE] Integrated a few India changes made in updates, that we didn't correctly carry over.
+* [GoE] Fixed missing state debuffs at game start, making one of the Iraqi focuses do nothing.
 * [NSB] Modern tank guns no longer have less piercing then their earlier variants.
 * [NCNS] Fixed a rare issue where Japanese-aligned countries could fight KMT and PRC partisans on the other side of the globe.
 * [PFOT] Fixed a few Czechoslovak tech-sharing focuses not working.
