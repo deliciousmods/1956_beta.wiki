@@ -41,19 +41,20 @@
 * Mexican pro-Cardenas rebels will not be able to blow railroads in Norway.
 * French fascist AI will be more reluctant to start an unwinnable civil war.
 * Italy can no longer spam events relating to Naval Cooperation.
+* Inviting Alphonso XIII to lead Legitimist France will no longer turn him into the general Alphonse Juin.
 * [LaR] Alfonso XIII should no longer close himself to lead Spanish rebels, Spain and France simultaneously.
 * [WUW] Hungary can't claim to core North Sulawesi while integrating Burgenland.
 * [GoE] Integrated a few India changes made in updates, that we didn't correctly carry over.
 * [GoE] Fixed missing state debuffs at game start, making one of the Iraqi focuses do nothing.
 * [NSB] Modern tank guns no longer have less piercing then their earlier variants.
 * [NCNS] Fixed a rare issue where Japanese-aligned countries could fight KMT and PRC partisans on the other side of the globe.
+* [NCNS] The Philippines should now have access to US companies and will be able to grant permanent basing rights to the US.
 * [PFOT] Fixed a few Czechoslovak tech-sharing focuses not working.
 * [PFOT] Fixed the Danubian-Federation joint focus tree overlapping with Czechoslovakia's content.
 * [PFOT] Fixed Czechoslovakia receiving several old events designed for the Road to 56 tree.
 
 **GFX**
 * Fixed state modifier GFX on warlords
-* Inviting Alphonso XIII to lead legitimist France will no longer turn him into the general Alphonse Juin.
 * Fevzi Cakmak will correctly use Road to 56 portrait.
 
 **Localization**
