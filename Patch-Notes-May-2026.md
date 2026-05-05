@@ -17,6 +17,7 @@
 * Many of the Special R&D technologies now give progress to facility specializations.
 * Localized some news events to their respective continents.
 * Tweaked a few ports and victory point names in Greece.
+* __Destroyers for Bases__ now grants irrevocable air base and naval base instead of ceding states.
 * [BBA] Reaching first and second war escalation levels now provides slight bonuses to Ethiopia.
 * [BBA] Italian AI will deploy less troops to their Ethiopian theater in the first months of the war.
 * [WUW] Added a small barrier to Congo AI to not rush into a unprepared civil war.
