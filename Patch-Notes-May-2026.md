@@ -18,6 +18,7 @@
 * Localized some news events to their respective continents.
 * Tweaked a few ports and victory point names in Greece.
 * _Destroyers for Bases_ now grants irrevocable air base and naval base instead of ceding states.
+* Extensively tweaked AI for Iraq and AI strategies targeting Iraq to make the 1941 Iraq-UK war somewhat better.
 * [BBA] Reaching first and second war escalation levels now provides slight bonuses to Ethiopia.
 * [BBA] Italian AI will deploy less troops to their Ethiopian theater in the first months of the war.
 * [WUW] Added a small barrier to Congo AI to not rush into a unprepared civil war.
@@ -43,6 +44,7 @@
 * [LaR] Alfonso XIII should no longer close himself to lead Spanish rebels, Spain and France simultaneously.
 * [WUW] Hungary can't claim to core North Sulawesi while integrating Burgenland.
 * [GoE] Integrated a few India changes made in updates, that we didn't correctly carry over.
+* [NSB] Modern tank guns no longer have less piercing then their earlier variants.
 * [NCNS] Fixed a rare issue where Japanese-aligned countries could fight KMT and PRC partisans on the other side of the globe.
 * [PFOT] Fixed a few Czechoslovak tech-sharing focuses not working.
 * [PFOT] Fixed the Danubian-Federation joint focus tree overlapping with Czechoslovakia's content.
