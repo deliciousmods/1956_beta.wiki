@@ -19,6 +19,7 @@
 * Tweaked a few ports and victory point names in Greece.
 * _Destroyers for Bases_ now grants irrevocable air base and naval base instead of ceding states.
 * Extensively tweaked AI for Iraq and AI strategies targeting Iraq to make the 1941 Iraq-UK war somewhat better.
+* Lowered the maximum influence of power projection on diplomatic actions, as it would make neutral countries ally with factions purely because they are strong.
 * [BBA] Reaching first and second war escalation levels now provides slight bonuses to Ethiopia.
 * [BBA] Italian AI will deploy less troops to their Ethiopian theater in the first months of the war.
 * [WUW] Added a small barrier to Congo AI to not rush into a unprepared civil war.
