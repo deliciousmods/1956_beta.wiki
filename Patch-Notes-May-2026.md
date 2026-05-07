@@ -26,6 +26,7 @@
 * [WUW] Added a small barrier to Congo AI to not rush into a unprepared civil war.
 
 **Bugfixes**
+* China will no longer gain infinite recruitable population factor from "en masse conscription"
 * The cancel MEFO bills exploit has been removed.
 * Austria's "Intervention in Liechtenstein" focuses will no longer be floating out of place.
 * Fixed Siam's focus "Phibun Steps Down" not correctly giving the "Traditionalist Opposition" spirit.
@@ -63,6 +64,7 @@
 * Adjusted Siam's "Phahon Steps Down" mission to be less long so it can fit in the decision menu correctly.
 * Added missing name and description for Mexican decision to invite republican generals.
 * Fixed several typos for Germany.
+* The Dalian arsenal requirements will now display correctly.
 
 **Credits**
 - Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
