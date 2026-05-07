@@ -55,6 +55,7 @@
 * [PFOT] Fixed a few Czechoslovak tech-sharing focuses not working.
 * [PFOT] Fixed the Danubian-Federation joint focus tree overlapping with Czechoslovakia's content.
 * [PFOT] Fixed Czechoslovakia receiving several old events designed for the Road to 56 tree.
+* [PFOT] Fixed "Integrate Czech Manufacturers" being visible when having completed "heed von Neurath concerns"
 
 **GFX**
 * Fixed state modifier GFX on warlords
