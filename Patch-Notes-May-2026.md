@@ -5,6 +5,7 @@
 **Additions**
 * Added Kurt von Hammerstein - Equord and Rupprecht I as advisors
 * A couple of new focuses and several quality of life improvements have been made to Turkey's RT56 focus tree.
+* Added a button to show and hide power infrastructure related decisions on the RoC.
 
 **Adjustments**
 * NRAF content has been overhauled and polished to better represent the ideologies involved
