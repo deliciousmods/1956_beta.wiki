@@ -52,6 +52,7 @@
 * [GoE] Fixed missing state debuffs at game start, making one of the Iraqi focuses do nothing.
 * [NSB] Modern tank guns no longer have less piercing then their earlier variants.
 * [NCNS] Fixed a rare issue where Japanese-aligned countries could fight KMT and PRC partisans on the other side of the globe.
+* [NCNS] Fixed a bug where the RoC would retain a version of the "Army of a Bygone Era" spirit with the DLC tree active.
 * [NCNS] The Philippines should now have access to US companies and will be able to grant permanent basing rights to the US.
 * [PFOT] Fixed a few Czechoslovak tech-sharing focuses not working.
 * [PFOT] Fixed the Danubian-Federation joint focus tree overlapping with Czechoslovakia's content.
