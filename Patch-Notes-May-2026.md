@@ -22,6 +22,7 @@
 * _Destroyers for Bases_ now grants irrevocable air base and naval base access instead of ceding states.
 * Extensively tweaked AI for Iraq and AI strategies targeting Iraq to make the 1941 Iraq-UK war a lot better.
 * Lowered the maximum influence of power projection on diplomatic actions, as it would make neutral countries ally with factions purely because they are strong.
+* Renamed communist Ireland and communist Curacao and altered the flag for communist Australia.
 * [BBA] Reaching first and second war escalation levels now provides slight bonuses to Ethiopia.
 * [BBA] Italian AI will deploy less troops to their Ethiopian theater in the first months of the war.
 * [WUW] Added a small barrier to Congo AI to not rush into a unprepared civil war.
@@ -62,6 +63,8 @@
 **GFX**
 * Fixed state modifier GFX on warlords
 * Fevzi Cakmak will correctly use Road to 56 portrait.
+* Reworked all flags of the British ensign design so that the Union Jack is of the same aspect ratio.
+* Replaced the Imperial Federation flag with the British Empire flag.
 
 **Localization**
 * Adjusted Siam's "Phahon Steps Down" mission to be less long so it can fit in the decision menu correctly.
