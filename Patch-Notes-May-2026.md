@@ -8,7 +8,8 @@
 * Added a button to show and hide power infrastructure related decisions on the RoC.
 
 **Adjustments**
-* NRAF content has been overhauled and polished to better represent the ideologies involved
+* Certain Austrian characters will transfer to Germany upon diplomatic Annexation.
+* NRAF content has been overhauled and polished to better represent the ideologies involved.
 * The Greater German Reich decision has been removed for alt hist Germany in the RT56 tree.
 * The Warlord focus to spawn a civil war will no longer cancel if the triggers are not met.
 * Adjusted Wilhelm II's dealing with democratic resistance.
