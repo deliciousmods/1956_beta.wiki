@@ -9,6 +9,7 @@
 
 **Bugfixes**
 - The Swedish-Hungarian alliance no longer allows Hungary to switch faction if they've been puppeted.
+- [PFOT] Reverted Road to 56 tweaks to Czechoslovak _Demand the Istrian Peninsula_ and _Demand Slovenia_ that broke the events attached to those focuses.
 
 **AI**
 - null
