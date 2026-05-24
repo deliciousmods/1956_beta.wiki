@@ -15,7 +15,7 @@
 - null
 
 **GFX**
-- null
+- Added new dynamic event pictures, mostly for Poland
 
 **Localization**
 - null
