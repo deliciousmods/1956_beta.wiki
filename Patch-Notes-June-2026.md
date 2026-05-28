@@ -12,19 +12,26 @@
 - The Swedish-Hungarian alliance no longer allows Hungary to switch faction if they've been puppeted.
 - Added missing states to Egypt's Mamluk decision category.
 - Fixed Palestine's focus tree overlapping.
-- [PFOT] Reverted Road to 56 tweaks to Czechoslovak _Demand the Istrian Peninsula_ and _Demand Slovenia_ that broke the events attached to those focuses.
+- Fixed many overlapping focuses in the Warlord trees.
+- Fixed Modern High-velocity cannon being unlocked twice in the tech tree.
+- [Non-GD] Wilhelm IV's idea should now be removed once he becomes leader.
+- [Non-BBA] Fixed the Demand Southern Dobrudja event for Bulgaria giving Romania a war goal on itself.
+- [PfoT] Gave Czechoslovakia the shared A-H tree from R56 so that they aren't locked out of certain MIO's.
+- [PfoT] Reverted Road to 56 tweaks to Czechoslovak _Demand the Istrian Peninsula_ and _Demand Slovenia_ that broke the events attached to those focuses.
 
 **AI**
 - null
 
 **GFX**
-- Added new dynamic event pictures, mostly for Poland
-- Many Siamese advisors have received updated advisor icons, and some other characters have received new portraits.
+- Added new dynamic event pictures, mostly for Poland.
+- Many Siamese advisors have received updated advisor icons, and some other Siamese and Laotian characters have received new portraits.
 - [AAT] Fixed a Norwegian advisor not having an icon.
 - [Non-GD] Carl Goerdeler of Germany has been has been granted a proper portrait instead of a generic.
 
 **Localization**
 - Fixed a typing error in 1952 Presidential Event for U.S.A.
+- Renamed Khmelnytskyi to Proskuriv, as that was the proper name during the mod's timeframe.
+- [GD] Standard Tree Germany should now receive monarchist division names following the completion of the _Revive the Kaiserreich_ focus.
 
 **Credits**
 - Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
