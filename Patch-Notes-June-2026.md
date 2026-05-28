@@ -24,7 +24,7 @@
 
 **GFX**
 - Added new dynamic event pictures, mostly for Poland.
-- Many Siamese advisors have received updated advisor icons, and some other Siamese and Laotian characters have received new portraits.
+- Many Siamese advisors have received updated advisor icons, whilst some Siamese and Laotian characters have received new portraits.
 - [AAT] Fixed a Norwegian advisor not having an icon.
 - [Non-GD] Carl Goerdeler of Germany has been has been granted a proper portrait instead of a generic.
 
