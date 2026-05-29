@@ -14,8 +14,10 @@
 - Fixed Palestine's focus tree overlapping.
 - Fixed many overlapping focuses in the Warlord trees.
 - Fixed Modern High-velocity cannon being unlocked twice in the tech tree.
-- [Non-GD] Wilhelm IV's idea should now be removed once he becomes leader.
+- Fixed not being able to combat the UPA as the Soviets when doing the _Bring Back Democracy to Party_ focus.
 - [Non-BBA] Fixed the Demand Southern Dobrudja event for Bulgaria giving Romania a war goal on itself.
+- [Non-GD] Wilhelm IV's idea should now be removed once he becomes leader.
+- [GD] Fixed Lombardia-Venetia not spawning in properly and not the correct country leader.
 - [PfoT] Gave Czechoslovakia the shared A-H tree from R56 so that they aren't locked out of certain MIO's.
 - [PfoT] Reverted Road to 56 tweaks to Czechoslovak _Demand the Istrian Peninsula_ and _Demand Slovenia_ that broke the events attached to those focuses.
 
@@ -25,11 +27,14 @@
 **GFX**
 - Added new dynamic event pictures, mostly for Poland.
 - Many Siamese advisors have received updated advisor icons, whilst some Siamese and Laotian characters have received new portraits.
+- Improved Yigal Yadin's advisor portrait.
+- Fixed Amin Al Husseini not having the correct advisor icon in Mandatory Palestine.
 - [AAT] Fixed a Norwegian advisor not having an icon.
 - [Non-GD] Carl Goerdeler of Germany has been has been granted a proper portrait instead of a generic.
 
 **Localization**
-- Fixed a typing error in 1952 Presidential Event for U.S.A.
+- Fixed two typing errors in the 1952 Elections Event for U.S.A.
+- " Found Dead" event for the German civilwar will now display the correct country leader.
 - Renamed Khmelnytskyi to Proskuriv, as that was the proper name during the mod's timeframe.
 - [GD] Standard Tree Germany should now receive monarchist division names following the completion of the _Revive the Kaiserreich_ focus.
 
