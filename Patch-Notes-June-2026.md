@@ -7,6 +7,9 @@
 **Adjustments**
 - Ported various 1.18.2 edits.
 - Aland, the Faroe Islands, and Jan Mayen can now form the Nordic Union.
+- Galicia can now form Austria-Hungary.
+- Made it so that Indochina receives navy xp within its naval tree so that it can design ships.
+- [AAT & BBA] A previously R56-exclusive Ethiopian mio is now available in the DLC tree as well.
 
 **Bugfixes**
 - The Swedish-Hungarian alliance no longer allows Hungary to switch faction if they've been puppeted.
@@ -17,6 +20,7 @@
 - Fixed not being able to combat the UPA as the Soviets when doing the _Bring Back Democracy to Party_ focus.
 - [Non-BBA] Fixed the Demand Southern Dobrudja event for Bulgaria giving Romania a war goal on itself.
 - [Non-GD] Wilhelm IV's idea should now be removed once he becomes leader.
+- [NSB] Removed the invalid tooltip that said Michael I will gain the trait _Fascist Paramilitarist_ in the Polish focus tree.
 - [GD] Fixed Lombardia-Venetia not spawning in properly and not the correct country leader.
 - [PfoT] Gave Czechoslovakia the shared A-H tree from R56 so that they aren't locked out of certain MIO's.
 - [PfoT] Reverted Road to 56 tweaks to Czechoslovak _Demand the Istrian Peninsula_ and _Demand Slovenia_ that broke the events attached to those focuses.
