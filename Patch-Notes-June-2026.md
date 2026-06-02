@@ -7,7 +7,7 @@
 **Adjustments**
 - Ported various 1.18.2 edits.
 - Aland, the Faroe Islands, and Jan Mayen can now form the Nordic Union.
-- Galicia can now form Austria-Hungary.
+- Galicia-Lodomeria can now form Austria-Hungary.
 - Made it so that Indochina receives navy xp within its naval tree so that it can design ships.
 - [AAT & BBA] A previously R56-exclusive Ethiopian mio is now available in the DLC tree as well.
 
