@@ -17,15 +17,15 @@
 - Fixed Palestine's focus tree overlapping.
 - Fixed many overlapping focuses in the Warlord trees.
 - Fixed Modern High-velocity cannon being unlocked twice in the tech tree.
-- Fixed not being able to combat the UPA as the Soviets when doing the _Bring Back Democracy to Party_ focus.
+- Fixed not being able to combat the UPA as the Soviets when doing the "Bring Back Democracy to Party" focus.
 - Fixed Germany being able to release Saarland, Rhineland, and Thuringia.
 - [Non-BBA] Fixed the Demand Southern Dobrudja event for Bulgaria giving Romania a war goal on itself.
 - [Non-GD] Wilhelm IV's idea should now be removed once he becomes leader.
-- [NSB] Removed the invalid tooltip that said Michael I will gain the trait _Fascist Paramilitarist_ in the Polish focus tree.
+- [NSB] Removed the invalid tooltip that said Michael I will gain the trait "Fascist Paramilitarist" in the Polish focus tree.
 - [GD] Fixed Lombardia-Venetia not spawning in properly and not the correct country leader.
 - [GD] Tweaked claims that Turkey gets from a German focus to include new R56 states.
 - [PfoT & AAT] Gave Czechoslovakia the shared A-H tree from R56 so that they aren't locked out of certain MIO's.
-- [PfoT] Reverted Road to 56 tweaks to Czechoslovak _Demand the Istrian Peninsula_ and _Demand Slovenia_ that broke the events attached to those focuses.
+- [PfoT] Reverted Road to 56 tweaks to Czechoslovak "Demand the Istrian Peninsula" and "Demand Slovenia" that broke the events attached to those focuses.
 
 **AI**
 - null
@@ -42,7 +42,7 @@
 - Fixed two typing errors in the 1952 Elections Event for U.S.A.
 - " Found Dead" event for the German civilwar will now display the correct country leader.
 - Renamed Khmelnytskyi to Proskuriv, as that was the proper name during the mod's timeframe.
-- [GD] Standard Tree Germany should now receive monarchist division names following the completion of the _Revive the Kaiserreich_ focus.
+- [GD] Standard Tree Germany should now receive monarchist division names following the completion of the "Revive the Kaiserreich" focus.
 
 **Credits**
 - Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
