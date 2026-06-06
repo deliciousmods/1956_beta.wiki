@@ -2,7 +2,7 @@
 - null
 
 **Additions**
-- Added new victory points in Siam to make fighting a bit more interesting.
+- Added new victory points in Siam to make inland fighting a bit more interesting.
 
 **Adjustments**
 - Ported various 1.18.2 edits.
