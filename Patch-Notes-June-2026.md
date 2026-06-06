@@ -35,6 +35,7 @@
 - Many Siamese advisors have received updated advisor icons, whilst some Siamese and Laotian characters have received new portraits.
 - Improved Yigal Yadin's advisor portrait.
 - Fixed Amin Al Husseini not having the correct advisor icon in Mandatory Palestine.
+- Switched several Finnish commander portraits to the higher quality vanilla variants.
 - [AAT] Fixed a Norwegian advisor not having an icon.
 - [Non-GD] Carl Goerdeler of Germany has been has been granted a proper portrait instead of a generic.
 
