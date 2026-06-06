@@ -1,11 +1,10 @@
 **Highlights**
-- null
+- Ported various 1.18.2 and 1.18.3 edits.
 
 **Additions**
 - Added new victory points in Siam to make inland fighting a bit more interesting.
 
 **Adjustments**
-- Ported various 1.18.2 edits.
 - Aland, the Faroe Islands, and Jan Mayen can now form the Nordic Union.
 - Galicia-Lodomeria can now form Austria-Hungary.
 - Made it so that Indochina receives navy xp within its naval tree so that it can design ships.
