@@ -19,8 +19,12 @@
 - Fixed Modern High-velocity cannon being unlocked twice in the tech tree.
 - Fixed not being able to combat the UPA as the Soviets when doing the "Bring Back Democracy to Party" focus.
 - Fixed Germany being able to release Saarland, Rhineland, and Thuringia.
+- Added a bypass condition to the "Reintegrate Luxemburg and Alsace-Lorraine" focus for Germany.
+- [Old R56 Tree] Fixed a German advisor not appearing after completing the "Establish the Bundesrepublik" focus.
+- [Old R56 Tree] Fixed the Asian Department focuses overlapping with an Economic focus.
 - [Non-BBA] Fixed the Demand Southern Dobrudja event for Bulgaria giving Romania a war goal on itself.
 - [Non-GD] Wilhelm IV's idea should now be removed once he becomes leader.
+- [LaR] Bento Goncalves should now use his DLC portrait if the player owns La Resistance.
 - [NSB] Removed the invalid tooltip that said Michael I will gain the trait "Fascist Paramilitarist" in the Polish focus tree.
 - [GD] Fixed Lombardia-Venetia not spawning in properly and not the correct country leader.
 - [GD] Tweaked claims that Turkey gets from a German focus to include new R56 states.
@@ -43,6 +47,7 @@
 - Fixed two typing errors in the 1952 Elections Event for U.S.A.
 - " Found Dead" event for the German civilwar will now display the correct country leader.
 - Renamed Khmelnytskyi to Proskuriv, as that was the proper name during the mod's timeframe.
+- Localized some unlocalized Ukranian decisions.
 - [GD] Standard Tree Germany should now receive monarchist division names following the completion of the "Revive the Kaiserreich" focus.
 
 **Credits**
