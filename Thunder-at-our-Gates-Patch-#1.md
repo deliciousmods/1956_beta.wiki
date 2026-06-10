@@ -1,11 +1,12 @@
 **Highlights**
-- Implemented map changes to accompany the new DLC content and make further improvements of our own.
+- Adopted vanilla's country selection screen which will now allow the direct selection of non-map countries like Quebec and Ukraine, which will automatically be released when chosen.
 - [TaoG] Added basic support for the DLC's focus trees, expect bugs with this content while we work through improving support.
 
 **Additions**
 * Added many new characters and character roles for Siam's Road to 56 focus tree.
 
 **Adjustments**
+- Implemented map changes to accompany the new DLC content and make further improvements of our own.
 
 **Bugfixes**
 
