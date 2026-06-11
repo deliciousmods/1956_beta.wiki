@@ -3,7 +3,7 @@
 - [TaoG] Added basic support for the DLC's focus trees, expect bugs with this content while we work through improving support.
 
 **Additions**
-* Added many new characters and character roles for Siam's Road to 56 focus tree.
+* Added many new characters and character roles for Siam's Road to 56 focus tree, even for those without DLC.
 
 **Adjustments**
 - Implemented map changes to accompany the new DLC content and make further improvements of our own.
