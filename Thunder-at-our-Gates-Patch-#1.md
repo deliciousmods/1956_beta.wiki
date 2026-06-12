@@ -6,6 +6,7 @@
 * Added many new characters and character roles for Siam's Road to 56 focus tree, even for those without DLC.
 
 **Adjustments**
+- Changed Belgian Congo from Integrated Puppet to Colony to match vanilla.
 - Implemented map changes to accompany the new DLC content and make further improvements of our own.
 
 **Bugfixes**
