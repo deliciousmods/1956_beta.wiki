@@ -10,12 +10,7 @@
 - Implemented map changes to accompany the new DLC content and make further improvements of our own.
 
 **Bugfixes**
-
-**AI**
-
-**GFX**
-
-**Localization**
+- Fixed a few cases of content from previous DLC pointing to the wrong states, especially in Danish and Czechoslovak content.
 
 **Credits**
 - Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
