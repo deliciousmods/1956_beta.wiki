@@ -1,11 +1,11 @@
 **Highlights**
+* Fixed the Change Template button not working.
+* [TAOG] Significantly improved playability on the DLC's focus trees.
 
 **Additions**
 
 **Adjustments**
 
-**Bugfixes**
--
 
 **Credits**
 - Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
