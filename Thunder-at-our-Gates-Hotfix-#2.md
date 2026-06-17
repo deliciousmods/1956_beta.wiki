@@ -1,5 +1,5 @@
 **Highlights**
-* Fixed the Change Template button not working.
+* Hourly ticks optimized, they should now be around 5% faster.
 * [TAOG] Significantly improved playability on the DLC's focus trees.
 
 **Additions**
