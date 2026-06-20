@@ -6,6 +6,14 @@
 
 **Adjustments**
 
+**Bugfixes**
+* Fixed not being able to develop Nauru phosphate deposits.
+
+**GFX**
+* Fixed missing shell icon in Yugoslavia.
+
+**Localization**
+* Gave Phahon his leader description if the DLC tree is enabled.
 
 **Credits**
 - Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
