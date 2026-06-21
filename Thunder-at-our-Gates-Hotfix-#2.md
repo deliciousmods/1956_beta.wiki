@@ -7,6 +7,8 @@
 **Adjustments**
 
 **Bugfixes**
+* Commanders can now be captured.
+* Fixed multiple issues with Danzig for Slovakia.
 * Fixed not being able to develop Nauru phosphate deposits.
 
 **GFX**
