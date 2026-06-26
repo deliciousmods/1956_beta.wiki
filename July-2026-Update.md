@@ -8,6 +8,7 @@
 
 **Bugfixes**
 * Commanders can now be captured.
+* Fixed a lot of typos and a few instances of missing localization.
 * Fixed multiple issues with Danzig for Slovakia.
 * Fixed not being able to develop Nauru phosphate deposits.
 * [NSB] Fixed the default name for some lategame light/modern tank designs not being defined.
