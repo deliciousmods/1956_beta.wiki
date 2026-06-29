@@ -8,7 +8,7 @@
 **Adjustments**
 
 **Bugfixes**
-* Removed errors caused by typos in portrait paths
+* Removed errors caused by uppercase/lowercase typos in portrait paths
 * Commanders can now be captured.
 * Fixed a lot of typos and a few instances of missing localization.
 * Fixed multiple issues with Danzig for Slovakia.
