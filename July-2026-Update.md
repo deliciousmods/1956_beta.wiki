@@ -3,10 +3,12 @@
 * [TAOG] Significantly improved playability on the DLC's focus trees.
 
 **Additions**
+* Added a historical tank designer scientist for Hungary
 
 **Adjustments**
 
 **Bugfixes**
+* Removed errors caused by typos in portrait paths
 * Commanders can now be captured.
 * Fixed a lot of typos and a few instances of missing localization.
 * Fixed multiple issues with Danzig for Slovakia.
@@ -16,6 +18,7 @@
 
 **GFX**
 * Fixed missing shell icon in Yugoslavia.
+* Ported unique British and Japanese artillery piece models
 
 **Localization**
 * Gave Phahon his leader description if the DLC tree is enabled.
