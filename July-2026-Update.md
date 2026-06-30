@@ -1,5 +1,6 @@
 **Highlights**
 * Hourly ticks optimized, they should now be around 5% faster.
+* Added a new event about the abdication of queen Wilhelmina.
 * [TAOG] Significantly improved playability on the DLC's focus trees.
 
 **Additions**
@@ -7,19 +8,26 @@
 * Restored shocktroops doctrine in the new system.
 
 **Adjustments**
+* Czechoslovakia will now be notified of the First Vienna Award, not that they can do much about it though...
+* Paris Universal Exhibition event description features slightly more variety for alternative timelines.
+* Added a missing check for Thaelmann if R56 old German tree is selected.
+* Reenabled some alternative variations for ISR events.
 
 **Bugfixes**
-* Removed errors caused by uppercase/lowercase typos in portrait paths
+* Commanders can now be correctly captured.
+* Removed errors caused by uppercase/lowercase typos in portrait paths.
 * Commanders can now be captured.
 * Fixed a lot of typos and a few instances of missing localization.
 * Fixed multiple issues with Danzig for Slovakia.
 * Fixed not being able to develop Nauru phosphate deposits.
+* Added a missing spirit to Carpathian Ruthenia, lack of which sometimes prevented Hungary from attacking them.
 * [NSB] Fixed the default name for some lategame light/modern tank designs not being defined.
 * [AAT] Fixed some Danish decisions referring to the wrong states.
 
 **GFX**
 * Fixed missing shell icon in Yugoslavia.
 * Ported unique British and Japanese artillery piece models
+* One of the German events got an alternative picture. You can tank me later.
 
 **Localization**
 * Gave Phahon his leader description if the DLC tree is enabled.
