@@ -4,6 +4,7 @@
 
 **Additions**
 * Added a historical tank designer scientist for Hungary
+* Restored shocktroops doctrine in the new system.
 
 **Adjustments**
 
