@@ -60,6 +60,7 @@
 * Revamped multiple portraits and added many new ones.
 * Changed the Philippines's colour to be a light purple, akin to its colour before No Compromise, No Surrender.
 * One of the German events got an alternative picture.
+* [NCNS] Sergio Osmena got his new vanilla portrait, while Manuel Quezon now uses 2 different portraits as he ages.
 * [ToA] Added unique icons to the Mapuche decisions to liberate Tonga and Niue.
 
 **Localization**
