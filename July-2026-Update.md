@@ -11,6 +11,7 @@
 * Added an event for when Farouk of Egypt marries Farida.
 * Added Taha Hussein as an advisor for Egypt.
 * Added a unique trait to Michael I, alongside a leader description.
+* Added or updated ~150 portraits across multiple tags.
 
 **Adjustments**
 * Baltic Union can now be formed by Lithuania and Latvia without requiring Estonia, which is now cored via a separate decision.
@@ -31,6 +32,7 @@
 * The Central Asian formable has been changed to not require Tajikistan and Aşgabat. Instead, a new decision has been made for Tajikistan, and Aşgabat will be cored upon forming Central Asia.
 * Tsarist Liechtenstein will no longer be able to release the Soviet Union.
 * Asking for Alaska as Liechtenstein is no longer RNG-dependent.
+* Expanded unit model and voice support over multiple tags.
 * [Non-TAOG] Siam has gained a few advisors previously restricted by DLC ownership.
 * [TAOG] Fixed several Siamese characters not correctly giving faction bonuses with the DLC tree enabled.
 
@@ -44,6 +46,8 @@
 * Added a missing spirit to Carpathian Ruthenia, lack of which sometimes prevented Hungary from attacking them.
 * Fixed "Autonomous State" not being removed when Andorra became Catalonia.
 * Gave some missing tags the Turkestan Unification branch.
+* Fixed the map gfx bug in the south of the UK and Ireland.
+* Fixed the "giant horse" bug when zooming into the map.
 * [NSB] Fixed the default name for some lategame light/modern tank designs not being defined.
 * [AAT] Fixed some Danish decisions referring to the wrong states.
 
