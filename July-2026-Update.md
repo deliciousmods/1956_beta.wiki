@@ -6,12 +6,18 @@
 **Additions**
 * Added a historical tank designer scientist for Hungary
 * Restored shocktroops doctrine in the new system.
+* Added two new victory points to Burma.
 
 **Adjustments**
+* Baltic Union can now be formed by Lithuania and Latvia without requiring Estonia, which is now cored via a separate decision.
+* Poland-Lithuania's formable is less restricted, no longer requiring states with historical German/Soviet claims.
 * Czechoslovakia will now be notified of the First Vienna Award, not that they can do much about it though...
 * Paris Universal Exhibition event description features slightly more variety for alternative timelines.
 * Added a missing check for Thaelmann if R56 old German tree is selected.
 * Reenabled some alternative variations for ISR events.
+* Burma's states have been redrawn and populated to match vanilla, giving Siam two new states they can launch claims against and get as rewards in limited wars.
+* [Non-TAOG] Siam has gained a few advisors previously restricted by DLC ownership.
+* [TAOG] Fixed several Siamese characters not correctly giving faction bonuses with the DLC tree enabled.
 
 **Bugfixes**
 * Commanders can now be correctly captured.
@@ -26,6 +32,7 @@
 
 **GFX**
 * Fixed missing shell icon in Yugoslavia.
+* Siam has gained a few misc advisor portraits.
 * Ported unique British and Japanese artillery piece models
 * One of the German events got an alternative picture. You can tank me later.
 
