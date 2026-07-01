@@ -22,7 +22,7 @@
 * Burma's states have been redrawn and populated to match vanilla, giving Siam two new states they can launch claims against and get as rewards in limited wars.
 * Made Mustafa Shokai the non-aligned leader of Uzbekistan.
 * Gave the Faroe Islands, Åland, Jersey, and Malta the generic microstate tree.
-* Adjusted Irredentist Catalan decisions, who now require a set amount of compliance to take.
+* Adjusted Irredentist Catalan decisions, which now require a set amount of compliance to take.
 * Proposing a legal alliance as Egypt to the UK now locks Egypt in UK's faction.
 * Made Haile Selassie a constitutional monarch.
 * Major changes to Liechtenstein's "Form Russia" decisions, by adding new decisions, GFX, and localisation.
