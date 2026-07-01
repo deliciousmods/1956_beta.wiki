@@ -53,8 +53,8 @@
 * Ported unique British and Japanese artillery piece models.
 * Kashmiri flags have been made consistent, no longer presenting different flags under different proportions.
 * Gave the Central Asian formable unique flags. Kazakhstan too has received some new flags based on ideology.
-* Revamped multiple portraits and added many new ones as well.
-* Changed the Philippines's colour to be a light purple, akin to it's colour before No Compromise, No Surrender.
+* Revamped multiple portraits and added many new ones.
+* Changed the Philippines's colour to be a light purple, akin to its colour before No Compromise, No Surrender.
 * One of the German events got an alternative picture.
 * [ToA] Added unique icons to the Mapuche decisions to liberate Tonga and Niue.
 
