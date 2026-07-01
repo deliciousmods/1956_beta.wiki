@@ -8,7 +8,7 @@
 * Restored shocktroops doctrine in the new system.
 * Added two new victory points to Burma.
 * Added decisions for Belarus to be able to core Smolensk and Białystok.
-* Added ab event for when Farouk of Egypt marries Farida.
+* Added an event for when Farouk of Egypt marries Farida.
 * Added Taha Hussein as an advisor for Egypt.
 * Added a unique trait to Michael I, alongside a leader description.
 
