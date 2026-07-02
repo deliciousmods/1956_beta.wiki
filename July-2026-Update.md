@@ -1,23 +1,21 @@
 **Highlights**
 * Hourly ticks optimized, they should now be around 5% faster.
-* Added a new event about the abdication of queen Wilhelmina.
+* Restored shocktroops doctrine in the new doctrine system.
 * [TAOG] Significantly improved playability on the DLC's focus trees.
 
 **Additions**
 * Added a historical tank designer scientist for Hungary.
-* Restored shocktroops doctrine in the new system.
+* Added a new event about the abdication of queen Wilhelmina.
 * Added two new victory points to Burma.
 * Added decisions for Belarus to be able to core Smolensk and Białystok.
 * Added an event for when Farouk of Egypt marries Farida.
 * Added Taha Hussein as an advisor for Egypt.
 * Added a unique trait to Michael I, alongside a leader description.
-* Added or updated ~150 portraits across multiple tags.
 
 **Adjustments**
 * Baltic Union can now be formed by Lithuania and Latvia without requiring Estonia, which is now cored via a separate decision.
 * Poland-Lithuania's formable is less restricted, no longer requiring states with historical German/Soviet claims.
 * Czechoslovakia will now be notified of the First Vienna Award, not that they can do much about it though...
-* Paris Universal Exhibition event description features slightly more variety for alternative timelines.
 * Added a missing check for Thaelmann if R56 old German tree is selected.
 * Reenabled some alternative variations for ISR events.
 * Burma's states have been redrawn and populated to match vanilla, giving Siam two new states they can launch claims against and get as rewards in limited wars.
@@ -37,27 +35,24 @@
 * [TAOG] Fixed several Siamese characters not correctly giving faction bonuses with the DLC tree enabled.
 
 **Bugfixes**
-* Commanders can now be correctly captured.
-* Removed errors caused by uppercase/lowercase typos in portrait paths.
 * Commanders can now be captured.
-* Fixed a lot of typos and a few instances of missing localization.
 * Fixed multiple issues with Danzig for Slovakia.
 * Fixed not being able to develop Nauru phosphate deposits.
 * Added a missing spirit to Carpathian Ruthenia, lack of which sometimes prevented Hungary from attacking them.
 * Fixed "Autonomous State" not being removed when Andorra became Catalonia.
 * Gave some missing tags the Turkestan Unification branch.
-* Fixed the map gfx bug in the south of the UK and Ireland.
+* Fixed the map GFX bug in the south of the UK and Ireland.
 * Fixed the "giant horse" bug when zooming into the map.
 * [NSB] Fixed the default name for some lategame light/modern tank designs not being defined.
 * [AAT] Fixed some Danish decisions referring to the wrong states.
 
 **GFX**
-* Fixed missing shell icon in Yugoslavia.
+* Fixed the missing shell icon in Yugoslavia.
 * Siam has gained a few misc advisor portraits.
+* Added or updated ~150 portraits across multiple tags.
 * Ported unique British and Japanese artillery piece models.
 * Kashmiri flags have been made consistent, no longer presenting different flags under different proportions.
 * Gave the Central Asian formable unique flags. Kazakhstan too has received some new flags based on ideology.
-* Revamped multiple portraits and added many new ones.
 * Changed the Philippines's colour to be a light purple, akin to its colour before No Compromise, No Surrender.
 * One of the German events got an alternative picture.
 * [NCNS] Sergio Osmena got his new vanilla portrait, while Manuel Quezon now uses 2 different portraits as he ages.
@@ -66,6 +61,8 @@
 **Localization**
 * Gave Tsarist Liechtensteiner focuses descriptions.
 * Many leaders have received leader descriptions. Most notably: Chiang kai-Shek, Prince De, and some Central Asian leaders.
+* Fixed a lot of typos and a few instances of missing localization.
+* Paris Universal Exhibition event description features slightly more variety for alternative timelines.
 * [TaoG] Gave Phahon his leader description if the DLC tree is enabled.
 
 **Credits**
