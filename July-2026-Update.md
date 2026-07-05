@@ -42,6 +42,7 @@
 * Muscat-Oman's decision to restore order in the interior no longer requires a national character.
 * Muscat-Oman can no longer release Immamate of Oman before restoring order in the state.
 * Rwanda and Burundi's capitals have been replaced by the former Royal capitals.
+* Added rubber to Fiji and Western Samoa.
 * [Non-TAOG] Siam has gained a few advisors previously restricted by DLC ownership.
 * [TAOG] Fixed several Siamese characters not correctly giving faction bonuses with the DLC tree enabled.
 
@@ -76,6 +77,7 @@
 * Changed the Philippines's colour to be a light purple, akin to its colour before No Compromise, No Surrender.
 * Changed Tuva's colour to a bright blue.
 * One of the German events got an alternative picture.
+* Added a unique event picture to "Polynesia United"
 * [NCNS] Sergio Osmena got his new vanilla portrait, while Manuel Quezon now uses 2 different portraits as he ages.
 * [ToA] Added unique icons to the Mapuche decisions to liberate Tonga and Niue.
 * [TaoG] "Third Attempt on life of Plaek Phibunsongkhram" now has a unique event picture.
