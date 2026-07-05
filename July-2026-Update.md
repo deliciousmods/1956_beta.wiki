@@ -11,6 +11,7 @@
 * Added an event for when Farouk of Egypt marries Farida.
 * Added Taha Hussein as an advisor for Egypt.
 * Added a unique trait to Michael I, alongside a leader description.
+* Added a new achievement for Kazakhstan, Uzbekistan, and Mengkukuo. To make this achievement actually possible, Mengkukuo and the Central Asian nations have received the ability to create factions in their respective branches in the tree.
 
 **Adjustments**
 * Baltic Union can now be formed by Lithuania and Latvia without requiring Estonia, which is now cored via a separate decision.
@@ -31,6 +32,12 @@
 * Tsarist Liechtenstein will no longer be able to release the Soviet Union.
 * Asking for Alaska as Liechtenstein is no longer RNG-dependent.
 * Expanded unit model and voice support over multiple tags.
+* AI Croatia will now be unable to progress down their industry tree if they are a puppet of Yugoslavia.
+* The Vietnamese revolt after Japan's surrender now starts out with a national spirit that prevents it from joining factions to avoid WW3.
+* Gave France military access to Andorra at game start.
+* Croatia's "King for our People" focus can now be taken if Croatia is a puppet of Italy.
+* Serbia's focus to reform Yugoslavia now cores Istria, Litorale and Zara.
+* Hawai'i now starts with a core on Johnston Atoll.
 * [Non-TAOG] Siam has gained a few advisors previously restricted by DLC ownership.
 * [TAOG] Fixed several Siamese characters not correctly giving faction bonuses with the DLC tree enabled.
 
@@ -43,8 +50,14 @@
 * Gave some missing tags the Turkestan Unification branch.
 * Fixed the map GFX bug in the south of the UK and Ireland.
 * Fixed the "giant horse" bug when zooming into the map.
+* Fixed not being able to integrate Bulgaria as Communist Romania through decisions.
+* Fixed a blue advisor (da ba dee da bu dai).
+* Fixed Pierre Dupong having a generic portrait in Luxembourg's ministers GUI.
 * [NSB] Fixed the default name for some lategame light/modern tank designs not being defined.
 * [AAT] Fixed some Danish decisions referring to the wrong states.
+* [AAT] Denmark will no longer join Germany's war after becoming a protectorate.
+* [ToA] Fixed Chile being locked out of it's fascist path due to a nonsensical check.
+* [TaoG] Fixed some Australian generals not having the traits they were supposed to have with the DLC enabled.
 
 **GFX**
 * Fixed the missing shell icon in Yugoslavia.
@@ -54,15 +67,19 @@
 * Kashmiri flags have been made consistent, no longer presenting different flags under different proportions.
 * Gave the Central Asian formable unique flags. Kazakhstan too has received some new flags based on ideology.
 * Changed the Philippines's colour to be a light purple, akin to its colour before No Compromise, No Surrender.
+* Changed Tuva's colour to a bright blue.
 * One of the German events got an alternative picture.
 * [NCNS] Sergio Osmena got his new vanilla portrait, while Manuel Quezon now uses 2 different portraits as he ages.
 * [ToA] Added unique icons to the Mapuche decisions to liberate Tonga and Niue.
+* [TaoG] "Third Attempt on life of Plaek Phibunsongkhram" now has a unique event picture.
 
 **Localization**
 * Gave Tsarist Liechtensteiner focuses descriptions.
 * Many leaders have received leader descriptions. Most notably: Chiang kai-Shek, Prince De, and some Central Asian leaders.
 * Fixed a lot of typos and a few instances of missing localization.
 * Paris Universal Exhibition event description features slightly more variety for alternative timelines.
+* Improved many Ukraniain focus descriptions.
+* Fixed some countries having empty or broken descriptions in the country path game rules.
 * [TaoG] Gave Phahon his leader description if the DLC tree is enabled.
 
 **Credits**
