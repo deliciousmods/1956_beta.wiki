@@ -38,6 +38,8 @@
 * Croatia's "King for our People" focus can now be taken if Croatia is a puppet of Italy.
 * Serbia's focus to reform Yugoslavia now cores Istria, Litorale and Zara.
 * Hawai'i now starts with a core on Johnston Atoll.
+* Justice and Liberty is no longer available for Fascist countries.
+* Muscat-Oman can no longer release Immamate of Oman before restoring order in the state.
 * [Non-TAOG] Siam has gained a few advisors previously restricted by DLC ownership.
 * [TAOG] Fixed several Siamese characters not correctly giving faction bonuses with the DLC tree enabled.
 
@@ -53,6 +55,8 @@
 * Fixed not being able to integrate Bulgaria as Communist Romania through decisions.
 * Fixed a blue advisor (da ba dee da bu dai).
 * Fixed Pierre Dupong having a generic portrait in Luxembourg's ministers GUI.
+* Fixed Korean Resistance being in the wrong states.
+* Fixed not being able to establish the Generalgouvernement if going down von Neurath's foreign policy branch.
 * [NSB] Fixed the default name for some lategame light/modern tank designs not being defined.
 * [AAT] Fixed some Danish decisions referring to the wrong states.
 * [AAT] Denmark will no longer join Germany's war after becoming a protectorate.
