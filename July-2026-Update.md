@@ -5,35 +5,35 @@
 
 **Additions**
 * Added a historical tank designer scientist for Hungary.
-* Added a new event about the abdication of queen Wilhelmina.
+* Added a new event about the abdication of Queen Wilhelmina.
 * Added two new victory points to Burma.
-* Added decisions for Belarus to be able to core Smolensk and Białystok.
+* Belarus has received some new decisions which allow it to core Smolensk and Białystok.
 * Added an event for when Farouk of Egypt marries Farida.
-* Added Taha Hussein as an advisor for Egypt.
-* Added a unique trait to Michael I, alongside a leader description.
-* Added a new achievement for Kazakhstan, Uzbekistan, and Mengkukuo. To make this achievement actually possible, Mengkukuo and the Central Asian nations have received the ability to create factions in their respective branches in the tree.
+* Added Taha Hussein as an advisor for Mansoura Agreement Egypt.
+* Gave Michael I a new unique trait, alongside a leader description.
+* Added a new achievement for Kazakhstan, Uzbekistan, and Mengkukuo.
 
 **Adjustments**
 * Baltic Union can now be formed by Lithuania and Latvia without requiring Estonia, which is now cored via a separate decision.
 * Poland-Lithuania's formable is less restricted, no longer requiring states with historical German/Soviet claims.
 * Czechoslovakia will now be notified of the First Vienna Award, not that they can do much about it though...
 * Added a missing check for Thaelmann if R56 old German tree is selected.
-* Reenabled some alternative variations for ISR events.
+* Reenabled some alternative variations for Israeli events.
 * Burma's states have been redrawn and populated to match vanilla, giving Siam two new states they can launch claims against and get as rewards in limited wars.
 * Made Mustafa Shokai the non-aligned leader of Uzbekistan.
 * Gave the Faroe Islands, Åland, Jersey, and Malta the generic microstate tree.
 * Adjusted Irredentist Catalan decisions, which now require a set amount of compliance to take.
 * Proposing a legal alliance as Egypt to the UK now locks Egypt in UK's faction.
 * Made Haile Selassie a constitutional monarch.
-* Major changes to Liechtenstein's "Form Russia" decisions, by adding new decisions, GFX, and localisation.
+* Fragmented Tsarist Liechtenstein's "Form Russia" decisions, and added some new ones.
 * Tsarist Liechtenstein has received a new focus to go to war with the Soviet Union.
 * Khiva now starts out as Fascist instead of non-aligned.
 * The Central Asian formable has been changed to not require Tajikistan and Aşgabat. Instead, a new decision has been made for Tajikistan, and Aşgabat will be cored upon forming Central Asia.
-* Tsarist Liechtenstein will no longer be able to release the Soviet Union.
+* Tsarist Liechtenstein can no longer release the Soviet Union.
 * Asking for Alaska as Liechtenstein is no longer RNG-dependent.
 * Expanded unit model and voice support over multiple tags.
 * AI Croatia will now be unable to progress down their industry tree if they are a puppet of Yugoslavia.
-* The Vietnamese revolt after Japan's surrender now starts out with a national spirit that prevents it from joining factions to avoid WW3.
+* The Vietnamese revolt that occurs after Japan's surrender now starts out with a national spirit that prevents it from joining factions to avoid WW3.
 * Gave France military access to Andorra at game start.
 * Croatia's "King for our People" focus can now be taken if Croatia is a puppet of Italy.
 * Serbia's focus to reform Yugoslavia now cores Istria, Litorale and Zara.
