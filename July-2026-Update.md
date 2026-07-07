@@ -11,7 +11,7 @@
 * Added an event for when Farouk of Egypt marries Farida.
 * Added Taha Hussein as an advisor for Mansoura Agreement Egypt.
 * Gave Michael I a new unique trait, alongside a leader description.
-* Added a new achievement for Kazakhstan, Uzbekistan, and Mengkukuo.
+* Added a new shared achievement between Kazakhstan, Uzbekistan, and Mengkukuo.
 
 **Adjustments**
 * Baltic Union can now be formed by Lithuania and Latvia without requiring Estonia, which is now cored via a separate decision.
@@ -52,9 +52,9 @@
 * Fixed multiple issues with Danzig for Slovakia.
 * Fixed not being able to develop Nauru phosphate deposits.
 * Added a missing spirit to Carpathian Ruthenia, lack of which sometimes prevented Hungary from attacking them.
-* Fixed "Autonomous State" not being removed when Andorra became Catalonia.
+* Fixed "Autonomous State" not being removed if Catalonia is owned by Andorra who became Catalonia through decisions.
 * Gave some missing tags the Turkestan Unification branch.
-* Fixed the map GFX bug in the south of the UK and Ireland.
+* Fixed the map GFX bug in the south of the U.K and Ireland.
 * Fixed the "giant horse" bug when zooming into the map.
 * Fixed not being able to integrate Bulgaria as Communist Romania through decisions.
 * Fixed a blue advisor (da ba dee da bu dai).
