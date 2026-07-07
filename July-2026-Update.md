@@ -44,6 +44,7 @@
 * Muscat-Oman can no longer release Immamate of Oman before restoring order in the state.
 * Rwanda and Burundi's capitals have been replaced by the former Royal capitals.
 * Added rubber to Fiji and Western Samoa.
+* U.K will now actually consider the possibility of giving Canada Newfoundland & Labrador.
 * [Non-TAOG] Siam has gained a few advisors previously restricted by DLC ownership.
 * [TAOG] Fixed several Siamese characters not correctly giving faction bonuses with the DLC tree enabled.
 
@@ -63,6 +64,7 @@
 * Fixed not being able to establish the Generalgouvernement if going down von Neurath's foreign policy branch.
 * Fixed Italian decisions to demand Montenegro and Dalmatia being sent to the puppet rather than the overlord.
 * Hopefully fixed Romania launching their Royal Coup too early on.
+* [Non-NCNS] Fix overlaping in the PRC tree if a Warlord obtains it through their focus tree.
 * [NSB] Fixed the default name for some lategame light/modern tank designs not being defined.
 * [AAT] Fixed some Danish decisions referring to the wrong states.
 * [AAT] Denmark will no longer join Germany's war after becoming a protectorate.
