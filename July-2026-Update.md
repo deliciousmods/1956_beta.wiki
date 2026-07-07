@@ -35,6 +35,7 @@
 * AI Croatia will now be unable to progress down their industry tree if they are a puppet of Yugoslavia.
 * The Vietnamese revolt that occurs after Japan's surrender now starts out with a national spirit that prevents it from joining factions to avoid WW3.
 * Gave France military access to Andorra at game start.
+* Spain now starts out with a claim on Andorra.
 * Croatia's "King for our People" focus can now be taken if Croatia is a puppet of Italy.
 * Serbia's focus to reform Yugoslavia now cores Istria, Litorale and Zara.
 * Hawai'i now starts with a core on Johnston Atoll.
@@ -61,6 +62,7 @@
 * Fixed Korean Resistance being in the wrong states.
 * Fixed not being able to establish the Generalgouvernement if going down von Neurath's foreign policy branch.
 * Fixed Italian decisions to demand Montenegro and Dalmatia being sent to the puppet rather than the overlord.
+* Hopefully fixed Romania launching their Royal Coup too early on.
 * [NSB] Fixed the default name for some lategame light/modern tank designs not being defined.
 * [AAT] Fixed some Danish decisions referring to the wrong states.
 * [AAT] Denmark will no longer join Germany's war after becoming a protectorate.
