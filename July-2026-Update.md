@@ -3,6 +3,7 @@
 **Additions**
 
 **Adjustments**
+* AI will now sometimes do lategame resource techs.
 
 **Bugfixes**
 
