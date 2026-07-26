@@ -4,6 +4,7 @@
 
 **Adjustments**
 * AI will now sometimes do lategame resource techs.
+* Tweaked the ideology of some leaders, especially Hungarian ones.
 
 **Bugfixes**
 * Fix nameless focus in the Swedish tree.
