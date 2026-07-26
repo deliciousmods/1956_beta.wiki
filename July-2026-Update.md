@@ -6,6 +6,10 @@
 * AI will now sometimes do lategame resource techs.
 
 **Bugfixes**
+* Fix nameless focus in the Swedish tree.
+* Fix German resource access to Korea instead of Sweden.
+* Cuba no longer sends a non-aggression pact event to the USA when its meant to be warning about a border war.
+* [TaoG] Australia will no longer go nameless.
 
 **GFX**
 
