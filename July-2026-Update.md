@@ -13,17 +13,25 @@
 * Reduced the amount of free infrastructure Peru gets in their near-Amazon territories.
 * Moved Iquitos to their proper location in Ecuador/Peru.
 * Removed Peruvian ahistorical captain of industry who was a diplomat in reality.
+* [LaR] Reduced the cost of gran carabinero for Republican Spain. Republican AI now also performs better.
+* [LaR] Nationalist Spain will be more reluctant to turn fascist right after the outbreak of Spanish Civil War.
+* [BBA] Staying in Ethiopia now also grants access to the League of Nations part of the tree. You just need to survive for long enough to benefit from it.
 
 **Bugfixes**
 * Fixed nameless focus in the Swedish tree.
 * Fixed German resource access to Korea instead of Sweden.
 * Cuba no longer sends a non-aggression pact event to the USA when its meant to be warning about a border war.
 * Fixed a broken condition to ban the neutrality parties as fascist states.
+* First Vienna Award will not bypass if Czechia released puppet Slovakia.
 * [TaoG] Australia will no longer go nameless.
+* [PioR] Czechoslovakia now correctly starts with basic fortification techs.
 
 **GFX**
+* National ideas grid will not have partial overlap in the country selection menu.
+* Darien Gap is now correctly visible as a province modifier.
 
 **Localization**
+* Omitted and replaced a couple of questionable wordings in German and KMT tree.
 
 **Credits**
 - Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
