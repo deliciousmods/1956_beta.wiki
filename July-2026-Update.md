@@ -5,6 +5,9 @@
 * Added two new industrial concerns for Peru.
 * Introduced focuses shortcuts for Peru and added some state modifiers to Peru.
 * New industrial concern trait  - "Rubber Development Company"  - free rubber band in every home!
+* Three new tags for the Indies: Mataram Sultanate, Minahasa, and Kutai Sultanate
+* Character additions for some Indies releaseables, particularly Aceh
+* Adding regional formable decisions for Malay Union, accessible for the Nusantaran releaseables
 
 **Adjustments**
 * AI will now tend do lategame excavation techs.
@@ -16,6 +19,7 @@
 * [LaR] Reduced the cost of gran carabinero for Republican Spain. Republican AI now also performs better.
 * [LaR] Nationalist Spain will be more reluctant to turn fascist right after the outbreak of Spanish Civil War.
 * [BBA] Staying in Ethiopia now also grants access to the League of Nations part of the tree. You just need to survive for long enough to benefit from it.
+* [TAOG] Hiding a few early-game resource prospecting decisions if you played as the Indies/Indonesia using the DLC's content
 
 **Bugfixes**
 * Fixed nameless focus in the Swedish tree.
@@ -29,9 +33,12 @@
 **GFX**
 * National ideas grid will not have partial overlap in the country selection menu.
 * Darien Gap is now correctly visible as a province modifier.
+* Leader and advisor portrait updates for several Indies characters
 
 **Localization**
 * Omitted and replaced a couple of questionable wordings in German and KMT tree.
+* Adding native names for some Indies provinces
+* New Indies/Indonesian loading tips based on historical quotes
 
 **Credits**
 - Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
