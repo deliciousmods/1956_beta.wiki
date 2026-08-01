@@ -28,6 +28,7 @@
 * Fixed a broken condition to ban the neutrality parties as fascist states.
 * First Vienna Award will not bypass if Czechia released puppet Slovakia.
 * Fixed several issues with legacy Greek industrial focus/idea/MIO content.
+* The USA will no longer rename itself to "Democratic Socialism".
 * [TaoG] Australia will no longer go nameless.
 * [PFOT] Czechoslovakia now correctly starts with basic fortification tech.
 
