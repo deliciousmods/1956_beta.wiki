@@ -27,8 +27,9 @@
 * Cuba no longer sends a non-aggression pact event to the USA when its meant to be warning about a border war.
 * Fixed a broken condition to ban the neutrality parties as fascist states.
 * First Vienna Award will not bypass if Czechia released puppet Slovakia.
+* Fixed several issues with legacy Greek industrial focus/idea/MIO content.
 * [TaoG] Australia will no longer go nameless.
-* [PioR] Czechoslovakia now correctly starts with basic fortification techs.
+* [PFOT] Czechoslovakia now correctly starts with basic fortification tech.
 
 **GFX**
 * National ideas grid will not have partial overlap in the country selection menu.
