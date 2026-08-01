@@ -1,5 +1,6 @@
 **Highlights**
 * New economy tree for Peru.
+* Added an Indonesia-themed loading screen and loading tooltips.
 * [TaoG] Fix naval medals.
 
 **Additions**
@@ -19,6 +20,7 @@
 * Moved Iquitos to their proper location in Ecuador/Peru.
 * Removed Peruvian ahistorical captain of industry who was a diplomat in reality.
 * Added coal bonus to the focus _Support the Coal Industry_ of the Rt56 AST tree, crazy design, isn't it?
+* Adjusted some Indonesian VPs and state names.
 * [LaR] Reduced the cost of gran carabinero for Republican Spain. Republican AI now also performs better.
 * [LaR] Nationalist Spain will be more reluctant to turn fascist right after the outbreak of Spanish Civil War.
 * [BBA] Staying in Ethiopia now also grants access to the League of Nations part of the tree. You just need to survive for long enough to benefit from it.
@@ -35,6 +37,7 @@
 * The USA will no longer rename itself to "Democratic Socialism".
 * Fixed Italian East Africa not having templates and therefore not being able to make units
 * Kumul Khanate now has generic advisors.
+* Fixed the outdated Asia Decolonisation setup.
 * [AAT] Fixed some issues with Australian MIOs.
 * [TaoG] Australia will no longer go nameless.
 * [PFOT] Czechoslovakia now correctly starts with basic fortification tech.
@@ -42,12 +45,7 @@
 **GFX**
 * National ideas grid will not have partial overlap in the country selection menu.
 * Darien Gap is now correctly visible as a province modifier.
-* Leader and advisor portrait updates for several Indies characters
-
-**Localization**
-* Omitted and replaced a couple of questionable wordings in German and KMT tree.
-* Adding native names for some Indies provinces
-* New Indies/Indonesian loading tips based on historical quotes
+* Leader and advisor portrait updates for several Indies characters.
 
 **Credits**
 - Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
