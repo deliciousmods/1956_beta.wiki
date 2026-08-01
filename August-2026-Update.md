@@ -1,25 +1,29 @@
 **Highlights**
+* New economy tree for Peru.
+* [TaoG] Fix naval medals.
 
 **Additions**
-* New economy tree for Peru.
 * Added two new industrial concerns for Peru.
 * Introduced focuses shortcuts for Peru and added some state modifiers to Peru.
 * New industrial concern trait  - "Rubber Development Company"  - free rubber band in every home!
 * Three new tags for the Indies: Mataram Sultanate, Minahasa, and Kutai Sultanate
 * Character additions for some Indies releaseables, particularly Aceh
-* Adding regional formable decisions for Malay Union, accessible for the Nusantaran releaseables
+* Adding regional formable decisions for Malay Union, accessible for the Nusantaran releaseables.
+* [LaR] Added missing spy mission to rescue captured generals.
 
 **Adjustments**
-* AI will now tend do lategame excavation techs.
+* AI will now tend do lategame excavation techs and will prioritize resource excavation more strongly if it'd be useful.
 * Tweaked the ideology of some leaders, especially Hungarian ones.
 * Peru can no longer form Gran Colombia or "integrate our neighbours" through a single decision click.
 * Reduced the amount of free infrastructure Peru gets in their near-Amazon territories.
 * Moved Iquitos to their proper location in Ecuador/Peru.
 * Removed Peruvian ahistorical captain of industry who was a diplomat in reality.
+* Added coal bonus to the focus _Support the Coal Industry_ of the Rt56 AST tree, crazy design, isn't it?
 * [LaR] Reduced the cost of gran carabinero for Republican Spain. Republican AI now also performs better.
 * [LaR] Nationalist Spain will be more reluctant to turn fascist right after the outbreak of Spanish Civil War.
 * [BBA] Staying in Ethiopia now also grants access to the League of Nations part of the tree. You just need to survive for long enough to benefit from it.
-* [TAOG] Hiding a few early-game resource prospecting decisions if you played as the Indies/Indonesia using the DLC's content
+* [TaoG] Added British Exiles minitree to the Australian tree.
+* [TaoG] Hiding a few early-game resource prospecting decisions if you played as the Indies/Indonesia using the DLC's content.
 
 **Bugfixes**
 * Fixed nameless focus in the Swedish tree.
@@ -29,6 +33,9 @@
 * First Vienna Award will not bypass if Czechia released puppet Slovakia.
 * Fixed several issues with legacy Greek industrial focus/idea/MIO content.
 * The USA will no longer rename itself to "Democratic Socialism".
+* Fixed Italian East Africa not having templates and therefore not being able to make units
+* Kumul Khanate now has generic advisors.
+* [AAT] Fixed some issues with Australian MIOs.
 * [TaoG] Australia will no longer go nameless.
 * [PFOT] Czechoslovakia now correctly starts with basic fortification tech.
 
