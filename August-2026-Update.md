@@ -10,7 +10,7 @@
 * Three new tags for the Indies: Mataram Sultanate, Minahasa, and Kutai Sultanate
 * Character additions for some Indies releaseables, particularly Aceh
 * Adding regional formable decisions for Malay Union, accessible for the Nusantaran releaseables.
-* [LaR] Added missing spy mission to rescue captured generals.
+* [LaR] & [TaoG] Added missing spy mission to rescue captured generals.
 
 **Adjustments**
 * AI will now tend do lategame excavation techs and will prioritize resource excavation more strongly if it'd be useful.
@@ -46,6 +46,7 @@
 * National ideas grid will not have partial overlap in the country selection menu.
 * Darien Gap is now correctly visible as a province modifier.
 * Leader and advisor portrait updates for several Indies characters.
+* Fixed German generic admiral small portraits
 
 **Credits**
 - Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
