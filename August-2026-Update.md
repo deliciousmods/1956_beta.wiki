@@ -21,6 +21,7 @@
 * Removed Peruvian ahistorical captain of industry who was a diplomat in reality.
 * Added coal bonus to the focus _Support the Coal Industry_ of the Rt56 AST tree, crazy design, isn't it?
 * Adjusted some Indonesian VPs and state names.
+* AI will no longer research modern tanks as they are set to never produce them since they are overpriced.
 * [LaR] Reduced the cost of gran carabinero for Republican Spain. Republican AI now also performs better.
 * [LaR] Nationalist Spain will be more reluctant to turn fascist right after the outbreak of Spanish Civil War.
 * [BBA] Staying in Ethiopia now also grants access to the League of Nations part of the tree. You just need to survive for long enough to benefit from it.
@@ -38,6 +39,8 @@
 * Fixed Italian East Africa not having templates and therefore not being able to make units
 * Kumul Khanate now has generic advisors.
 * Fixed the outdated Asia Decolonisation setup.
+* Removed (for now) a decision that let warlords whitepeace Japan for 50pp without any input from Japan if China is falling.
+* Fixed an unlocalized flag in Chinese decisions.
 * [AAT] Fixed some issues with Australian MIOs.
 * [TaoG] Australia will no longer go nameless.
 * [PFOT] Czechoslovakia now correctly starts with basic fortification tech.
