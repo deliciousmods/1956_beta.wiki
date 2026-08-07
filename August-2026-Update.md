@@ -34,7 +34,7 @@
 * Cuba no longer sends a non-aggression pact event to the USA when its meant to be warning about a border war.
 * Fixed a broken condition to ban the neutrality parties as fascist states.
 * First Vienna Award will not bypass if Czechia released puppet Slovakia.
-* Fixed several issues with legacy Greek industrial focus/idea/MIO content.
+* Fixed several issues with legacy Polish and Greek industrial focus/idea/MIO content.
 * The USA will no longer rename itself to "Democratic Socialism".
 * Fixed Italian East Africa not having templates and therefore not being able to make units
 * Kumul Khanate now has generic advisors.
