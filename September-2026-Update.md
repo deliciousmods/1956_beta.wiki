@@ -21,7 +21,7 @@
 * Fixed a bug where the CVU would collapse too fast for you to complete Hugenberg's CVU related focuses.
 
 **GFX**
-* [TAOG] Added different colored generic uniforms. Countries will start with variants close to their IRL uniforms 
+* [TAOG] Added different colored generic uniforms for HQ. Countries will start with variants close to their IRL uniforms 
 
 **Credits**
 - Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
