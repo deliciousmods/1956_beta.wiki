@@ -1,13 +1,22 @@
 **Highlights**
-* 
+* Reworked the political branch of the RoC's focus tree, along with several other minor adjustments to the nation.
 
 **Additions**
 *
 
 **Adjustments**
-* 
+* Chinese decisions to purchase weapons have been made slightly more expensive.
+* The focus "Weaken the President's Power" has triggers and effects changed when Germany is a constitutional monarchy, allowing for it to still be taken in that case.
+* "Weaken the President's Power" and the following focus have been renamed.
+* Restricted the focus to restore Brest Litovsk to prevent leftist governments from taking it.
+* Prevented an involuntarily subjugated Germany from starting wars.
+* Prevented Germany from inviting nations to its faction that are in a civil war.
 
 **Bugfixes**
+* Fixed a bug where "the fight against antisemitism" national spirit would disappear one day after being added.
+* Fixed a bug where Goerdeler would not lose "Desperate Gambit" after the civil war.
+* Fixed a bug where "Institute Price Controls" could be taken after MEFO was cancelled, making the focus only hurt you.
+* Fixed a bug where "Beckist Opposition" was not removeable.
 
 **GFX**
 * [TAOG] Added different colored generic uniforms. Countries will start with variants close to their IRL uniforms 
