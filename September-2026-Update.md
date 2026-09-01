@@ -11,12 +11,14 @@
 * Restricted the focus to restore Brest Litovsk to prevent leftist governments from taking it.
 * Prevented an involuntarily subjugated Germany from starting wars.
 * Prevented Germany from inviting nations to its faction that are in a civil war.
+* Overall increased the time it takes for the CVU to collapse.
 
 **Bugfixes**
 * Fixed a bug where "the fight against antisemitism" national spirit would disappear one day after being added.
 * Fixed a bug where Goerdeler would not lose "Desperate Gambit" after the civil war.
 * Fixed a bug where "Institute Price Controls" could be taken after MEFO was cancelled, making the focus only hurt you.
 * Fixed a bug where "Beckist Opposition" was not removeable.
+* Fixed a bug where the CVU would collapse too fast for you to complete Hugenberg's CVU related focuses.
 
 **GFX**
 * [TAOG] Added different colored generic uniforms. Countries will start with variants close to their IRL uniforms 
