@@ -29,7 +29,7 @@
 * Fixed a bug where "the fight against antisemitism" national spirit would disappear one day after being added.
 * Fixed a bug where Goerdeler would not lose "Desperate Gambit" after the civil war.
 * Fixed a bug where "Institute Price Controls" could be taken after MEFO was cancelled, making the focus only hurt you.
-* Fixed a bug where "Beckist Opposition" was not removeable.
+* Fixed a bug where "Beckist Opposition" was not removable.
 * Fixed a bug where the CVU would collapse too fast for you to complete Hugenberg's CVU related focuses.
 * Fixed France continuing diplomatic focuses while a puppet.
 * Fixed two offsets in the warlord tree
@@ -39,7 +39,7 @@
 * Fixed some generic admirals portraits not showing up
 * [AAT & GoE] Fixed condition problems with naval Iraqi MIOs
 * [AAT] Removed many duplicated generic MIOs
-* [AAT] Light aircraft MIO will work with all light aircrafts and not just light fighters.
+* [AAT] Light aircraft MIO will work with all light aircraft and not just light fighters.
 * [BBA] Fixed gfx of Japanese medals
 * [NCNS] Fixed the states considered "Nordic" for faction membership purposes
 
