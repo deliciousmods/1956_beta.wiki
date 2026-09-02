@@ -11,6 +11,7 @@
 * Prevented an involuntarily subjugated Germany from starting wars.
 * Prevented Germany from inviting nations to its faction that are in a civil war.
 * Overall increased the time it takes for the CVU to collapse.
+* Made Finland much more willing to do the Moscow Armistice at high capitulation progress so they don't get capitulated on historical.
 
 **Bugfixes**
 * Fixed a bug where "the fight against antisemitism" national spirit would disappear one day after being added.
