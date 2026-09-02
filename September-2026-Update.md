@@ -6,9 +6,8 @@
 
 **Adjustments**
 * Chinese decisions to purchase weapons have been made slightly more expensive.
-* The focus "Weaken the President's Power" has triggers and effects changed when Germany is a constitutional monarchy, allowing for it to still be taken in that case.
-* "Weaken the President's Power" and the following focus have been renamed.
-* Restricted the focus to restore Brest Litovsk to prevent leftist governments from taking it.
+* The German focus "Weaken the President's Power" can now be taken as a constitutional monarchy.
+* The German focus to restore Brest Litovsk can no longer be taken by leftist governments.
 * Prevented an involuntarily subjugated Germany from starting wars.
 * Prevented Germany from inviting nations to its faction that are in a civil war.
 * Overall increased the time it takes for the CVU to collapse.
@@ -21,7 +20,7 @@
 * Fixed a bug where the CVU would collapse too fast for you to complete Hugenberg's CVU related focuses.
 
 **GFX**
-* [TAOG] Added different colored generic uniforms for HQ. Countries will start with variants close to their IRL uniforms 
+* [TaoG] Added different colored generic uniforms for HQ. Countries will start with variants close to their IRL uniforms 
 
 **Credits**
 - Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
