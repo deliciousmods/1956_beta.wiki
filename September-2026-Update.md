@@ -7,7 +7,10 @@
 * Added unique traits to MIOs in Poland and removed duplicated MIOs
 * Added a focus for Liberia
 * Slight defensive improvements for Luxembourg
+* A new formable: Melanesia
 * [AAT] Added unique MIOs and traits in multiple places
+* [NCNS] Adding the missing Maphilindo formable, state-adjusted to the newer patches
+* [TAOG] Adding a Naval HQ to Surabaya in both sides of the military branches
 
 **Adjustments**
 * Chinese decisions to purchase weapons have been made slightly more expensive.
@@ -21,9 +24,12 @@
 * Added fortification tech boosts to many fortification focuses (wild, I know)
 * Generic advisors for Green Ukraine
 * Replaced the icon of the Manchu administration
+* Updating the "unlikely to be released by AI" tag list
+* States, buildings, and railways adjustment across the Nusantaran Archipelago
 * [BBA] non communist Mongolia and "spirit of Genghis" leaders will have access to Genghis Khan medal (in addition to Mengukuo)
 * [BBA] replacing r56 CZE medals with new CZE ones
 * [AAT] the White Death will only strike if you neighbor Finland, in one way or another
+* [TAOG] Gerardus Berenschot is now moved to the Netherlands if the DLC's content is activated
 
 **Bugfixes**
 * Fixed a bug where "the fight against antisemitism" national spirit would disappear one day after being added.
@@ -31,6 +37,8 @@
 * Fixed a bug where "Institute Price Controls" could be taken after MEFO was cancelled, making the focus only hurt you.
 * Fixed a bug where "Beckist Opposition" was not removable.
 * Fixed a bug where the CVU would collapse too fast for you to complete Hugenberg's CVU related focuses.
+* Fixed a bug where historical AI Japan is capitulating 1-2 years too early
+* Fixed a bug where Dr. Sutomo's death event for Dutch East Indies did not actually retire him
 * Fixed France continuing diplomatic focuses while a puppet.
 * Fixed two offsets in the warlord tree
 * Fixed r56 Austro-Hungarian minitree not being available in Austria
