@@ -2,16 +2,16 @@
 * Reworked the political branch of the RoC's focus tree, along with several other minor adjustments to the nation.
 
 **Additions**
-*Added Dick Bong, James Ramage and other historical aces to the name lists.
+* Added Dick Bong, James Ramage and other historical aces to the name lists.
 * Added two missing Japanese commanders
 * Added a Ainu themed focus to the Siberian Unification mini tree
 * Added unique traits to MIOs in Poland and removed duplicated MIOs
 * Added a focus for Liberia
 * Slight defensive improvements for Luxembourg
-* A new formable: Melanesia
 * [AAT] Added unique MIOs and traits in multiple places
 * [NCNS] Adding the missing Maphilindo formable, state-adjusted to the newer patches
 * [TAOG] Adding a Naval HQ to Surabaya in both sides of the military branches
+* [TAOG] Adding Melanesia as a new formable
 
 **Adjustments**
 * Joseph Schuster, luxembourg fortification engineer, can become an high command fort expert
