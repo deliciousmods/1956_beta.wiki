@@ -14,7 +14,7 @@
 * [TAOG] Adding Melanesia as a new formable
 
 **Adjustments**
-* Joseph Schuster, luxembourg fortification engineer, can become an high command fort expert
+* Joseph Schuster, Luxembourgish fortification engineer, can become an high command fort expert
 * Chinese decisions to purchase weapons have been made slightly more expensive.
 * The German focus "Weaken the President's Power" can now be taken as a constitutional monarchy.
 * The German focus to restore Brest Litovsk can no longer be taken by leftist governments.
