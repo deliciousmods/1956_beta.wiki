@@ -31,6 +31,7 @@
 - Fixed the Golden German Republic's small flag being the conservative one.
 
 **Localization**
+- Added historical (and alt history) propaganda movie titles. 
 - The German fascist party will be set to the NRAF upon completion of the focus to restore the republic.
 - Fixed various Chinese and German focus descriptions not showing up/being misspelled.
 - Fixed a bug where the days since the last German Diplomatic Capstone focus would not display correctly.
