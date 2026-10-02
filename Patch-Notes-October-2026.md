@@ -1,10 +1,11 @@
 **Highlights**
-- null
+- New focus tree for Guangxi Clique/Southwest Political Affairs Council
 
 **Additions**
-- null
+- Li Zongren path and Vice President selection content for the RoC.
 
 **Adjustments**
+- Guangxi and Guangdong start merged as the Southwest Political Affairs Council.
 - The German Popular Front Campaign decision now has looser requirements.
 - The CVU will suffice for DNVP-exclusive territorial demands.
 - The CVU will block the second revolution focus for the NRAF.
