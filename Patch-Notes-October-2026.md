@@ -1,20 +1,23 @@
 **Highlights**
 - New focus tree for Guangxi Clique/Southwest Political Affairs Council
+- Li Zongren path and Vice President selection content for the RoC.
 - Numerous improvements and extra focuses for Yugoslavia
-- Imported some recent vanilla content changes.
+- Imported some recent vanilla content changes
 
 **Additions**
-- Li Zongren path and Vice President selection content for the RoC.
 - Adding a historical intelligence chief to Ireland, with a slightly better trait (taken from Switzerland).
-- Improved some French Indochina focuses and revamped some of the icons in the Vietnamese tree.
 - [NCNS] Added faction goal to conquer the Muslim holy sites for Muslim factions.
 - [GOT] Added decision and events in order to unlock an Helicopter MIO (or company without AAT) after researching helicopters.
 
 **Adjustments**
 - Guangxi and Guangdong start merged as the Southwest Political Affairs Council.
+- Democratically Elected Thallmann will have access to the SED branch.
 - The German Popular Front Campaign decision now has looser requirements.
+- Loosened the requirements for "Consolidate State Feudalist Reforms"
+- Reinstate the Sozialistengesetze is now possible with the NRAF in coalition without fighting them first.
 - The CVU will suffice for DNVP-exclusive territorial demands.
 - The CVU will block the second revolution focus for the NRAF.
+- Cleaned up CVU coalition demands
 - Japan starts with the air torpedo tech they had since 1931
 - Moved military related decisions from "Political Action" to the "Military Effort" category
 - Improved the logistical focus of Kalmykia
@@ -33,6 +36,7 @@
 - Democratic Canaris Path Goerdeler will no longer have desperate Gambit.
 - Lack of Civilian Government will be properly removed on the reconcile with Goerdeler path.
 - The DNVP will now demand action if in a coalition.
+- Fixed a bug where you could have elite support despite being in conflict with them in a NRAF-CVU Coaltion.
 - Konrad Adenauer will be able to complete "The Christian Hegemon"
 - Fixed a bug where Konrad Adenauer forming the CVU would result into unforseen governments.
 - The Uphold Peace faction goal will no longer cancel unintentionally due to having been in a civil war.
