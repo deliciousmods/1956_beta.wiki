@@ -37,7 +37,7 @@
 - Fixed a bug where the German "Rally the Nation" branch would be blocked if the first focus was bypassed.
 - Fixed Mexico being able to invite countries to a non existent faction
 - Fixed an instance of Romania forming a faction while a puppet.
-- Killed the clone of Iuliu Manliu, unless we shot the original.
+- Killed the clone of Iuliu Maniu, unless we shot the original.
 - [NCNS] Fixed icon of a German faction.
 - [GoE] DLC afghan focus to reinforce the royal guard now works.
 
