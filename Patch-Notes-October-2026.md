@@ -42,8 +42,8 @@
 - [GoE] DLC afghan focus to reinforce the royal guard now works.
 
 **AI**
-- Changed AI regarding carrier planes and light tanks to make the AI upgrade them (I hope)
-- Ported doctrine specific force concentration guidelines for the AI
+- Changed AI regarding carrier planes and light tanks to make the AI upgrade them.
+- Ported doctrine specific force concentration guidelines for the AI.
 
 **GFX**
 - Fixed the Golden German Republic's small flag being the conservative one.
