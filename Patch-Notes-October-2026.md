@@ -1,10 +1,12 @@
 **Highlights**
 - New focus tree for Guangxi Clique/Southwest Political Affairs Council
 - Numerous improvements and extra focuses for Yugoslavia
+- Imported some recent vanilla content changes.
 
 **Additions**
 - Li Zongren path and Vice President selection content for the RoC.
 - Adding a historical intelligence chief to Ireland, with a slightly better trait (taken from Switzerland).
+- Improved some French Indochina focuses and revamped some of the icons in the Vietnamese tree.
 - [NCNS] Added faction goal to conquer the Muslim holy sites for Muslim factions.
 - [GOT] Added decision and events in order to unlock an Helicopter MIO (or company without AAT) after researching helicopters.
 
