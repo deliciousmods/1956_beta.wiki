@@ -7,8 +7,13 @@
 **Additions**
 - Adding a historical intelligence chief to Ireland, with a slightly better trait (taken from Switzerland).
 - Improved some French Indochina focuses and revamped some of the icons in the Vietnamese tree.
+- Adding Micronesia as a new formable
 - [NCNS] Added faction goal to conquer the Muslim holy sites for Muslim factions.
 - [GOT] Added decision and events in order to unlock an Helicopter MIO (or company without AAT) after researching helicopters.
+- [TAOG] Hubertus van Mook now correctly leads the colony in the historical Indies Exile branch
+- [TAOG] Added a way for Sukarno to lead in the hybrid democratic path
+- [TAOG] Abikusno Cokrosuyoso and Husni Thamrin can also becomes leader in the Revolution branch provided certain focuses are completed
+- [TAOG] Readding several Indies focus from 1.19.2 with changed bonus
 
 **Adjustments**
 - Guangxi and Guangdong start merged as the Southwest Political Affairs Council.
@@ -24,9 +29,11 @@
 - Improved the logistical focus of Kalmykia
 - Added fortification research bonuses to relevant focuses
 - Germany air safety regulations decision reduce air accidents and is available to everyone
+- A decision for Timor to embrace a new name after unifying the island
 - [NCNS] Changed the Latin Entente faction template
 - [NCNS & LaR] Expanded the list of traits usable as head of faction intelligence departments
 - [AAT] Removed duplicated MIO (again...)
+- [TAOG] Adding several drawbacks from pre-revolution focuses if you did not get them done before the Indies Revolution begins
 
 **Bugfixes**
 - Germany starts with its supply consumption increase and the focus to remove it works as intended again.
@@ -45,6 +52,7 @@
 - Fixed Mexico being able to invite countries to a non existent faction
 - Fixed an instance of Romania forming a faction while a puppet.
 - Killed the clone of Iuliu Maniu, unless we shot the original.
+- Fixed an oversight regarding Indies characters using TAOG contents on Road-only setup
 - [NCNS] Fixed icon of a German faction.
 - [GoE] DLC afghan focus to reinforce the royal guard now works.
 
@@ -57,6 +65,7 @@
 - Made some icons of the generic tree and central asian shared tree dynamic.
 - Fixed an incorrect News image for Denmark joining a Hungarian faction
 - Unique images for Bulgarian capitulation and Bulgarian joining Germany
+- Adding several focus icons for the Indies
 - [LaR] Ported 2 intelligence agency icons
 
 **Localization**
