@@ -6,7 +6,8 @@
 **Additions**
 
 - Added new advisors for El Salvador.
-- [AAT] Added three MIOs for El Salvador
+- [AAT] Added new MIOs for El Salvador
+- [LaR] Added intelligence agencies templates for El Salvador
 - [NCNS] Added faction templates and unique faction goals for El Salvador
 
 **Adjustments**
@@ -19,7 +20,7 @@
 - Added a game rule to choose El Salvador's AI path
 
 **GFX**
-- New advisor icons for El Salvador advisors
+- New advisor icons for existing El Salvador advisors
 
 
 **Credits**
