@@ -4,6 +4,7 @@
 
 **Adjustments**
 - Ported base game edit where influencing someone into your faction as SOV/ITA/etc also makes them like you enough to not immediately leave after.
+- "Reintegrate Alsace Lorraine and Luxemburg" is now "Reintegrate Western Frontier" and cores Eupen Malmedy too.
 
 **Credits**
 - Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
