@@ -3,10 +3,24 @@
 - Shared Central American army tree.
 - Added some Road to 56 socials to the main menu.
 
+**Additions**
+
+- Added new advisors for El Salvador.
+- [AAT] Added three MIOs for El Salvador
+- [NCNS] Added faction templates and unique faction goals for El Salvador
+
 **Adjustments**
 - Ported base game edit where influencing someone into your faction as SOV/ITA/etc also makes them like you enough to not immediately leave after.
 - "Reintegrate Alsace Lorraine and Luxemburg" is now "Reintegrate Western Frontier" and cores Eupen Malmedy too.
 - Improved the localization in a few pre-game menus.
+- Guatemala, Nicaragua and Costa Rica now use the new Central American army tree instead of the generic army tree.
+
+**AI**
+- Added a game rule to choose El Salvador's AI path
+
+**GFX**
+- New advisor icons for El Salvador advisors
+
 
 **Credits**
 - Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
