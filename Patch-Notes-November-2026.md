@@ -5,7 +5,7 @@
 
 **Additions**
 
-- Added new advisors for El Salvador.
+- Added new advisors, decisions, events, balances of power, and industrial concerns for El Salvador.
 - [AAT] Added new MIOs for El Salvador
 - [LaR] Added intelligence agencies templates for El Salvador
 - [NCNS] Added faction templates and unique faction goals for El Salvador
