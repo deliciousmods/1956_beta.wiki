@@ -2,11 +2,15 @@
 - A completely new El Salvador focus tree.
 - Shared Central American army tree.
 - Added some Road to 56 socials to the main menu.
+- Ported a host of 1.19.4 war effort changes.
 
 **Adjustments**
-- Ported base game edit where influencing someone into your faction as SOV/ITA/etc also makes them like you enough to not immediately leave after.
+- Ported base game change so influencing someone into your faction as SOV/ITA/etc also makes them like you enough to not immediately leave after.
 - "Reintegrate Alsace Lorraine and Luxemburg" is now "Reintegrate Western Frontier" and cores Eupen Malmedy too.
 - Improved the localization in a few pre-game menus.
+
+**Bugfixes**
+- Fixed multiple instances of Northern Panama being switched up in content with other states.
 
 
 **Credits**
