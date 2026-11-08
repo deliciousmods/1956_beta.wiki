@@ -28,9 +28,7 @@
 - The Chinese United Front will no longer from if China is a normal faction member of a non-"Chinese United Front" faction.
 - Made the Ryan Gosling of the Levant use the consistent character naming for Amin Al Husseini.
 - Many puppet checks are now changed to subject checks, reflecting on the deep-laying intricacies of the overlord-vassal system.
-- Adjusted the gamerules visibility regarding the receival of achievements.
-- The mysterious SCA has left the country tag chat.
-- Switched France oob order to match vanilla-style.
+- Adjusted which gamerules disqualify you for getting mod achievements.
 - Belgian Congo now starts with 3 instead of 4 research slots. No scientist heaven for them.
 - [Non-NCNS] The RoC will now annex Sichuan.
 - [LaR] Several women operatives now utilize the correct check if they are addressed in event/mission descriptions.
