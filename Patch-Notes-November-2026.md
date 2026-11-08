@@ -73,7 +73,7 @@
 - [NSB] Fixed Soviet purge flags not applying correctly and triggering purges in times when they are postponed.
 - [NCNS] Seigo Nakano will now use the DLC portrait wherever possible.
 - [NCNS] Okawachi Denshichi for Philippines will now have an actual usable general trait. Can't be a theorist when on high seas already!
-- [NCNS]Pfillippines players can now correctly access their unique focus branch. A mystery it is!
+- [NCNS] Philippines players can now correctly access one of their hidden focus branches. A mystery it is!
 - [GoE] Fixed one broken tooltip and several misplaced conditions in Iraq tree.
 
 **Localization**
