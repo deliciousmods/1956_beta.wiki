@@ -30,6 +30,8 @@
 - Many puppet checks are now changed to subject checks, reflecting on the deep-laying intricacies of the overlord-vassal system.
 - Adjusted the gamerules visibility regarding the receival of achievements.
 - The mysterious SCA has left the country tag chat.
+- Switched France oob order to match vanilla-style.
+- Belgian Congo now starts with 3 instead of 4 research slots. No scientist heaven for them.
 - [Non-NCNS] The RoC will now annex Sichuan.
 - [LaR] Several women operatives now utilize the correct check if they are addressed in event/mission descriptions.
 - [LaR] Further improved some of the vanilla changes for anarchist Spain.
@@ -65,9 +67,14 @@
 - Fixed a bunch of incorrect references to Andorran, Indonesian, Polish, Tibetan etc portraits.
 - Also fixed several incorrect references Austrian, Saudi and Soviet news and report events.
 - Fixed national idea GUI overlapping with spirits scroll bar. A tiny change, yet a welcome one for a perfectionist like myself.
+- FIxed a small bug in and fasted the first industrial focus for Ukraine.
+- Fixed a broken helicopter buff in Czech and Wunderwaffe buff in German tree.
+- Fixed one broken check in Manchukuo focus tree.
+- [NSB] Fixed Soviet purge flags not applying correctly and triggering purges in times when they are postponed.
 - [NCNS] Seigo Nakano will now use the DLC portrait wherever possible.
 - [NCNS] Okawachi Denshichi for Philippines will now have an actual usable general trait. Can't be a theorist when on high seas already!
-- [GoE] Iraq will now correctly get their supply node upon the completion of BBR.
+- [NCNS]Pfillippines players can now correctly access their unique focus branch. A mystery it is!
+- [GoE] Fixed one broken tooltip and several misplaced conditions in Iraq tree.
 
 **Localization**
 - Fixed 2 focuses from the Stegerwald Tree to allow them to be done with the CVU.
@@ -77,6 +84,8 @@
 - Fixed 4 German focuses missing a _desc.
 - Fixed multiple instances of broken/missing GXC related localization.
 - Added a missing localization for the Venice focus.
+- Tweaked broken tooltips in Danish DLC tree.
+- Added a few missing research buff namings + some tooltip improvements for NZL and MEN.
 - Soviet Romanoffs will now have their long old name displayed correctly. Be one with Yuri.
 
 **AI**
