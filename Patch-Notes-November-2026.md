@@ -6,7 +6,7 @@
 
 **Additions**
 - [NCNS] added the RoC's DLC airforce and navy branches to the RT56 tree.
-- Added Guangxi to new Content in "the Gathering Storm".
+- Added Guangxi to new Content in the country selection menu.
 
 **Adjustments**
 - KMT inflation can no longer go negative and will instead end at 0 percent consumers.
