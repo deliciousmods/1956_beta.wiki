@@ -8,6 +8,8 @@
 
 * Small improvements for Cuba (extra Naval MIO, upgraded some focuses)
 
+* El Salvador tree expanded (80 new focuses, 3 MIOs, Communist Central America BOP)
+
 **Adjustments**
 * Ported naval aircraft MIO boosts
 
