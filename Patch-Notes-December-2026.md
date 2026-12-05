@@ -10,10 +10,17 @@
 
 * El Salvador tree expanded (80 new focuses, 3 MIOs, Communist Central America BOP)
 
+* Changed some doctrine tech boosts into mastery bonuses if enough doctrines are selected
+
 **Adjustments**
-* Ported naval aircraft MIO boosts
 
 * Removed British Alternative Fascist path game rule as the focus path doesn't exist anymore
+
+* [not LaR] Corrected focus reward problems of the Spanish tree.
+
+* [BBA] Added air equipment tech boosts to some plane related focuses
+
+* [AAT] Ported naval aircraft MIO boosts
 
 **Bugfixes**
 
@@ -30,6 +37,10 @@
 * Fixed a late game oil decision for Siam
 
 * [GoE] Fixed Iraqi naval focus targeting Badakhshan instead of Basrah.
+
+**GFX**
+
+* Added an "Indian 2d" graphical culture so the Indian minor tags don't have European looking advisors
 
 **Localization**
 * Fixed Vladivostok - Flanders party names entanglement
