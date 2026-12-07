@@ -73,6 +73,8 @@
 
 * Fixed the night of the long knives being in 38 rather than 34 in an event.
 
+* Fixed Thrust tooltip saying extra thrust gave bonus speed instead of agility.
+
 **AI**
 * [NCNS] Prevented the Chinese AI from doin airforce and navy focuses at the expense of all else.
 
