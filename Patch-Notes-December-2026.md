@@ -32,6 +32,8 @@
 
 * Fixed various bugs with the Chinese Vice President event and added an option to remove the position.
 
+* China will be able to do the focus to integrate Warlords while not in a faction if they have puppeted a warlord.
+
 * [not LaR] Corrected focus reward problems of the Spanish tree.
 
 * [BBA] Added air equipment tech boosts to some plane related focuses
@@ -76,6 +78,8 @@
 * 9 Power Treaty related events will no longer fire without the DLC tree active.
 
 * [Non-NCNS] Sun Fo and the Kuomintang Party Legislature are no longer DLC-locked.
+
+* [Non-NCNS] China will no longer have the DLC navy tree.
 
 * [GoE] Fixed Iraqi naval focus targeting Badakhshan instead of Basrah.
 
