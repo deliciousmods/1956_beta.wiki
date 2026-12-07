@@ -16,6 +16,16 @@
 
 * Removed British Alternative Fascist path game rule as the focus path doesn't exist anymore
 
+* Integrating the DNVP will now grant more aggressive forpol options.
+
+* Canaris related agency focuses will be available if he is leader and not advisor.
+
+* Subjugating Austria will no longer cancel the faction goal to unite Germany.
+
+* Loosened Requirements on some of Guangxi's focuses.
+
+* Guangxi will no longer be able to push for KMT democracy while CHI is democratic
+
 * [not LaR] Corrected focus reward problems of the Spanish tree.
 
 * [BBA] Added air equipment tech boosts to some plane related focuses
@@ -46,9 +56,9 @@
 
 * Fixed German economy focus triggers not working as intended/displayed.
 
-* Fixed pro-democratic propaganda giving SPD support while it was banned.
+* Fixed focuses and decisions giving SPD seats while it was banned.
 
-* Fixed a bug where the Unite Germany faction goal would cancel when subjugating Austria.
+* Fixed Canaris being unable to remove democratic resistance.
 
 * Fixed a bug where Korea would become independent after CHI-JAP white peace despite not being japanese owned.
 
