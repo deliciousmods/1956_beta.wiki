@@ -16,6 +16,8 @@
 
 * Removed British Alternative Fascist path game rule as the focus path doesn't exist anymore
 
+* Added command power to various German High commands.
+
 * Reduced the number of popup each time "Rebirth of the Kaiserreich" is completed.
 
 * Integrating the DNVP will now grant more aggressive forpol options.
@@ -26,7 +28,9 @@
 
 * Loosened Requirements on some of Guangxi's focuses.
 
-* Guangxi will no longer be able to push for KMT democracy while CHI is democratic
+* Guangxi will no longer be able to push for KMT democracy while CHI is democratic.
+
+* Fixed various bugs with the Chinese Vice President event and added an option to remove the position.
 
 * [not LaR] Corrected focus reward problems of the Spanish tree.
 
@@ -35,6 +39,7 @@
 * [AAT] Ported naval aircraft MIO boosts
 
 **Bugfixes**
+* [NCNS] Fixed the NCNS branches of the Chinese Tree, brining it up to vanilla standard and gave China the correct starting ideas.
 
 * Fixed bad condition for Helicopter company
 
@@ -66,11 +71,19 @@
 
 * Fixed a bug where Korea would become independent after CHI-JAP white peace despite not being japanese owned.
 
+* Warlords will no longer be able to steal Chiang Kai-Shek through the fascist path.
+
+* 9 Power Treaty related events will no longer fire without the DLC tree active.
+
+* [Non-NCNS] Sun Fo and the Kuomintang Party Legislature are no longer DLC-locked.
+
 * [GoE] Fixed Iraqi naval focus targeting Badakhshan instead of Basrah.
 
 **GFX**
 
 * Added an "Indian 2d" graphical culture so the Indian minor tags don't have European looking advisors
+
+* Added 2 new Chinese focus GFX for CHI and GXC.
 
 **Localization**
 * Fixed Vladivostok - Flanders party names entanglement
