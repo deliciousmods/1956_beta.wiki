@@ -1,4 +1,4 @@
-**Highlights*
+**Highlights**
 * Improved the British communist branch
 * El Salvador tree expanded (80 new focuses, 3 MIOs, Communist Central America BOP)
 * Added a variety of flavor country and news events to Germany.
