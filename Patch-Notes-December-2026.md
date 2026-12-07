@@ -4,17 +4,15 @@
 
 **Additions**
 
-* Added a historical advisor for Azerbaijan
-
-* Small improvements for Cuba (extra Naval MIO, upgraded some focuses)
+* Improvements for Cuba
 
 * El Salvador tree expanded (80 new focuses, 3 MIOs, Communist Central America BOP)
 
-* Changed some doctrine tech boosts into mastery bonuses if enough doctrines are selected
+* Changed some doctrine tech boosts into mastery bonuses
 
 **Adjustments**
 
-* Removed British Alternative Fascist path game rule as the focus path doesn't exist anymore
+* Removed British Alternative Fascist path game rule (unused)
 
 * Added command power to various German High commands.
 
@@ -34,24 +32,19 @@
 
 * China will be able to do the focus to integrate Warlords while not in a faction if they have puppeted a warlord.
 
-* [not LaR] Corrected focus reward problems of the Spanish tree.
-
-* [BBA] Added air equipment tech boosts to some plane related focuses
+* [not LaR] Corrected focus rewards of the Spanish tree.
 
 * [AAT] Ported naval aircraft MIO boosts
 
 **Bugfixes**
-* [NCNS] Fixed the NCNS branches of the Chinese Tree, brining it up to vanilla standard and gave China the correct starting ideas.
 
-* Fixed bad condition for Helicopter company
+* [NCNS] Fixed the NCNS branches of the Chinese Tree, brining it up to vanilla standard and gave China the correct starting ideas.
 
 * Fixed light tank GFX only using the generic model
 
 * Fixed a French advisor missing a trait and giving him a better small portrait.
 
-* Fixed Flemish focuses attached to the generic focus tree being given to every generic focus tree.
-
-* Fixed Cuban Communist Tank MIO.
+* Fixed Flemish focuses attached to the generic focus tree.
 
 * Fixed a late game oil decision for Siam
 
@@ -85,12 +78,11 @@
 
 **GFX**
 
-* Added an "Indian 2d" graphical culture so the Indian minor tags don't have European looking advisors
+* Added an "Indian 2d" graphical culture to the Indian minor tags.
 
 * Added 2 new Chinese focus GFX for CHI and GXC.
 
 **Localization**
-* Fixed Vladivostok - Flanders party names entanglement
 
 * Fixed the night of the long knives being in 38 rather than 34 in an event.
 
@@ -99,7 +91,7 @@
 * Fixed Thrust tooltip saying extra thrust gave bonus speed instead of agility.
 
 **AI**
-* [NCNS] Prevented the Chinese AI from doin airforce and navy focuses at the expense of all else.
+* [NCNS] Prevented the Chinese AI from doing airforce and navy focuses at the expense of all else.
 
 **Credits**
 - Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
