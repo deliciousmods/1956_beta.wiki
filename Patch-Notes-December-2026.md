@@ -16,9 +16,11 @@
 
 * Removed British Alternative Fascist path game rule as the focus path doesn't exist anymore
 
+* Reduced the number of popup each time "Rebirth of the Kaiserreich" is completed.
+
 * Integrating the DNVP will now grant more aggressive forpol options.
 
-* Canaris related agency focuses will be available if he is leader and not advisor.
+* Canaris related agency focuses will be available if he is president and not advisor.
 
 * Subjugating Austria will no longer cancel the faction goal to unite Germany.
 
@@ -60,6 +62,8 @@
 
 * Fixed Canaris being unable to remove democratic resistance.
 
+* Fixed broken checks for Wilhelm IV.
+
 * Fixed a bug where Korea would become independent after CHI-JAP white peace despite not being japanese owned.
 
 * [GoE] Fixed Iraqi naval focus targeting Badakhshan instead of Basrah.
@@ -72,6 +76,8 @@
 * Fixed Vladivostok - Flanders party names entanglement
 
 * Fixed the night of the long knives being in 38 rather than 34 in an event.
+
+* Adjusted a tooltip for the KPD being banned.
 
 * Fixed Thrust tooltip saying extra thrust gave bonus speed instead of agility.
 
