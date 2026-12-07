@@ -8,6 +8,7 @@
 * Changed some doctrine tech boosts into mastery bonuses
 
 **Adjustments**
+* Adjusted the ideology of a bunch of country leaders to be more accurate and flavorful.
 * Removed British Alternative Fascist path game rule (unused)
 * Loosened Requirements on some of Guangxi's focuses.
 * Guangxi will no longer be able to push for KMT democracy while CHI is democratic.
@@ -17,8 +18,8 @@
 * [AAT] Ported naval aircraft MIO boosts
 
 **Bugfixes**
-* [NCNS] Fixed the NCNS branches of the Chinese Tree, brining it up to vanilla standard and gave China the correct starting ideas.
 * Fixed light tank GFX only using the generic model
+* Fixed several focuses in the Old Soviet tree never appearing due to a small typo.
 * Fixed a French advisor missing a trait and giving him a better small portrait.
 * Fixed Flemish focuses attached to the generic focus tree.
 * Fixed a late game oil decision for Siam
@@ -29,6 +30,8 @@
 * 9 Power Treaty related events will no longer fire without the DLC tree active.
 * [Non-NCNS] Sun Fo and the Kuomintang Party Legislature are no longer DLC-locked.
 * [Non-NCNS] China will no longer have the DLC navy tree.
+* [Non-AAT] Norway no longer has a WIP flag that had been there for years.
+* [NCNS] Fixed the NCNS branches of the Chinese Tree, brining it up to vanilla standard and gave China the correct starting ideas.
 * [GoE] Fixed Iraqi naval focus targeting Badakhshan instead of Basrah.
 
 **GFX**
