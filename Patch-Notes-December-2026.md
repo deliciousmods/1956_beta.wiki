@@ -2,11 +2,21 @@
 
 * Improved the British communist branch
 
+* El Salvador tree expanded (80 new focuses, 3 MIOs, Communist Central America BOP)
+
+* Added a variety of flavor country and news events to Germany.
+
 **Additions**
 
-* Improvements for Cuba
+* Added Louis Ferdinand as country leader for Germany with tweaks enabling him to have content.
 
-* El Salvador tree expanded (80 new focuses, 3 MIOs, Communist Central America BOP)
+* Added content for a one time CVU-SPD coalition.
+
+* Added content for Hugenberg to keep the CVU around and transform it as he pleases.
+
+* Added a focus for Kurt Shuhmacher and one for Goerdeler's CVU.
+
+* Improvements for Cuba
 
 * Changed some doctrine tech boosts into mastery bonuses
 
@@ -21,6 +31,12 @@
 * Integrating the DNVP will now grant more aggressive forpol options.
 
 * Canaris related agency focuses will be available if he is president and not advisor.
+
+* Various DNVP advisors are now available for the CVU.
+
+* Consolidated and nerfed some of Goerlder's traits.
+
+* CVU propaganda will now give fascism while under Hugenberg.
 
 * Subjugating Austria will no longer cancel the faction goal to unite Germany.
 
