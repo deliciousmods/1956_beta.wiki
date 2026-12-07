@@ -1,13 +1,9 @@
 **Highlights**
 * Improved the British communist branch
 * El Salvador tree expanded (80 new focuses, 3 MIOs, Communist Central America BOP)
-* Added a variety of flavor country and news events to Germany.
+* Added a variety of flavor events, decisions, and focuses to alt-history Germany.
 
 **Additions**
-* Added Louis Ferdinand as country leader for Germany with tweaks enabling him to have content.
-* Added content for a one time CVU-SPD coalition.
-* Added content for Hugenberg to keep the CVU around and transform it as he pleases.
-* Added a focus for Kurt Shuhmacher and one for Goerdeler's CVU.
 * Improvements for Cuba
 * Changed some doctrine tech boosts into mastery bonuses
 
