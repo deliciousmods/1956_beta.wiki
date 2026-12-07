@@ -6,6 +6,7 @@
 **Additions**
 * Improvements for Cuba
 * Changed some doctrine tech boosts into mastery bonuses
+* [TAOG] Added the new Indonesian decisions added in 1.19.3 and 1.19.4
 
 **Adjustments**
 * Adjusted the ideology of a bunch of country leaders to be more accurate and flavorful.
@@ -14,6 +15,10 @@
 * Guangxi will no longer be able to push for KMT democracy while CHI is democratic.
 * Fixed various bugs with the Chinese Vice President event and added an option to remove the position.
 * China will be able to do the focus to integrate Warlords while not in a faction if they have puppeted a warlord.
+* Historical Dutch East Indies will no longer capitulate unless Java itself is occupied.
+* Fixed the position of Sudbury.
+* Added some extra railways to Sumatra.
+* [TAOG] Turning Indonesia fascist will cost some stability.
 * [not LaR] Corrected focus rewards of the Spanish tree.
 * [AAT] Ported naval aircraft MIO boosts
 
@@ -35,12 +40,14 @@
 * [GoE] Fixed Iraqi naval focus targeting Badakhshan instead of Basrah.
 
 **GFX**
+* Hans Vogel now uses DLC art when Gotterdammerung is enabled and Road to 56 art if not.
 * Added an "Indian 2d" graphical culture to the Indian minor tags.
 * Added 2 new Chinese focus GFX for CHI and GXC.
 
 **Localization**
 * Fixed the night of the long knives being in 38 rather than 34 in an event.
 * Adjusted a tooltip for the KPD being banned.
+* Fixed Japanese prospecting decisions in the East Indies
 * Fixed Thrust tooltip saying extra thrust gave bonus speed instead of agility.
 
 **AI**
