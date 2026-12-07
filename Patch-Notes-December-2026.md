@@ -33,6 +33,8 @@
 * Fixed a bug where Korea would become independent after CHI-JAP white peace despite not being japanese owned.
 * Warlords will no longer be able to steal Chiang Kai-Shek through the fascist path.
 * 9 Power Treaty related events will no longer fire without the DLC tree active.
+* Fixed various misaligned Indonesian cosmetic tags and flags
+* [TAOG] Fixed  bugs regarding Sukarno and Hubertus van Mook's ascendancies.
 * [Non-NCNS] Sun Fo and the Kuomintang Party Legislature are no longer DLC-locked.
 * [Non-NCNS] China will no longer have the DLC navy tree.
 * [Non-AAT] Norway no longer has a WIP flag that had been there for years.
@@ -43,6 +45,8 @@
 * Hans Vogel now uses DLC art when Gotterdammerung is enabled and Road to 56 art if not.
 * Added an "Indian 2d" graphical culture to the Indian minor tags.
 * Added 2 new Chinese focus GFX for CHI and GXC.
+* Added new Indies-Indonesian focus icons, leader and advisor portraits
+* Added a civilian version of advisor and leader portraits for Aung San
 
 **Localization**
 * Fixed the night of the long knives being in 38 rather than 34 in an event.
