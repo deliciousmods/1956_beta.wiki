@@ -36,6 +36,22 @@
 
 * Fixed a late game oil decision for Siam
 
+* Fixed the Canaris BoP final stage giving too little agency upgrade time.
+
+* Fixed a bug where DNVP demands were unfufillable.
+
+* Fixed a bug where the Sozialistengesetze where visible when the SPD was banned.
+
+* Fixed a bug where recovering economy would not give fascism despite having completed the relevant focus.
+
+* Fixed German economy focus triggers not working as intended/displayed.
+
+* Fixed pro-democratic propaganda giving SPD support while it was banned.
+
+* Fixed a bug where the Unite Germany faction goal would cancel when subjugating Austria.
+
+* Fixed a bug where Korea would become independent after CHI-JAP white peace despite not being japanese owned.
+
 * [GoE] Fixed Iraqi naval focus targeting Badakhshan instead of Basrah.
 
 **GFX**
@@ -45,8 +61,10 @@
 **Localization**
 * Fixed Vladivostok - Flanders party names entanglement
 
-**AI**
+* Fixed the night of the long knives being in 38 rather than 34 in an event.
 
+**AI**
+* [NCNS] Prevented the Chinese AI from doin airforce and navy focuses at the expense of all else.
 
 **Credits**
 - Please check out our 'Credits.txt' links and order of battles for more information about the people, mods and resources that helped develop this project, as well as for opportunities to learn about the related history.
