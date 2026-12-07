@@ -1,7 +1,7 @@
 **Highlights**
 * Improved the British communist branch
 * El Salvador tree expanded (80 new focuses, 3 MIOs, Communist Central America BOP)
-* Added a variety of flavor events, decisions, and focuses to alt-history Germany.
+* Added a variety of flavor events, decisions, and focuses to alt-history Germany, along with some general polish to it.
 
 **Additions**
 * Improvements for Cuba
@@ -9,14 +9,6 @@
 
 **Adjustments**
 * Removed British Alternative Fascist path game rule (unused)
-* Added command power to various German High commands.
-* Reduced the number of popup each time "Rebirth of the Kaiserreich" is completed.
-* Integrating the DNVP will now grant more aggressive forpol options.
-* Canaris related agency focuses will be available if he is president and not advisor.
-* Various DNVP advisors are now available for the CVU.
-* Consolidated and nerfed some of Goerlder's traits.
-* CVU propaganda will now give fascism while under Hugenberg.
-* Subjugating Austria will no longer cancel the faction goal to unite Germany.
 * Loosened Requirements on some of Guangxi's focuses.
 * Guangxi will no longer be able to push for KMT democracy while CHI is democratic.
 * Fixed various bugs with the Chinese Vice President event and added an option to remove the position.
@@ -30,14 +22,8 @@
 * Fixed a French advisor missing a trait and giving him a better small portrait.
 * Fixed Flemish focuses attached to the generic focus tree.
 * Fixed a late game oil decision for Siam
-* Fixed the Canaris BoP final stage giving too little agency upgrade time.
-* Fixed a bug where DNVP demands were unfufillable.
-* Fixed a bug where the Sozialistengesetze where visible when the SPD was banned.
 * Fixed a bug where recovering economy would not give fascism despite having completed the relevant focus.
 * Fixed German economy focus triggers not working as intended/displayed.
-* Fixed focuses and decisions giving SPD seats while it was banned.
-* Fixed Canaris being unable to remove democratic resistance.
-* Fixed broken checks for Wilhelm IV.
 * Fixed a bug where Korea would become independent after CHI-JAP white peace despite not being japanese owned.
 * Warlords will no longer be able to steal Chiang Kai-Shek through the fascist path.
 * 9 Power Treaty related events will no longer fire without the DLC tree active.
