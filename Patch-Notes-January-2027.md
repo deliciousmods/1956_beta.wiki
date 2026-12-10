@@ -5,6 +5,7 @@
 **Adjustments**
 
 **Bugfixes**
+* If Germany is not fascist, allying them as Austria with the Road to 56 focus tree - will no longer trigger the Nazi civil war.
 
 **Localization**
 
