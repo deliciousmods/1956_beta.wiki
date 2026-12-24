@@ -4,9 +4,14 @@
 
 **Adjustments**
 * Removed the gamerule option for colored subjects that had multiple major bugs now that the game has a built-in setting.
+* [AAT] Incorporated some Finnish changes that were missed from recent patches
 
 **Bugfixes**
+* Fixed Turkestan formable never appearing for multiple nations.
+* Fixed Soviet decisions to make peace with Japan not correctly awarding them cores.
 * If Germany is not fascist, allying them as Austria with the Road to 56 focus tree - will no longer trigger the Nazi civil war.
+* [AAT] Fixed Sweden missing the "Neutral Foreign Policy" and "Folkhemmet" national spirits.
+* [AAT] Fixed Finland not keeping all of their generals when "Secure the Military" is completed.
 
 **Localization**
 
